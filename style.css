@@ -1,0 +1,10 @@
+/* Minimal working stylesheet. Print design is a later job. */
+body { max-width: 44em; margin: 2em auto; padding: 0 1em; line-height: 1.6; font-family: serif; }
+section.s { margin: 0 0 2em; }
+section.s::before { content: attr(id) " \00b7 PG " attr(data-pg); font: 0.75em monospace; color: #666; }
+p[lang="grc"] { font-size: 1.15em; }
+.w[data-gloss] { border-bottom: 1px dotted #999; cursor: help; }
+.supplied { font-style: italic; }
+aside.note { font-size: 0.9em; margin: 0.3em 0 0.3em 1.5em; }
+aside.note::before { content: attr(data-type) ": "; font-variant: small-caps; }
+details { margin: 0.3em 0; }
