@@ -53,7 +53,7 @@ Xanthopoulos, with revision following behind as it can.
 2. **Segment.** Split into sentences; assign permanent IDs and PG column references.
 3. **Identify the source.** Name the parallel passage in the author Xanthopoulos
    is compiling from.
-4. **Annotate.** Lemma, parse, and gloss for every word outside the known-words list.
+4. **Annotate.** A lemma for every word; parse and gloss for every word that is not known.
 5. **Draft.** Translate sentence by sentence, recording clause structure, how each
    participle is construed, alternatives rejected, and a confidence mark.
 6. **Check against the Latin.** Flag disagreements between the draft and Lang's Latin.

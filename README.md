@@ -15,7 +15,7 @@ To do the same by hand, run the three scripts in `tools/` named in `CONVENTIONS.
 
 ## Status
 
-Phase 0 (setup). One pilot chapter is partly drafted and checked, and unrevised. See `status.tsv`.
+One chapter (book 1, chapter 13) is drafted and checked, and unrevised. See `status.tsv`.
 
 ## How it is made
 
@@ -35,7 +35,7 @@ requests, citing the sentence identifier.
 
 - `PLAN.md`: phases and pipeline.
 - `CONVENTIONS.md`: markup, identifiers, translation rules.
-- `status.tsv`, `glossary.tsv`, `names.tsv`, `known-words.tsv`, `decisions.md`:
+- `status.tsv`, `glossary.tsv`, `names.tsv`, `known-lemmas.tsv`, `known-word-forms.tsv`, `decisions.md`:
   working records.
 - `nikephoros-kallistos-xanthopoulos/ecclesiastical-history/`: the *Ecclesiastical History*, one HTML file per chapter.
 - `machine-drafts/`: the data each chapter was first built from.

@@ -6,7 +6,7 @@ Nikephoros Kallistos Xanthopoulos, *Ecclesiastical History* (PG 145-147).
 Every working session, human or LLM, reads this file first. A rule changes only by
 editing this file and adding a dated entry to `decisions.md`.
 
-Items marked **OPEN** are undecided.
+An item marked **OPEN** is undecided. None is open at present.
 
 ## 1. Scope and order
 
@@ -55,10 +55,9 @@ Items marked **OPEN** are undecided.
   begins. Greek and Latin swap sides from page to page, so the Greek column
   numbers run in pairs (669, 672, 673, 676); the Latin columns between them are
   never cited.
-- **OPEN:** how to divide a long period. In the pilot, one period of eight members
-  (1.13, 005-012) was split into eight sections at Migne's raised points, each
-  with its own identifier, against the one-sentence-one-section rule above. To be
-  confirmed or reversed after the pilot is read.
+- A long period is divided at Migne's raised points into several sections, each
+  with its own identifier. The reasoning of the first member says that the
+  members form one period and where its main verb falls.
 - Directory and identifier names for later authors are assigned in `status.tsv`
   when first needed.
 
@@ -70,7 +69,7 @@ Items marked **OPEN** are undecided.
          data-patrologia-graeca="145:669B">
   <p lang="grc">
     <span class="word" tabindex="0" data-lemma="..." data-parse="..." data-gloss="...">...</span>
-    <span class="word known">...</span>
+    <span class="word known" data-lemma="...">...</span>
   </p>
   <p lang="en" data-status="drafted" data-confidence="probable">...</p>
   <details class="reasoning"><summary>Reasoning</summary><p>...</p></details>
@@ -80,9 +79,9 @@ Items marked **OPEN** are undecided.
 </section>
 ```
 
-- Every Greek word is a `span.word`. Words on the known-words list get class
-  `known` and no data attributes. All other words carry `data-lemma`,
-  `data-parse`, `data-gloss`.
+- Every Greek word is a `span.word`. A known word (section 9) gets class `known`
+  and `data-lemma` only. All other words carry `data-lemma`, `data-parse`,
+  `data-gloss`.
 - Punctuation sits outside the spans.
 - The stylesheet sets Greek on the left and English on the right, sentence
   beside sentence, and marks the pair under the pointer or holding focus.
@@ -202,14 +201,25 @@ translation.
 - Public-domain translations may be quoted in notes, with attribution.
 - Translations in copyright are cited by reference only and never reproduced.
 
-## 9. Known-words list
+## 9. Known words
 
-- `known-words.tsv` holds lemmas (and, where marked, specific forms) that are not
-  annotated.
-- It starts from high-frequency New Testament vocabulary. **OPEN:** the frequency
-  threshold, to be set after the pilot chapter.
-- A lemma is added when the translator says he knows it and removed when he
-  misses it. Irregular or rare forms of a known lemma are still annotated.
+- A word is known, and carries no parse or gloss, when its lemma occurs 50 or
+  more times in the Greek New Testament. There are 309 such lemmas, listed with
+  their counts in `known-lemmas.tsv`.
+- A known word still carries its lemma: `<span class="word known" data-lemma="...">`.
+  Every Greek word in the project is therefore lemmatized.
+- `known-word-forms.tsv` maps each unannotated form to its lemma. It is the
+  project's own table and grows as new forms are met. Forms are stored in lower
+  case with the acute accent; the builder matches a grave to an acute.
+- A word with a known lemma is annotated in full all the same when its form is
+  hard for a reader with basic Koine: a participle, an irregular stem, a rare
+  tense. That is a judgement made sentence by sentence.
+- The builder refuses a word left unannotated whose form is missing from the
+  table or whose lemma is below the threshold. The checker tests the same on
+  every push.
+- The counts were computed from the MorphGNT edition of the SBL Greek New
+  Testament. Only lemmas and their totals are kept here. Lemma spellings follow
+  that edition, except οὕτως, which it writes οὕτω(ς).
 
 ## 10. Project files
 
@@ -227,7 +237,8 @@ translation.
 | `status.tsv` | Every chapter: PG columns, stage, word count, hours spent |
 | `glossary.tsv` | Greek term, English rendering, alternatives, reason, first occurrence |
 | `names.tsv` | Greek form, English form, identification, first occurrence |
-| `known-words.tsv` | Lemmas and forms exempt from annotation |
+| `known-lemmas.tsv` | Lemmas occurring 50 or more times in the New Testament, with counts |
+| `known-word-forms.tsv` | Each unannotated form and its lemma |
 | `decisions.md` | Dated log of contested readings, rule changes, and corrected errors |
 | `digests/SURNAME-WORK-book-BB-chapter-CC.md` | Per-chapter list of new lemmas, new forms, constructions |
 | `grammar/` | Short treatments of constructions, written when first frequent |

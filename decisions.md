@@ -42,3 +42,12 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
   for publication, at a checked machine draft; `PLAN.md` and `README.md` say so.
 - Consequence: the chapter file stays canonical, and the machine draft it was
   built from is kept in `machine-drafts/` as part of the trail.
+
+## 2026-12-03: after the pilot chapter
+
+- A long period is split into sections at Migne's raised points. Confirmed.
+- Known words are decided by a frequency rule, not by judgement: a lemma
+  occurring 50 or more times in the Greek New Testament is known. The seed list
+  chosen by eye is retired. One word left bare in the first draft, πρό (47
+  occurrences), fell below the line and is now annotated.
+- Every word now carries its lemma, known or not.

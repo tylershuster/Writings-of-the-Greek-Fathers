@@ -128,3 +128,20 @@ length. It is too poor to be the base for transcription by correction.
   footnote alone.
 - Scan page n341 (columns 673-674) is a grey photograph, not bitonal, and has no
   OCR at all.
+
+## 2026-12-03: book 1 chapter 13 complete
+
+- 29 sentences, 771 Greek words, columns 669B to 673B. 410 words are known by
+  the frequency rule and 361 are annotated in full.
+- Confidence: 12 secure, 16 probable, 1 doubtful (009). All 29 were compared
+  with Lang's Latin; 16 notes record where he differs or decides a doubt.
+- Six readings are flagged for checking against a cleaner scan or another
+  edition: τὸ πορισμόν (002), κομήτας (006), a doubled ἄν (013), κεινὸς for
+  καινός (019), ἡγεσίαις (022), and ἀρχικώτατος (023), where Lang's Latin
+  suggests a different word.
+- The OCR estimate for book 1 was 24,900 Greek words over 40 chapters, about
+  620 a chapter. This chapter has 771.
+- Scan page n341 is a grey photograph with no OCR; it was legible, but there was
+  no second witness for sentences 025-028.
+- One scripture quotation is verbatim and takes the King James wording (017).
+  The other fifteen scripture notes mark paraphrase or allusion.
