@@ -1,0 +1,103 @@
+# Phase 0 findings
+
+Dated record of what the setup work established. Newest last.
+
+## 2026-12-03: PG 145, first pass
+
+Source examined: the archive.org copy `patrologicursus11migngoog` (686 page
+images, a Google scan). Method: the archive's own OCR text, checked against five
+page images. Nothing here has been checked against a second scan.
+
+### The copy
+
+- It is the 1904 Garnier reprint, not Migne's original printing. Reprints of
+  this series are reputed to carry more typographical errors than the originals;
+  this has not been tested here.
+- The images are bitonal. On the one full page viewed (columns 603-604) the outer
+  edge of the Greek column is blotched.
+- Google's notice in the file asks for non-commercial use and for its watermark
+  to be kept on the files. The project transcribes the text and commits no images.
+
+### Contents of the volume
+
+From the volume's own contents list:
+
+| Columns | Author | Contents |
+|---|---|---|
+| 9-312 | Matthaios Blastares | Syntagma (continued from PG 144), verses |
+| 313-548 | Theodoulos Monachos (Thomas Magistros) | Orations, one letter |
+| 549-602 | Nikephoros Kallistos Xanthopoulos | Editorial notice, 1630 dedicatory letter, his address to Andronikos II |
+| 603-1332 | Nikephoros Kallistos Xanthopoulos | Ecclesiastical History, books 1-7 |
+| 1333- | | Index to Blastares |
+
+Books 8-18 are therefore in PG 146 and 147, not yet inventoried.
+
+### Books 1-7
+
+| Book | Chapters | Columns | Greek words (OCR estimate) |
+|---|---|---|---|
+| 1 | 40 | 603-750 | 24,900 |
+| 2 | 46 | 751-888 | 24,000 |
+| 3 | 37 | 889-976 | 13,500 |
+| 4 | 39 | 977-1068 | 11,600 |
+| 5 | 33 | 1069-1132 | 9,300 |
+| 6 | 37 | 1133-1204 | 10,700 |
+| 7 | 50 | 1205-1332 | 22,200 |
+| Total | 282 | | 116,000 |
+
+- Word counts are tokens of Greek script in the OCR. They include chapter titles
+  and count a word broken across a line twice, so they run high, perhaps by a
+  tenth. Book boundaries for books 2-4 are placed to the nearest page.
+- Chapter starts in `status.tsv`: 234 located by the chapter heading in the page
+  OCR, 31 taken from the contents list, 17 not located (a column range is given).
+- The contents list's column numbers are themselves badly read by the OCR (for
+  example 103 for 703), so they were used only where they fall between located
+  neighbours.
+
+### Page layout
+
+- Each page carries two columns with consecutive numbers. On both pages viewed in
+  full (603-604 and 1143-1144) the Latin is the left, odd-numbered column and the
+  Greek the right, even-numbered one. Whether that holds on every page is unchecked.
+- Marginal letters A-D stand between the columns.
+- Scan page n (archive.org index) maps to columns 2n-9 and 2n-8 up to n=532,
+  2n-7 from n=533, and 2n-3 from n=573.
+
+### Missing leaves
+
+The running heads jump from 1055-1056 to 1059-1060 and from 1137-1138 to
+1143-1144. Columns 1057-1058 (book 4, about chapters 34-35) and 1139-1142
+(book 6, chapters 2-5) are absent from this scan. Both jumps were seen in the
+page images. A second copy is needed for those columns.
+
+### OCR test
+
+Planned: ten columns. Done: two passages of about 75 Greek words each (column
+604, opening of book 1; column 1144, book 6 chapter 6), read against the page
+image. The result was decisive enough that the larger count was not run.
+
+| Passage | Words | Words with an error | Per 100 |
+|---|---|---|---|
+| Column 604 | 77 | 16 | 21 |
+| Column 1144 | 73 | 22 | 30 |
+
+Kinds of error:
+
+- **Kappa.** The typeface prints a cursive kappa, which the OCR reads as chi or as
+  Latin x. This accounts for about 23 of the 38 errors. It cannot be reversed
+  mechanically, because chi is also a real letter in the same words.
+- **Medial beta** read as delta (3 errors).
+- **Latin letters** inside Greek words (5 errors).
+- Accents, breathings, and iota subscripts dropped or changed.
+- **Reading order.** Latin column, Greek column, footnotes, and marginal letters
+  are interleaved in the text stream.
+
+Conclusion: the archive.org OCR is usable for locating headings and estimating
+length. It is too poor to be the base for transcription by correction.
+
+### Not yet done
+
+- PG 146 and 147.
+- The 17 unlocated chapter starts.
+- Item-level columns for Blastares and Theodoulos.
+- Any test of other OCR sources or other scans.
