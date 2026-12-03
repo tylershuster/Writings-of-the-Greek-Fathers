@@ -10,23 +10,26 @@ The work begins with Nikephoros Kallistos Xanthopoulos, *Ecclesiastical History*
 Published with GitHub Pages at
 https://tylershuster.github.io/Writings-of-the-Greek-Fathers/
 
-After adding or changing a chapter file, run `python3 tools/build_contents_page.py` and
-commit the regenerated `index.html`.
+A workflow checks every chapter and rebuilds the contents page on each push.
+To do the same by hand, run the three scripts in `tools/` named in `CONVENTIONS.md`.
 
 ## Status
 
-Phase 0 (setup). One pilot chapter is partly drafted and unrevised. See `status.tsv`.
+Phase 0 (setup). One pilot chapter is partly drafted and checked, and unrevised. See `status.tsv`.
 
 ## How it is made
 
 A language model transcribes the Greek, annotates it word by word, and drafts a
-close, literal translation with its reasoning recorded beside each sentence. A
-human translator then revises every sentence against the Greek. A sentence's
-`data-status` attribute says how far it has got; only `revised` and `final` have
-been read by a person.
+close, literal translation, then checks the draft against the Latin printed
+beside the Greek. Its reasoning, the alternatives it rejected, and its doubts are
+recorded beside each sentence, so that a later translator can verify or overturn
+any rendering without redoing the groundwork.
 
-The translator is an amateur learning Byzantine Greek through the work. Errors are
-expected. Corrections are welcome as issues or pull requests, citing the sentence ID.
+The result is a usable working translation and is labelled as a machine draft.
+Revision by a person follows when someone has time. A sentence's `data-status`
+attribute says how far it has got; only `revised` and `final` have been read by
+a person. Errors are expected. Corrections are welcome as issues or pull
+requests, citing the sentence identifier.
 
 ## Files
 
@@ -35,6 +38,8 @@ expected. Corrections are welcome as issues or pull requests, citing the sentenc
 - `status.tsv`, `glossary.tsv`, `names.tsv`, `known-words.tsv`, `decisions.md`:
   working records.
 - `nikephoros-kallistos-xanthopoulos/ecclesiastical-history/`: the *Ecclesiastical History*, one HTML file per chapter.
+- `machine-drafts/`: the data each chapter was first built from.
+- `tools/`: scripts that build and check the chapter files.
 
 ## Licence
 

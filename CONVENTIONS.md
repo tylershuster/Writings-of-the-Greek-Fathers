@@ -111,8 +111,11 @@ Items marked **OPEN** are undecided.
 
 `transcribed`, `segmented`, `annotated`, `drafted`, `checked`, `revised`, `final`
 
-`revised` means the human translator has read the sentence against the Greek.
-Nothing is `final` without that.
+- `drafted`: translated by the language model.
+- `checked`: also compared with Lang's Latin, and, where the confidence was
+  `doubtful`, given an independent second pass. Still a machine draft.
+- `revised`: a person has read the sentence against the Greek.
+- `final`: a person has settled it. Nothing is `final` without `revised`.
 
 ### Confidence (`data-confidence`)
 
@@ -215,7 +218,12 @@ translation.
 | `CONVENTIONS.md` | This file |
 | `PLAN.md` | Phases and pipeline |
 | `phase-0-findings.md` | What the setup work established |
+| `machine-drafts/SURNAME-WORK-book-BB-chapter-CC.json` | The data a chapter was first built from; a record, not the canonical text |
+| `tools/build_chapter.py` | Builds a chapter file from its machine draft; will not overwrite a person's revisions |
+| `tools/check_chapters.py` | Checks every chapter file against these conventions |
 | `tools/build_contents_page.py` | Regenerates `index.html` from the chapter files |
+| `tools/update_stylesheet_version.py` | Stamps each page's stylesheet link with a version |
+| `.github/workflows/check-and-build.yml` | Runs the last three on every push |
 | `status.tsv` | Every chapter: PG columns, stage, word count, hours spent |
 | `glossary.tsv` | Greek term, English rendering, alternatives, reason, first occurrence |
 | `names.tsv` | Greek form, English form, identification, first occurrence |

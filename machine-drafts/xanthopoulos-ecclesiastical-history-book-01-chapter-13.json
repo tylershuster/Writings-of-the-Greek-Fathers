@@ -1,0 +1,277 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 13,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.13",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 13",
+ "description": "Patrologia Graeca 145, columns 669B-673C. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n339-n341). This file is incomplete: sentences 000-012 of the chapter, to column 672A. The translation is a machine draft, checked against the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:669B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ τοῦ ἐξ Ἀνατολῆς{ἀνατολή|noun-genitive-feminine-singular|rising; the East} παραδόξου{παράδοξος|adjective-genitive-masculine-singular|contrary to expectation, marvellous} ἀστέρος{ἀστήρ|noun-genitive-masculine-singular|star} τῇ γεννήσει{γέννησις|noun-dative-feminine-singular|birth, begetting} ἀναφανέντος{ἀναφαίνω|participle-aorist-passive-genitive-masculine-singular|show forth; passive: appear} Χριστοῦ· καὶ περὶ τῶν δωροφόρων{δωροφόρος|adjective-genitive-masculine-plural|gift-bearing} Μάγων{μάγος|noun-genitive-masculine-plural|Magus}· καὶ τῆς Ἡρώδου{Ἡρώδης|noun-genitive-masculine-singular|Herod} ἀπάτης{ἀπάτη|noun-genitive-feminine-singular|deceit}.",
+   "english": "On the marvellous star from the East that appeared at the birth of Christ; and on the gift-bearing Magi; and the deceit of Herod.",
+   "reasoning": "Chapter title. Three topics hang on περί, the third without the preposition repeated. ἀναφανέντος is an attributive participle agreeing with ἀστέρος. τῇ γεννήσει is a dative of time or occasion, and Χριστοῦ depends on it.",
+   "notes": [
+    [
+     "lexical",
+     "Μάγος is rendered Magus, plural Magi, and kept apart from σοφός (wise), which the author applies to them separately in sentence 004. The King James Version has 'wise men' at Matthew 2:1."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:669B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐντεῦθεν{ἐντεῦθεν|adverb|from here; thereupon} οἱ γονεῖς{γονεύς|noun-nominative-masculine-plural|parent} τὸ παιδίον ἀναλαβόμενοι{ἀναλαμβάνω|participle-aorist-middle-nominative-masculine-plural|take up} Ἰησοῦν, οἴκαδε{οἴκαδε|adverb|homeward} εἰς Ναζαρὲτ{Ναζαρέτ|noun-accusative-feminine-singular|Nazareth (indeclinable)} ἐπανῄεσαν{ἐπάνειμι|verb-imperfect-active-indicative-third-person-plural|go back, return}.",
+   "english": "From there the parents, having taken up the child Jesus, went back home to Nazareth.",
+   "reasoning": "Main verb ἐπανῄεσαν, imperfect of ἐπάνειμι (ἐπί + ἀνά + εἶμι, 'go'), not of εἰμί ('be'). ἀναλαβόμενοι is an aorist middle participle of prior action. Ἰησοῦν stands in apposition to τὸ παιδίον. Ἐντεῦθεν may be local ('from there', the Temple of the previous chapter) or temporal ('after this'); the local sense is kept.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 2:39, the return to Nazareth after the presentation. Allusion, not quotation."
+    ],
+    [
+     "latin",
+     "Lang begins Deinde, 'then', taking Ἐντεῦθεν as temporal where this translation takes it as local."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:669B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Καὶ γὰρ ἦν εἰκὸς{ἔοικα|participle-perfect-active-nominative-neuter-singular|εἰκός: likely, reasonable} διὰ τῶν μʹ{μʹ|adjective-genitive-feminine-plural|numeral 40 (τεσσαράκοντα)} ἡμερῶν, ὡς Βηθλεεμίτας{Βηθλεεμίτης|noun-accusative-masculine-plural|Bethlehemite} τὸ εἰκὸς{ἔοικα|participle-perfect-active-accusative-neuter-singular|τὸ εἰκός, adverbial: as was fitting} ἀφοσιωσαμένους{ἀφοσιόω|participle-aorist-middle-accusative-masculine-plural|middle: discharge a duty} τῇ ἀπογραφῇ{ἀπογραφή|noun-dative-feminine-singular|registration, census}, πρὸς τὴν εἰς Ναζαρὲτ{} οἰκίαν αὖθις{αὖθις|adverb|again, back} ἀναδραμεῖν{ἀνατρέχω|infinitive-aorist-active|run back}, διὰ τὴν προσοῦσαν{πρόσειμι|participle-present-active-accusative-feminine-singular|belong to (with dative)} τούτοις τέως{τέως|adverb|for the time, till then} ἐκεῖσε{ἐκεῖσε|adverb|there, thither} περιουσίαν{περιουσία|noun-accusative-feminine-singular|property, substance}· καὶ ἐν ἀμφοτέραις{ἀμφότερος|adjective-dative-feminine-plural|both} γὰρ διατρίβοντες{διατρίβω|participle-present-active-nominative-masculine-plural|spend time, dwell} ἦσαν· τὸ πορισμόν{πορισμός|noun-accusative-masculine-singular|means of gain, livelihood} τινα, ὥς γε{γε|particle|at least} εἰκάζειν{εἰκάζω|infinitive-present-active|conjecture}, ἑκατέρωθεν{ἑκατέρωθεν|adverb|from each side} ἔχειν.",
+   "english": "For indeed it was likely that after the forty days they, as Bethlehemites who had fittingly discharged their duty to the registration, ran back again to the house in Nazareth, on account of the property that belonged to them there at that time; for indeed they were dwelling in both <span class=\"supplied\">houses</span>, having, as one may at least conjecture, some means of living from each side.",
+   "reasoning": "ἦν εἰκός governs the infinitive ἀναδραμεῖν, whose unexpressed subject is the parents; Βηθλεεμίτας and ἀφοσιωσαμένους are accusative in agreement with that subject. διά with the genitive of a span of time means 'after the interval of'. The second τὸ εἰκός is adverbial. ἀμφοτέραις is feminine, so the noun to supply is οἰκίαις (from οἰκίαν just before) or πόλεσι; 'houses' is chosen because οἰκία recurs in the next sentence. διατρίβοντες ἦσαν is a periphrastic imperfect. ὥς γε εἰκάζειν is an absolute infinitive, 'to conjecture at least'. The closing articular infinitive is the weak point: see the textual note.",
+   "notes": [
+    [
+     "textual",
+     "Migne prints τὸ πορισμόν τινα ... ἔχειν. A causal articular infinitive would be dative, τῷ ... ἔχειν ('by having'), and the Latin renders it causally (quod ... haberent). The translation follows the causal sense. Suspected misprint; not checked against another edition."
+    ],
+    [
+     "scripture",
+     "The forty days are the days of purification: Leviticus 12:2-4, Luke 2:22."
+    ],
+    [
+     "grammar",
+     "ἀφοσιόω in the middle, with a dative, is 'to acquit oneself of an obligation towards'. The registration is the census of Luke 2:1-5."
+    ],
+    [
+     "latin",
+     "Lang takes διὰ τῶν μʹ ἡμερῶν with the discharging of the duty (cum per quadraginta dies ... rite obiissent, 'when through forty days they had duly discharged'), where this translation takes it with the return, 'after the forty days'. His causal quod ... haberent supports the causal reading of the last clause."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:669B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Καὶ δῆτα{δῆτα|particle|indeed, so then} δύο ἑξῆς{ἑξῆς|adverb|in succession} παρῳχηκότων{παροίχομαι|participle-perfect-active-genitive-masculine-plural|have gone by} ἐνιαυτῶν{ἐνιαυτός|noun-genitive-masculine-plural|year} μετὰ τὴν ἄσπορον{ἄσπορος|adjective-accusative-feminine-singular|unsown, without seed} ἐκείνην κυοφορίαν{κυοφορία|noun-accusative-feminine-singular|pregnancy}, ἐν τῇ κατὰ τὴν Βηθλεὲμ{Βηθλεέμ|noun-accusative-feminine-singular|Bethlehem (indeclinable)} οἰκίᾳ διατριβούσης{διατρίβω|participle-present-active-genitive-feminine-singular|dwell}, τῆς Θεομήτορος{Θεομήτωρ|noun-genitive-feminine-singular|Mother of God} ὡς δ’ ἕτεροι{ἕτερος|adjective-nominative-masculine-plural|other}, πρὸ δύο μᾶλλον{μᾶλλον|adverb|rather} ἐνιαυτῶν{} τῆς θείας{θεῖος|adjective-genitive-feminine-singular|divine} γεννήσεως{γέννησις|noun-genitive-feminine-singular|birth, begetting} τῶν οἴκοι{οἴκοι|adverb|at home} ἀπάραντες{ἀπαίρω|participle-aorist-active-nominative-masculine-plural|set out, depart (with genitive)}, ἐν φάτνῃ{φάτνη|noun-dative-feminine-singular|manger} καὶ σπαργάνοις{σπάργανον|noun-dative-neuter-plural|swaddling band} ὄντι{εἰμί|participle-present-active-dative-masculine-singular|being} Χριστῷ, καὶ ἐν τῷ καταλύματι{κατάλυμα|noun-dative-neuter-singular|lodging, inn} εἴτουν{εἴτουν|conjunction|that is to say} ἐν τῷ σπηλαίῳ{σπήλαιον|noun-dative-neuter-singular|cave} ἔτι{ἔτι|adverb|still} οὔσης{εἰμί|participle-present-active-genitive-feminine-singular|being} τῆς Θεομήτορος{}, [οἱ Μάγοι{μάγος|noun-nominative-masculine-plural|Magus} ἀπὸ Ἀνατολῶν{ἀνατολή|noun-genitive-feminine-plural|rising; the East}] παραγίνονται{παραγίνομαι|verb-present-middle-passive-indicative-third-person-plural|arrive, come to (with dative)}· ὃ δῆτα{} καὶ ἀκριβέστερον{ἀκριβής|adjective-nominative-neuter-singular|comparative: more accurate}.",
+   "english": "And so, two years in succession having gone by after that seedless pregnancy, while the Mother of God was dwelling in the house at Bethlehem, or, as others <span class=\"supplied\">say</span>, having set out from home rather two years before the divine birth, to Christ while he was in manger and swaddling clothes, and while the Mother of God was still in the inn, that is to say in the cave, [the Magi from the East] arrive; which indeed is also the more accurate.",
+   "reasoning": "Main verb παραγίνονται, a historic present, with [οἱ Μάγοι] as subject; the brackets are Migne's and mark words supplied by an editor. Two datings are set side by side. First view: two genitive absolutes (παρῳχηκότων ἐνιαυτῶν; διατριβούσης τῆς Θεομήτορος) place the arrival two years after the birth, at the house. Second view, introduced by ὡς δ’ ἕτεροι: the nominative ἀπάραντες has the Magi leave home two years before the birth and reach Christ in the manger; ὄντι Χριστῷ is dative with παραγίνονται. ὃ ... ἀκριβέστερον, with ἐστί understood, endorses the second view, which agrees with sentence 009. The historic present is kept as a present.",
+   "notes": [
+    [
+     "textual",
+     "Migne's punctuation places a comma after διατριβούσης and none after Θεομήτορος, which separates the participle from its noun. The translation reads τῆς Θεομήτορος with διατριβούσης and begins the second view at ὡς δ’ ἕτεροι."
+    ],
+    [
+     "scripture",
+     "Matthew 2:1, μάγοι ἀπὸ ἀνατολῶν παρεγένοντο. The tense differs, so the words are translated directly. Manger, swaddling clothes and inn are from Luke 2:7, 12; the King James Version's 'inn' is kept for κατάλυμα."
+    ],
+    [
+     "lexical",
+     "ἄσπορος κυοφορία, 'pregnancy without seed', is the virginal conception. The cave as the place of the birth is not in the Gospels; it is an early tradition."
+    ],
+    [
+     "source",
+     "Migne's first footnote is attached to the house at Bethlehem and says Epiphanios, Against the Alogoi (Panarion 51), follows that view: arrival two years after the birth. A later footnote quotes him: Jesus born in Herod's thirty-third year, the Magi arriving in the thirty-fifth. Modern reference works give Panarion 51.9 and 51.22 for this. The Greek of Epiphanios was not consulted."
+    ],
+    [
+     "latin",
+     "Lang expands the second view: the Magi 'left their country and took to the road ... and, the journey done, arrived in Bethlehem'. He adds 'Persian', which is not in the Greek at this point. His quod quidem certius est, 'which is indeed more certain', refers to the second view, as here."
+    ],
+    [
+     "historical",
+     "A note in the Great Synaxaristes, as reported in a modern English summary, lists this chapter among the authorities for arrival about two years after the birth. That is the first view, which the author reports; this draft and Lang's Latin both read him as preferring the second. A reviser should weigh the disagreement."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:669C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Σοφοὶ{σοφός|adjective-nominative-masculine-plural|wise} δέ τινες οὗτοι καὶ τῶν εὖ{εὖ|adverb|well} γεγονότων{γίνομαι|participle-perfect-active-genitive-masculine-plural|εὖ γεγονώς: well-born}, καὶ κράτει{κράτος|noun-dative-neuter-singular|power, might} πολλῷ διαφέροντες{διαφέρω|participle-present-active-nominative-masculine-plural|differ; excel}·",
+   "english": "Now these <span class=\"supplied\">were</span> certain wise men, and of the well-born, and distinguished by great power;",
+   "reasoning": "A nominal clause with ἦσαν understood. τῶν εὖ γεγονότων is a partitive genitive used as predicate, 'among the well-born'. κράτει πολλῷ can be taken together as an instrumental dative ('distinguished by great power'), or πολλῷ can be a dative of degree with διαφέροντες and κράτει a dative of respect ('far excelling in power'). The first is chosen because the two words agree and stand together. The raised point after διαφέροντες is Migne's; the long period that follows continues the description.",
+   "notes": [
+    [
+     "latin",
+     "Lang: nobilitate generis et opibus insignes, 'distinguished by nobility of birth and by resources'. He takes κράτει πολλῷ together, as here, but as wealth where this translation has power."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:669C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἀστέρα{ἀστήρ|noun-accusative-masculine-singular|star} καὶ γάρ τινα κατιδόντες{καθοράω|participle-aorist-active-nominative-masculine-plural|catch sight of, observe} ἐπὶ χώρας{χώρα|noun-genitive-feminine-singular|land, place; ἐπὶ χώρας: in their own country}, οὐχ ἕνα{εἷς|adjective-accusative-masculine-singular|one} τινὰ τῶν ἐξαρχῆς{ἐξαρχῆς|adverb|from the beginning (ἐξ ἀρχῆς)} τῷ οὐρανίῳ{οὐράνιος|adjective-dative-neuter-singular|heavenly} στερεώματι{στερέωμα|noun-dative-neuter-singular|firmament} καταπεπηγότων{καταπήγνυμι|participle-perfect-active-genitive-masculine-plural|perfect, intransitive: stand fixed}·",
+   "english": "for indeed, having caught sight of a certain star in <span class=\"supplied\">their own</span> country, not some one of those fixed from the beginning in the heavenly firmament;",
+   "reasoning": "Sentences 005 to 012 are one period. Its main verb, εἵποντο, comes only at the end of 012; everything before is nominative participles describing the Magi, with parentheses. καὶ γάρ is postponed after ἀστέρα for emphasis. κατιδόντες is aorist of καθοράω. οὐχ ἕνα τινά is in apposition to ἀστέρα. The perfect active of καταπήγνυμι is intransitive in sense.",
+   "notes": [
+    [
+     "lexical",
+     "στερέωμα is rendered 'firmament', as in Brenton at Genesis 1:6."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:669C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "οὐδὲ οἷον{οἷος|adjective-accusative-masculine-singular|such as; with infinitive: of a kind to} εἶναι βασιλέων διαδοχὴν{διαδοχή|noun-accusative-feminine-singular|succession} ὑπαινίσσεσθαι{ὑπαινίσσομαι|infinitive-present-middle-passive|hint at, intimate}, οὓς βοθύνους{βόθυνος|noun-accusative-masculine-plural|pit (a kind of meteor)} καὶ πωγωνίας{πωγωνίας|noun-accusative-masculine-plural|bearded one (a kind of comet)}, δοκίδας{δοκίς|noun-accusative-feminine-plural|beam (a kind of meteor)} τε καὶ ἀκοντίας{ἀκοντίας|noun-accusative-masculine-plural|javelin (a kind of meteor)} καὶ κομήτας{κομήτης|noun-accusative-masculine-plural|long-haired one, comet}, πρὸς τοὺς ἐκείνων διαφόρους{διάφορος|adjective-accusative-masculine-plural|differing} σχηματισμοὺς{σχηματισμός|noun-accusative-masculine-plural|configuration, shape} ὀνομάζουσιν{ὀνομάζω|verb-present-active-indicative-third-person-plural|name}.",
+   "english": "nor of a kind to be hinting at a succession of kings, <span class=\"supplied\">the ones</span> which they name ‘pits’ and ‘bearded ones’, and ‘beams’ and ‘javelins’ and ‘comets’, according to their differing shapes.",
+   "reasoning": "οἷον continues the apposition to ἀστέρα: 'nor such a one as'. οἷος with an infinitive means 'of a kind to'; εἶναι ... ὑπαινίσσεσθαι is pleonastic and is rendered 'to be hinting'. οὕς has no expressed antecedent; the plural 'stars of that kind' is understood from οἷον. The five accusatives are predicates with ὀνομάζουσιν, whose subject is indefinite 'they'. πρός with the accusative here is 'in accordance with'.",
+   "notes": [
+    [
+     "lexical",
+     "The five names are technical terms of ancient meteorology for comets and luminous appearances. Compare Aristotle, Meteorologica 1, and the pseudo-Aristotelian De mundo 4. Recalled, not checked against either text."
+    ],
+    [
+     "textual",
+     "κομήτας is partly blotted in the scan; read from the visible letters and the sense."
+    ],
+    [
+     "latin",
+     "Lang gives the Latin technical names: dolia, barbatae, trabes, jacula, cometae seu crinitae."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:669C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ὧν πάντων τὴν γένεσιν{γένεσις|noun-accusative-feminine-singular|origin, coming-to-be}, ἀπὸ τῆς ὑπὲρ τὸν ἀέρα{ἀήρ|noun-accusative-masculine-singular|air} περὶ τὸ αἰθέριον{αἰθέριος|adjective-accusative-neuter-singular|of the ether} κύτος{κύτος|noun-accusative-neuter-singular|hollow, vault} ὑπερχεομένης{ὑπερχέω|participle-present-middle-passive-genitive-feminine-singular|pour over; passive: overflow} καὶ ἐκκαιομένης{ἐκκαίω|participle-present-middle-passive-genitive-feminine-singular|kindle, set on fire} ἀναθυμιάσεως{ἀναθυμίασις|noun-genitive-feminine-singular|exhalation, rising vapour}, οἱ περὶ ταῦτα κομψοί{κομψός|adjective-nominative-masculine-plural|clever, refined} φασι{φημί|verb-present-active-indicative-third-person-plural|say} τὴν σύστασιν{σύστασις|noun-accusative-feminine-singular|formation, composition} ἔχειν·",
+   "english": "Of all which the origin, those clever in these matters say, has its formation from the exhalation that overflows above the air around the ethereal vault and is set on fire;",
+   "reasoning": "A parenthesis on natural philosophy. φασι governs accusative and infinitive: τὴν γένεσιν (subject) ... τὴν σύστασιν ἔχειν. ἀπὸ τῆς ... ἀναθυμιάσεως encloses two attributive participles and two prepositional phrases. 'Origin has its formation' is redundant in the Greek and is left so. κομψοί can carry irony ('the ingenious'); 'clever' leaves that open.",
+   "notes": [
+    [
+     "lexical",
+     "ἀναθυμίασις, 'exhalation', is Aristotle's term for the dry vapour from which he derives comets and meteors (Meteorologica 1). Recalled, not checked."
+    ],
+    [
+     "latin",
+     "Lang renders οἱ περὶ ταῦτα κομψοί without irony: those who have won praise for inquiring into such matters."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:669C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οὐ τοίνυν{τοίνυν|particle|then, therefore} ἀστέρα{} τοιοῦτον{τοιοῦτος|adjective-accusative-masculine-singular|such} καταθεώμενοι{καταθεάομαι|participle-present-middle-passive-nominative-masculine-plural|observe, contemplate}, ξένον{ξένος|adjective-accusative-masculine-singular|strange, foreign} δέ τινα καὶ ἀήθη{ἀήθης|adjective-accusative-masculine-singular|unaccustomed, unusual}, πρόσγειον{πρόσγειος|adjective-accusative-masculine-singular|near the earth} καὶ ὑπέρλαμπρον{ὑπέρλαμπρος|adjective-accusative-masculine-singular|exceedingly bright}, καὶ παραπλήσιον{παραπλήσιος|adjective-accusative-masculine-singular|closely resembling (with dative)} μὲν τοῖς ἐν οὐρανῷ ἄστρασι{ἄστρον|noun-dative-neuter-plural|star}, καταφανῆ{καταφανής|adjective-accusative-masculine-singular|clearly seen, evident} δὲ ἄλλως{ἄλλως|adverb|otherwise} μόνοις{μόνος|adjective-dative-masculine-plural|only, alone} τοῖς περὶ ταῦτα ἐσχολακόσι{σχολάζω|participle-perfect-active-dative-masculine-plural|devote oneself to}·",
+   "english": "observing, then, not such a star, but a certain strange and unaccustomed one, near the earth and exceedingly bright, and closely resembling the stars in heaven, yet otherwise evident only to those who had devoted themselves to these matters;",
+   "reasoning": "καταθεώμενοι resumes κατιδόντες of 005 after the parenthesis; τοίνυν marks the resumption. οὐ ... δέ is 'not ... but'. μέν ... δέ contrasts likeness to ordinary stars with visibility to experts alone. ἀήθη is accusative masculine singular of the two-termination adjective ἀήθης. ἐσχολακόσι is a perfect active participle used as a noun.",
+   "notes": []
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:669D",
+   "status": "checked",
+   "confidence": "doubtful",
+   "greek": "καὶ ταῦτ’ οὐκ ἐν βραχεῖ{βραχύς|adjective-dative-masculine-singular|short} χρόνῳ, ἀλλ’ ἐπιτέλλοντα{ἐπιτέλλω|participle-present-active-accusative-masculine-singular|rise (of a star)} ἤδη{ἤδη|adverb|already} πρὸ δύο μάλιστα{μάλιστα|adverb|with numbers: about} τῶν ἐνιαυτῶν{ἐνιαυτός|noun-genitive-masculine-plural|year}, καὶ οὐχὶ{οὐχί|adverb|not (emphatic)} μετὰ δύο τῆς γεννήσεως{γέννησις|noun-genitive-feminine-singular|birth, begetting} ἔτη{ἔτος|noun-accusative-neuter-plural|year}, ἅμα{ἅμα|adverb|at the same time; ἅμα τῷ with infinitive: at the moment of} τῷ Χριστὸν δηλαδὴ{δηλαδή|adverb|plainly, that is to say} γεννηθῆναι{γεννάω|infinitive-aorist-passive|beget; passive: be born}·",
+   "english": "and that too not in a short time, but rising already about two years before, and not two years after the birth, at the same time, that is to say, as Christ was born;",
+   "reasoning": "καὶ ταῦτα is the idiom 'and that too'. ἐπιτέλλοντα is accusative, still agreeing with ἀστέρα, and is the technical word for a star's rising. μάλιστα with a numeral is 'about'. τῆς γεννήσεως depends on the measure phrase, 'two years after the birth'. The doubt is the last clause, ἅμα τῷ ... γεννηθῆναι, an articular infinitive with accusative subject, 'at the moment Christ was born'. Three attachments are possible. (a) It marks the end of the two years before: the star rose about two years ahead and the interval closed at the birth. (b) It explains the rejected opinion: not a star that first rose at the birth and was followed for two years. (c) It is the positive counterpart of the negated phrase, with 'but' unexpressed: not two years after the birth, but at the birth itself. The English keeps the Greek order and leaves all three open. Whichever is right, the author has compressed 'the two years belong before the birth, not after it'; no verb of arriving is supplied. Reading (a) fits the author's preference in 003 and is how Lang takes it.",
+   "notes": [
+    [
+     "latin",
+     "Lang: the star 'appeared, having risen, not a short time but two years before Christ was born, lest anyone think it arose two years after the nativity'. He folds the last clause into 'before Christ was born', which is reading (a)."
+    ],
+    [
+     "textual",
+     "The lack of a connective before ἅμα is harsh; ἀλλά may have dropped out, or the comma may be editorial. The article in πρὸ δύο ... τῶν ἐνιαυτῶν is unusual and may point to 'the two years' of Matthew 2:16. Not checked against another edition."
+    ],
+    [
+     "grammar",
+     "Second pass: a separate model instance, given only the Greek and not this draft, produced the same English and preferred reading (c), with (b) next. The sentence stays doubtful."
+    ],
+    [
+     "grammar",
+     "This sentence begins in column 669 and ends in column 672. Columns 670 and 671 hold the Latin."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:672A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐν ἀπόρῳ{ἄπορος|adjective-dative-neuter-singular|ἐν ἀπόρῳ: at a loss} τε καθεστῶτες{καθίστημι|participle-perfect-active-nominative-masculine-plural|perfect, intransitive: be in a state} τῷ ξένῳ{ξένος|adjective-dative-neuter-singular|τὸ ξένον: strangeness} τῆς θέας{θέα|noun-genitive-feminine-singular|sight, spectacle}, καὶ ταῖς περὶ αὐτοῦ ζητήσεσι{ζήτησις|noun-dative-feminine-plural|inquiry} πλεῖστον{πλεῖστος|adjective-accusative-masculine-singular|superlative of πολύς: very much} χρόνον ἐκδαπανήσαντες{ἐκδαπανάω|participle-aorist-active-nominative-masculine-plural|spend entirely}, ἔχοντές{ἔχω|participle-present-active-nominative-masculine-plural|have} τε ἅμα{ἅμα|adverb|at the same time} καὶ τὸν πρόπαλαι{πρόπαλαι|adverb|long ago} Βαλαὰμ{Βαλαάμ|noun-accusative-masculine-singular|Balaam (indeclinable)}, περὶ τούτου τὸ ἐσόμενον{εἰμί|participle-future-middle-accusative-neuter-singular|τὸ ἐσόμενον: what will be} προφοιβάσαντα{προφοιβάζω|participle-aorist-active-accusative-masculine-singular|prophesy beforehand}·",
+   "english": "and being at a loss at the strangeness of the sight, and having spent a very long time on inquiries about it, and having at the same time also Balaam of long ago, who had prophesied beforehand what was to be concerning this;",
+   "reasoning": "Three more nominative participles joined by τε ... καί ... τε. καθεστῶτες is the intransitive perfect of καθίστημι, 'being in a state of'. τῷ ξένῳ is a neuter adjective used as an abstract noun, in the dative of cause. ταῖς ζητήσεσι is dative with ἐκδαπανήσαντες, 'spend on'. τὸν πρόπαλαι Βαλαάμ: the adverb between article and noun is attributive. προφοιβάσαντα agrees with Βαλαάμ and takes τὸ ἐσόμενον as object.",
+   "notes": [
+    [
+     "scripture",
+     "Numbers 24:17, Balaam's oracle of the star out of Jacob."
+    ],
+    [
+     "lexical",
+     "προφοιβάζω is a rare, pagan-coloured word (from Φοῖβος, Apollo as god of oracles) applied here to a biblical seer."
+    ],
+    [
+     "source",
+     "Migne's footnote quotes Basil, homily on the Nativity of Christ, on the Magi as a Persian people given to observing the heavens and on Balaam's oracle. The homily is in Patrologia Graeca 31; it was not consulted."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:672A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ἴσως{ἴσως|adverb|perhaps} δὲ καὶ παρὰ τῶν αὐτοῖς σεβομένων{σέβω|participle-present-middle-passive-genitive-masculine-plural?|revere; passive: be worshipped} ἠρέμα{ἠρέμα|adverb|gently, quietly} μυσταγωγούμενοι{μυσταγωγέω|participle-present-middle-passive-nominative-masculine-plural|initiate into mysteries} περὶ τῆς ὑπὲρ λόγον τοῦ Θεοῦ Λόγου γεννήσεως{γέννησις|noun-genitive-feminine-singular|birth, begetting}, Θεοῦ δὲ τὸ πλέον{πλείων|adjective-accusative-neuter-singular|comparative of πολύς; τὸ πλέον: rather, for the greater part} τὴν ψυχὴν ἐκείνων εἰς τοῦτο διερεθίζοντος{διερεθίζω|participle-present-active-genitive-masculine-singular|stir up, provoke}·",
+   "english": "and perhaps also being quietly initiated by those revered by them concerning the birth, beyond reason, of God the Word, though God rather was stirring their soul to this;",
+   "reasoning": "μυσταγωγούμενοι is passive, with παρά and the genitive for the agent. τῶν αὐτοῖς σεβομένων is a passive participle with a dative of agent, 'the ones revered by them'. These may be their gods or, as Lang takes it, their priests; the gender could be masculine or neuter, and 'revered' leaves the question open. ὑπὲρ λόγον ... Λόγου plays on λόγος as 'reason' and as the title 'Word'; the play cannot be kept in English with one word. Θεοῦ ... διερεθίζοντος is a genitive absolute that corrects the previous clause: the real mover was God. τὸ πλέον is adverbial.",
+   "notes": [
+    [
+     "grammar",
+     "The parse of σεβομένων is marked uncertain for gender only."
+    ],
+    [
+     "latin",
+     "Lang: ab eis quos in veneratione atque admiratione habuere, sacerdotibus, 'by the priests whom they held in veneration'. He takes the revered ones to be men."
+    ],
+    [
+     "source",
+     "Migne's footnote here quotes Basil again, from the same homily, on the adverse power being weakened at the Lord's appearing. Not consulted."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:672A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὁπηνίκα{ὁπηνίκα|conjunction|at the time when} δὴ{δή|particle|indeed, now} οὖν{οὖν|particle|therefore} προνοίαις{πρόνοια|noun-dative-feminine-plural|providence, forethought} τοῦ γεννηθέντος{γεννάω|participle-aorist-passive-genitive-masculine-singular|beget; passive: be born} παμβασιλέως{παμβασιλεύς|noun-genitive-masculine-singular|king of all} Χριστοῦ, τὸν ἀστέρα{} οἷάπερ{οἷάπερ|adverb|just as, like} ἔμψυχόν{ἔμψυχος|adjective-accusative-feminine-singular|ensouled, living} τινα καὶ νοερὰν{νοερός|adjective-accusative-feminine-singular|intelligent} δύναμιν{δύναμις|noun-accusative-feminine-singular|power} ἐκ Περσίδος{Περσίς|noun-genitive-feminine-singular|Persia} πρὸς Ἰουδαίαν{Ἰουδαία|noun-accusative-feminine-singular|Judaea} κινούμενον{κινέω|participle-present-middle-passive-accusative-masculine-singular|move} κατενόησαν{κατανοέω|verb-aorist-active-indicative-third-person-plural|perceive, observe}, ὡσανεὶ{ὡσανεί|adverb|as if, as it were} ὁδηγῷ{ὁδηγός|noun-dative-masculine-singular|guide} ἐκείνῳ χρησάμενοι{χράομαι|participle-aorist-middle-nominative-masculine-plural|use (with dative)}, ἐν δευτέρῳ{δεύτερος|adjective-dative-neuter-singular|ἐν δευτέρῳ τίθεσθαι: hold as secondary} θέμενοι{τίθημι|participle-aorist-middle-nominative-masculine-plural|put, set} πάντα, κατόπιν{κατόπιν|adverb|behind, after} καὶ αὐτοὶ εἵποντο{ἕπομαι|verb-imperfect-middle-passive-indicative-third-person-plural|follow}.",
+   "english": "when indeed, therefore, by the providences of Christ the king of all, who had been born, they perceived the star moving from Persia toward Judaea just like some living and intelligent power, using it as though a guide, having set all things in second place, they themselves also followed behind.",
+   "reasoning": "The period closes. ὁπηνίκα introduces a temporal clause with κατενόησαν; the main verb of the whole period from 005 is εἵποντο, imperfect of ἕπομαι. κινούμενον is a supplementary participle with a verb of perceiving. ἔμψυχόν τινα καὶ νοερὰν δύναμιν is feminine, in comparison with τὸν ἀστέρα through οἷάπερ; ἔμψυχος has no separate feminine form. χρησάμενοι takes the dative. ἐν δευτέρῳ τίθεσθαι is an idiom, 'to treat as secondary'. προνοίαις is plural in the Greek and is kept plural.",
+   "notes": [
+    [
+     "lexical",
+     "παμβασιλεύς is rendered 'king of all'."
+    ]
+   ]
+  }
+ ]
+}

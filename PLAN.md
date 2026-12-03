@@ -6,18 +6,25 @@ follows are in `CONVENTIONS.md`.
 
 ## Roles
 
-- An LLM transcribes, annotates, and drafts, and records its reasoning.
-- The human translator revises every sentence against the Greek. Nothing is final
-  without that reading.
-- The annotations exist so that a reader with basic Koine can check the draft and
-  learn the language while doing so.
+- A language model transcribes, annotates, drafts, and checks, and records its
+  reasoning. Its output is the working translation: usable as it stands, and
+  labelled as a machine draft.
+- Revision by a person is not a gate. It happens when someone has time, sentence
+  by sentence, and may be done by anyone, including a later translator who never
+  worked with the original drafter.
+- Everything a reviser needs is therefore left in the files: the Greek with its
+  column reference, a parse and gloss for each less common word, the reasoning
+  behind each rendering, the alternatives rejected, a confidence mark, and notes
+  on where the Latin, the sources, or the printed text raise a doubt.
+- A sentence is `final` only after a person has read it against the Greek.
 
 ## Scale
 
 The Patrologia Graeca runs to 161 volumes. With human revision of every sentence,
-the whole series is longer than one working lifetime at an amateur's pace. Volumes
-145-147 are the pilot: the goal is a finished Xanthopoulos and a measured rate
-(hours per 1,000 Greek words, human and LLM) from which the rest can be planned.
+the whole series is longer than one working lifetime at an amateur's pace. That
+is why the machine draft, not the revision, sets the pace of the project.
+Volumes 145-147 are the pilot: the goal is a complete machine-drafted and checked
+Xanthopoulos, with revision following behind as it can.
 
 ## Unknowns
 
@@ -52,10 +59,11 @@ the whole series is longer than one working lifetime at an amateur's pace. Volum
 6. **Check against the Latin.** Flag disagreements between the draft and Lang's Latin.
 7. **Blind check.** Retranslate the doubtful sentences without sight of the draft;
    record differences.
-8. **Revise.** The human translator reads the Greek and marks each sentence
-   accepted, changed, or queried. Changes go in `decisions.md`.
-9. **Consistency pass.** Check terms and names against `glossary.tsv` and
-   `names.tsv`; update `status.tsv`; write the chapter digest.
+8. **Consistency pass.** Check terms and names against `glossary.tsv` and
+   `names.tsv`; update `status.tsv`; write the chapter digest. The chapter is
+   now published as a checked machine draft.
+9. **Revise, whenever a person can.** A reviser reads the Greek and marks each
+   sentence accepted, changed, or queried. Changes go in `decisions.md`.
 
 ## Learning
 
@@ -72,7 +80,8 @@ the whole series is longer than one working lifetime at an amateur's pace. Volum
 
 1. Book 1, pilot chapter.
 2. Book 1, remaining chapters.
-3. Review: measured rates, error counts, review depth for the remaining books.
+3. Review: error counts found in checking, and what the pilot shows about the
+   conventions.
 4. Dedicatory preface.
 5. Books 2-18 in order.
 6. Other authors and works in PG 145-147.

@@ -32,3 +32,13 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
   Sentence identifiers, class names, the column attribute, parse tags, and the
   column headers of `status.tsv` were renamed to match. No sentence had been
   revised, so no permanent identifier was broken.
+
+## 2026-12-03: purpose restated
+
+- The translator does not intend to revise in step with the drafting. The aim is
+  a usable translation that leaves enough of a trail for later translators,
+  himself included, to produce a final version.
+- Consequence: revision by a person no longer gates progress. The pipeline ends,
+  for publication, at a checked machine draft; `PLAN.md` and `README.md` say so.
+- Consequence: the chapter file stays canonical, and the machine draft it was
+  built from is kept in `machine-drafts/` as part of the trail.

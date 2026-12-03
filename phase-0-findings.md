@@ -118,8 +118,13 @@ length. It is too poor to be the base for transcription by correction.
   chosen by judgement, not from a frequency list; it is recorded in
   `known-words.tsv` as a seed.
 - Confidence as drafted: 6 secure, 6 probable, 1 doubtful (009).
-- Not done for the pilot: the check against Lang's Latin beyond one clause (002),
-  the blind second pass on 009, and verification of the parallels in Epiphanios
-  and Basil that Migne's footnotes name.
+- Done later the same day: all thirteen sentences compared with Lang's Latin
+  (eight `latin` notes added; one rendering changed, 011 'worshipped' to
+  'revered'); an independent second pass on 009, which stays doubtful with
+  three readings recorded; the source notes corrected. The first draft had
+  attached Migne's Epiphanios footnote to the wrong one of the two views.
+- Still not done: Epiphanios and Basil were not read in Greek. The Epiphanios
+  reference rests on modern reference works, the Basil reference on Migne's
+  footnote alone.
 - Scan page n341 (columns 673-674) is a grey photograph, not bitonal, and has no
   OCR at all.
