@@ -145,3 +145,19 @@ length. It is too poor to be the base for transcription by correction.
   no second witness for sentences 025-028.
 - One scripture quotation is verbatim and takes the King James wording (017).
   The other fifteen scripture notes mark paraphrase or allusion.
+
+## 2026-12-03: book 1 chapter 1 begun
+
+- The chapter is the author's preface: Greek columns 604, 605, 608, 609, 612,
+  613, 616, 617 and the top of 620, about 3,000 Greek words by the OCR count,
+  four times chapter 13.
+- Done: the title and sentences 001-013, the first paragraph, 320 words, to
+  column 605A. Confidence: 5 secure, 8 probable, 1 doubtful.
+- The prose is harder than the narrative of chapter 13: long conditional
+  arguments, the verb "is" left out, abstract neuters. More sentences are
+  marked probable for that reason.
+- The printing is worse here too. Three words in fourteen sentences are read
+  against what Migne prints: ἠρεθίσαντο (005), μεμεῖσθαι (007), and a badly
+  worn προὔχειν (008). Lang's Latin decided each.
+- Sentence 006 is doubtful and has not had the independent second pass; its
+  status is drafted, the others checked.

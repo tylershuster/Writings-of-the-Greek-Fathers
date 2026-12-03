@@ -1,0 +1,265 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 1,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.1",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 1",
+ "description": "Patrologia Graeca 145, columns 604A-620. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n306-n314). This file is incomplete: it holds the title and sentences 001-013, the first paragraph of the preface, to column 605A. The chapter runs to roughly 3,000 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:604A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Προοίμιον{προοίμιον|noun-nominative-neuter-singular|preface, opening} τοῦ συγγραφέως{συγγραφεύς|noun-genitive-masculine-singular|writer, author}· ὅπως{ὅπως|adverb|how} ἐπὶ τῷ συγγράφειν{συγγράφω|infinitive-present-active|compose, write down} τὴν παροῦσαν{πάρειμι|participle-present-active-accusative-feminine-singular|be present} πραγματείαν{πραγματεία|noun-accusative-feminine-singular|work, undertaking; treatise} ἐλήλυθεν{ἔρχομαι|verb-perfect-active-indicative-third-person-singular|has come}· ἔστι{εἰμί|verb-present-active-indicative-third-person-singular|there is} δὲ καὶ σύντομος{σύντομος|adjective-nominative-feminine-singular|brief, concise} τῆς ὅλης βίβλου{βίβλος|noun-genitive-feminine-singular|book} τῶν τόμων{τόμος|noun-genitive-masculine-plural|tome, part of a work} ἐπιδρομή{ἐπιδρομή|noun-nominative-feminine-singular|a running over, survey}.",
+   "english": "Preface of the author: how he has come to the composing of the present work; and there is also a brief survey of the tomes of the whole book.",
+   "reasoning": "Chapter title in two parts. ὅπως is 'how', introducing an indirect question with the perfect ἐλήλυθεν. ἐπὶ τῷ συγγράφειν is an articular infinitive in the dative after ἐπί, 'to the point of composing'. In the second part ἐπιδρομή is the subject and σύντομος its attribute; τῶν τόμων depends on it and τῆς ὅλης βίβλου on τῶν τόμων.",
+   "notes": [
+    [
+     "lexical",
+     "The author calls each of the eighteen divisions of the History a τόμος; Migne's heading to this one is ΤΟΜΟΣ ΠΡΩΤΟΣ. τόμος is rendered 'tome' and βίβλος 'book', so that the whole work is the book and its parts the tomes. Elsewhere in this project the parts are called books, as is usual in English."
+    ],
+    [
+     "lexical",
+     "πραγματεία is rendered 'work' throughout: the written work here, the labour of writing in 004 and 005."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:604A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Νικηφόρος{Νικηφόρος|noun-nominative-masculine-singular|Nikephoros} ὁ Καλλίστου{Κάλλιστος|noun-genitive-masculine-singular|Kallistos} τὴν ἐκκλησιαστικὴν{ἐκκλησιαστικός|adjective-accusative-feminine-singular|ecclesiastical, of the church} ἱστορίαν{ἱστορία|noun-accusative-feminine-singular|history, inquiry} συνέταξεν{συντάσσω|verb-aorist-active-indicative-third-person-singular|put together, compose}, ἀρξάμενος{ἄρχω|participle-aorist-middle-nominative-masculine-singular|middle: begin} εὐθὺς ἀπὸ τῆς κατὰ σάρκα τοῦ Σωτῆρος{σωτήρ|noun-genitive-masculine-singular|saviour} ἐπιφανείας{ἐπιφάνεια|noun-genitive-feminine-singular|appearing, manifestation} Χριστοῦ, λογισάμενος{λογίζομαι|participle-aorist-middle-nominative-masculine-singular|reckon, consider} γενναίαν{γενναῖος|adjective-accusative-feminine-singular|noble} μάλα{μάλα|adverb|very} καὶ ἀξίαν{ἄξιος|adjective-accusative-feminine-singular|worthy (with genitive)} λόγου ἔσεσθαι{εἰμί|infinitive-future-middle|to be going to be} τὴν σπουδήν{σπουδή|noun-accusative-feminine-singular|earnest effort, undertaking}.",
+   "english": "Nikephoros the son of Kallistos composed the ecclesiastical history, having begun straight from the appearing in flesh of Christ the Saviour, having reckoned that the effort would be very noble and worthy of account.",
+   "reasoning": "The author names himself in the third person, in the manner of the classical historians. ὁ with a genitive is 'the son of'. Two aorist middle participles follow the main verb: ἀρξάμενος with ἀπό gives the starting point; λογισάμενος governs an accusative and future infinitive, τὴν σπουδὴν ... ἔσεσθαι. ἀξίαν λόγου is 'worth mention'. κατὰ σάρκα stands between article and noun and so qualifies ἐπιφανείας; τοῦ Σωτῆρος ... Χριστοῦ depends on it.",
+   "notes": [
+    [
+     "textual",
+     "λόγου is read. At the size of the scan it could be λόγον, and the archive's OCR has λόγον; the genitive is what ἀξίαν requires."
+    ],
+    [
+     "latin",
+     "Lang adds nostri Jesu, 'of our Saviour Jesus Christ', and renders the last clause 'a splendid work and one that would please readers'."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:604A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Εἴπερ{εἴπερ|conjunction|if indeed} γάρ τι τῶν οὐ πάντη{πάντῃ|adverb|in every way, altogether} σμικρῶν{σμικρός|adjective-genitive-neuter-plural|small (older form of μικρός)} τε καὶ ἀγεννῶν{ἀγεννής|adjective-genitive-neuter-plural|low-born, ignoble}, κομιδῇ{κομιδῇ|adverb|altogether, quite} μὲν οὖν καὶ τῶν λίαν{λίαν|adverb|exceedingly} σεμνῶν{σεμνός|adjective-genitive-neuter-plural|august, worthy of respect}, κοσμικήν{κοσμικός|adjective-accusative-feminine-singular|worldly, secular} τινα ἱστορίαν{ἱστορία|noun-accusative-feminine-singular|history, inquiry} ἀναλεξάμενον{ἀναλέγω|participle-aorist-middle-accusative-masculine-singular|middle: gather up, collect} ἐφεξῆς{ἐφεξῆς|adverb|in order, in succession} προθεῖναι{προτίθημι|infinitive-aorist-active|set forth} καὶ τὸ λυσιτελὲς{λυσιτελής|adjective-accusative-neuter-singular|τὸ λυσιτελές: the profit} τῆς σπουδῆς{σπουδή|noun-genitive-feminine-singular|earnest effort, undertaking} ἐν κοινῷ{κοινός|adjective-dative-neuter-singular|ἐν κοινῷ: in common, in public} προκεῖσθαι{πρόκειμαι|infinitive-present-middle-passive|lie before, lie open} παρασκευάσαι{παρασκευάζω|infinitive-aorist-active|make ready, bring it about that} τῷ βουλομένῳ{βούλομαι|participle-present-middle-passive-dative-masculine-singular|wish}·",
+   "english": "For if indeed it is one of the things not at all small and ignoble, nay rather quite one of the exceedingly august things, that a man, having gathered some worldly history, should set it forth in order and bring it about that the profit of the effort lies open in common to him who wishes;",
+   "reasoning": "Sentences 002 and 003 are one conditional argument from the lesser to the greater. The verb 'is' is understood with τι: 'it is something of the class of'. The subject of that 'is' is the pair of infinitives προθεῖναι and παρασκευάσαι, whose own subject is the unexpressed accusative 'a man' with which ἀναλεξάμενον agrees. κομιδῇ μὲν οὖν corrects and heightens: 'nay rather, altogether'. παρασκευάσαι governs the accusative and infinitive τὸ λυσιτελὲς ... προκεῖσθαι. τῷ βουλομένῳ is 'for anyone who wishes'.",
+   "notes": [
+    [
+     "textual",
+     "κομιδῇ and παρασκευάσαι are read from the page image; the OCR has κομιδῆ and παρασχεσάσαι, its usual errors."
+    ],
+    [
+     "latin",
+     "Lang renders κοσμικήν as profanam, 'profane history', and ἐφεξῆς as pulchro ordine, 'in fine order'."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:604A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ἦ{ἦ|particle|truly, surely} που{που|particle|I suppose; somewhere} μέγα{μέγας|adjective-nominative-neuter-singular|great} πάντως{πάντως|adverb|altogether, certainly} ἱεράν{ἱερός|adjective-accusative-feminine-singular|sacred} τινα προθέμενον{προτίθημι|participle-aorist-middle-accusative-masculine-singular|middle: propose to oneself} ἱστορίαν{ἱστορία|noun-accusative-feminine-singular|history, inquiry}, ἅπασι{ἅπας|adjective-dative-masculine-plural|all, all together} κατὰ μέρος{μέρος|noun-accusative-neuter-singular|part; κατὰ μέρος: part by part} διεξελθεῖν{διεξέρχομαι|infinitive-aorist-active|go through in detail}, πρόχειρον{πρόχειρος|adjective-accusative-feminine-singular|ready to hand} διδασκαλίαν{διδασκαλία|noun-accusative-feminine-singular|teaching} τοῦ κοινῇ{κοινῇ|adverb|in common} συνοίσοντος{συμφέρω|participle-future-active-genitive-neuter-singular|τὸ συνοῖσον: what will be of profit} προστησάμενον{προΐστημι|participle-aorist-middle-accusative-masculine-singular|middle: set before, put forward}.",
+   "english": "surely, I suppose, it is altogether a great thing that one who has proposed to himself some sacred history should go through it part by part for all, having put forward a ready teaching of what will be of profit in common.",
+   "reasoning": "The conclusion of the condition. ἦ που is the regular opening of an argument from the lesser: 'then surely'. μέγα is predicate, with 'it is' understood, and its subject is the infinitive διεξελθεῖν with an accusative subject shown by προθέμενον and προστησάμενον. ἱεράν answers κοσμικήν in 002. τοῦ κοινῇ συνοίσοντος is a future participle used as a neuter noun, 'that which will be advantageous to all in common'.",
+   "notes": [
+    [
+     "textual",
+     "ἦ is read with the circumflex and smooth breathing; the OCR has ἣ. The accent on πάντως is lost at a line break in the scan."
+    ],
+    [
+     "latin",
+     "Lang: multo profecto laudabilius censeri debet, 'it must be judged far more praiseworthy', and for the last phrase 'to establish a teaching easy and wholesome that will be of public benefit'."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:604B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἔγωγ’{ἔγωγε|pronoun-nominative-masculine-singular|I for my part} οὖν μεγίστην{μέγας|adjective-accusative-feminine-singular|superlative: greatest} χάριν ὁμολογεῖν{ὁμολογέω|infinitive-present-active|acknowledge, confess} οἴομαι{οἴομαι|verb-present-middle-passive-indicative-first-person-singular|I think} δεῖν{δεῖ|infinitive-present-active|it is necessary} τοῖς τὰς κοινὰς{κοινός|adjective-accusative-feminine-plural|common, public} ἱστορίας{ἱστορία|noun-accusative-feminine-plural|history, inquiry} ἰδίαν{ἴδιος|adjective-accusative-feminine-singular|one's own, private} πραγματείαν{πραγματεία|noun-accusative-feminine-singular|work, undertaking; treatise} πεποιημένοις{ποιέω|participle-perfect-middle-passive-dative-masculine-plural|middle: make for oneself}·",
+   "english": "I for my part, then, think that one must acknowledge the greatest thanks to those who have made the common histories their own private work;",
+   "reasoning": "οἴομαι governs δεῖν, which governs ὁμολογεῖν: 'I think it necessary to acknowledge'. χάριν ὁμολογεῖν with a dative is 'to own a debt of thanks to'. πεποιημένοις is a perfect middle participle with a double accusative, 'having made A into B for themselves'. κοινάς and ἰδίαν are set against each other: what belongs to all, taken up as one man's task.",
+   "notes": [
+    [
+     "lexical",
+     "χάρις is rendered 'thanks' here; elsewhere it may be 'grace'."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:604B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ἐπεί{ἐπεί|conjunction|since, when} τοί{τοι|particle|indeed, you see} γε{γε|particle|at least} τὸ φιλότιμον{φιλότιμος|adjective-accusative-neuter-singular|τὸ φιλότιμον: love of honour, ambition} οὐ καθ’ ἑαυτοὺς ἔχειν, ἀλλὰ κοινῇ{κοινῇ|adverb|in common} τὸν βίον{βίος|noun-accusative-masculine-singular|life, the life of men} ὠφελεῖν{ὠφελέω|infinitive-present-active|benefit} ἠρεθίσαντο{αἱρετίζω|verb-aorist-middle-indicative-third-person-plural?|chose (printed ἠρεθίσαντο)}, ὑπουργοί{ὑπουργός|noun-nominative-masculine-plural|assistant, servant} τινες τῷ ὄντι{εἰμί|participle-present-active-dative-neuter-singular|τῷ ὄντι: in reality} θείας{θεῖος|adjective-genitive-feminine-singular|divine} προνοίας{πρόνοια|noun-genitive-feminine-singular|providence, forethought} ἀναδεικνύμενοι{ἀναδείκνυμι|participle-present-middle-passive-nominative-masculine-plural|show forth, declare}, ὡς ὑπὸ μίαν πραγματείαν{πραγματεία|noun-accusative-feminine-singular|work, undertaking; treatise} τὰς διαφόρους{διάφορος|adjective-accusative-feminine-plural|differing, various} πράξεις{πρᾶξις|noun-accusative-feminine-plural|deed, action} καθάπερ{καθάπερ|adverb|just as} εἴς τι κοινὸν{κοινός|adjective-accusative-neuter-singular|common, public} ταμεῖον{ταμεῖον|noun-accusative-neuter-singular|treasury, storehouse} ἀπογραψάμενοι{ἀπογράφω|participle-aorist-middle-nominative-masculine-plural|middle: enter in a register}.",
+   "english": "since indeed they chose not to keep their love of honour to themselves, but to benefit life in common, being shown in reality to be certain servants of divine providence, as having registered the various deeds under one work as though into some common treasury.",
+   "reasoning": "The reason for 004. The main verb governs two infinitives set against each other by οὐ ... ἀλλά: ἔχειν with τὸ φιλότιμον as object, and ὠφελεῖν with τὸν βίον. καθ’ ἑαυτούς is 'by themselves, privately'. ὑπουργοί is predicate with the passive participle ἀναδεικνύμενοι. ὡς with the aorist participle gives the ground, 'inasmuch as they have'. ἀπογραψάμενοι is the verb of the noun ἀπογραφή, 'registration', met in chapter 13.",
+   "notes": [
+    [
+     "textual",
+     "Migne prints ἠρεθίσαντο, which would be from ἐρεθίζω, 'they were provoked', and does not govern the infinitives well. The translation reads ᾑρετίσαντο, from αἱρετίζω, 'they chose'; Lang has malunt, 'they prefer'. The lemma and parse given are those of the emended word. The θ may also be a misreading of τ in a worn scan."
+    ],
+    [
+     "latin",
+     "Lang turns τὸ φιλότιμον differently: 'what is useful and admirable in them they do not keep to themselves as private wealth'. The Greek word is the honour-seeking of the writers, not the value of the histories."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:604B",
+   "status": "drafted",
+   "confidence": "doubtful",
+   "greek": "Καί γε{γε|particle|at least} ῥᾴδιον{ῥᾴδιος|adjective-nominative-neuter-singular|easy} ἐντεῦθεν{ἐντεῦθεν|adverb|from here; thereupon} ᾑρημένῳ{αἱρέω|participle-perfect-middle-passive-dative-masculine-singular|middle: choose} παντὶ, τοῖς τῶν ἄλλων ἀγνοήμασι{ἀγνόημα|noun-dative-neuter-plural|error made in ignorance} τὰ οἰκεῖα{οἰκεῖος|adjective-accusative-neuter-plural|one's own} εὖ{εὖ|adverb|well} τίθεσθαι{τίθημι|infinitive-present-middle-passive|middle: arrange, dispose}, καὶ πρὸς τὴν ποικίλην{ποικίλος|adjective-accusative-feminine-singular|manifold, varied} τῶν πραγμάτων{πρᾶγμα|noun-genitive-neuter-plural|affair, thing} ἐξαλλαγὴν{ἐξαλλαγή|noun-accusative-feminine-singular|change, alteration} μὴ ζητεῖν{ζητέω|infinitive-present-active|seek} αἱρεῖσθαι{αἱρέω|infinitive-present-middle-passive|middle: choose}·",
+   "english": "And indeed it is easy from this for everyone who has so chosen to dispose his own affairs well by the errors of others, and, in the face of the manifold change of affairs, not to be seeking what to choose;",
+   "reasoning": "ῥᾴδιον, with 'it is' understood, governs the infinitives τίθεσθαι and ζητεῖν; the dative ᾑρημένῳ παντί is the person for whom it is easy. ἐντεῦθεν is 'from this source', the common treasury of 005. τοῖς ... ἀγνοήμασι is an instrumental dative. Two points are doubtful. First, ᾑρημένῳ: taken as perfect middle of αἱρέω, 'having chosen', with no object, so 'who has so chosen'; Lang passes over it. Second, μὴ ζητεῖν αἱρεῖσθαι, literally 'not to seek to choose': taken as 'not to be casting about for a course', that is, to know what to do when circumstances shift. Lang gives a different sense.",
+   "notes": [
+    [
+     "latin",
+     "Lang: Facile quippe cuivis est, 'it is easy for anyone', with nothing for ᾑρημένῳ; and non variare opinionibus, 'not to waver in his opinions', for μὴ ζητεῖν αἱρεῖσθαι."
+    ],
+    [
+     "textual",
+     "The breathing and iota subscript of ᾑρημένῳ are not clear in the scan; the word is divided across a line as ηρη-μένῳ."
+    ],
+    [
+     "grammar",
+     "This sentence has not had the independent second pass that a doubtful sentence should get. Its status is left at drafted."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:604B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "μεμεῖσθαι{μιμέομαι|infinitive-present-middle-passive?|imitate (printed μεμεῖσθαι)} δ’ ὡς οἷόν{οἷος|adjective-nominative-neuter-singular|οἷόν τε: possible} τε τῶν καλῶς{καλῶς|adverb|well, rightly} χρησαμένων{χράομαι|participle-aorist-middle-genitive-masculine-plural|use, manage} τὴν ἐργασίαν{ἐργασία|noun-accusative-feminine-singular|working, practice}.",
+   "english": "but to imitate, as far as possible, the practice of those who have managed well.",
+   "reasoning": "A third infinitive depending on ῥᾴδιον in 006, set against the second by δέ. ὡς οἷόν τε is 'as far as is possible'. τῶν καλῶς χρησαμένων has no expressed object; 'affairs' is understood from 006.",
+   "notes": [
+    [
+     "textual",
+     "Migne prints μεμεῖσθαι, which is not a form of any verb that fits. The translation reads μιμεῖσθαι, 'to imitate'; Lang has imitari. ε and ι were pronounced differently, so this is more likely a printer's slip than a spelling by ear."
+    ],
+    [
+     "latin",
+     "Lang: eorum qui rebus recte sunt usi, facta imitari et virtutem, 'to imitate the deeds and the virtue of those who have used affairs rightly'."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:604B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Εἰ δὲ καὶ προὔχειν{προέχω|infinitive-present-active|be ahead, excel} ἐν βουλαῖς{βουλή|noun-dative-feminine-plural|counsel, deliberation} τὰ τῶν πρεσβυτέρων{πρεσβύτερος|adjective-genitive-masculine-plural|elder, older}, καὶ τὸ τῆς πείρας{πεῖρα|noun-genitive-feminine-singular|experience, trial} καλὸν{καλός|adjective-accusative-neuter-singular|τὸ καλόν: the good, the excellence} κρατεῖν{κρατέω|infinitive-present-active|prevail, be master} ἀνάγκη{ἀνάγκη|noun-nominative-feminine-singular|necessity; ἀνάγκη with infinitive: it must be that} διὰ τὴν ἐκ τοῦ χρόνου περιουσίαν{περιουσία|noun-accusative-feminine-singular|surplus, abundance; property}, καὶ ὡς λόγος, σύμπαν{σύμπας|adjective-nominative-neuter-singular|all together, the whole} τὸ ἀρχαιότητι{ἀρχαιότης|noun-dative-feminine-singular|antiquity} διαφέρον{διαφέρω|participle-present-active-nominative-neuter-singular|differ; excel} αἰδέσιμον{αἰδέσιμος|adjective-nominative-neuter-singular|venerable}·",
+   "english": "And if indeed it must be that the counsels of the elders excel in deliberations, and that the good of experience prevails on account of the abundance that comes from time, and, as the saying is, everything that excels in antiquity is venerable;",
+   "reasoning": "A second argument, again a condition (008) with its conclusion (009, 010). ἀνάγκη, with 'it is' understood, governs both infinitives, προὔχειν and κρατεῖν. τὰ τῶν πρεσβυτέρων is 'the things of the elders', their views. τὸ τῆς πείρας καλόν is 'the good that belongs to experience'. The third member changes construction to a plain statement with 'is' understood. ὡς λόγος is 'as the saying goes'. περιουσία here is 'abundance'; in chapter 13 the same word was 'property'.",
+   "notes": [
+    [
+     "textual",
+     "προὔχειν and πρεσβυτέρων are both badly printed or worn; the scan shows something like πηούχειν and πρισβυτέρων. Lang's excellunt and seniorum support the readings."
+    ],
+    [
+     "latin",
+     "Lang: seniorum consilia excellunt, 'the counsels of the elders excel'."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:604C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "πάντως{πάντως|adverb|altogether, certainly} που{που|particle|I suppose; somewhere} τὴν ἱστορίαν{ἱστορία|noun-accusative-feminine-singular|history, inquiry}, ὡς προβεβηκυῖαν{προβαίνω|participle-perfect-active-accusative-feminine-singular|be advanced} τῷ χρόνῳ, καὶ τῷ τῶν πραγμάτων{πρᾶγμα|noun-genitive-neuter-plural|affair, thing} πλήθει{πλῆθος|noun-dative-neuter-singular|multitude, great number} προτεροῦσαν{προτερέω|participle-present-active-accusative-feminine-singular|be ahead, be foremost}, ἀξίαν{ἄξιος|adjective-accusative-feminine-singular|worthy (with genitive)} τοῦ παντὸς εἶναι κρίνω{κρίνω|verb-present-active-indicative-first-person-singular|judge}·",
+   "english": "then certainly, I suppose, I judge history, as advanced in time and foremost in the multitude of affairs, to be worth everything;",
+   "reasoning": "The conclusion of 008. κρίνω governs the accusative and infinitive τὴν ἱστορίαν ... ἀξίαν ... εἶναι. ὡς with the two participles gives the ground. The point of the argument is that history has the two things for which the old are respected, length of time and breadth of experience. τοῦ παντός is 'the whole', so 'worth everything'.",
+   "notes": [
+    [
+     "latin",
+     "Lang: plurimi faciendam esse constat, 'it is agreed that it must be valued most highly'."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:604C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "καὶ μᾶλλον τὴν ἱερὰν{ἱερός|adjective-accusative-feminine-singular|sacred}, ὡς τὸ χρήσιμον{χρήσιμος|adjective-accusative-neuter-singular|τὸ χρήσιμον: what is useful} καὶ λυσιτελὲς{λυσιτελής|adjective-accusative-neuter-singular|τὸ λυσιτελές: the profit} ἅπασι{ἅπας|adjective-dative-neuter-plural?|all, all together} καὶ ἐκκλησίαις{ἐκκλησία|noun-dative-feminine-plural|church, assembly} καὶ πράξεσι{πρᾶξις|noun-dative-feminine-plural|deed, action} χορηγοῦσαν{χορηγέω|participle-present-active-accusative-feminine-singular|supply, furnish}.",
+   "english": "and still more the sacred <span class=\"supplied\">history</span>, as supplying what is useful and profitable to all, both churches and actions.",
+   "reasoning": "τὴν ἱεράν continues the object of κρίνω in 009, with ἱστορίαν understood. ὡς with χορηγοῦσαν gives the ground. ἅπασι may be masculine, 'to all people', followed by two further datives, or it may agree loosely with the pair 'churches and actions'; the English keeps the order and leaves this open. The sentence begins on the last line of column 604 and ends in column 605.",
+   "notes": [
+    [
+     "latin",
+     "Lang: omnibus simul et ecclesiis et negotiis, 'to all at once, both churches and affairs'."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:605A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὴν μὲν γὰρ κακίαν{κακία|noun-accusative-feminine-singular|vice, badness} ὡς χρεὼν{χρεών|noun-nominative-neuter-singular|what is right; ὡς χρεών: as is right (indeclinable)} ποῤῥωτέρω{πόρρω|adverb|comparative: farther off} πάντως{πάντως|adverb|altogether, certainly} αὕτη ποιεῖ{ποιέω|verb-present-active-indicative-third-person-singular|make, do}· λοιδοροῦσα{λοιδορέω|participle-present-active-nominative-feminine-singular|revile} ταύτην, οἷα{οἷος|adjective-accusative-neuter-plural|οἷα δή with participle: inasmuch as} δὴ{δή|particle|indeed, now} τῶν φαύλων{φαῦλος|adjective-genitive-masculine-plural|base, worthless} καὶ δυσσεβῶν{δυσσεβής|adjective-genitive-masculine-plural|impious} τοὺς ψόγους{ψόγος|noun-accusative-masculine-plural|blame, censure} διεξιοῦσα{διέξειμι|participle-present-active-nominative-feminine-singular|go through, recount}·",
+   "english": "For vice, as is right, this <span class=\"supplied\">history</span> puts altogether farther off, reviling it, inasmuch as it goes through the censures of the base and impious;",
+   "reasoning": "μέν here is answered by δ’ αὖ in 012: vice on one side, good men on the other. αὕτη is sacred history. ποῤῥωτέρω ποιεῖ is 'makes more distant', that is, drives away. ὡς χρεών is 'as is right'. οἷα δή with a participle gives the reason. διεξιοῦσα is from διέξειμι, a compound of εἶμι, 'go'. τῶν φαύλων καὶ δυσσεβῶν is an objective genitive: censures passed on them.",
+   "notes": [
+    [
+     "latin",
+     "Lang doubles each verb: 'exposing and condemning every kind of vice, it casts it as far away as possible, and curses the wicked and impious with just reproaches'."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:605A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "τοὺς δ’ αὖ{αὖ|adverb|in turn, on the other hand} γενναίους{γενναῖος|adjective-accusative-masculine-plural|noble} καὶ ἀγαθοὺς{ἀγαθός|adjective-accusative-masculine-plural|good} ἄνδρας{ἀνήρ|noun-accusative-masculine-plural|man}, καὶ περὶ τὰ πρῶτα{πρῶτος|adjective-accusative-neuter-plural|first, chief} τῶν καθ’ ἡμᾶς{ἐγώ|pronoun-accusative-masculine-plural|us; τὰ καθ’ ἡμᾶς: our affairs, our religion} μάλιστα{μάλιστα|adverb|most of all, especially} τὴν εὐσέβειάν{εὐσέβεια|noun-accusative-feminine-singular|piety, right worship} γε{γε|particle|at least} καὶ ἀρετὴν{ἀρετή|noun-accusative-feminine-singular|virtue} πλείστην{πλεῖστος|adjective-accusative-feminine-singular|superlative of πολύς: most, very great} καταβεβλημένους{καταβάλλω|participle-perfect-middle-passive-accusative-masculine-plural|middle: lay down, expend} σπουδὴν{σπουδή|noun-accusative-feminine-singular|earnest effort, undertaking}, λόγοις εὖ{εὖ|adverb|well} ἥκουσι{ἥκω|participle-present-active-dative-masculine-plural|have come; εὖ ἥκειν: be well off, be fitting} καὶ ἐγκωμίων{ἐγκώμιον|noun-genitive-neuter-plural|encomium, praise} στεφάνοις{στέφανος|noun-dative-masculine-plural|crown, wreath} καταξιοῦσα{καταξιόω|participle-present-active-nominative-feminine-singular|deem worthy of (with dative)}, ἀξιολόγους{ἀξιόλογος|adjective-accusative-masculine-plural|worthy of mention, noteworthy} ἐργάζεται{ἐργάζομαι|verb-present-middle-passive-indicative-third-person-singular|make, render}·",
+   "english": "while the noble and good men, in turn, and those who have expended the greatest effort on the chief of our concerns, especially piety and virtue, it renders noteworthy, deeming them worthy of well-fitting words and crowns of encomia;",
+   "reasoning": "The object stands first and is long: τοὺς ... ἄνδρας, enlarged by καὶ ... καταβεβλημένους, a perfect middle participle with σπουδήν as its object, 'having laid out effort'. περὶ τὰ πρῶτα τῶν καθ’ ἡμᾶς is 'about the first things of what concerns us', where τὰ καθ’ ἡμᾶς is the Christian faith. μάλιστα τὴν εὐσέβειάν γε καὶ ἀρετήν is taken as naming those chief things, in loose apposition; it could instead be a second object of the participle. The main verb ἐργάζεται takes a double accusative, 'makes them noteworthy'. καταξιοῦσα governs the datives. λόγοις εὖ ἥκουσι is an unusual phrase, taken as 'words that come well', fitting words.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'who in the greatest matters of our religion have placed very great effort in outstanding virtue and piety', taking virtue and piety as the field of the effort; and verbis amplissimis, 'with the fullest words', for λόγοις εὖ ἥκουσι."
+    ],
+    [
+     "lexical",
+     "τὰ καθ’ ἡμᾶς, 'our affairs', is the author's regular way of naming the Christian religion or the Church from inside."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:605A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "οἷς δῆτα{δῆτα|particle|indeed, so then} καὶ τοὺς ἐπιγενομένους{ἐπιγίνομαι|participle-aorist-middle-accusative-masculine-plural|be born after, come after} εὖ{εὖ|adverb|well} μάλα{μάλα|adverb|very} προτρέπεται{προτρέπω|verb-present-middle-passive-indicative-third-person-singular|middle: urge on, exhort}, τῶν καλλίστων{καλός|adjective-genitive-neuter-plural|superlative: finest, noblest} ἔργων καὶ ᾗ{ὅς|pronoun-dative-feminine-singular|ᾗ: in the way in which} δοξάζειν{δοξάζω|infinitive-present-active|hold an opinion; glorify} περὶ τὸ Θεῖον{θεῖος|adjective-accusative-neuter-singular|τὸ Θεῖον: the Divine, the Godhead} χρεὼν{χρεών|noun-nominative-neuter-singular|what is right; ὡς χρεών: as is right (indeclinable)} ἐπίσης{ἐπίσης|adverb|equally} ἐκείνοις ἀνθάπτεσθαι{ἀνθάπτομαι|infinitive-present-middle-passive|lay hold of in turn (with genitive)}.",
+   "english": "by which things indeed it also very well exhorts those who come after to lay hold, equally with them, of the noblest works and of the way in which one ought to think about the Divine.",
+   "reasoning": "οἷς is a connecting relative, 'and by these things'. προτρέπεται takes an accusative of the person and an infinitive, ἀνθάπτεσθαι, which governs the genitive τῶν καλλίστων ἔργων. The second thing to be laid hold of is given by a clause in place of a noun: ᾗ δοξάζειν περὶ τὸ Θεῖον χρεών, 'in what way it is right to think about the Divine', that is, right belief. ἐπίσης ἐκείνοις is 'on a level with those men'. δοξάζω here is 'hold an opinion', not 'glorify'.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'to pursue the praise of those men by rivalling them in most holy works and deeds and in a fitting and right opinion about the divine Power'. His recta opinione confirms the sense of the ᾗ clause."
+    ],
+    [
+     "lexical",
+     "The pairing of noble works with right opinion about God is the pairing of conduct and orthodoxy. δοξάζειν is the verb behind ὀρθοδοξία."
+    ]
+   ]
+  }
+ ]
+}
