@@ -56,9 +56,10 @@ Books 8-18 are therefore in PG 146 and 147, not yet inventoried.
 
 ### Page layout
 
-- Each page carries two columns with consecutive numbers. On both pages viewed in
-  full (603-604 and 1143-1144) the Latin is the left, odd-numbered column and the
-  Greek the right, even-numbered one. Whether that holds on every page is unchecked.
+- Each page carries two columns with consecutive numbers. Greek and Latin swap
+  sides from page to page: the Greek is in columns 669, 672, 673, 676, and so on.
+  (An earlier version of this note said the Greek was always the even column.
+  That was wrong; it rested on two pages that happened to agree.)
 - Marginal letters A-D stand between the columns.
 - Scan page n (archive.org index) maps to columns 2n-9 and 2n-8 up to n=532,
   2n-7 from n=533, and 2n-3 from n=573.
@@ -101,3 +102,24 @@ length. It is too poor to be the base for transcription by correction.
 - The 17 unlocated chapter starts.
 - Item-level columns for Blastares and Theodoulos.
 - Any test of other OCR sources or other scans.
+
+## 2026-12-03: pilot, book 1 chapter 13 (partial)
+
+- Chapter 13 runs from column 669B to 673C, about two Greek columns. The pilot
+  covers the title and sentences 000-012 (351 Greek words, to 672A), roughly a
+  third of the chapter.
+- Transcription was by reading the page image at about one third of scan
+  resolution. Two readings are flagged in the file: τὸ πορισμόν (002, suspected
+  misprint for τῷ) and κομήτας (006, blotted).
+- OCR comparison: for column 672 the OCR agrees with the transcription apart from
+  its usual kappa and beta errors. For column 669 the OCR has only the lower half
+  of the Greek, so sentences 000-004 have no second witness.
+- Annotation: 165 of 351 words annotated, 186 left as known. The known set was
+  chosen by judgement, not from a frequency list; it is recorded in
+  `known-words.tsv` as a seed.
+- Confidence as drafted: 6 secure, 6 probable, 1 doubtful (009).
+- Not done for the pilot: the check against Lang's Latin beyond one clause (002),
+  the blind second pass on 009, and verification of the parallels in Epiphanios
+  and Basil that Migne's footnotes name.
+- Scan page n341 (columns 673-674) is a grey photograph, not bitonal, and has no
+  OCR at all.

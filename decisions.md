@@ -16,3 +16,10 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Licence: CC0 1.0.
 - Order: Xanthopoulos's *Ecclesiastical History* before the other contents of
   PG 145-147.
+
+## 2026-12-03: after the PG 145 inventory
+
+- Transcription: the LLM reads the Greek from the page image; the scan's OCR is a
+  second witness only.
+- `data-pg` cites the Greek column.
+- Pilot chapter: book 1, chapter 13.

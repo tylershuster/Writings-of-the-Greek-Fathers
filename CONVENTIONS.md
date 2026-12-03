@@ -21,6 +21,10 @@ Items marked **OPEN** are undecided.
 - A suspected error in Migne stays in the text. A `textual` note records the
   suspicion and the reading the translation follows.
 - Later critical editions in copyright are not reproduced.
+- The Greek is transcribed by reading the page image. The transcription is then
+  compared with the scan's OCR where the OCR has the passage, and every reading
+  that stays uncertain gets a `textual` note for the human translator to check
+  against the scan.
 - Migne's Latin column and editorial footnotes are consulted, not transcribed and
   not translated. Where either affects a translation decision, a `latin` or
   `textual` note says so.
@@ -33,8 +37,14 @@ Items marked **OPEN** are undecided.
 - Sentence ID: `nkx-he-BB-CC-SSS`, e.g. `nkx-he-01-05-003`. IDs are permanent.
   A sentence later split keeps its ID on the first part and takes letter suffixes
   (`-003a`, `-003b`); IDs are never renumbered.
-- Each section carries `data-pg="VOL:COLUMN+LETTER"`, e.g. `145:620B`, for the
-  column and marginal letter where the sentence begins.
+- Each section carries `data-pg="VOL:COLUMN+LETTER"`, e.g. `145:669B`, for the
+  Greek column and marginal letter where the sentence begins. Greek and Latin
+  swap sides from page to page, so the Greek column numbers run in pairs
+  (669, 672, 673, 676); the Latin columns between them are never cited.
+- **OPEN:** how to divide a long period. In the pilot, one period of eight members
+  (1.13, 005-012) was split into eight sections at Migne's raised points, each
+  with its own ID, against the one-sentence-one-section rule above. To be
+  confirmed or reversed after the pilot is read.
 - Work prefixes for later authors are assigned in `status.tsv` when first needed.
 
 ## 4. Markup
@@ -45,8 +55,10 @@ Items marked **OPEN** are undecided.
     <span class="w" data-lemma="..." data-parse="..." data-gloss="...">...</span>
     <span class="w known">...</span>
   </p>
-  <p lang="en" data-status="drafted" data-confidence="probable">...</p>
-  <details class="reasoning"><summary>Reasoning</summary>...</details>
+  <details class="translation"><summary>Translation</summary>
+    <p lang="en" data-status="drafted" data-confidence="probable">...</p>
+  </details>
+  <details class="reasoning"><summary>Reasoning</summary><p>...</p></details>
   <aside class="note" data-type="source">...</aside>
 </section>
 ```
@@ -55,8 +67,9 @@ Items marked **OPEN** are undecided.
   and no data attributes. All other words carry `data-lemma`, `data-parse`,
   `data-gloss`.
 - Punctuation sits outside the spans.
-- The English paragraph and the reasoning are wrapped so they can be hidden while
-  the reader attempts the sentence. The stylesheet decides the default.
+- The English paragraph and the reasoning each sit in a `details` element, closed
+  by default, so the reader can attempt the sentence first.
+- A word repeated within a chapter is annotated every time it occurs.
 - One stylesheet, `style.css`, kept minimal. No scripts are required to read a file.
 - Greek is Unicode NFC, polytonic, with Migne's accents and breathings.
 

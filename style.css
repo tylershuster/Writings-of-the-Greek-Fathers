@@ -8,3 +8,5 @@ p[lang="grc"] { font-size: 1.15em; }
 aside.note { font-size: 0.9em; margin: 0.3em 0 0.3em 1.5em; }
 aside.note::before { content: attr(data-type) ": "; font-variant: small-caps; }
 details { margin: 0.3em 0; }
+details > summary { cursor: pointer; font-size: 0.85em; color: #555; }
+.meta { font-size: 0.9em; color: #444; }
