@@ -29,31 +29,48 @@ Items marked **OPEN** are undecided.
   not translated. Where either affects a translation decision, a `latin` or
   `textual` note says so.
 
-## 3. Units and identifiers
+## 3. Naming
 
-- One chapter is one HTML file: `he/BB/CC.html` (book, chapter, zero-padded).
-- One sentence is one `<section class="s">`. Long periods may be divided into
-  clauses inside the section; the section remains the citable unit.
-- Sentence ID: `nkx-he-BB-CC-SSS`, e.g. `nkx-he-01-05-003`. IDs are permanent.
-  A sentence later split keeps its ID on the first part and takes letter suffixes
-  (`-003a`, `-003b`); IDs are never renumbered.
-- Each section carries `data-pg="VOL:COLUMN+LETTER"`, e.g. `145:669B`, for the
-  Greek column and marginal letter where the sentence begins. Greek and Latin
-  swap sides from page to page, so the Greek column numbers run in pairs
-  (669, 672, 673, 676); the Latin columns between them are never cited.
+- No abbreviations in code, paths, identifiers, class names, attribute names,
+  attribute values, column headers, or variable names. Write the full word.
+- Exceptions are names fixed by a standard outside the project: HTML language
+  codes (`grc`, `en`), file extensions, and the licence name CC0.
+- Prose in notes and documents may use the customary scholarly forms.
+
+## 3a. Units and identifiers
+
+- One chapter is one HTML file:
+  `AUTHOR/WORK/book-BB/chapter-CC.html`, e.g.
+  `nikephoros-kallistos-xanthopoulos/ecclesiastical-history/book-01/chapter-13.html`.
+- One sentence is one `<section class="sentence">`. Long periods may be divided
+  into clauses inside the section; the section remains the citable unit.
+- Sentence identifier:
+  `SURNAME-WORK-book-BB-chapter-CC-sentence-SSS`, e.g.
+  `xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-003`.
+  Identifiers are permanent once a sentence has been revised by a person. A
+  sentence later split keeps its identifier on the first part and takes letter
+  suffixes (`-003a`, `-003b`); identifiers are never renumbered.
+- Each section carries `data-patrologia-graeca="VOLUME:COLUMN+LETTER"`, e.g.
+  `145:669B`, for the Greek column and marginal letter where the sentence
+  begins. Greek and Latin swap sides from page to page, so the Greek column
+  numbers run in pairs (669, 672, 673, 676); the Latin columns between them are
+  never cited.
 - **OPEN:** how to divide a long period. In the pilot, one period of eight members
   (1.13, 005-012) was split into eight sections at Migne's raised points, each
-  with its own ID, against the one-sentence-one-section rule above. To be
+  with its own identifier, against the one-sentence-one-section rule above. To be
   confirmed or reversed after the pilot is read.
-- Work prefixes for later authors are assigned in `status.tsv` when first needed.
+- Directory and identifier names for later authors are assigned in `status.tsv`
+  when first needed.
 
 ## 4. Markup
 
 ```html
-<section class="s" id="nkx-he-01-05-003" data-pg="145:620B">
+<section class="sentence"
+         id="xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-003"
+         data-patrologia-graeca="145:669B">
   <p lang="grc">
-    <span class="w" data-lemma="..." data-parse="..." data-gloss="...">...</span>
-    <span class="w known">...</span>
+    <span class="word" tabindex="0" data-lemma="..." data-parse="..." data-gloss="...">...</span>
+    <span class="word known">...</span>
   </p>
   <p lang="en" data-status="drafted" data-confidence="probable">...</p>
   <details class="reasoning"><summary>Reasoning</summary><p>...</p></details>
@@ -63,16 +80,16 @@ Items marked **OPEN** are undecided.
 </section>
 ```
 
-- Every Greek word is a `span.w`. Words on the known-words list get class `known`
-  and no data attributes. All other words carry `data-lemma`, `data-parse`,
-  `data-gloss`.
+- Every Greek word is a `span.word`. Words on the known-words list get class
+  `known` and no data attributes. All other words carry `data-lemma`,
+  `data-parse`, `data-gloss`.
 - Punctuation sits outside the spans.
 - The stylesheet sets Greek on the left and English on the right, sentence
   beside sentence, and marks the pair under the pointer or holding focus.
 - Reasoning and notes each sit in a `details` element, closed by default.
 - A checkbox at the head of the chapter hides the English so the reader can
   attempt each sentence first. It uses the CSS `:has()` selector; no script runs.
-- Every `span.w` that carries annotation has `tabindex="0"` so its gloss can be
+- Every `span.word` that carries annotation has `tabindex="0"` so its gloss can be
   reached from the keyboard.
 - A word repeated within a chapter is annotated every time it occurs.
 - One stylesheet, `style.css`, kept minimal. No scripts are required to read a file.
@@ -105,16 +122,23 @@ Nothing is `final` without that.
 
 ### Parse tags (`data-parse`)
 
-Hyphen-separated, lower case, fixed order.
+Hyphen-separated, lower case, fixed order, every term written in full.
 
-- Finite verb: `v-TENSE-VOICE-MOOD-PERSON-NUMBER`, e.g. `v-aor-act-ind-3-sg`
-- Participle: `ptc-TENSE-VOICE-CASE-GENDER-NUMBER`, e.g. `ptc-pres-mid-gen-m-pl`
-- Infinitive: `inf-TENSE-VOICE`
-- Noun, adjective, pronoun, article: `n|adj|pron|art-CASE-GENDER-NUMBER`
-- Indeclinables: `prep`, `conj`, `adv`, `ptcl`, `interj`
-- Values: tense `pres impf fut aor perf plup futperf`; voice `act mid pass mp`;
-  mood `ind subj opt impv`; case `nom gen dat acc voc`; gender `m f n`;
-  number `sg du pl`.
+- Finite verb: `verb-TENSE-VOICE-MOOD-PERSON-NUMBER`, e.g.
+  `verb-aorist-active-indicative-third-person-plural`
+- Participle: `participle-TENSE-VOICE-CASE-GENDER-NUMBER`, e.g.
+  `participle-present-middle-genitive-masculine-plural`
+- Infinitive: `infinitive-TENSE-VOICE`
+- Noun, adjective, pronoun, article: `noun-CASE-GENDER-NUMBER`, and likewise
+  `adjective-`, `pronoun-`, `article-`
+- Indeclinables: `preposition`, `conjunction`, `adverb`, `particle`, `interjection`
+- Tense: `present imperfect future aorist perfect pluperfect future-perfect`
+- Voice: `active middle passive middle-passive`
+- Mood: `indicative subjunctive optative imperative`
+- Person: `first-person second-person third-person`
+- Case: `nominative genitive dative accusative vocative`
+- Gender: `masculine feminine neuter`
+- Number: `singular dual plural`
 - An uncertain parse ends in `?` and is explained in a `grammar` note.
 
 The parsing is produced by an LLM and will contain errors. A wrong parse found in
@@ -161,7 +185,7 @@ translation.
 - The matched wording is used only where he quotes verbatim. Where he
   paraphrases, abridges, or his text differs from the standard one, the Greek is
   translated literally and a `scripture` note gives the reference and the difference.
-- Quoted scripture is wrapped in `<q class="scripture" data-ref="...">` so it can
+- Quoted scripture is wrapped in `<q class="scripture" data-reference="...">` so it can
   be told apart from the project's own translation.
 - References use Septuagint numbering for the Old Testament, with the Hebrew
   numbering in parentheses where they differ.
@@ -190,12 +214,14 @@ translation.
 |---|---|
 | `CONVENTIONS.md` | This file |
 | `PLAN.md` | Phases and pipeline |
+| `phase-0-findings.md` | What the setup work established |
+| `tools/build_contents_page.py` | Regenerates `index.html` from the chapter files |
 | `status.tsv` | Every chapter: PG columns, stage, word count, hours spent |
 | `glossary.tsv` | Greek term, English rendering, alternatives, reason, first occurrence |
 | `names.tsv` | Greek form, English form, identification, first occurrence |
 | `known-words.tsv` | Lemmas and forms exempt from annotation |
 | `decisions.md` | Dated log of contested readings, rule changes, and corrected errors |
-| `digests/BB-CC.md` | Per-chapter list of new lemmas, new forms, constructions |
+| `digests/SURNAME-WORK-book-BB-chapter-CC.md` | Per-chapter list of new lemmas, new forms, constructions |
 | `grammar/` | Short treatments of constructions, written when first frequent |
 
 ## 11. Licence
@@ -208,5 +234,5 @@ translation.
 ## 12. Commits
 
 - One chapter per branch or commit series; one commit per pipeline stage.
-- Commit subject: `he BB.CC: stage`, e.g. `he 01.05: drafted`.
+- Commit subject: `WORK BB.CC: stage`, e.g. `ecclesiastical-history 01.13: drafted`.
 - A commit that changes an already `revised` sentence says why in its body.

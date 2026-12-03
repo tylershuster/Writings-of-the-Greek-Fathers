@@ -8,7 +8,7 @@ completeness and legibility. No page images are committed to this repository.
 
 - http://www.archive.org/details/patrologicursus11migngoog
   Opened 2026-12-03. 1904 Garnier reprint, 686 bitonal page images. Lacks columns
-  1057-1058 and 1139-1142. See `phase0.md`.
+  1057-1058 and 1139-1142. See `phase-0-findings.md`.
 - http://books.google.com/books?id=anUyAQAAMAAJ
 
 ## PG 146

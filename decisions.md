@@ -21,5 +21,14 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 
 - Transcription: the LLM reads the Greek from the page image; the scan's OCR is a
   second witness only.
-- `data-pg` cites the Greek column.
+- The column citation on each sentence is the Greek column.
 - Pilot chapter: book 1, chapter 13.
+
+## 2026-12-03: naming
+
+- No abbreviations in code, paths, identifiers, or attribute names and values.
+  The chapter file moved from `he/01/13.html` to
+  `nikephoros-kallistos-xanthopoulos/ecclesiastical-history/book-01/chapter-13.html`.
+  Sentence identifiers, class names, the column attribute, parse tags, and the
+  column headers of `status.tsv` were renamed to match. No sentence had been
+  revised, so no permanent identifier was broken.
