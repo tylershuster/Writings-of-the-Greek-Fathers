@@ -40,3 +40,6 @@ aside.note::before { content: attr(data-type) ": "; font-variant: small-caps; fo
   section.sentence { grid-template-columns: 1fr; }
   section.sentence > p[lang="en"] { grid-column: 1; }
 }
+
+/* Wording taken from the project's English Bible, as distinct from the project's own translation. */
+q.scripture { font-variant: small-caps; }

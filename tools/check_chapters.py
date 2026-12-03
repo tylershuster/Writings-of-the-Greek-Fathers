@@ -22,6 +22,9 @@ NUMBERS = {"singular", "dual", "plural"}
 INDECLINABLES = {"preposition", "conjunction", "adverb", "particle", "interjection"}
 DECLINED = {"noun", "adjective", "pronoun", "article"}
 VOID_ELEMENTS = {"meta", "link", "input", "br"}
+KNOWN_LEMMAS = {
+    line.split("\t")[0] for line in open("known-lemmas.tsv", encoding="utf-8").read().strip().split("\n")[1:]
+}
 
 
 def alternatives(values):
@@ -107,8 +110,12 @@ def check_chapter(chapter_path):
             word_attributes = known_marker + other_attributes
             is_known = word_attributes.startswith(" known")
             has_annotation = "data-lemma=" in word_attributes
-            if is_known and has_annotation:
-                problems.append(f"{identifier}: known word {form} carries annotation")
+            if is_known:
+                lemma = re.search(r'data-lemma="([^"]*)"', word_attributes)
+                if not lemma or lemma.group(1) not in KNOWN_LEMMAS:
+                    problems.append(f"{identifier}: known word {form} lacks a lemma from known-lemmas.tsv")
+                if "data-parse=" in word_attributes or "data-gloss=" in word_attributes:
+                    problems.append(f"{identifier}: known word {form} carries a parse or gloss")
             if not is_known:
                 parse = re.search(r'data-parse="([^"]*)"', word_attributes)
                 if not (has_annotation and parse and 'data-gloss="' in word_attributes):

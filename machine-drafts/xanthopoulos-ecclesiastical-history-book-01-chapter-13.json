@@ -5,7 +5,7 @@
  "chapter": 13,
  "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.13",
  "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 13",
- "description": "Patrologia Graeca 145, columns 669B-673C. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n339-n341). This file is incomplete: sentences 000-012 of the chapter, to column 672A. The translation is a machine draft, checked against the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "description": "Patrologia Graeca 145, columns 669B-673B. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n339-n341). The translation is a machine draft, checked against the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
  "sentences": [
   {
    "number": "000",
@@ -73,7 +73,7 @@
    "patrologia_graeca": "145:669B",
    "status": "checked",
    "confidence": "probable",
-   "greek": "Καὶ δῆτα{δῆτα|particle|indeed, so then} δύο ἑξῆς{ἑξῆς|adverb|in succession} παρῳχηκότων{παροίχομαι|participle-perfect-active-genitive-masculine-plural|have gone by} ἐνιαυτῶν{ἐνιαυτός|noun-genitive-masculine-plural|year} μετὰ τὴν ἄσπορον{ἄσπορος|adjective-accusative-feminine-singular|unsown, without seed} ἐκείνην κυοφορίαν{κυοφορία|noun-accusative-feminine-singular|pregnancy}, ἐν τῇ κατὰ τὴν Βηθλεὲμ{Βηθλεέμ|noun-accusative-feminine-singular|Bethlehem (indeclinable)} οἰκίᾳ διατριβούσης{διατρίβω|participle-present-active-genitive-feminine-singular|dwell}, τῆς Θεομήτορος{Θεομήτωρ|noun-genitive-feminine-singular|Mother of God} ὡς δ’ ἕτεροι{ἕτερος|adjective-nominative-masculine-plural|other}, πρὸ δύο μᾶλλον{μᾶλλον|adverb|rather} ἐνιαυτῶν{} τῆς θείας{θεῖος|adjective-genitive-feminine-singular|divine} γεννήσεως{γέννησις|noun-genitive-feminine-singular|birth, begetting} τῶν οἴκοι{οἴκοι|adverb|at home} ἀπάραντες{ἀπαίρω|participle-aorist-active-nominative-masculine-plural|set out, depart (with genitive)}, ἐν φάτνῃ{φάτνη|noun-dative-feminine-singular|manger} καὶ σπαργάνοις{σπάργανον|noun-dative-neuter-plural|swaddling band} ὄντι{εἰμί|participle-present-active-dative-masculine-singular|being} Χριστῷ, καὶ ἐν τῷ καταλύματι{κατάλυμα|noun-dative-neuter-singular|lodging, inn} εἴτουν{εἴτουν|conjunction|that is to say} ἐν τῷ σπηλαίῳ{σπήλαιον|noun-dative-neuter-singular|cave} ἔτι{ἔτι|adverb|still} οὔσης{εἰμί|participle-present-active-genitive-feminine-singular|being} τῆς Θεομήτορος{}, [οἱ Μάγοι{μάγος|noun-nominative-masculine-plural|Magus} ἀπὸ Ἀνατολῶν{ἀνατολή|noun-genitive-feminine-plural|rising; the East}] παραγίνονται{παραγίνομαι|verb-present-middle-passive-indicative-third-person-plural|arrive, come to (with dative)}· ὃ δῆτα{} καὶ ἀκριβέστερον{ἀκριβής|adjective-nominative-neuter-singular|comparative: more accurate}.",
+   "greek": "Καὶ δῆτα{δῆτα|particle|indeed, so then} δύο ἑξῆς{ἑξῆς|adverb|in succession} παρῳχηκότων{παροίχομαι|participle-perfect-active-genitive-masculine-plural|have gone by} ἐνιαυτῶν{ἐνιαυτός|noun-genitive-masculine-plural|year} μετὰ τὴν ἄσπορον{ἄσπορος|adjective-accusative-feminine-singular|unsown, without seed} ἐκείνην κυοφορίαν{κυοφορία|noun-accusative-feminine-singular|pregnancy}, ἐν τῇ κατὰ τὴν Βηθλεὲμ{Βηθλεέμ|noun-accusative-feminine-singular|Bethlehem (indeclinable)} οἰκίᾳ διατριβούσης{διατρίβω|participle-present-active-genitive-feminine-singular|dwell}, τῆς Θεομήτορος{Θεομήτωρ|noun-genitive-feminine-singular|Mother of God} ὡς δ’ ἕτεροι{ἕτερος|adjective-nominative-masculine-plural|other}, πρὸ{πρό|preposition|before (with genitive)} δύο μᾶλλον{μᾶλλον|adverb|rather} ἐνιαυτῶν{} τῆς θείας{θεῖος|adjective-genitive-feminine-singular|divine} γεννήσεως{γέννησις|noun-genitive-feminine-singular|birth, begetting} τῶν οἴκοι{οἴκοι|adverb|at home} ἀπάραντες{ἀπαίρω|participle-aorist-active-nominative-masculine-plural|set out, depart (with genitive)}, ἐν φάτνῃ{φάτνη|noun-dative-feminine-singular|manger} καὶ σπαργάνοις{σπάργανον|noun-dative-neuter-plural|swaddling band} ὄντι{εἰμί|participle-present-active-dative-masculine-singular|being} Χριστῷ, καὶ ἐν τῷ καταλύματι{κατάλυμα|noun-dative-neuter-singular|lodging, inn} εἴτουν{εἴτουν|conjunction|that is to say} ἐν τῷ σπηλαίῳ{σπήλαιον|noun-dative-neuter-singular|cave} ἔτι{ἔτι|adverb|still} οὔσης{εἰμί|participle-present-active-genitive-feminine-singular|being} τῆς Θεομήτορος{}, [οἱ Μάγοι{μάγος|noun-nominative-masculine-plural|Magus} ἀπὸ Ἀνατολῶν{ἀνατολή|noun-genitive-feminine-plural|rising; the East}] παραγίνονται{παραγίνομαι|verb-present-middle-passive-indicative-third-person-plural|arrive, come to (with dative)}· ὃ δῆτα{} καὶ ἀκριβέστερον{ἀκριβής|adjective-nominative-neuter-singular|comparative: more accurate}.",
    "english": "And so, two years in succession having gone by after that seedless pregnancy, while the Mother of God was dwelling in the house at Bethlehem, or, as others <span class=\"supplied\">say</span>, having set out from home rather two years before the divine birth, to Christ while he was in manger and swaddling clothes, and while the Mother of God was still in the inn, that is to say in the cave, [the Magi from the East] arrive; which indeed is also the more accurate.",
    "reasoning": "Main verb παραγίνονται, a historic present, with [οἱ Μάγοι] as subject; the brackets are Migne's and mark words supplied by an editor. Two datings are set side by side. First view: two genitive absolutes (παρῳχηκότων ἐνιαυτῶν; διατριβούσης τῆς Θεομήτορος) place the arrival two years after the birth, at the house. Second view, introduced by ὡς δ’ ἕτεροι: the nominative ἀπάραντες has the Magi leave home two years before the birth and reach Christ in the manger; ὄντι Χριστῷ is dative with παραγίνονται. ὃ ... ἀκριβέστερον, with ἐστί understood, endorses the second view, which agrees with sentence 009. The historic present is kept as a present.",
    "notes": [
@@ -190,7 +190,7 @@
    "patrologia_graeca": "145:669D",
    "status": "checked",
    "confidence": "doubtful",
-   "greek": "καὶ ταῦτ’ οὐκ ἐν βραχεῖ{βραχύς|adjective-dative-masculine-singular|short} χρόνῳ, ἀλλ’ ἐπιτέλλοντα{ἐπιτέλλω|participle-present-active-accusative-masculine-singular|rise (of a star)} ἤδη{ἤδη|adverb|already} πρὸ δύο μάλιστα{μάλιστα|adverb|with numbers: about} τῶν ἐνιαυτῶν{ἐνιαυτός|noun-genitive-masculine-plural|year}, καὶ οὐχὶ{οὐχί|adverb|not (emphatic)} μετὰ δύο τῆς γεννήσεως{γέννησις|noun-genitive-feminine-singular|birth, begetting} ἔτη{ἔτος|noun-accusative-neuter-plural|year}, ἅμα{ἅμα|adverb|at the same time; ἅμα τῷ with infinitive: at the moment of} τῷ Χριστὸν δηλαδὴ{δηλαδή|adverb|plainly, that is to say} γεννηθῆναι{γεννάω|infinitive-aorist-passive|beget; passive: be born}·",
+   "greek": "καὶ ταῦτ’ οὐκ ἐν βραχεῖ{βραχύς|adjective-dative-masculine-singular|short} χρόνῳ, ἀλλ’ ἐπιτέλλοντα{ἐπιτέλλω|participle-present-active-accusative-masculine-singular|rise (of a star)} ἤδη{ἤδη|adverb|already} πρὸ{πρό|preposition|before (with genitive)} δύο μάλιστα{μάλιστα|adverb|with numbers: about} τῶν ἐνιαυτῶν{ἐνιαυτός|noun-genitive-masculine-plural|year}, καὶ οὐχὶ{οὐχί|adverb|not (emphatic)} μετὰ δύο τῆς γεννήσεως{γέννησις|noun-genitive-feminine-singular|birth, begetting} ἔτη{ἔτος|noun-accusative-neuter-plural|year}, ἅμα{ἅμα|adverb|at the same time; ἅμα τῷ with infinitive: at the moment of} τῷ Χριστὸν δηλαδὴ{δηλαδή|adverb|plainly, that is to say} γεννηθῆναι{γεννάω|infinitive-aorist-passive|beget; passive: be born}·",
    "english": "and that too not in a short time, but rising already about two years before, and not two years after the birth, at the same time, that is to say, as Christ was born;",
    "reasoning": "καὶ ταῦτα is the idiom 'and that too'. ἐπιτέλλοντα is accusative, still agreeing with ἀστέρα, and is the technical word for a star's rising. μάλιστα with a numeral is 'about'. τῆς γεννήσεως depends on the measure phrase, 'two years after the birth'. The doubt is the last clause, ἅμα τῷ ... γεννηθῆναι, an articular infinitive with accusative subject, 'at the moment Christ was born'. Three attachments are possible. (a) It marks the end of the two years before: the star rose about two years ahead and the interval closed at the birth. (b) It explains the rejected opinion: not a star that first rose at the birth and was followed for two years. (c) It is the positive counterpart of the negated phrase, with 'but' unexpressed: not two years after the birth, but at the birth itself. The English keeps the Greek order and leaves all three open. Whichever is right, the author has compressed 'the two years belong before the birth, not after it'; no verb of arriving is supplied. Reading (a) fits the author's preference in 003 and is how Lang takes it.",
    "notes": [
@@ -270,6 +270,280 @@
     [
      "lexical",
      "παμβασιλεύς is rendered 'king of all'."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:672A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ἄγχιστα{ἄγχιστα|adverb|superlative of ἄγχι: very near (with genitive)} τοίνυν{τοίνυν|particle|then, therefore} τῆς Ἰουδαίας{Ἰουδαία|noun-genitive-feminine-singular|Judaea} περὶ Ἱερουσαλὴμ{Ἱερουσαλήμ|noun-accusative-feminine-singular|Jerusalem (indeclinable)} γεγονότες{γίνομαι|participle-perfect-active-nominative-masculine-plural|having come to be}, ὡς ἂν ἂν{ἄν|particle|modal particle, printed twice}, οἶμαι{οἴομαι|verb-present-middle-passive-indicative-first-person-singular|I suppose}, περιφανὲς{περιφανής|adjective-nominative-neuter-singular|conspicuous} καὶ ἐξάκουστον{ἐξάκουστος|adjective-nominative-neuter-singular|heard of far and wide} γένηται{γίνομαι|verb-aorist-middle-subjunctive-third-person-singular|might become} τὸ παράδοξον{παράδοξος|adjective-nominative-neuter-singular|τὸ παράδοξον: the marvel} τῆς γεννήσεως{γέννησις|noun-genitive-feminine-singular|birth, begetting}, ὁ μὲν ὁδηγῶν{ὁδηγέω|participle-present-active-nominative-masculine-singular|guide} ἀστὴρ{ἀστήρ|noun-nominative-masculine-singular|star} εὐθὺς ἀφανὴς{ἀφανής|adjective-nominative-masculine-singular|unseen, out of sight} ἦν.",
+   "english": "Having, then, come very near to Judaea, about Jerusalem, in order, I suppose, that the marvel of the birth might become conspicuous and heard of far and wide, the guiding star was at once out of sight.",
+   "reasoning": "γεγονότες is a hanging nominative: it describes the Magi, but the main clause has the star as subject (ὁ ... ἀστὴρ ... ἦν). The English keeps the break. Ἄγχιστα takes the genitive τῆς Ἰουδαίας. ὡς ἄν with the subjunctive γένηται expresses purpose, and οἶμαι is parenthetic. τὸ παράδοξον is a neuter adjective used as a noun. μέν has no answering δέ in this sentence; the contrast comes with the Magi's perplexity in 014.",
+   "notes": [
+    [
+     "textual",
+     "Migne prints ὡς ἂν ἂν. The second ἄν looks like an accidental repetition; the translation reads one."
+    ],
+    [
+     "scripture",
+     "Matthew 2:1-2, the arrival at Jerusalem. The disappearance of the star there is inferred from Matthew 2:9-10, not stated in the Gospel."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:672B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ἀπορουμένοις{ἀπορέω|participle-present-middle-passive-dative-masculine-plural|be at a loss} δ’ οὖν ἐκείνοις καὶ διαπυνθανομένοις{διαπυνθάνομαι|participle-present-middle-passive-dative-masculine-plural|inquire thoroughly} τοῦ τικτομένου{τίκτω|participle-present-middle-passive-genitive-masculine-singular|bear; passive: be born} βασιλέως τὴν γέννησιν{γέννησις|noun-accusative-feminine-singular|birth, begetting}· Ἐξ ἕω{ἕως|noun-genitive-feminine-singular|dawn; the east} γὰρ, φασὶν{φημί|verb-present-active-indicative-third-person-plural|say}, ἥκομεν{ἥκω|verb-present-active-indicative-first-person-plural|have come} ἐκείνῳ ἀφοσιώσασθαι{ἀφοσιόω|infinitive-aorist-middle|middle: discharge a duty} τὴν προσκύνησιν{προσκύνησις|noun-accusative-feminine-singular|worship, obeisance}· πᾶσά τε ἡ πόλις μεστὴ{μεστός|adjective-nominative-feminine-singular|full (with genitive)} θορύβων{θόρυβος|noun-genitive-masculine-plural|tumult, uproar} ἦν, καὶ μᾶλλον ὁ τηνικάδε{τηνικάδε|adverb|at that time} τὴν ἀρχὴν{ἀρχή|noun-accusative-feminine-singular|rule; beginning} τῆς πόλεως ἔχων{ἔχω|participle-present-active-nominative-masculine-singular|have, hold} Ἡρώδης{Ἡρώδης|noun-nominative-masculine-singular|Herod} ὁ βασιλεύς.",
+   "english": "While they, then, were at a loss and inquiring thoroughly about the birth of the king who was being born (‘For from the east,’ they say, ‘we have come to discharge our worship to him’), both the whole city was full of tumults, and still more Herod the king, who at that time held the rule of the city.",
+   "reasoning": "The two dative participles with ἐκείνοις have no verb that governs a dative; they set the circumstance loosely, like a dative absolute, and are rendered 'while they'. The quoted words are a parenthesis giving what the Magi said; φασίν is a present. ἥκω is present in form with perfect sense. ἀφοσιώσασθαι is the same verb as in 002, 'to discharge as a sacred duty'. In the main clause Herod stands in the nominative beside ἡ πόλις though 'full of tumults' suits only the city; a verb such as 'was troubled' is understood, and the English leaves the same looseness.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 2:2-3. The Magi's words are a paraphrase of Matthew 2:2, so they are translated directly. προσκύνησις is rendered 'worship', following the King James Version's 'worship' for the verb in that verse."
+    ],
+    [
+     "latin",
+     "Lang supplies the verb the Greek leaves out: conturbatur, 'Herod is troubled'."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:672B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐδεδίει{δείδω|verb-pluperfect-active-indicative-third-person-singular|fear (pluperfect with imperfect sense)} γὰρ περὶ τῆς ἀρχῆς{ἀρχή|noun-genitive-feminine-singular|rule; beginning}, καὶ ἐν ἀγωνίᾳ{ἀγωνία|noun-dative-feminine-singular|anguish, anxiety} μάλιστα{μάλιστα|adverb|most of all, very greatly} ἦν, τὴν αὐτοῦ κατάλυσιν{κατάλυσις|noun-accusative-feminine-singular|overthrow, dissolution} ὑφορώμενος{ὑφοράω|participle-present-middle-passive-nominative-masculine-singular|middle: view with suspicion}.",
+   "english": "For he was afraid for his rule, and was in very great anguish, viewing his own overthrow with suspicion.",
+   "reasoning": "Ἐδεδίει is pluperfect of δείδω; the perfect δέδοικα has present meaning, so the pluperfect serves as an imperfect, 'he was afraid'. ὑφορώμενος is causal. αὐτοῦ refers back to the subject and is in effect reflexive.",
+   "notes": []
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:672B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Διό{διό|conjunction|wherefore} τοι{τοι|particle|indeed, you see} καὶ εἰς ἑαυτὸν συνεκαλεῖτο{συγκαλέω|verb-imperfect-middle-passive-indicative-third-person-singular|call together} τοὺς ἱερᾶσθαι{ἱεράομαι|infinitive-present-middle-passive|serve as priest} λαχόντας{λαγχάνω|participle-aorist-active-accusative-masculine-plural|obtain by lot} τῶν Ἰουδαίων· καὶ σὺν ἀκριβείᾳ{ἀκρίβεια|noun-dative-feminine-singular|exactness} διεπυνθάνετο{διαπυνθάνομαι|verb-imperfect-middle-passive-indicative-third-person-singular|inquire thoroughly} ἕκαστα, ποῦ{ποῦ|adverb|where} μέλλειν{μέλλω|infinitive-present-active|be about to} τὸν παρ’ αὐτοῖς Χριστὸν γεννᾶσθαι{γεννάω|infinitive-present-middle-passive|beget; passive: be born} τοῖς προφήταις προείρηται{προλέγω|verb-perfect-middle-passive-indicative-third-person-singular|foretell}.",
+   "english": "Wherefore indeed he also was calling together to himself those of the Jews whose lot it was to serve as priests; and with exactness he was inquiring into each thing, where it has been foretold by the prophets that the Christ among them is to be born.",
+   "reasoning": "τοὺς ἱερᾶσθαι λαχόντας is 'those who had obtained by lot to be priests', a periphrasis for the priests; τῶν Ἰουδαίων is partitive. ποῦ introduces an indirect question whose verb is the perfect passive προείρηται, kept as a perfect; τοῖς προφήταις is a dative of agent, regular with the perfect passive. μέλλειν ... γεννᾶσθαι is the accusative and infinitive depending on προείρηται. τὸν παρ’ αὐτοῖς Χριστόν is 'the Christ expected among them'.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 2:4."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:672B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οἱ δὲ ἐν Βηθλεὲμ{Βηθλεέμ|noun-dative-feminine-singular|Bethlehem (indeclinable)} τῆς Ἰουδαίας{Ἰουδαία|noun-genitive-feminine-singular|Judaea} ἐσήμαινον{σημαίνω|verb-imperfect-active-indicative-third-person-plural|indicate, signify}.",
+   "english": "And they were indicating, <q class=\"scripture\" data-reference=\"Matthew 2:5\">In Bethlehem of Judaea</q>.",
+   "reasoning": "Οἱ δέ marks the change of subject to the priests. The prepositional phrase is the content of what they indicated.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 2:5, ἐν Βηθλεὲμ τῆς Ἰουδαίας, quoted word for word; the English is the King James Version's."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:672B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ ὁ προφήτης Μιχαίας{Μιχαίας|noun-nominative-masculine-singular|Micah} μάρτυς{μάρτυς|noun-nominative-masculine-singular|witness} παρήγετο{παράγω|verb-imperfect-middle-passive-indicative-third-person-singular|bring forward} τὸ ἀξιόπιστον{ἀξιόπιστος|adjective-accusative-neuter-singular|τὸ ἀξιόπιστον: trustworthiness} τῷ λόγῳ διδούς{δίδωμι|participle-present-active-nominative-masculine-singular|give}· σεμνύνων{σεμνύνω|participle-present-active-nominative-masculine-singular|exalt, magnify} τε ἅμα{ἅμα|adverb|at the same time} τὴν Βηθλεὲμ{Βηθλεέμ|noun-accusative-feminine-singular|Bethlehem (indeclinable)}, κἀκεῖθεν{κἀκεῖθεν|adverb|and from there (καὶ ἐκεῖθεν)} ἐξελεύσεσθαι{ἐξέρχομαι|infinitive-future-middle|come forth} τὸν τοῦ Ἰσραὴλ{Ἰσραήλ|noun-genitive-masculine-singular|Israel (indeclinable)} ἡγησόμενον{ἡγέομαι|participle-future-middle-accusative-masculine-singular|lead, rule (with genitive)} προφοιβάζων{προφοιβάζω|participle-present-active-nominative-masculine-singular|prophesy beforehand}.",
+   "english": "And the prophet Micah was being brought forward as witness, giving trustworthiness to the statement; both magnifying Bethlehem at the same time, and prophesying beforehand that from there would come forth the one who would lead Israel.",
+   "reasoning": "παρήγετο is passive, with μάρτυς as predicate. The three participles διδούς, σεμνύνων and προφοιβάζων all agree with Micah. τὸ ἀξιόπιστον is a neuter adjective used as an abstract noun. κἀκεῖθεν is crasis of καὶ ἐκεῖθεν. ἐξελεύσεσθαι is a future infinitive in indirect statement after προφοιβάζων, with τὸν ... ἡγησόμενον, a future participle, as its subject.",
+   "notes": [
+    [
+     "scripture",
+     "Micah 5:2 (Septuagint 5:1), as cited in Matthew 2:6. A paraphrase, so translated directly."
+    ],
+    [
+     "latin",
+     "Lang makes the priests the subject: they 'cite the prophet Micah as witness, to add credit to their words'. In the Greek it is Micah who lends the credit."
+    ]
+   ]
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:672C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ὁ δὲ λαθραίαις{λαθραῖος|adjective-dative-feminine-plural|secret} ταῖς ὁμιλίαις{ὁμιλία|noun-dative-feminine-plural|conversation, meeting} ἐξηκρίβου{ἐξακριβόω|verb-imperfect-active-indicative-third-person-singular|ascertain exactly} τὸν χρόνον, καθ’ ὃν ὁ κεινὸς{καινός|adjective-nominative-masculine-singular?|new (printed κεινὸς)} ἐκεῖνος ὑπερεφάνη{ὑπερφαίνω|verb-aorist-passive-indicative-third-person-singular|passive: appear above} ἀστήρ{ἀστήρ|noun-nominative-masculine-singular|star}·",
+   "english": "But he, in secret conversations, was ascertaining exactly the time at which that new star appeared above;",
+   "reasoning": "Ὁ δέ returns to Herod. λαθραίαις stands in predicate position before the article: 'in the conversations, which were secret'. ἐξηκρίβου is imperfect of the contract verb ἐξακριβόω. The relative clause has an aorist passive with intransitive sense.",
+   "notes": [
+    [
+     "textual",
+     "Migne prints κεινὸς, which as it stands is a poetic form of ἐκεῖνος and makes no sense beside ἐκεῖνος. The translation reads καινός, 'new'; the two were pronounced alike in Byzantine Greek. Lang has nova illa stella."
+    ],
+    [
+     "scripture",
+     "Matthew 2:7."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:672C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ἐν τῷ λεληθότι{λανθάνω|participle-perfect-active-dative-neuter-singular|ἐν τῷ λεληθότι: in secret} τοῖς Μάγοις{μάγος|noun-dative-masculine-plural|Magus} διεκοινολογεῖτο{διακοινολογέομαι|verb-imperfect-middle-passive-indicative-third-person-singular|confer with (with dative)}, ἀπιέναι{ἄπειμι|infinitive-present-active|go away} μὲν ἐκείνους καὶ ζητεῖν{ζητέω|infinitive-present-active|seek} τὸν τικτόμενον{τίκτω|participle-present-middle-passive-accusative-masculine-singular|bear; passive: be born}· εὑρόντας{εὑρίσκω|participle-aorist-active-accusative-masculine-plural|find} δὲ αὖθις{αὖθις|adverb|again, back} παλινοστεῖν{παλινοστέω|infinitive-present-active|return}, ὡς ἂν ἁδροῖς{ἁδρός|adjective-dative-neuter-plural|abundant, ample} ἐφοδίοις{ἐφόδιον|noun-dative-neuter-plural|provisions for a journey} οἴκαδε{οἴκαδε|adverb|homeward} σφᾶς{σφεῖς|pronoun-accusative-masculine-plural|them} μὲν ἀναπέμψῃ{ἀναπέμπω|verb-aorist-active-subjunctive-third-person-singular|send back}, εἶτα{εἶτα|adverb|then, next} δὲ καὶ αὐτὸς ἀπελθὼν{ἀπέρχομαι|participle-aorist-active-nominative-masculine-singular|go away}, τὸ εἰκὸς{ἔοικα|participle-perfect-active-accusative-neuter-singular|τὸ εἰκός: what is fitting} ἀποτίσῃ{ἀποτίνω|verb-aorist-active-subjunctive-third-person-singular|pay what is due} τῷ ἀρτιγενεῖ{ἀρτιγενής|adjective-dative-masculine-singular|newborn} βασιλεῖ.",
+   "english": "and in secret he was conferring with the Magi, that they should go away and seek the one being born; and, having found <span class=\"supplied\">him</span>, should return again, in order that he might send them back home with ample provisions for the journey, and then, going away himself also, might pay what was fitting to the newborn king.",
+   "reasoning": "ἐν τῷ λεληθότι is a neuter perfect participle of λανθάνω used as a noun, 'in what escapes notice'. The infinitives ἀπιέναι, ζητεῖν and παλινοστεῖν give the content of what Herod proposed, with ἐκείνους and εὑρόντας as accusative subject. ὡς ἄν with two aorist subjunctives states his professed purpose. The first μέν ... δέ pairs going and returning; the second pairs what he will do for them and what he will do himself. τὸ εἰκός here is a noun, 'the fitting thing', object of ἀποτίσῃ.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 2:8. The promise of provisions for the journey is not in the Gospel."
+    ]
+   ]
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:672C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οἱ μὲν οὖν οὕτω τοῖς τοῦ Ἡρώδου{Ἡρώδης|noun-genitive-masculine-singular|Herod} παραβουκοληθέντες{παραβουκολέω|participle-aorist-passive-nominative-masculine-plural|lead astray, beguile} λόγοις, τῶν Ἱεροσολύμων{Ἱεροσόλυμα|noun-genitive-neuter-plural|Jerusalem} ἐξῄεσαν{ἔξειμι|verb-imperfect-active-indicative-third-person-plural|go out (with genitive)}.",
+   "english": "So they, thus beguiled by the words of Herod, were going out of Jerusalem.",
+   "reasoning": "μὲν οὖν is transitional, 'so then'. παραβουκοληθέντες is an aorist passive participle with λόγοις as instrumental dative. ἐξῄεσαν is imperfect of ἔξειμι (ἐκ + εἶμι, 'go'), with a genitive of separation. The author uses both names of the city: indeclinable Ἱερουσαλήμ in 013 and the neuter plural Ἱεροσόλυμα here. Both are rendered Jerusalem.",
+   "notes": []
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:672C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Καὶ αὖθις{αὖθις|adverb|again, back} τῷ ὁδηγῷ{ὁδηγός|noun-dative-masculine-singular|guide} ἀστέρι{ἀστήρ|noun-dative-masculine-singular|star} περιτυγχάνουσιν{περιτυγχάνω|verb-present-active-indicative-third-person-plural|fall in with (with dative)}· ὃς ἐξ ἕω{ἕως|noun-genitive-feminine-singular|dawn; the east} ποδηγῶν{ποδηγέω|participle-present-active-nominative-masculine-singular|lead, guide the steps of} αὐτοὺς, εἰς Ἰουδαίαν{Ἰουδαία|noun-accusative-feminine-singular|Judaea} ἰοῦσιν{εἶμι|participle-present-active-dative-masculine-plural|go} ἐκρύβη{κρύπτω|verb-aorist-passive-indicative-third-person-singular|hide}· καὶ δὴ{δή|particle|indeed, now} σφόδρα{σφόδρα|adverb|exceedingly} ἡσθέντες{ἥδομαι|participle-aorist-passive-nominative-masculine-plural|be glad}, ταῖς ἐκείνου καὶ αὖθις{} εἵποντο{ἕπομαι|verb-imperfect-middle-passive-indicative-third-person-plural|follow (with dative)} ἡγεσίαις{ἡγεσία|noun-dative-feminine-plural|leading, guidance}, ἀῤῥήτου{ἄρρητος|adjective-genitive-feminine-singular|unspeakable} ἔμπλεῳ{ἔμπλεως|adjective-nominative-masculine-plural|full of (with genitive)} ἡδονῆς{ἡδονή|noun-genitive-feminine-singular|pleasure}.",
+   "english": "And again they fall in with the guiding star, which, leading them from the east, was hidden from them as they went into Judaea; and indeed, being exceedingly glad, they again also followed its leadings, full of unspeakable pleasure.",
+   "reasoning": "περιτυγχάνουσιν is a historic present with the dative. In the relative clause ποδηγῶν is imperfect in sense ('which had been leading'), and ἰοῦσιν is a dative participle of εἶμι, 'for them as they went'. ἐκρύβη is aorist where English would use a pluperfect; the aorist is kept. ἡσθέντες is aorist passive in form with active meaning. ἔμπλεῳ is nominative plural of ἔμπλεως, an adjective of the Attic declension, and governs ἡδονῆς.",
+   "notes": [
+    [
+     "textual",
+     "ἡγεσίαις is partly blotted in the scan. Lang's ductum illius, 'its leading', supports the reading."
+    ],
+    [
+     "scripture",
+     "Matthew 2:9-10."
+    ]
+   ]
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:672C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ὡς δὲ φθάσας{φθάνω|participle-aorist-active-nominative-masculine-singular|arrive, come first} ἐπὶ τὴν οἰκίαν ὁ ἀστὴρ{ἀστήρ|noun-nominative-masculine-singular|star} ἔστη{ἵστημι|verb-aorist-active-indicative-third-person-singular|second aorist, intransitive: stood still}, ἐν ᾗ ἥ τε μήτηρ καὶ ὁ ἀρχικώτατος{ἀρχικός|adjective-nominative-masculine-singular?|superlative: most sovereign (reading uncertain)} ταύτης υἱὸς ἦν, καὶ ὡσανεὶ{ὡσανεί|adverb|as if, as it were} στηριχθεὶς{στηρίζω|participle-aorist-passive-nominative-masculine-singular|make fast, fix} ἀκίνητος{ἀκίνητος|adjective-nominative-masculine-singular|unmoved} ἔμενεν{μένω|verb-imperfect-active-indicative-third-person-singular|remain}, ἐνταῦθά{ἐνταῦθα|adverb|here, there} που{που|particle|somewhere; I suppose} κρύπτεσθαι{κρύπτω|infinitive-present-middle-passive|hide} τὸ ζητούμενον{ζητέω|participle-present-middle-passive-accusative-neuter-singular|seek} καλῶς{καλῶς|adverb|well, rightly} οἰηθέντες{οἴομαι|participle-aorist-passive-nominative-masculine-plural|suppose}, τοῦ πρόσω{πρόσω|adverb|forward, further} ἰέναι{εἶμι|infinitive-present-active|go} ἔστησαν{ἵστημι|verb-aorist-active-indicative-third-person-plural|second aorist, intransitive: stopped}.",
+   "english": "And when the star, having arrived over the house, stood still, in which both the mother and her most sovereign son were, and remained unmoved as though made fast, rightly supposing that what was sought was hidden somewhere there, they stopped from going forward.",
+   "reasoning": "Ὡς is temporal, with two verbs, ἔστη and ἔμενεν. The relative clause ἐν ᾗ refers to τὴν οἰκίαν; its verb ἦν is singular with a compound subject. οἰηθέντες is aorist passive in form with active meaning and governs the accusative and infinitive τὸ ζητούμενον κρύπτεσθαι. ἔστησαν is the intransitive second aorist, 'they stopped', with the genitive articular infinitive τοῦ ... ἰέναι as a genitive of separation.",
+   "notes": [
+    [
+     "textual",
+     "The word before ταύτης υἱός is blotted at the line end; ἀρχικώτατος is read. Lang has divinissimus, 'most divine', which would suit θεαρχικώτατος better. To be checked against a cleaner scan."
+    ],
+    [
+     "scripture",
+     "Matthew 2:9."
+    ],
+    [
+     "latin",
+     "Lang has domunculam, 'little house', for οἰκίαν."
+    ]
+   ]
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:672D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ἐπεὶ{ἐπεί|conjunction|when, since} δὲ καὶ οἰκίας εἴσω{εἴσω|adverb|inside (with genitive)} γεγόνασι{γίνομαι|verb-perfect-active-indicative-third-person-plural|have come to be}, τὴν μητέρα καὶ τὸ παιδίον θεώμενοι{θεάομαι|participle-present-middle-passive-nominative-masculine-plural|behold} κατησπάζοντο{κατασπάζομαι|verb-imperfect-middle-passive-indicative-third-person-plural|greet warmly, embrace}, ὑπὸ καλύβῃ{καλύβη|noun-dative-feminine-singular|hut} ἀσήμῳ{ἄσημος|adjective-dative-feminine-singular|undistinguished, obscure} καὶ πενιχρᾷ{πενιχρός|adjective-dative-feminine-singular|poor} διατρίβοντας{διατρίβω|participle-present-active-accusative-masculine-plural|spend time, dwell}, καὶ τἆλλα{ἄλλος|adjective-accusative-neuter-plural|τἆλλα (τὰ ἄλλα): in the other respects} τῆς εὐτελείας{εὐτέλεια|noun-genitive-feminine-singular|cheapness, meanness}, οὐδεμίαν{οὐδείς|adjective-accusative-feminine-singular|no, none} ἀπολιπόντας{ἀπολείπω|participle-aorist-active-accusative-masculine-plural|leave behind, leave wanting} ὑπερβολήν{ὑπερβολή|noun-accusative-feminine-singular|excess, extreme}.",
+   "english": "And when they had also come inside the house, beholding the mother and the child they were greeting them warmly, <span class=\"supplied\">who were</span> dwelling under an obscure and poor hut, and, in the other points of meanness, leaving no extreme wanting.",
+   "reasoning": "γεγόνασι is a perfect used as a narrative past, common in Byzantine prose. διατρίβοντας and ἀπολιπόντας are accusative, agreeing with mother and child as objects of κατησπάζοντο. τἆλλα is crasis of τὰ ἄλλα, an accusative of respect, with τῆς εὐτελείας depending on it. οὐδεμίαν ἀπολιπόντας ὑπερβολήν is literally 'having left behind no excess': their poverty went to the limit. The idiom is compressed and the English stays close to it.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 2:11. The Gospel says 'house'; the hut is the author's."
+    ],
+    [
+     "latin",
+     "Lang has only conspexerunt, 'they caught sight of', and passes over the greeting. His nihil reliqui facientes, 'leaving nothing undone', confirms the sense of the last phrase."
+    ]
+   ]
+  },
+  {
+   "number": "025",
+   "patrologia_graeca": "145:672D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ἀμέλει{ἀμέλει|adverb|of course, certainly (imperative of ἀμελέω used as adverb)} τὸ παιδίον καὶ παρὰ τὸν τῆς ἡλικίας{ἡλικία|noun-genitive-feminine-singular|age, time of life} χρόνον διαλλόμενον{διάλλομαι|participle-present-middle-passive-nominative-neuter-singular|leap, bound} ὥσπερ{ὥσπερ|adverb|as it were, just as} καὶ συνιὲν{συνίημι|participle-present-active-nominative-neuter-singular|understand}, τὴν δεξίωσίν{δεξίωσις|noun-accusative-feminine-singular|greeting with the right hand, welcome} τε ὁμοῦ{ὁμοῦ|adverb|together} καὶ προσκύνησιν{προσκύνησις|noun-accusative-feminine-singular|worship, obeisance} τῶν Μάγων{μάγος|noun-genitive-masculine-plural|Magus} προσίετο{προσίημι|verb-imperfect-middle-passive-indicative-third-person-singular|middle: admit, accept}· πρὸς δὲ καὶ τὰ δῶρα{δῶρον|noun-accusative-neuter-plural|gift} ἃ καὶ Θεὸν ἐδήλου{δηλόω|verb-imperfect-active-indicative-third-person-singular|show, make plain} τοῦτον καὶ βασιλέα·",
+   "english": "Certainly the child, even beyond the time of its age leaping, as it were, and understanding, was accepting the greeting and with it the worship of the Magi; and besides also the gifts, which were showing him to be both God and king;",
+   "reasoning": "Ἀμέλει is a frozen imperative used as an adverb, 'to be sure'. παρά with the accusative is 'beyond': the child acts beyond what its age allows. διαλλόμενον and συνιέν are neuter participles agreeing with τὸ παιδίον; ὥσπερ softens the first. προσίετο is imperfect middle of προσίημι, 'let come to oneself, accept'. πρὸς δέ is adverbial, 'and besides'. In the relative clause the neuter plural ἅ takes a singular verb, ἐδήλου, with a double accusative. The sentence begins with the last word of column 672 and continues in column 673.",
+   "notes": [
+    [
+     "latin",
+     "Lang agrees: praeter aetatem quasi exsultans, et intelligens. He expands δεξίωσιν as a greeting 'made by stretching out right hands'."
+    ]
+   ]
+  },
+  {
+   "number": "026",
+   "patrologia_graeca": "145:673A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "τοῦτο γὰρ ἐβούλετο{βούλομαι|verb-imperfect-middle-passive-indicative-third-person-singular|wish; mean, signify}, τὸ μὲν ὁ χρυσὸς{χρυσός|noun-nominative-masculine-singular|gold}, τὸ δ’ ὁ λίβανος{λίβανος|noun-nominative-masculine-singular|frankincense}· ἡ δὲ σμύρνα{σμύρνα|noun-nominative-feminine-singular|myrrh} τὴν δι’ ἐμὲ νέκρωσιν{νέκρωσις|noun-accusative-feminine-singular|putting to death, death} προγράφουσα{προγράφω|participle-present-active-nominative-feminine-singular|portray beforehand} ἦν.",
+   "english": "for this is what they meant, the one the gold, the other the frankincense; and the myrrh was portraying beforehand the death for my sake.",
+   "reasoning": "βούλομαι here is 'mean, signify'. τοῦτο looks back to 'God and king' and is then divided by τὸ μέν ... τὸ δέ, 'the one thing ... the other', each an object with its own subject (ὁ χρυσός, ὁ λίβανος) and the verb understood again. Which gift goes with which title is not fixed by the grammar. προγράφουσα ἦν is a periphrastic imperfect. δι’ ἐμέ, 'on my account', is the author speaking in the first person, as a believer.",
+   "notes": [
+    [
+     "latin",
+     "Lang assigns them: hunc aurum, illum thus, the gold marking the king and the frankincense God. That is the usual patristic reading."
+    ],
+    [
+     "scripture",
+     "Matthew 2:11, the three gifts."
+    ]
+   ]
+  },
+  {
+   "number": "027",
+   "patrologia_graeca": "145:673A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ἀρκούντως{ἀρκούντως|adverb|sufficiently} οὖν καταπροσκυνήσαντες{καταπροσκυνέω|participle-aorist-active-nominative-masculine-plural|bow down in worship}, καὶ περιδεξίως{περιδεξίως|adverb|very dexterously, with great skill} κατασπασάμενοι{κατασπάζομαι|participle-aorist-middle-nominative-masculine-plural|greet warmly, embrace}, καὶ ὡς Υἱὸν Θεοῦ καὶ βασιλέα τῶν ὅλων τετιμηκότες{τιμάω|participle-perfect-active-nominative-masculine-plural|honour}, ἐν τῷ καταλύματι{κατάλυμα|noun-dative-neuter-singular|lodging, inn} διανυκτερεῦσαι{διανυκτερεύω|infinitive-aorist-active|pass the night} δεῖν{δεῖ|infinitive-present-active|it is necessary} ἔκριναν{κρίνω|verb-aorist-active-indicative-third-person-plural|judge, decide}, οἰκείωσιν{οἰκείωσις|noun-accusative-feminine-singular|kinship, making one's own} ὡσανεὶ{ὡσανεί|adverb|as if, as it were} τὴν πρὸς αὐτὸν ἐξόχως{ἐξόχως|adverb|eminently, especially} θηρώμενοι{θηράω|participle-present-middle-passive-nominative-masculine-plural|hunt after, pursue}, καὶ τίμια{τίμιος|adjective-accusative-neuter-plural|precious, held in honour} ἐντεῦθεν{ἐντεῦθεν|adverb|from here; thereupon} ὡς εἰκὸς{ἔοικα|participle-perfect-active-nominative-neuter-singular|ὡς εἰκός: as is likely, as is fitting} αὐτοῖς μνηστευόμενοι{μνηστεύω|participle-present-middle-passive-nominative-masculine-plural|woo, sue for}.",
+   "english": "Having, then, sufficiently bowed down in worship, and very dexterously embraced <span class=\"supplied\">him</span>, and having honoured <span class=\"supplied\">him</span> as Son of God and king of all things, they judged that they must pass the night in the inn, hunting eminently, as it were, after kinship with him, and from this, as was fitting, suing for precious things for themselves.",
+   "reasoning": "Three participles of prior action lead to the main verb ἔκριναν, which governs δεῖν with the infinitive διανυκτερεῦσαι. τῶν ὅλων is 'of the whole', the universe. Two present participles then give their motive. οἰκείωσιν ... τὴν πρὸς αὐτόν is 'the relation of belonging towards him'; θηρώμενοι, 'hunting', is softened by ὡσανεί. μνηστευόμενοι is a metaphor from courtship, 'seeking to win'; αὐτοῖς is reflexive in sense, 'for themselves'. τίμια is vague, 'things of value' or 'honours'. ὡς εἰκός can be 'as is likely' or 'as was fitting'; the second is taken, with Lang.",
+   "notes": [
+    [
+     "latin",
+     "Lang: sicuti decebat, 'as was fitting', for ὡς εἰκός; eximium quiddam, 'something excellent', for τίμια; and pro eo atque aequum fuerat, 'as was right', for Ἀρκούντως, where this translation has 'sufficiently'."
+    ],
+    [
+     "lexical",
+     "κατάλυμα is 'inn' as in 003. The author has the Magi lodge where the family is, though in 024 the place is a house and a hut."
+    ]
+   ]
+  },
+  {
+   "number": "028",
+   "patrologia_graeca": "145:673A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Κατ’ ἐκείνην δὲ τὴν νύκτα τοῦ ὁδηγοῦντος{ὁδηγέω|participle-present-active-genitive-masculine-singular|guide} αὐτοῖς ἀγγέλου χρήσαντος{χράω|participle-aorist-active-genitive-masculine-singular|give an oracle, declare}, ὡς βάσκανον{βάσκανος|adjective-accusative-masculine-singular|malicious, envious} τὸν Ἡρώδην{Ἡρώδης|noun-accusative-masculine-singular|Herod} παραδραμεῖν{παρατρέχω|infinitive-aorist-active|run past, pass by}, δι’ ἄλλης ὁδοῦ πρὸς τὰ οἰκεῖα{οἰκεῖος|adjective-accusative-neuter-plural|one's own} ἐπανέστρεφον{ἐπαναστρέφω|verb-imperfect-active-indicative-third-person-plural|turn back, return} ἤθη{ἦθος|noun-accusative-neuter-plural|plural: accustomed places, haunts}, ὡς ἂν διδάσκαλοι πρὸς τάχος{τάχος|noun-accusative-neuter-singular|πρὸς τάχος: with speed} τῇ Περσῶν{Πέρσης|noun-genitive-masculine-plural|Persian} ἐκπεμφθῶσι{ἐκπέμπω|verb-aorist-passive-subjunctive-third-person-plural|send out} χώρᾳ{χώρα|noun-dative-feminine-singular|land, country}· καὶ ἡ τοῦ τυράννου{τύραννος|noun-genitive-masculine-singular|tyrant} διακοπῇ{διακόπτω|verb-aorist-passive-subjunctive-third-person-singular|cut through, cut short} μανία{μανία|noun-nominative-feminine-singular|madness}, καὶ μάθοι{μανθάνω|verb-aorist-active-optative-third-person-singular|learn} ἀνηνύτοις{ἀνήνυτος|adjective-dative-neuter-plural|not to be accomplished, endless} ἐπιχειρῶν{ἐπιχειρέω|participle-present-active-nominative-masculine-singular|attempt (with dative)}.",
+   "english": "But during that night, the angel who was guiding them having declared that they should pass by Herod as malicious, by another way they were returning to their own haunts, in order that they might be sent out with speed as teachers to the land of the Persians; and that the madness of the tyrant might be cut short, and he might learn that he was attempting things not to be accomplished.",
+   "reasoning": "τοῦ ... ἀγγέλου χρήσαντος is a genitive absolute; χράω is the verb for an oracle's reply. ὡς with the infinitive παραδραμεῖν gives the content of the oracle, and βάσκανον is predicative, 'as being malicious'. The guide is here called an angel: the star of 012, 'like a living and intelligent power', is now named as one. ἤθη in the plural is 'accustomed places'. ὡς ἄν governs three purpose verbs: two aorist passive subjunctives (ἐκπεμφθῶσι, διακοπῇ) and then an optative (μάθοι), a shift of mood without change of sense, typical of atticizing prose. μάθοι takes a supplementary participle, 'learn that he is attempting'; ἀνηνύτοις is a neuter plural dative with ἐπιχειρῶν.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 2:12. δι’ ἄλλης ὁδοῦ are the Gospel's words; the King James Version has 'another way'. In the Gospel the warning comes in a dream, with no angel named."
+    ],
+    [
+     "latin",
+     "Lang: angelus, qui dux viae eorum fuerat, 'the angel who had been the guide of their way', in the past; and doctores et nuntii tantae rei, 'teachers and messengers of so great a matter', expanding διδάσκαλοι."
     ]
    ]
   }
