@@ -5,9 +5,17 @@ An annotated English translation of Migne's Patrologia Graeca, in plain HTML.
 The work begins with Nikephoros Kallistos Xanthopoulos, *Ecclesiastical History*
 (PG 145-147), for which no complete English translation is known to exist.
 
+## Reading it
+
+Published with GitHub Pages at
+https://tylershuster.github.io/Writings-of-the-Greek-Fathers/
+
+After adding or changing a chapter file, run `python3 tools/build_index.py` and
+commit the regenerated `index.html`.
+
 ## Status
 
-Phase 0 (setup). No text has been translated yet. See `status.tsv`.
+Phase 0 (setup). One pilot chapter is partly drafted and unrevised. See `status.tsv`.
 
 ## How it is made
 
