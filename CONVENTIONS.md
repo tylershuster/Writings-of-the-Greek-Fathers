@@ -55,11 +55,11 @@ Items marked **OPEN** are undecided.
     <span class="w" data-lemma="..." data-parse="..." data-gloss="...">...</span>
     <span class="w known">...</span>
   </p>
-  <details class="translation"><summary>Translation</summary>
-    <p lang="en" data-status="drafted" data-confidence="probable">...</p>
-  </details>
+  <p lang="en" data-status="drafted" data-confidence="probable">...</p>
   <details class="reasoning"><summary>Reasoning</summary><p>...</p></details>
-  <aside class="note" data-type="source">...</aside>
+  <details class="notes"><summary>Notes (1)</summary>
+    <aside class="note" data-type="source">...</aside>
+  </details>
 </section>
 ```
 
@@ -67,8 +67,13 @@ Items marked **OPEN** are undecided.
   and no data attributes. All other words carry `data-lemma`, `data-parse`,
   `data-gloss`.
 - Punctuation sits outside the spans.
-- The English paragraph and the reasoning each sit in a `details` element, closed
-  by default, so the reader can attempt the sentence first.
+- The stylesheet sets Greek on the left and English on the right, sentence
+  beside sentence, and marks the pair under the pointer or holding focus.
+- Reasoning and notes each sit in a `details` element, closed by default.
+- A checkbox at the head of the chapter hides the English so the reader can
+  attempt each sentence first. It uses the CSS `:has()` selector; no script runs.
+- Every `span.w` that carries annotation has `tabindex="0"` so its gloss can be
+  reached from the keyboard.
 - A word repeated within a chapter is annotated every time it occurs.
 - One stylesheet, `style.css`, kept minimal. No scripts are required to read a file.
 - Greek is Unicode NFC, polytonic, with Migne's accents and breathings.

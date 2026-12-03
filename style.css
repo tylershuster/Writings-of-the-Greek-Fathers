@@ -1,14 +1,42 @@
 /* Minimal working stylesheet. Print design is a later job. */
 body { max-width: 44em; margin: 2em auto; padding: 0 1em; line-height: 1.6; font-family: serif; }
-section.s { margin: 0 0 2em; }
-section.s::before { content: attr(id) " \00b7 PG " attr(data-pg); font: 0.75em monospace; color: #666; }
-p[lang="grc"] { font-size: 1.15em; }
-.w[data-gloss] { border-bottom: 1px dotted #999; cursor: help; }
-.supplied { font-style: italic; }
-aside.note { font-size: 0.9em; margin: 0.3em 0 0.3em 1.5em; }
-aside.note::before { content: attr(data-type) ": "; font-variant: small-caps; }
-details { margin: 0.3em 0; }
-details > summary { cursor: pointer; font-size: 0.85em; color: #555; }
-.meta { font-size: 0.9em; color: #444; }
+body.chapter { max-width: 76em; }
+.meta, .controls { font-size: 0.9em; color: #444; }
 table { border-collapse: collapse; }
 th, td { text-align: left; padding: 0.2em 0.8em 0.2em 0; border-bottom: 1px solid #ddd; }
+
+/* One sentence: Greek left, English right, reasoning and notes beneath. */
+section.s { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.5em; padding: 0.6em 0.8em; border-top: 1px solid #ddd; border-left: 3px solid transparent; }
+section.s::before { content: attr(id) " \00b7  PG " attr(data-pg); grid-column: 1 / -1; font: 0.72em monospace; color: #777; }
+section.s > p { margin: 0.2em 0 0.4em; }
+section.s > p[lang="grc"] { grid-column: 1; font-size: 1.12em; }
+section.s > p[lang="en"] { grid-column: 2; }
+section.s > details { grid-column: 1 / -1; }
+
+/* The pair under the pointer, the pair holding keyboard focus, and the pair a link points at. */
+section.s:hover, section.s:focus-within, section.s:target { background: #fbf6e3; border-left-color: #b8860b; }
+
+/* Translation state. */
+p[lang="en"][data-confidence="doubtful"] { border-right: 3px solid #c0392b; padding-right: 0.5em; }
+p[lang="en"][data-confidence="probable"] { border-right: 3px solid #d9b44a; padding-right: 0.5em; }
+p[lang="en"]::after { content: " [" attr(data-status) ", " attr(data-confidence) "]"; font: 0.7em monospace; color: #777; }
+body:has(#hide-en:checked) section.s > p[lang="en"] { visibility: hidden; }
+body:has(#hide-en:checked) section.s:focus-within > p[lang="en"] { visibility: visible; }
+
+/* Word annotation: lemma, parse and gloss appear under the word. */
+.w[data-gloss] { border-bottom: 1px dotted #999; cursor: help; position: relative; }
+.w[data-gloss]:hover::after, .w[data-gloss]:focus::after {
+  content: attr(data-lemma) "  \00b7  " attr(data-parse) "  \00b7  " attr(data-gloss);
+  position: absolute; left: 0; top: 1.5em; z-index: 2; width: max-content; max-width: 24em;
+  background: #222; color: #fff; padding: 0.25em 0.6em; border-radius: 3px; font: 0.8rem/1.4 sans-serif; }
+.supplied { font-style: italic; }
+
+details > summary { cursor: pointer; font-size: 0.82em; color: #555; }
+details p { margin: 0.3em 0 0.5em 1.2em; font-size: 0.92em; max-width: 60em; }
+aside.note { font-size: 0.9em; margin: 0.3em 0 0.3em 1.2em; max-width: 60em; }
+aside.note::before { content: attr(data-type) ": "; font-variant: small-caps; font-weight: bold; }
+
+@media (max-width: 720px) {
+  section.s { grid-template-columns: 1fr; }
+  section.s > p[lang="en"] { grid-column: 1; }
+}
