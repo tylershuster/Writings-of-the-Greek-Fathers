@@ -51,3 +51,17 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
   chosen by eye is retired. One word left bare in the first draft, πρό (47
   occurrences), fell below the line and is now annotated.
 - Every word now carries its lemma, known or not.
+
+## 2026-12-07: survey of existing English translations
+
+- A survey of how much of each volume of the Patrologia Graeca exists in English,
+  compiled on 2026-12-03 outside the repository, moves into `existing-translations/`
+  with a page linked from the contents page. Section 13 of `CONVENTIONS.md` and
+  `existing-translations/AGENTS.md` hold its rules.
+- Its field names, page identifiers and code follow section 3: no abbreviations.
+- The page reads `volumes.json` as stored. Only the CSV download is generated, and
+  the workflow regenerates it on every push.
+- Research on the survey may continue with a local language model. `tools/searxng/`
+  and `.mcp.json` give it web search, and every translation listed after
+  2026-12-03 must cite a source.
+- Open: whether the survey's author names follow section 6.

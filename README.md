@@ -10,6 +10,9 @@ The work begins with Nikephoros Kallistos Xanthopoulos, *Ecclesiastical History*
 Published with GitHub Pages at
 https://tylershuster.github.io/Writings-of-the-Greek-Fathers/
 
+A survey of which volumes of the Patrologia Graeca already exist in English is at
+https://tylershuster.github.io/Writings-of-the-Greek-Fathers/existing-translations/
+
 A workflow checks every chapter and rebuilds the contents page on each push.
 To do the same by hand, run the three scripts in `tools/` named in `CONVENTIONS.md`.
 
@@ -39,7 +42,8 @@ requests, citing the sentence identifier.
   working records.
 - `nikephoros-kallistos-xanthopoulos/ecclesiastical-history/`: the *Ecclesiastical History*, one HTML file per chapter.
 - `machine-drafts/`: the data each chapter was first built from.
-- `tools/`: scripts that build and check the chapter files.
+- `tools/`: scripts that build and check the chapter files and the survey.
+- `existing-translations/`: the survey of existing English translations; its rules are in `existing-translations/AGENTS.md` and its local research setup in `existing-translations/README.md`.
 
 ## Licence
 

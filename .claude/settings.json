@@ -1,0 +1,9 @@
+{
+  "enabledMcpjsonServers": ["searxng"],
+  "permissions": {
+    "allow": [
+      "Bash(python3 tools/build.py)",
+      "mcp__searxng"
+    ]
+  }
+}

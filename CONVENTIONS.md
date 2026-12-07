@@ -6,7 +6,8 @@ Nikephoros Kallistos Xanthopoulos, *Ecclesiastical History* (PG 145-147).
 Every working session, human or LLM, reads this file first. A rule changes only by
 editing this file and adding a dated entry to `decisions.md`.
 
-An item marked **OPEN** is undecided. None is open at present.
+An item marked **OPEN** is undecided. One is open at present: the form of author
+names in the survey of existing translations (section 13).
 
 ## 1. Scope and order
 
@@ -233,7 +234,8 @@ translation.
 | `tools/check_chapters.py` | Checks every chapter file against these conventions |
 | `tools/build_contents_page.py` | Regenerates `index.html` from the chapter files |
 | `tools/update_stylesheet_version.py` | Stamps each page's stylesheet link with a version |
-| `.github/workflows/check-and-build.yml` | Runs the last three on every push |
+| `tools/build_existing_translations.py` | Checks the survey of existing translations and regenerates its CSV |
+| `.github/workflows/check-and-build.yml` | Runs the checker and the three build tools above on every push |
 | `status.tsv` | Every chapter: PG columns, stage, word count, hours spent |
 | `glossary.tsv` | Greek term, English rendering, alternatives, reason, first occurrence |
 | `names.tsv` | Greek form, English form, identification, first occurrence |
@@ -242,6 +244,13 @@ translation.
 | `decisions.md` | Dated log of contested readings, rule changes, and corrected errors |
 | `digests/SURNAME-WORK-book-BB-chapter-CC.md` | Per-chapter list of new lemmas, new forms, constructions |
 | `grammar/` | Short treatments of constructions, written when first frequent |
+| `existing-translations/volumes.json` | The survey of existing English translations, one record per volume |
+| `existing-translations/AGENTS.md` | The survey's rating rules and research procedure |
+| `existing-translations/index.html` | The survey's page |
+| `existing-translations/existing-translations.csv` | Generated from `volumes.json` |
+| `tools/searxng/` | Local search engine for research done with a local language model |
+| `.mcp.json` | Connects language-model sessions to that search engine |
+| `AGENTS.md`, `CLAUDE.md` | Point language-model sessions to this file |
 
 ## 11. Licence
 
@@ -255,3 +264,18 @@ translation.
 - One chapter per branch or commit series; one commit per pipeline stage.
 - Commit subject: `WORK BB.CC: stage`, e.g. `ecclesiastical-history 01.13: drafted`.
 - A commit that changes an already `revised` sentence says why in its body.
+
+## 13. Survey of existing translations
+
+- `existing-translations/` records, volume by volume, how much of the Patrologia
+  Graeca already exists in English. It serves step 7 of the order of work in
+  `PLAN.md`, deciding the next volume.
+- Its rating rules and research procedure are in `existing-translations/AGENTS.md`,
+  which changes the same way as this file.
+- Every translation listed in a record checked after 2026-12-03 cites a source.
+  `tools/build_existing_translations.py` refuses a record that does not.
+- Commit subject: `existing-translations VOLUME: what changed`, e.g.
+  `existing-translations 141: researched, partial to little`.
+- **OPEN**: the survey names authors by their English Wikipedia titles (John of
+  Damascus, Photios I of Constantinople), not by section 6. Whether to convert
+  them is undecided.

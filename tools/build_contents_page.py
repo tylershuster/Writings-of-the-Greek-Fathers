@@ -80,6 +80,7 @@ def main():
 <p>An annotated English translation of Migne's Patrologia Graeca, in progress. A language model
 transcribes, annotates and drafts; a human translator revises every sentence against the Greek.
 A sentence counts as read by a person only when its status is <code>revised</code> or <code>final</code>.</p>
+<p>A separate survey records <a href="existing-translations/">which volumes of the Patrologia Graeca already exist in English</a>.</p>
 </header>
 <main>
 {newline.join(listings)}

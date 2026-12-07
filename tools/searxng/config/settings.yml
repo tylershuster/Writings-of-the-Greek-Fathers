@@ -1,0 +1,10 @@
+# Overrides on top of SearXNG's defaults. The secret key comes from SEARXNG_SECRET in .env.
+use_default_settings: true
+server:
+  limiter: false
+  image_proxy: false
+search:
+  safe_search: 0
+  formats:
+    - html
+    - json
