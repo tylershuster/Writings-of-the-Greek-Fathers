@@ -210,3 +210,73 @@ of an archive.org scan that has OCR, and reads a page without OCR from the image
 alone. Run on the same five pages it scored 6.0 wrong words per 100, 2.7
 ignoring accents and breathings. Its check for characters outside Greek caught
 a Cyrillic р and the Latin letters in ἀμφισbzτοῦσιν.
+
+## 2026-12-07: second OCR test: other models and a second OCR
+
+Same five pages, 1,091 words, aligned and scored as above. Served by Splash:
+Qwen4-35B-A3B (4-bit), Qwen3.6-27B and Qwen3.8-27B (8-bit), Inkling-2-Mini
+(4-bit). Served by llama.cpp: CLLG's Qwen3VL-8B, a Qwen3-VL model trained on
+printed polytonic Greek (8-bit), and LightOnOCR-3-4B (8-bit). Also kraken 7.3
+with CLLG's polytonic Greek models. The second OCR is the Open Greek and Latin
+OCRopus OCR of the Greek column of a Princeton scan (`sources.md`).
+
+| Method | Wrong words per 100 | Ignoring accents and breathings |
+|---|---|---|
+| Qwen4 correcting the Open Greek and Latin OCR and the CLLG reading against the column | 3.5 | 0.9 |
+| Qwen4 correcting the Open Greek and Latin OCR against the column | 5.7 | 1.8 |
+| Qwen4 correcting the CLLG reading against the column | 6.0 | 2.7 |
+| Qwen3.6-27B correcting the Open Greek and Latin OCR against the column | 6.1 | 2.0 |
+| Qwen3.8-27B correcting the Open Greek and Latin OCR against the column | 6.7 | 1.4 |
+| CLLG Qwen3VL-8B, column image only | 7.5 | 5.6 |
+| Open Greek and Latin OCR | 12.8 | 6.9 |
+| Qwen3.6-27B, column image only | 16.6 | 9.0 |
+| LightOnOCR-3-4B, column image only | 27.1 | 17.2 |
+| kraken with CLLG's models | 38.1 | 31.7 |
+| Qwen3.8-27B, column image only | 49.9 | 13.0 |
+| Inkling-2-Mini, column image only | 61.2 | 54.1 |
+
+- The two OCRs come from different scans read by different engines and err in
+  different places. Given both, Qwen4 left under one error per 100 words beyond
+  accents and breathings, and wrote no stray characters.
+- Qwen3.6-27B and Qwen3.8-27B correct about as well as Qwen4 if accents are
+  ignored, but are two to five times slower and wrote 17 and 12 stray
+  characters against Qwen4's 3. Reading alone, Qwen3.8-27B dropped every accent
+  on n340.
+- CLLG's model answers only the prompt it was trained with, "Encode the
+  following page in TEI XML.". Its TEI header can repeat words of the text as a
+  title, so only the body counts. It reads a column in 70 to 100 seconds.
+- Cut into strips, the column made no model better. Read in parts at full
+  resolution, CLLG's model did worse than on the whole column shrunk to 4
+  megapixels (n339: 19.5 against 8.1).
+- Over the 72 Greek columns of book 1 (n306 to n379), CLLG's model failed on 24
+  at the first try. It repeated itself until the output limit or left text out,
+  often everything above a chapter heading or a full-width Latin passage, and
+  asked again at temperature 0 it failed the same way. A complete reading has
+  1.00 to 1.09 times the Greek letters the archive.org OCR finds in the column;
+  the failures had 0 to 1.68. Asked again at temperature 0.3, then in parts
+  shrunk to the scale of the whole column, it read 14 of the 24. Reading the
+  book took about three and a half hours.
+- LightOnOCR answered n307, a heavy bitonal page, with nothing, and kraken could
+  not find its lines. Inkling-2-Mini reasoned until the output limit without an
+  answer on three pages.
+- The Open Greek and Latin page numbers run 97 ahead of archive.org's from n306
+  to n350 and 105 ahead by n365; its scan has n350 twice. The right page shares
+  40 to 80 per cent of a reading's pairs of consecutive words, any other page
+  under 8 per cent.
+
+Conclusion: correcting two OCRs gives a draft with about three and a half words
+in 100 still to fix, nearly all of them accents and breathings.
+`tools/transcribe_page.py` now does this in two stages. Its drafts of the five
+pages have 3.3 wrong words in 100, 1.0 ignoring accents and breathings. There
+the reading of n307 came from parts at full resolution, by an earlier version of
+the tool. The archive.org OCR does not place the column of n341, so the tool
+corrected the Open Greek and Latin OCR alone against the whole page; one stray
+character remained. Qwen4 corrects a page in 11 to 25 seconds.
+
+Book 1 (n306 to n379, 74 pages) took about 17 minutes to correct. 60 pages had
+both OCRs. 11 had the Open Greek and Latin OCR alone: the 10 columns without a
+reading, and n341. n312 and n344 had the reading alone, because the Open Greek
+and Latin scan has no OCR of those pages: its page 409 is an empty file and page
+441 is missing. n337 had neither and was transcribed from the whole page image.
+Stray characters remain on 11 pages, mostly Mongolian letters and spacing
+accents in place of accented Greek letters.

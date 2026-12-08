@@ -42,22 +42,37 @@ requests, citing the sentence identifier.
   working records.
 - `nikephoros-kallistos-xanthopoulos/ecclesiastical-history/`: the *Ecclesiastical History*, one HTML file per chapter.
 - `machine-drafts/`: the data each chapter was first built from.
-- `tools/`: scripts that build and check the chapter files and the survey, and one that drafts transcriptions with a local model.
+- `tools/`: scripts that build and check the chapter files and the survey, and one that drafts transcriptions with local models.
 - `existing-translations/`: the survey of existing English translations; its rules are in `existing-translations/AGENTS.md` and its local research setup in `existing-translations/README.md`.
 
-## Transcribing with a local model
+## Transcribing with local models
 
-`tools/transcribe_page.py` drafts the Greek of a page of an archive.org scan with
-a vision model served locally through the Anthropic Messages API (for example by
-Splash on port 8000). It corrects the scan's OCR against an image of the Greek
-column and writes the result to `scans/`, which git ignores:
+`tools/transcribe_page.py` drafts the Greek of a page of an archive.org scan in
+two stages, each with a model served locally. In the read stage CLLG's
+Qwen3VL-8B, a model trained on printed Greek, transcribes an image of the Greek
+column; llama.cpp serves it on port 8001. In the correct stage a general vision
+model served through the Anthropic Messages API, for example Qwen4 by Splash on
+port 8000, corrects that reading and the Open Greek and Latin OCR of another scan
+against the image. The two models do not fit together in 48 GB of memory, so read
+every page first:
 
 ```sh
-python3 tools/transcribe_page.py patrologicursus11migngoog 339 340 341
+llama-server -hf CLLG/Qwen3VL-8B-GGUF:Q8_0 --port 8001 -c 16384 -np 1 -ngl 99 --image-max-tokens 4096 --jinja
 ```
 
-The draft has about six wrong words in 100, mostly accents and breathings, and is
-read against the page image before use. See `phase-0-findings.md`, 2026-12-07.
+```sh
+python3 tools/transcribe_page.py read patrologicursus11migngoog 339 340 341
+```
+
+Then stop llama-server, start Splash, and correct them:
+
+```sh
+python3 tools/transcribe_page.py correct patrologicursus11migngoog 339 340 341
+```
+
+Everything goes to `scans/`, which git ignores. The draft has about 3.3 wrong
+words in 100, mostly accents and breathings, and is read against the page image
+before use. See `phase-0-findings.md`, 2026-12-07.
 
 ## Licence
 

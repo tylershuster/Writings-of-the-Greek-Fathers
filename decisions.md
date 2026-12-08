@@ -77,3 +77,15 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
   scan. Its output is read against the page image like any transcription.
 - Page images, OCR and drafts it downloads or writes go to `scans/`, which git
   ignores, since the host of the scan may claim rights in the images.
+
+## 2026-12-07: transcription from two OCRs
+
+- Corrected against the column image, two independent OCRs make a better draft
+  than one: 3.5 wrong words per 100 with both, against 5.7 with the Open Greek
+  and Latin OCR alone and 6.0 with the reading alone (`phase-0-findings.md`).
+  The image remains the authority.
+- The two OCRs are a reading by CLLG's Qwen3VL-8B, a model trained on printed
+  Greek, and the Open Greek and Latin OCR of another scan, listed in
+  `sources.md`. Neither is committed.
+- `tools/transcribe_page.py` now runs in two stages, read and correct, since the
+  two models do not fit in memory together.
