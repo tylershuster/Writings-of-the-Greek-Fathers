@@ -161,3 +161,52 @@ length. It is too poor to be the base for transcription by correction.
   worn προὔχειν (008). Lang's Latin decided each.
 - Sentence 006 is doubtful and has not had the independent second pass; its
   status is drafted, the others checked.
+
+## 2026-12-07: OCR test of a local vision model
+
+Model: Qwen4-35B-A3B (4-bit, served by Splash on the translator's computer).
+Pages: archive.org `patrologicursus11migngoog` n306, n307 and n339-n341, the
+Greek of book 1 chapter 1 (title to 605A) and chapter 13, 1,091 words in all.
+Each output was aligned word by word with the transcription in the chapter
+files. Every disagreement on n306, n339, n340 and n341 was then read against the
+full-resolution scan: the chapter files matched the print in all but three,
+and four could not be decided, so the counts below are close to the true error
+rates.
+
+| Method | Pages | Wrong words per 100 | Ignoring accents and breathings |
+|---|---|---|---|
+| archive.org OCR | 4 | 27.5 | 23.9 |
+| Model, Greek column image only | 5 | 9.6 | 4.5 |
+| Model, whole page image only | 5 | 11.3 | 5.7 |
+| Model, correcting the OCR against the whole page | 4 | 8.0 | 3.3 |
+| Model, correcting the OCR against the Greek column | 4 | 6.3 | 2.4 |
+
+- All at temperature 0 with reasoning off. The server's default temperature,
+  1.0, added about two errors per 100 words. Reasoning made both methods worse
+  and four to eight times slower; it writes the column out twice.
+- A column takes about 30 seconds.
+- About 60 per cent of the model's errors are accents and breathings only: lost
+  breathings, grave for acute, a missing acute before an enclitic (εἴς τι). It
+  still reads κ as χ and β as δ at times, and when correcting it leaves about a
+  quarter of its errors where the OCR had them.
+- It turns some words into other real words: ἀήθη into ἀλήθη, Ἀρκούντως into
+  Ἀρχόντως. A spelling check will not find these.
+- It sometimes writes a Hangul or Arabic character in place of an accented
+  letter (ᄁπασι for ἅπασι), at temperature 0 as well. A check for characters
+  outside Greek finds every one.
+- Given a whole page it finds the Greek column, leaves out the Latin that runs
+  across the full width, and drops footnotes and marginal letters. It read
+  n341, the grey photograph with no OCR, at 3.1 wrong words per 100.
+- The server reduces any image over 4 megapixels, so a whole page reaches the
+  model at about a third of its resolution. That costs most on a full column.
+- Two readings in the chapter files differ from the print without a note: chapter
+  1 has αἰδέσιμον where the page has the misprint αἰδέσιμοο, and chapter 13 has
+  ἔμπλεῳ where the page has ἔμπλεω.
+
+Conclusion: corrected by this model against an image of the column, the
+archive.org OCR becomes a usable first draft of the transcription, with about
+six words in 100 still to fix. `tools/transcribe_page.py` does this for any page
+of an archive.org scan that has OCR, and reads a page without OCR from the image
+alone. Run on the same five pages it scored 6.0 wrong words per 100, 2.7
+ignoring accents and breathings. Its check for characters outside Greek caught
+a Cyrillic р and the Latin letters in ἀμφισbzτοῦσιν.

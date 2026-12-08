@@ -42,8 +42,22 @@ requests, citing the sentence identifier.
   working records.
 - `nikephoros-kallistos-xanthopoulos/ecclesiastical-history/`: the *Ecclesiastical History*, one HTML file per chapter.
 - `machine-drafts/`: the data each chapter was first built from.
-- `tools/`: scripts that build and check the chapter files and the survey.
+- `tools/`: scripts that build and check the chapter files and the survey, and one that drafts transcriptions with a local model.
 - `existing-translations/`: the survey of existing English translations; its rules are in `existing-translations/AGENTS.md` and its local research setup in `existing-translations/README.md`.
+
+## Transcribing with a local model
+
+`tools/transcribe_page.py` drafts the Greek of a page of an archive.org scan with
+a vision model served locally through the Anthropic Messages API (for example by
+Splash on port 8000). It corrects the scan's OCR against an image of the Greek
+column and writes the result to `scans/`, which git ignores:
+
+```sh
+python3 tools/transcribe_page.py patrologicursus11migngoog 339 340 341
+```
+
+The draft has about six wrong words in 100, mostly accents and breathings, and is
+read against the page image before use. See `phase-0-findings.md`, 2026-12-07.
 
 ## Licence
 

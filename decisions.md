@@ -65,3 +65,15 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
   and `.mcp.json` give it web search, and every translation listed after
   2026-12-03 must cite a source.
 - Open: whether the survey's author names follow section 6.
+
+## 2026-12-07: transcription with a local model
+
+- A local vision model drafts the transcription better by correcting the
+  archive.org OCR against the page image than by reading the image alone: 6.3
+  wrong words per 100 against 9.6 (`phase-0-findings.md`). This differs from the
+  approach of 2026-12-03, where the OCR is a second witness only; the image
+  remains the authority.
+- `tools/transcribe_page.py` produces that draft for a page of an archive.org
+  scan. Its output is read against the page image like any transcription.
+- Page images, OCR and drafts it downloads or writes go to `scans/`, which git
+  ignores, since the host of the scan may claim rights in the images.

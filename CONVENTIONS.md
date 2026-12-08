@@ -26,6 +26,9 @@ names in the survey of existing translations (section 13).
   compared with the scan's OCR where the OCR has the passage, and every reading
   that stays uncertain gets a `textual` note for the human translator to check
   against the scan.
+- A local vision model drafts the transcription with `tools/transcribe_page.py`,
+  which has it correct the OCR against the page image. The draft is then read
+  against the image like any other transcription.
 - Migne's Latin column and editorial footnotes are consulted, not transcribed and
   not translated. Where either affects a translation decision, a `latin` or
   `textual` note says so.
@@ -235,6 +238,8 @@ translation.
 | `tools/build_contents_page.py` | Regenerates `index.html` from the chapter files |
 | `tools/update_stylesheet_version.py` | Stamps each page's stylesheet link with a version |
 | `tools/build_existing_translations.py` | Checks the survey of existing translations and regenerates its CSV |
+| `tools/transcribe_page.py` | Drafts the transcription of a page with a local vision model, by correcting the archive.org OCR against the page image |
+| `scans/` | Page images, OCR and transcription drafts downloaded or written by `tools/transcribe_page.py`; ignored by git |
 | `.github/workflows/check-and-build.yml` | Runs the checker and the three build tools above on every push |
 | `status.tsv` | Every chapter: PG columns, stage, word count, hours spent |
 | `glossary.tsv` | Greek term, English rendering, alternatives, reason, first occurrence |
