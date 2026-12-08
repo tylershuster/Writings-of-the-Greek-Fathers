@@ -89,3 +89,66 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
   `sources.md`. Neither is committed.
 - `tools/transcribe_page.py` now runs in two stages, read and correct, since the
   two models do not fit in memory together.
+
+## 2026-12-08: chapter 1, batch 2 (n308)
+
+- Split rule refined: a raised point `·` splits into a new sentence only when
+  the next member can stand on its own with its own finite verb; otherwise the
+  member folds into the previous sentence with the `·` kept interior, per the
+  011 precedent. A μὲν/δὲ pair straddling `·` stays split only if the second
+  member has its own finite verb. Merge cases in this batch: 034, οἱ δὲ ...
+  supplies its verb from ἀναγράφεται by zeugma; 035, the ὡς εἶναι member has no
+  finite verb; 040, the ἕᾶσαι and προσεπιθεῖναι members are infinitives of the
+  same thought as πειράσομαι.
+- Source corrected: n308 idx 337, τὸν → τῶν, confirmed on the plate.
+- Word order at n308: `μέχρι τῶν Ἰουστίνου δὴ χρόνων` — the plate decides
+  against the earlier fragment's `τῶν δὴ χρόνων Ἰουστίνου`. The Justin
+  annotation sits on the printed form Ἰουστίνου (lemma Ἰουστῖνος); χρόνων is
+  bare, being in the known-word-forms table.
+- δή (eta with tonos) had no earlier annotation to repeat, since the chapter
+  annotations key on δὴ (eta with varia); 032 carries the full annotation and
+  later δή repeats it.
+- πᾶσιν in 032 parses neuter: it refers back to τῶν ἀναγκαίων, and Lang's
+  `omnia` agrees.
+- Textual note attached at 031 for Καισαρέως, printed so; Lang reads
+  `Procopio Cesariensi`.
+## 2026-12-08: chapter 1, n309 pass (040 extended, 041–051)
+
+- The deferred E-member question is answered: it merges. The split rule held
+  at every raised point on n309 — a member splits only when it can stand on
+  its own with its own finite main verb:
+  - 040 extends across the page break (n308:391–430 + n309:0–45) as one
+    period under πειράσομαι; the E-member's ἱστόρησε sits inside the ὅσα
+    relative, and the rest of the page is infinitives and participles. Lang
+    supplies finite verbs (intexemus, dabimus, dirigamus, accommodemus,
+    repudiabimus, profitebimur) for the Greek infinitive members — further
+    confirmation of the merge.
+  - 046's second member after ἀνάγνωσιν· has only participles; Lang's single
+    *exhibet* covers both members.
+  - 049's tail after the semicolon at ἀκρόασις is participial and folds into
+    the rhetorical question; Lang runs the whole question as one period.
+  - 050/051 split at the raised point after προδιορίσαι: Lang makes them two
+    sentences ("... praemittendum aliquid duximus. Sciendum etiam octo tomos
+    esse divisum."), so 050 = 359–374 (δεῖ, impersonal) and 051 = 375–384.
+    ἰστέον is a verbal adjective, not a finite verb, so 051 stands alone
+    only because it is a complete assertion with its own ὡς clause.
+- Letter bands: 045 is on 609B, corrected from an interpolated 609A. Letter
+  boundaries interpolated from hOCR anchors can err by ~170px when an anchor
+  gap spans a line break; any sentence start within ~200px of a letter marker
+  gets plate-verified (048 confirmed B by crop likewise).
+- Textual notes: ὡσανεῖ (049) and σαφήνειας (050, printed σαφνείας) have worn
+  final letters; the readings are certain and Lang gives the sense. The colon
+  and superscript eta-like mark after διῄρηται at n309:384 are read as Migne's
+  apparatus (a marginal reference) and are not carried into the text; 051 ends
+  at the period.
+- First-person pronouns parse with masculine gender, per the chapter precedent
+  (ἡμᾶς → accusative-masculine-plural, ἡμῶν → genitive-masculine-plural):
+  ἡμῖν in 049 is `pronoun-dative-masculine-plural`.
+- Colon lesson: EDGE_PUNCTUATION_PATTERN's trailing class is
+  `[\]\),.;·]*` — no colon — so an annotated word before a colon registers
+  under the form-with-colon (οἶμαι: at n309:70) and a later bare οἶμαι does
+  not resolve it as a repeat; it needs its own annotation. The builder and
+  checker accept the annotation after the colon in the source string.
+- No new known-word-forms rows: every bare token in 040ext–051 was already in
+  the table; the batch's new content words all carry annotations.
+
