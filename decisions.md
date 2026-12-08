@@ -152,3 +152,40 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - No new known-word-forms rows: every bare token in 040ext–051 was already in
   the table; the batch's new content words all carry annotations.
 
+## 2026-12-08: chapter 1, n310 pass (052–057, volumes 1–6 table of contents)
+
+- Split decision (locked): every raised point on n310 merges. Each volume
+  description is one sentence — the author's own period falls at 54/94/155/
+  205/268 — because every member after a `·` is an indirect question, relative
+  clause, prepositional phrase, or zeugma noun-phrase depending on the volume's
+  main verb (vol 1 περιέξει; vol 2 διαλήψεται; vol 3 περιέξει; vol 4 ἔσται;
+  vol 5 ἔσται; vol 6 διεξέλθοι), so none stands alone per the split rule.
+  Sentences: 052 = 0–54, 053 = 55–94, 054 = 95–155, 055 = 156–205,
+  056 = 206–268, 057 = 269–290 (057 ends mid-member at `περὶ` and continues
+  into n311).
+- PG refs: 052/053 = 145:612A, 054/055 = 145:612B, 056/057 = 145:612C. The
+  057 start (~5709 full-res) sits above the D marker (5729) — plate-verified
+  with a crop of the marginal D: the sentence begins in quarter C.
+- Vol 1's closing clause `πρὸς τὸν Πατρῶν αὐθις ἀνῆει θρόνων` (n310:42–47) is
+  corrupt as Migne printed it: plate-verified twice (the word is Πατρῶν, rho +
+  omega-perigomenē, no iota; `ἀνῆει` is not a standard form; τὸν ... θρόνων
+  disagree). Stays in the text with a textual note; the translation follows
+  Lang's `ad Paternum rursus ascenderit solium`. The parses of Πατρῶν and
+  ἀνῆει carry `?`.
+- Worn/odd glyphs kept with notes: οἴκτῳ (19, worn ι), διηνυκῶς (33, printed
+  so for the expected διηνεκῶς), ἕῳ (236, fused ἕ for ἕως/ἠῶ), μοι printed for
+  the expected μου at 60/100/287 (author's first-person interest, retained).
+- Token 158 μὴν is ETA WITH VARIA — the confirming particle μήν (adverb), a
+  repeat of the earlier μήν annotation; distinct from the table's particle μέν
+  (EPSILON WITH TONOS). Codepoint-verified.
+- Classification: 123 bare, 41 repeats (incl. intra-batch repeats resolving to
+  the first occurrence's annotation), 127 annotations. No new
+  known-word-forms rows: every bare token was already in the table with a
+  known lemma (0 gaps at generation).
+- Lang's Latin for n310 is OCR-garbled (Baoros for beatos, uffectionem,
+  sacroBancta); used for sense only, never as split authority. His volume-5
+  reading `Cypriano Africe episcopo` differs from the Greek Ἄφρων (noted in
+  056).
+- Statuses: 055 secure; 052/053/054/056/057 probable (corrupt vol-1 clause,
+  worn glyphs, rare words). All six `checked`. Checker: 0 problems; chapter
+  HTML rebuilt with 58 sentences.
