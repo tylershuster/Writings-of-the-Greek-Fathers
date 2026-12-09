@@ -1604,17 +1604,137 @@
    "patrologia_graeca": "145:617D",
    "status": "checked",
    "confidence": "probable",
-   "greek": "καὶ ἡ ἀναστήλωσις{ἀναστήλωσις|noun-nominative-feminine-singular|restoration} τῶν ἁγίων εἰκόνων{εἰκών|noun-genitive-feminine-plural|icons} ἐγένετο{}· περί τε Ἰωαννικίου{Ἰωαννίκιος|noun-genitive-masculine-singular|Ioannikios} τοῦ μεγάλου{}, καὶ τῆς διακρίσεως{διάκρισις|noun-genitive-feminine-singular|discernment} Μεθοδίου{}, καὶ τῆς τῶν ἀνιέρων{ἀνιέρως|adjective-genitive-masculine-plural|without priests [obscure]} καθαιρέσεως{καθάιρεσις|noun-genitive-feminine-singular|deposition} ἱερέων{ἱερεύς|noun-genitive-masculine-plural|priests}, καὶ τῶν τότε σχισμάτων{}· περί τε Λιζικιανῶν{Λιζικιανός|noun-genitive-masculine-plural|Lizikians [sect]} καὶ Μανιχαίων{Μανιχαῖος|noun-genitive-masculine-plural|Manichaeans}· καὶ ὡς τὸ τῶν Βουλγάρων{Βούλγαρος|noun-genitive-masculine-plural|Bulgars} ἔθνος{ἔθνος|noun-nominative-neuter-singular|nation} τὸν Χριστιανισμὸν{} προσεδέξατο{προσδέχομαι|verb-aorist-middle-indicative-third-person-singular|received}· ἔτι{} δὲ καὶ περὶ Ἰγνατίου{Ἰγνάτιος|noun-genitive-masculine-singular|Ignatios} καὶ Φωτίου{Φώτιος|noun-genitive-masculine-singular|Photios} τῶν πατριαρχῶν{πατριάρχης|noun-genitive-masculine-plural|patriarchs}· καὶ τὰ μεταξὺ{μεταξύ|adverb|between} τῶν δύο τούτων συμβάντα{}· καὶ τὰ μέσον{μέσος|adjective-accusative-neuter-singular|between [τὰ μέσον]} Φωτίου{} καὶ Νι-{Νικηφόρος|noun-genitive-masculine-singular|Nikephoros [word broken at the page end]}",
-   "english": "And the restoration of the holy icons has occurred; also concerning Ioannikios the Great, and the discernment of Methodios, and the deposition of the priests without priests, and the schisms of that time; also concerning the Lizikians and the Manichaeans; and how the nation of the Bulgars received Christianity; further also concerning the patriarchs Ignatios and Photios; and the things that have happened between these two; and the things between Photius and Ni-",
-   "reasoning": "ἐγένετο (352) is the finite main verb; every following member (noun phrases, the ὡς clause with subordinate προσεδέξατο) merges; the page breaks mid-word at 407 (Νι-) and continues onto n314.",
+   "greek": "καὶ ἡ ἀναστήλωσις{ἀναστήλωσις|noun-nominative-feminine-singular|restoration} τῶν ἁγίων εἰκόνων{εἰκών|noun-genitive-feminine-plural|icons} ἐγένετο{}· περί τε Ἰωαννικίου{Ἰωαννίκιος|noun-genitive-masculine-singular|Ioannikios} τοῦ μεγάλου{}, καὶ τῆς διακρίσεως{διάκρισις|noun-genitive-feminine-singular|discernment} Μεθοδίου{}, καὶ τῆς τῶν ἀνιέρων{ἀνιέρως|adjective-genitive-masculine-plural|without priests [obscure]} καθαιρέσεως{καθάιρεσις|noun-genitive-feminine-singular|deposition} ἱερέων{ἱερεύς|noun-genitive-masculine-plural|priests}, καὶ τῶν τότε σχισμάτων{}· περί τε Λιζικιανῶν{Λιζικιανός|noun-genitive-masculine-plural|Lizikians [sect]} καὶ Μανιχαίων{Μανιχαῖος|noun-genitive-masculine-plural|Manichaeans}· καὶ ὡς τὸ τῶν Βουλγάρων{Βούλγαρος|noun-genitive-masculine-plural|Bulgars} ἔθνος{ἔθνος|noun-nominative-neuter-singular|nation} τὸν Χριστιανισμὸν{} προσεδέξατο{προσδέχομαι|verb-aorist-middle-indicative-third-person-singular|received}· ἔτι{} δὲ καὶ περὶ Ἰγνατίου{Ἰγνάτιος|noun-genitive-masculine-singular|Ignatios} καὶ Φωτίου{Φώτιος|noun-genitive-masculine-singular|Photios} τῶν πατριαρχῶν{πατριάρχης|noun-genitive-masculine-plural|patriarchs}· καὶ τὰ μεταξὺ{μεταξύ|adverb|between} τῶν δύο τούτων συμβάντα{}· καὶ τὰ μέσον{μέσος|adjective-accusative-neuter-singular|between [τὰ μέσον]} Φωτίου{} καὶ Νι-{Νικόλαος|noun-genitive-masculine-singular|Nicholas I [word broken at the page end]}κολάου τοῦ πάπα{πάπας|noun-genitive-masculine-singular|pope} γεγενημένα{}· καὶ ὡς ἐσφάγη{σφάζω|verb-aorist-passive-indicative-third-person-singular|was slain} Βάρδας{Βάρδας|noun-nominative-masculine-singular|Bardas [Caesar under Michael III]} ὁ Καῖσαρ{Καῖσαρ|noun-nominative-masculine-singular|Caesar [title]}, καὶ ὁ αὐτοκράτωρ{αὐτοκράτωρ|noun-nominative-masculine-singular|emperor} ἀνῃρήται{ἀναιρῶ|verb-perfect-passive-indicative-third-person-singular|has been killed} Μιχαήλ{Μιχαήλ|noun-nominative-masculine-singular|Michael [III]}.",
+   "english": "And the restoration of the holy icons has occurred; also concerning Ioannikios the Great, and the discernment of Methodios, and the deposition of the priests without priests, and the schisms of that time; also concerning the Lizikians and the Manichaeans; and how the nation of the Bulgars received Christianity; further also concerning the patriarchs Ignatios and Photios; and the things that have happened between these two; and the things between Photius and Nicholas the pope; and how Bardas the Caesar was slain, and the emperor Michael has been killed.",
+   "reasoning": "ἐγένετο (n313:352) is the finite main verb; every following member (noun phrases, the ὡς clause with subordinate προσεδέξατο) merges; the page breaks mid-word at n313:407 (Νι-) and n314 completes it as κολάου, the joined word being ΝΙΚΟΛΑΟΥ; period at n314:14.",
    "notes": [
     [
      "textual",
-     "The page breaks mid-word at Νι- (token 407); the completion is on n314 and the lemma Nikephoros is a provisional guess."
+     "The page breaks mid-word at Νι- (n313:407); n314 opens with κολάου and the joined word is ΝΙΚΟΛΑΟΥ, Nicholas I, pope. The printed opening glyph is chi-like, but the same hand misreads the full Νικολάου at n314:105 as Νιχολάου, and the context (τοῦ πάπα here; περὶ Νικολάου at 084) demands ΝΙΚΟΛΑΟΥ; read as kappa."
+    ],
+    [
+     "historical",
+     "The acrostics of the volumes, secured at 087 with the author's name and surname, spell ΝΙΚΗΦΟΡΟΥ ΚΑΛΛΙΣΤΟΥ (per the Latin translation's note); the broken word at the end of this sentence is a different name, ΝΙΚΟΛΑΟΥ."
     ],
     [
      "grammar",
      "τῶν ἀνιέρων καθαιρέσεως ἱερέων is obscure; rendered 'the deposition of the priests without priests'; the lemma is taken as ἀνιέρως."
+    ]
+   ]
+  },
+  {
+   "number": "084",
+   "patrologia_graeca": "145:620A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Τοῦ δὲ εἰκοστοῦ{} τρίτου{τρίτος|adjective-genitive-masculine-singular|third [εἰκοστοῦ τρίτου, twenty-third]} ἡ περίληψις{περίληψις|noun-nominative-feminine-singular|summary [of the volume]} ἔσται{} Βασίλειος{Βασίλειος|noun-nominative-masculine-singular|Basil [I the Macedonian]} ὁ Μακεδὼν{Μακεδών|noun-nominative-masculine-singular|the Macedonian} καὶ οἱ παῖδες{παῖς|noun-nominative-masculine-plural|sons} αὐτοῦ, Λέων{} ὁ Σοφὸς{σοφός|adjective-nominative-masculine-singular|the Wise [Leo VI]} καὶ Ἀλέξανδρος{Ἀλέξανδρος|noun-nominative-masculine-singular|Alexander}· καὶ τὰ ἐπὶ{} τούτων τῇ Ἐκκλησίᾳ{} συμβάντα{}· καὶ αὖθις{} κατὰ Φώτιον{Φώτιος|noun-accusative-masculine-singular|Photios [κατὰ Φώτιον, on Photios's account]} καὶ Ἰγνάτιον{Ἰγνάτιος|noun-accusative-masculine-singular|Ignatios}· καὶ τὰ περὶ τῆς λεγομένης{λέγω|participle-present-middle-passive-genitive-feminine-singular|the so-called} ὀγδόης{ὀγδόος|adjective-genitive-feminine-singular|eighth} οἰκουμενικῆς{οἰκουμενικός|adjective-genitive-feminine-singular|ecumenical} συνόδου{}, καὶ τῶν τηνικαῦτα{} σκανδάλων{σκάνδαλον|noun-genitive-neuter-plural|scandals} διὰ τὸν Φώτιον{}· καὶ ὅπως{} τὸ ἔθνος{} τῶν Ῥὼς{Ῥῶς|noun-genitive-masculine-plural?|Rus [printed Ῥὼς; the expected genitive is Ῥῶν]} τὸν Χριστιανισμὸν{} παρεδέξατο{παραδέχομαι|verb-aorist-middle-indicative-third-person-singular|received}· καὶ περὶ τοῦ μετὰ τὸν Φώτιον{} πατριάρχου{} Στεφάνου{}, καὶ τοῦ δι᾽{διά|preposition|through [because of]} αὐτοῦ σχίσματος{σχίσμα|noun-genitive-neuter-singular|schism}· ἔτι{} δὲ καὶ τῆς τετραγαμίας{τετραγαμία|noun-genitive-feminine-singular|tetragamy [Leo VI's fourth marriage]} τοῦ βασιλέως Λέοντος{λέων|noun-genitive-masculine-singular|Leo} τοῦ Σοφοῦ{σοφός|adjective-genitive-masculine-singular|the Wise}, καὶ τῶν δι᾽{διά|preposition|through [because of]} αὐτὴν{} γενομένων σχισμάτων{} τε καὶ συνόδων{}· περὶ τε Νικολάου{Νικόλαος|noun-genitive-masculine-singular|Nicholas [I]} καὶ Εὐθυμίου{Εὐθύμιος|noun-genitive-masculine-singular|Euthymios} τῶν τῆς Κωνσταντίνου{} πατριαρχῶν{}· καὶ τὰ ἐπὶ{} τούτοις· καὶ ὡς ἀπεβίω{} Λέων{} ὁ σοφώτατος{σοφός|adjective-nominative-masculine-singular|most wise [Leo VI]} βασιλεύς.",
+   "english": "And the summary of the twenty-third [volume] will be: Basil the Macedonian and his sons, Leo the Wise and Alexander; and the things that happened in the church under these; and again concerning Photios and Ignatios; and the things concerning the so-called eighth ecumenical council, and the scandals at that time because of Photios; and how the nation of the Rus received Christianity; and concerning Stephen the patriarch after Photios, and the schism through him; further also of the tetragamy of the emperor Leo the Wise, and the schisms and councils that occurred because of it; also concerning the patriarchs of Constantinople, Nicholas and Euthymios; and the things upon these; and how Leo the most wise emperor died.",
+   "reasoning": "ἔσται (21) is the finite main verb; every member after it is a noun phrase or a subordinate ὅπως/ὡς clause depending on περίληψις ἔσται (the ὅπως clause keeps παρεδέξατο subordinate at 70·, the ὡς clause keeps ἀπεβίω subordinate); every interior raised point merges; period at 122.",
+   "notes": [
+    [
+     "grammar",
+     "εἰκοστοῦ τρίτου (17-18) is the ordinal 'twenty-third', the volume number; the summary names the contents of volume 23."
+    ],
+    [
+     "textual",
+     "τῶν Ῥὼς (66-67) prints Ῥὼς where the expected genitive plural is Ῥῶς; kept as printed."
+    ]
+   ]
+  },
+  {
+   "number": "085",
+   "patrologia_graeca": "145:620B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ταῦτα μὲν ἐς{} τὸ ἀκριβὲς{ἀκριβής|adjective-accusative-neuter-singular|precisely [τὸ ἀκριβὲς, adverbial]} προδιωρισάμεθα{προδιορίζω|verb-aorist-middle-indicative-first-person-plural|have beforehand set forth}, ἠρημένοι{αἴρω|participle-perfect-middle-nominative-masculine-plural?|having set before [obscure; printed ἠρημένοι]} τὴν τῶν ἀναγινωσκόντων{ἀναγινώσκω|participle-present-active-genitive-masculine-plural|of those reading} διάνοιαν{διάνοια|noun-accusative-feminine-singular|mind [of the readers]} ἐκ τοῦ σχεδὸν{σχεδόν|adverb|from on high [ἐκ τοῦ σχεδόν]} τὴν τῆς ὑποθέσεως{} πρόθεσιν{πρόθεσις|noun-accusative-feminine-singular|purpose [plan]} εὐσύνοπτου{εὐσύνοπτος|adjective-genitive-feminine-singular|surveyable from on high} ἔχειν· ἵνα δὲ μὴ τινὶ{τις|pronoun-dative-neuter-singular|to someone} ἐξῇ{ἔχω|verb-future-active-indicative-third-person-singular?|it will be permitted [obscure; printed ἐξῇ]} λυμαίνεσθαι{λυμαίνομαι|infinitive-present-middle|to harm} τῷ συγγράμματι{}·",
+   "english": "These things I have beforehand set forth precisely, having set before the readers' minds the purpose of the narrative as a plan surveyable from on high; and this lest it should be permitted to anyone to harm the work.",
+   "reasoning": "Split at 150·: the next member (151-161) stands alone with its own finite εἰώθασι; the ἵνα purpose clause (143-150) is subordinate and merges at 142· with the προδιωρισάμεθα member, whose ἠρημένοι participle and ἔχειν infinitive are dependent.",
+   "notes": [
+    [
+     "textual",
+     "ἠρημένοι (129) is obscure: taken as a perfect-middle participle of αἴρω ('having set before'); the lexicon form is uncertain and the parse is marked."
+    ],
+    [
+     "textual",
+     "ἐξῇ (147) is obscure: taken as a future of ἔχω in the impersonal sense ('it will be permitted'); the parse is marked."
+    ]
+   ]
+  },
+  {
+   "number": "086",
+   "patrologia_graeca": "145:620B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "εἰώθασι{ἔθω|verb-perfect-active-indicative-third-person-plural|are accustomed [perfect form with present force]} γὰρ οἱ πλεῖστοι{} τὰς ἀλλοτρίας{ἀλλότριος|adjective-genitive-feminine-plural|of others} πραγματείας{} διασκευάζειν{διασκευάζω|infinitive-present-active|to arrange [at one's pleasure]} πρὸς τὸ δοκοῦν{}·",
+   "english": "For most men are accustomed to arrange the works of others to what seems good to themselves.",
+   "reasoning": "Split at 161·: the next member (162-178) stands alone with its own finite προησφαλισάμην; the γάρ member is a complete assertion in its own right, and the πρὸς τὸ δοκοῦν member is dependent.",
+   "notes": []
+  },
+  {
+   "number": "087",
+   "patrologia_graeca": "145:620B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "τὰς μὲν τῶν τόμων{} ἀκροστιχίδας{ἀκροστιχίς|noun-accusative-feminine-plural|acrostics} τῷ ἐμῷ{ἐμός|pronoun-dative-neuter-singular|my} προησφαλισάμην{προασφαλίζω|verb-aorist-middle-indicative-first-person-singular|had beforehand secured} ὀνόματί τε καὶ ἐπωνύμῳ{}, διὰ πάντων χρόνον ἐτῶν{} συγκλειόντων{συγκλείω|participle-present-active-genitive-neuter-plural|closing in}.",
+   "english": "As for the acrostics of the volumes, I had beforehand secured them with my name and surname, while the whole time of the years was closing in.",
+   "reasoning": "προησφαλισάμην (169) is the finite main verb; the ὀνόματι…ἐπωνύμῳ datives and the συγκλειόντων participle (178) are dependent; period at 178.",
+   "notes": [
+    [
+     "historical",
+     "The acrostics of the volumes spell the author's name ΝΙΚΗΦΟΡΟΥ ΚΑΛΛΙΣΤΟΥ; the author secures his own name in them against the practice of others noted at 086."
+    ]
+   ]
+  },
+  {
+   "number": "088",
+   "patrologia_graeca": "145:620B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Καὶ τοίνυν{} αἰτῶ{αἰτέω|verb-present-active-indicative-first-person-singular|I ask}, ἃ μὲν καλῶς{} ὑπηγόρευται{ὑπαγορεύω|verb-perfect-middle-indicative-third-person-singular|has been set forth} παρ᾽ ὅλην τὴν συγγραφὴν{συγγραφή|noun-accusative-feminine-singular|writing [work]}, μὴ μετεχέτω{μετέχω|verb-present-active-imperative-third-person-singular|let him partake [with μή: let him not]} φθόνου{φθόνος|noun-genitive-masculine-singular|envy}, ὅς τοῖς καλοῖς πρὸ{} τῶν ἄλλων{} ἐπιφύεσθαι{ἐπιφύομαι|infinitive-present-middle?|to leap upon [obscure]} εἴωθεν{ἔθω|verb-perfect-active-indicative-third-person-singular|is accustomed [perfect form with present force]}· ἃ δὲ ἀγνοῆσαι{ἀγνοέω|infinitive-aorist-active|to have overlooked} συνέπεσε{συμπιπτέω|verb-aorist-active-indicative-third-person-singular?|has happened [obscure; printed συνέπεσε]}, παρὰ τῶν οἷς λόγου δύναμις{} καὶ πείρας{}, διορθωτέον{διορθωτέος|adjective-nominative-neuter-singular|it must be corrected}·",
+   "english": "And now I ask that what has been well set forth throughout the whole writing should not partake of envy, as envy is accustomed to leap upon the good before others; and what it has happened to overlook, from those in whom is the power of speech and experience, must be corrected.",
+   "reasoning": "αἰτῶ (181) governs both ἃ members; the μὲν/δὲ pair (182-200, 201-212) is one request, and the ὅς clause (193-200) is subordinate and merges at 200·; split at 212· because the next member (213-233) stands alone with its own finite ἐκδεδώκαμεν (230) and διηνύσαμεν (233).",
+   "notes": [
+    [
+     "textual",
+     "ἐπιφύεσθαι (199) is obscure; taken as a present-middle infinitive ('to leap upon'); the parse is marked."
+    ],
+    [
+     "latin",
+     "παρὰ τῶν οἷς λόγου δύναμις καὶ πείρας (205-211) is compressed for ἔστι; the Latin translation renders 'ab aliis qui verborum potencia et peritia pollent'."
+    ]
+   ]
+  },
+  {
+   "number": "089",
+   "patrologia_graeca": "145:620B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "νέοι{νέος|adjective-nominative-masculine-plural|young} γὰρ ὄντες{εἰμί|participle-present-active-nominative-masculine-plural|being} ἡμεῖς{} καὶ μήπω{μήπω|adverb|not yet} ἕκτου{ἕκτος|adjective-genitive-neuter-singular|sixth [ἕκτου καὶ τριακοστοῦ, thirty-sixth]} καὶ τριακοστοῦ{τριακοστός|adjective-genitive-neuter-singular|thirtieth [with ἕκτου, thirty-sixth]} τῆς ἡλικίας{} ἐπιβάντες{ἐπιβαίνω|participle-aorist-active-nominative-masculine-plural|having entered upon} ἐνιαυτοῦ{ἐνιαυτός|noun-genitive-masculine-singular|year}, ἡνίκα{ἡνίκα|conjunction|when} τῇ πραγματείᾳ{} ἑαυτοὺς ἐκδεδώκαμεν{ἐκδίδωμι|verb-perfect-active-indicative-first-person-plural|have given over}, τὸ προκείμενον{πρόκειμαι|participle-present-middle-nominative-neuter-singular|set before [the task]} διηνύσαμεν{διανύω|verb-aorist-active-indicative-first-person-plural?|have made clear [obscure; printed διηνύσαμεν]}.",
+   "english": "For we, being young and not yet entered upon the thirty-sixth year of life, when we gave ourselves up to the task, have made clear the task set before us.",
+   "reasoning": "This member stands alone after the split at 212·: subject ἡμεῖς (216) with finite ἐκδεδώκαμεν (230) and διηνύσαμεν (233); the ὄντες and ἐπιβάντες participles and the ἡνίκα clause (226-230) are dependent; period at 233.",
+   "notes": [
+    [
+     "grammar",
+     "ἕκτου καὶ τριακοστοῦ (219-221) together name the thirty-sixth year; the author was young when he undertook the work."
+    ]
+   ]
+  },
+  {
+   "number": "090",
+   "patrologia_graeca": "145:620C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ἐπεὶ{} δ᾽ ἀποχρώντως{ἀποχρώντως|adverb|sufficiently} ὅσα{} γε{} προσῆκον{} εἶναι{} λελόγισται{λογίζομαι|verb-perfect-middle-indicative-third-person-singular|has been reckoned} προεθέμεθα{προτίθημι|verb-aorist-middle-indicative-first-person-plural|have proposed to ourselves}, τῆς θείας{} ἡγουμένης{ἡγέομαι|participle-present-middle-genitive-feminine-singular|leading} ῥοπῆς{ῥοπή|noun-genitive-feminine-singular|weight [turning]}, κατάρξομαί{ἄρχω|verb-future-middle-indicative-first-person-singular|shall begin} γε{} τῆς ὑποθέσεως{} ὅθεν{} ἄρχεσθαι{ἄρχομαι|infinitive-present-middle|to begin} ἄμεινον{ἀμείνων|adverb|better [comparative used adverbially]}, πρὸ{} πάντων τὸ τῆς ἱστορίας{} τιμῶν{τιμάω|participle-present-active-genitive-neuter-plural?|honoring [obscure; genitive or participle]} ἀσφαλὲς{ἀσφαλής|adjective-nominative-neuter-singular|secure}, τὴν ἀλήθειαν.",
+   "english": "Since I have proposed whatever has been reckoned sufficient to be fitting, with the weight of the divine leading, I shall at least begin the narrative from where it is better to begin; before all things, the honoring of the history is secure: the truth.",
+   "reasoning": "One period at 262 with no interior raised point; προεθέμεθα (242) and κατάρξομαι (247) are the finite verbs of the two members, the λελόγισται perfect (241) dependent in the ὅσα clause and the ὅθεν clause (251-253) subordinate.",
+   "notes": [
+    [
+     "textual",
+     "τὸ τῆς ἱστορίας τιμῶν ἀσφαλές (256-260) is obscure: τιμῶν may be a genitive or a participle and the syntax is compressed; kept as printed."
+    ],
+    [
+     "textual",
+     "διηνύσαμεν at 233 and ἐξῇ at 147 are likewise kept as printed with marked parses."
     ]
    ]
   }

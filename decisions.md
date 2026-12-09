@@ -336,3 +336,51 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
   checked/probable. Builder and checker pass with 0 problems; the chapter now
   carries 84 sentences (82 checked, 2 drafted: 006 and 019; confidence 25
   secure / 57 probable / 2 doubtful).
+
+## 2026-12-08 — n314 (chapter 1, sentences 083–090; chapter closed)
+
+- Scope: n314 closes chapter 1. 083 is REPLACED in place (its broken word
+  `Νι-` at n313:407 is completed here); 084–090 are new; the chapter ends at
+  n314:262 (τὴν ἀλήθειαν.) and the chapter-2 head (ΚΕΦΑΛ. Β΄. / Περὶ τῆς…)
+  is left for the next pass. 91 sentences (89 checked, 2 drafted: 006 and
+  019; confidence 25 secure / 64 probable / 2 doubtful).
+- The broken word: n313:407 `Νι-` + n314:0 `κολάου` = ΝΙΚΟΛΑΟΥ = Pope
+  Nicholas I; the committed lemma Νικηφόρος was wrong and is replaced. The
+  printed opening glyph is chi-like, but the same hand misreads the full
+  Νικολάου at n314:105 as Νιχολάου, and the context (τοῦ πάπα here; 084's
+  περὶ Νικολάου; Lang's *Nicolao*) demands ΝΙΚΟΛΑΟΥ; read as kappa. The
+  continuation κολάου rides as trailing text on the annotated half, so the
+  rendered word is one piece, Νι-κολάου; textual note records the glyph. The
+  Latin translation's footnote spells the volume acrostics ΝΙΚΗΦΟΡΟΥ
+  ΚΑΛΛΙΣΤΟΥ — the author's name, unrelated; historical notes on 083 and 087.
+- Sentence map: 083 = n313:346–407 + n314:0–14; 084 = 15–122 (the volume-23
+  summary, every interior raised point merged under ἔσται; the ὅπως and ὡς
+  clauses subordinate); 085 = 123–150 (the ἵνα purpose clause merges at 142·;
+  split at 150· for the finite εἰώθασι); 086 = 151–161 (split at 161· for the
+  finite προησφαλισάμην); 087 = 162–178; 088 = 179–212 (the μὲν/δὲ pair is one
+  request; the ὅς clause merges at 200·; split at 212· for the finite
+  ἐκδεδώκαμεν/διηνύσαμεν member); 089 = 213–233; 090 = 234–262. The γάρ
+  members (151, 213) are complete assertions and split; Lang treats 151–161 as
+  a parenthesis, but the locked Greek-syntax rule governs.
+- Refs plate-verified: the Greek column of n314 is printed page 620 (the Latin
+  column 619); the B marker sits at the line of περὶ τε Νικολάου καὶ Εὐθυμίου,
+  the C marker at the line of ἡμεῖς καὶ μήπω, the D marker at the chapter-2
+  head Περὶ τῆς. 084 = 620A; 085–089 = 620B (089 begins one line above the C
+  marker, at νέοι, and stays in B); 090 = 620C; 083 keeps 617D.
+- Lemma and parse decisions: 13 ἀνῃρήται perfect passive; 51 λεγομένης
+  middle-passive participle per the committed 018 λεγομένων; 146 τινὶ
+  pronoun-dative-neuter-singular per the committed 032 τινι; 212 διορθωτέον →
+  διορθωτέος adjective per the committed 051 ἰστέον; 151/200 εἰώθασι/εἴωθεν
+  perfect with present force under ἔθω; 219–221 ἕκτου καὶ τριακοστοῦ together
+  name the thirty-sixth year. Uncertain readings keep the printed form with a
+  marked parse and textual note: 67 Ῥὼς (the expected genitive is Ῥῶν), 129
+  ἠρημένοι, 147 ἐξῇ, 199 ἐπιφύεσθαι, 204 συνέπεσε, 233 διηνύσαμεν, 259 τιμῶν.
+- Bare kf rows (5 added, 226 total): ἵνα→ἵνα, ὀνόματί→ὄνομα, ὅλην→ὅλος,
+  καλοῖς→καλός, ἀλήθειαν→ἀλήθεια. Λέοντος stays a full annotation: λέων is
+  below the known-lemma threshold. Full annotations on known-lemma forms
+  follow §9's judgement and the committed precedent (86 such annotations in
+  the chapter: participles, elided prepositions, irregular forms).
+- Classification of the n314 tokens 0–262: 53 repeats, 122 bare via table, 88
+  annotations (of which the two later Φώτιον at 61 and 76 are in-run repeats
+  and κολάου at 0 is the trailing half of the broken word); zero gaps at
+  generation. Builder and checker pass with 0 problems.
