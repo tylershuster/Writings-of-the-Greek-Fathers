@@ -189,3 +189,63 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Statuses: 055 secure; 052/053/054/056/057 probable (corrupt vol-1 clause,
   worn glyphs, rare words). All six `checked`. Checker: 0 problems; chapter
   HTML rebuilt with 58 sentences.
+
+## 2026-12-08: chapter 1, n311 pass (057 extended, 058–064, volumes 6–12)
+
+- The split rule held at every raised point on n311 — all merge. The author's
+  own periods fall at tokens 30/100/188/238/270/288/344. Sentence map:
+  057 extended = n310:269–290 + n311:0–30 (vol 6's period falls at 30; the
+  ὅσοι relative at members 4–16 folds into 057), 058 = 31–100 (vol 7),
+  059 = 101–188 (vol 8), 060 = 189–238 (vol 9), 061 = 239–270 (vol 10,
+  Julian), 062 = 271–288 (the Jovian tail, its own sentence), 063 = 289–344
+  (vol 11), 064 = 345–373 (vol 12). 064 ends mid-word at μεῖ- (token 373)
+  and continues into n312; its completion and the Ἔτι member (which becomes
+  065) are the next pass.
+- Word order at 058: `τὰ περὶ τῆς ἔριδος τῶν καθ' ἡμᾶς διαλήψεται ἐπισκόπων`
+  — the plate confirms the printed hyperbaton (the verb stands between the
+  two genitives); transcribed as printed, translated per Lang ('nostrorum
+  episcoporum'), with a grammar note.
+- Plate-verified readings with notes: πολιορκίας (clean cross for the κ),
+  περιβοήτων (δ-shaped glyph for the β), ἀλιτηρίων (smooth breathing),
+  Λικινίου (clean cross for the κ), and the μοῖραν tick; ἐσεῖται (347) shows
+  seven glyphs, and the source transcription was corrected to ἐσεῖται.
+- Lemma and parse decisions: 177 χρησαμένη parses
+  participle-aorist-middle-nominative-feminine-singular under χράομαι — the
+  firm precedent maps -άμενος to aorist middle, and χράομαι has no certain
+  perfect. 156 → εὐσεβέω with infinitive-present-active; 187 → κατατίθημι;
+  262 → ἀναῤῥιπίζω, glossed "he stirred up [Lang concitarit]"; 347 ἐσεῖται →
+  εἰμί, verb-future-middle-indicative-third-person-singular. 185 ἐπωνύμῳ keeps
+  lemma ἐπωνύμιος with a lexical note (variant of 96 ἐπώνυμος).
+- Voice-slot alignment: 157 (ᾑρημένοις, αἱρέομαι) and 217 (διεστραμμένη,
+  διαστρέφω) move from bare middle to middle-passive, matching the chapter's
+  16 committed perfect participles; the 217 note typo "-μενῃ" is corrected to
+  "-μένῃ" (acute on the epsilon).
+- Six annotations removed (tokens 97, 100, 113, 136, 148, 343) — none is in
+  the chapter's earlier map, so they resolve as bare via the new table rows;
+  Διονυσίου (n311:3) repeats 056's annotation.
+- 28 new rows in known-word-forms.tsv (195 rows with the header): every form
+  confirmed absent beforehand, every lemma resolved to its exact
+  known-lemmas.tsv string. Two lemma decisions: 342 πυρὸς → πῦρ (the
+  nominative headword; πυρός is a genitive form and is not in the lemma
+  list), and 84 δυναστείᾳ → δύναμις (δυναστεία is not in the lemma list; the
+  context "θείᾳ δυναστείᾳ" is "by divine power"). 198 ἱεροῦ → ἱερός is
+  confirmed in context ("τοῦ ἱεροῦ Κωνσταντίνου", "holy Constantine").
+- Refs: 057 = 145:612C (start plate-verified into quarter C, above the D
+  marker); 058 = 613A, 059/060 = 613B, 061/062 = 613C, 063/064 = 613D, all
+  plate-verified against the letter bands (A=799 B=2176 C=3543 D=4908 full
+  res).
+- Lang is sense-check only; his n311 Latin is OCR-garbled ("Duodecimo tomo
+  describentur Gratiani et Valen-"). In 059 he reads the burial in the
+  singular ('una cum filio Constantino, in cognomine ei urbe sit sepulta');
+  the Greek has a plural verb κατετέθησαν with the feminine singular
+  participle χρησαμένη, so the grammar note explains and the English renders
+  a singular subject.
+- 057's notes are restored after the merge: the μοι note (minus the
+  now-obsolete "ends mid-member" sentence) and the two halves of Lang's
+  volume-6 description joined into one complete note, verified against the
+  Lang column across the page break.
+- Classification of the 374 n311 tokens: 201 bare, 48 repeats, 125
+  annotations; zero gaps at generation. Statuses: 057–063 checked/probable;
+  064 drafted/doubtful (the mid-word break resolves in the n312 pass).
+  Builder and checker pass with 0 problems; the chapter now carries 65
+  sentences.
