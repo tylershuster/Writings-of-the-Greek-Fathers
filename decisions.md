@@ -249,3 +249,52 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
   064 drafted/doubtful (the mid-word break resolves in the n312 pass).
   Builder and checker pass with 0 problems; the chapter now carries 65
   sentences.
+
+## 2026-12-08 — n312 (chapter 1, sentences 064–076)
+
+- Scope: n312 completes 064 (the μεῖ- break closes as μεῖζον with the
+  annotation moved onto the completed form) and appends 065–076; the chapter
+  now carries 77 sentences. Periods fall at n312:11/27/57/123/172/234/276/356.
+- Split rule applied as locked in n310: 065 the Ἔτι member stands alone (its
+  own period, and Lang gives it its own sentence); 066/067 split at 36· because
+  the next member has its own optative 48; 068/069 split at 74· (optative 85);
+  070 has no interior point; 071 merges at 160· (noun phrase with a perfect
+  participle); 072/073 split at 197· (future 221); 073 merges at 223· (ὅσα
+  clause with 234); 074 merges at 263· (zeugma plus a ὅσοι clause with 276);
+  075 splits at 319· (future 327); 076 closes the chapter at 356.
+- Refs: 065–069 = 616A, 070–073 = 616B (071's ἔπειτα line sits above the C
+  marker, plate-confirmed), 074/075 = 616C, 076 = 616D.
+- Source correction: token 285 corrected to περιίξη: — the plate prints two
+  iotas then ξη then a real colon (crop-verified); annotated under περιέχω
+  with [printed περιίξη for περιέξει].
+- Lemma and parse decisions: 43 Χρυσοῦν → Χρυσούς adjective-accusative-
+  masculine-singular ("golden", epithet of Chrysostom) with a grammar note on
+  the loose τὸν Χρυσοῦν τὴν γλῶτταν; 175 → ἑξκαιδέκατος (printed ξ for the
+  usual κ) with a lexical note; 174 μέντοι conjunction; 196 ἐπισυμβάντα under
+  base lemma συμβαίνω per the committed 57 precedent, 197 συνδιαλήψεται under
+  the compound συνδιαλαμβάνω; 158/229 σύστασις/συστάσει → σύστασις dative;
+  237/269 lemma corrected to Ἰουστῖνος (iota with oxia, U+1FD6) and glossed
+  [I]/[II]; 127/242 μετ’ with the accusative; 244 μέγιστος nominative; 260
+  Βελλισάριον accusative after κατά; 304 Ὁρμίσδα → Ὁρμίσδας genitive in the
+  chain with Χοσρόου/Χαγάνου (expected Ὁρμίσδου) with a textual note; 312/349
+  Μαυρίκιος nominative (subject of 319) and accusative after μετά (temporal,
+  Lang "qui Mauricio succedens"), and 076's English moves from "under Maurice"
+  to "after Maurice"; 315 εἰσπραττόμενος keeps active force with a grammar
+  note citing Lang "poenas Deo persolvens"; 354 ἀπηλλάγη → ἀπαλλάττω
+  verb-aorist-middle-indicative-third-person-singular? (the `?` is sanctioned
+  by the checker's parse pattern) with a textual note on the anomalous -γη-
+  stem (expected ἀπηλλάξατο or ἀπηλλάχθη).
+- Plate verification this pass: αοίδιμον prints without the rho of ἀοίδιμος
+  (textual note added); ῥίστως keeps the transcription's ῥ under the existing
+  ῥ/η ambiguity note; Βελλισάριον double lambda as printed; Ὁρμίσδα ends -α;
+  the colon after περιίξη is two dots.
+- known-word-forms.tsv: the Πέτρου and Θεῷ keys lowercased to πέτρου/θεῷ
+  (read_table does not normalise keys); ἁγίας and ἁγίᾳ added under ἅγιος
+  (206 rows). tools/build_chapter.py: EDGE_PUNCTUATION_PATTERN gains `:` so a
+  trailing colon decomposes outside the span (TOKEN_PATTERN splits it off
+  first, so only generator decomposition needed it).
+- Classification of the 357 n312 tokens: 59 repeats, 167 bare via table, 131
+  annotations; zero gaps at generation. 064 upgraded to checked/probable;
+  065–076 checked/probable. Builder and checker pass with 0 problems; the
+  chapter now carries 77 sentences (75 checked, 2 drafted: 006 and 019;
+  confidence 25 secure / 50 probable / 2 doubtful).

@@ -1206,11 +1206,11 @@
   {
    "number": "064",
    "patrologia_graeca": "145:613D",
-   "status": "drafted",
-   "confidence": "doubtful",
-   "greek": "Τῷ δωδεκάτῳ{δωδέκατος|adjective-dative-masculine-singular|twelfth} ἐσεῖται{ἐιμί|verb-future-middle-indicative-third-person-singular|it will be} διηγουμένῳ{διηγέομαι|participle-present-middle-dative-masculine-singular|being narrated} τὰ κατὰ Γρατιανὸν{Γρατιανός|noun-accusative-masculine-singular|Gratian} καὶ Οὐαλεντιανὸν{Οὐαλεντιανός|noun-accusative-masculine-singular|Valentinian} τὸν νέον{νέος|adjective-accusative-masculine-singular|young}, καὶ τὸν ἐξ Ἰσπανίας{Ἰσπανία|noun-genitive-feminine-singular|of Spain} μέγιστον{μέγιστος|adjective-accusative-masculine-singular|greatest} Θεοδόσιον{Θεοδόσιος|noun-accusative-masculine-singular|Theodosius}, τήν τε οἰκουμενικὴν{οἰκουμενικός|adjective-accusative-feminine-singular|ecumenical} καὶ δευτέραν{δεύτερος|adjective-accusative-feminine-singular|second} ἁγίαν σύνοδον{}· καὶ ὡς ἐπὶ{} τὸ μεῖ-{μεῖζων|adjective-accusative-neuter-singular|the greater [word broken at the page end]}",
-   "english": "To the twelfth, then, as it is narrated, will be the things concerning Gratian and Valentinian, and Theodosius the greatest from Spain, and the ecumenical and second holy synod; and how unto the greater—",
-   "reasoning": "One period under ἐσεῖται, 'will be'. The raised point at σύνοδον does not divide: the member after it is an ὡς clause (καὶ-μεῖ-) whose verb will sit inside the clause. The sentence ends mid-word at μεῖ- and continues into n312.",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Τῷ δωδεκάτῳ{δωδέκατος|adjective-dative-masculine-singular|twelfth} ἐσεῖται{ἐιμί|verb-future-middle-indicative-third-person-singular|it will be} διηγουμένῳ{διηγέομαι|participle-present-middle-dative-masculine-singular|being narrated} τὰ κατὰ Γρατιανὸν{Γρατιανός|noun-accusative-masculine-singular|Gratian} καὶ Οὐαλεντιανὸν{Οὐαλεντιανός|noun-accusative-masculine-singular|Valentinian} τὸν νέον{νέος|adjective-accusative-masculine-singular|young}, καὶ τὸν ἐξ Ἰσπανίας{Ἰσπανία|noun-genitive-feminine-singular|of Spain} μέγιστον{μέγιστος|adjective-accusative-masculine-singular|greatest} Θεοδόσιον{Θεοδόσιος|noun-accusative-masculine-singular|Theodosius}, τήν τε οἰκουμενικὴν{οἰκουμενικός|adjective-accusative-feminine-singular|ecumenical} καὶ δευτέραν{δεύτερος|adjective-accusative-feminine-singular|second} ἁγίαν σύνοδον{}· καὶ ὡς ἐπὶ{} τὸ μεῖζον{μεῖζων|adjective-accusative-neuter-singular|the greater} τὰ τῆς καθ’ ἡμᾶς{} προελήλυθεν{προέρχομαι|verb-perfect-active-indicative-third-person-singular|has advanced, has come forward} εὐσεβείας{εὐσέβεια|noun-genitive-feminine-singular|piety}, παντάπασι{παντάπασι|adverb|wholly, entirely} τῶν εἰδωλικῶν{εἰδωλικός|adjective-genitive-neuter-plural|idolatrous} κατασραφέντων{κατασκάπτω|participle-aorist-passive-genitive-neuter-plural|having been overthrown [printed κατασραφέντων for κατασκαφέντων]} νεῶν{ναός|noun-genitive-neuter-plural|temples}.",
+   "english": "To the twelfth, then, as it is narrated, will be the things concerning Gratian and Valentinian, and Theodosius the greatest from Spain, and the ecumenical and second holy synod; and how, moreover, piety has been advanced among us to greater things, all the idolatrous temples having been wholly overthrown.",
+   "reasoning": "One period under διηγήσεται of the committed half, completed on n312. The ὡς member (n312:0-11) keeps its verb προελήλυθεν inside the member; the author's period at n312:11 closes the sentence.",
    "notes": [
     [
      "textual",
@@ -1218,11 +1218,279 @@
     ],
     [
      "textual",
-     "The page ends mid-word at μεῖ- (μεῖ- with the hyphen as printed); the word completes on n312 and this sentence will be extended then."
+     "The page ends mid-word at μεῖ-; the word completes on n312 as μεῖζον, and the annotation moves onto the completed form."
+    ],
+    [
+     "grammar",
+     "ζον τὰ τῆς καθ’ ἡμᾶς προελήλυθεν is a knot: the article τὰ with the genitive τῆς and the verb προελήλυθεν; Lang reads 'ut pietas Christiana in majus sit provecta', 'that Christian piety has been advanced to greater things', and the English follows him; the Greek may be read elliptically."
+    ],
+    [
+     "textual",
+     "κατασραφέντων is printed on the plate for κατασκαφέντων (from κατασκάπτω, 'dig down, overthrow'); kept as printed and annotated under the intended lemma."
     ],
     [
      "latin",
-     "Lang: 'Duodecimo tomo describentur Gratiani et Valentiniani junioris, et ex Hispania oriundi Maximi Theodosii res. Item secundum universale sanctum concilium: et ut pietas Christiana in majus sit ...' (continues in n312)."
+     "Lang: 'Duodecimo tomo describentur Gratiani et Valentiniani junioris, et ex Hispania oriundi Maximi Theodosii res. Item secundum universale sanctum concilium: et ut pietas Christiana in majus sit provecta, templis ubique que idolis consecrata fuerant eversis.'"
+    ]
+   ]
+  },
+  {
+   "number": "065",
+   "patrologia_graeca": "145:616A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ἔτι δὲ καὶ περὶ τῶν τότε δεινῶν{δεινός|adjective-genitive-masculine-plural|terrible} αἱρεσιαρχῶν{αἱρεσιαρχής|noun-genitive-masculine-plural|heresiarchs, leaders of heresies}, καὶ τῶν καθ’ ἡμᾶς{} ἁγίων καὶ φιλοσόφων{φιλόσοφος|adjective-genitive-masculine-plural|philosophical} ἀνδρῶν.",
+   "english": "Further, concerning the terrible heresiarchs of that time, and concerning the holy and philosophical men of our day.",
+   "reasoning": "The Ἔτι member is its own sentence: it ends at the author's period at n312:27 and Lang gives it its own sentence; it has no finite verb, the member depending on the verb of the volume-table that precedes.",
+   "notes": [
+    [
+     "grammar",
+     "No finite verb: the member (Ἔτι-ἀνδρῶν) is two περὶ phrases depending on the volume-table's verb, as the parallel members of the table are."
+    ],
+    [
+     "latin",
+     "Lang: 'Insuper de ejus temporis gravibus heresiarchis, et sanctis etiam piisque in Ecclesia nostris hominibus.'"
+    ]
+   ]
+  },
+  {
+   "number": "066",
+   "patrologia_graeca": "145:616A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ὁ τρισκαιδέκατος{τρισκαιδέκατος|adjective-nominative-masculine-singular|thirteenth} τὰ περὶ Ἀρκάδιον{Ἀρκάδιος|noun-accusative-masculine-singular|Arcadius} καὶ Ὀνώριον{Ὀνώριος|noun-accusative-masculine-singular|Honorius} λαμπρῶς{λαμπρῶς|adverb|brilliantly} διηγήσεται{διηγέομαι|verb-future-middle-indicative-third-person-singular|will narrate}·",
+   "english": "The thirteenth will narrate brilliantly the things concerning Arcadius and Honorius.",
+   "reasoning": "One period under διηγήσεται, 'will narrate'. The raised point at διηγήσεται divides: the next member (37-57) has its own finite optative verb ἐπεξέλθοι, so 067 stands alone.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'Tredecimus tempora Arcadii et Honorii prolixe exponet.'"
+    ]
+   ]
+  },
+  {
+   "number": "067",
+   "patrologia_graeca": "145:616A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ἔτι{} δὲ καὶ τὰ κατὰ τὸν Χρυσοῦν{Χρυσούς|adjective-accusative-masculine-singular|golden [epithet of Chrysostom]} τὴν γλῶτταν{γλῶττα|noun-accusative-feminine-singular|tongue [here: eloquence]}, εἰς λεπτὸν{λεπτός|adjective-accusative-neuter-singular|fine [εἰς λεπτὸν: into the detail]} ἐπεξέλθοι{ἐπεξέρχομαι|verb-aorist-active-optative-third-person-singular|would go through [in detail]} μοι{}· ὅσα{} τε καὶ οἷα{} τηνικαῦτα{} τῇ Ἐκκλησίᾳ{} ἐπισυνέβη{}.",
+   "english": "Further, the things concerning Chrysostom's tongue, he would go through into the detail; as many and as sort of things as at that time befell the Church.",
+   "reasoning": "One period. The raised point at ἐπεξέλθοι does not divide: the member after it (50-57) is a ὅσα relative clause whose verb ἐπισυνέβη sits inside the clause, depending on the optative ἐπεξέλθοι.",
+   "notes": [
+    [
+     "grammar",
+     "τὸν Χρυσοῦν τὴν γλῶτταν is loose for 'Chrysostom's tongue': the epithet Χρυσοῦν ('golden') stands for the man and the article τὴν does the possessive; Lang reads 'aurea lingua ... Chrysostomi'."
+    ],
+    [
+     "textual",
+     "ἐπεξέλθοι shows an extra acute on the first epsilon on the plate; the transcription keeps the standard form ἐπεξέλθοι."
+    ],
+    [
+     "latin",
+     "Lang: 'Pretereaque res aurea lingua prestantis viri Chrysostomi scilicet, et qua insuper ea etate Ecclesie contigerint, accurate prosequetur.'"
+    ]
+   ]
+  },
+  {
+   "number": "068",
+   "patrologia_graeca": "145:616A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Τῷ γε{} μὴν{} τεσσαρεσκαιδεκάτῳ{τεσσαρεσκαιδεκάτος|adjective-dative-masculine-singular|fourteenth} τῶν τόμων{} ὁ νεώτερος{νεώτερος|adjective-nominative-masculine-singular|younger [comparative of νέος]} Θεοδόσεος{Θεοδόσιος|noun-genitive-masculine-singular|of Theodosius [the Great]}, καὶ ἡ θαυμαστὴ{θαυμαστός|adjective-nominative-feminine-singular|wonderful} γυναικῶν Πουλχερία{Πουλχερία|noun-nominative-feminine-singular|Pulcheria} χορηγήσει{χορηγέω|verb-future-active-indicative-third-person-singular|will supply, will furnish} τὰς ὕλας{}·",
+   "english": "But to the fourteenth of the volumes the younger Theodosius and the wonderful Pulcheria will furnish the materials.",
+   "reasoning": "One period under χορηγήσει, 'will furnish'. The raised point at ὕλας divides: the next member (75-94) has its own finite optative verb διέλθοι, so 069 stands alone.",
+   "notes": [
+    [
+     "grammar",
+     "ὁ νεώτερος: article with nominative adjective and genitive noun; the sense is 'the younger Theodosius' (Theodosius II); Lang reads a nominative subject ('Theodosius junior ... suppeditabit'); the English follows the sense."
+    ],
+    [
+     "latin",
+     "Lang: 'In quarto decimo tomo argumentum nobis Theodosius junior, et omnium admiratione digna femina Pulcheria suppeditabit;'"
+    ]
+   ]
+  },
+  {
+   "number": "069",
+   "patrologia_graeca": "145:616A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "καὶ τὰ κατὰ τὴν τρίτην ἐν Ἐφέσῳ{Ἔφεσος|noun-dative-feminine-singular|Ephesus} σύνοδον{} εὖ{} μάλα{} διέλθοι{διέρχομαι|verb-aorist-active-optative-third-person-singular|would go through}· τήν τε διαδοχὴν{} τῶν τότε τῶν μεγάλων ἡγησαμένων{ἡγέομαι|participle-aorist-middle-genitive-masculine-plural|having ruled over} παροικιῶν{παροικία|noun-genitive-feminine-plural|congregations, sees}·",
+   "english": "and he would go through very thoroughly the things concerning the third council held at Ephesus; and the succession of the great ones then ruling over the congregations.",
+   "reasoning": "One period under διέλθοι, 'would go through'. The raised point at διέλθοι does not divide: the member after it (86-94) is a noun phrase with a participle (τήν τε διαδοχὴν τῶν τότε τῶν μεγάλων ἡγησαμένων), no finite verb, depending on the optative.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'et acta concilii tertii Ephesi coacti commemorabit, et preterea episcoporum successionem, qui maximis quibusque ecclesiis prefuerunt.'"
+    ]
+   ]
+  },
+  {
+   "number": "070",
+   "patrologia_graeca": "145:616B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ἔτι{} δὲ καὶ τὰ κατὰ τὸν Εὐτυχῆ{Εὐτυχής|noun-accusative-masculine-singular|Eutyches} καὶ Διόσκορον{Διόσκορος|noun-accusative-masculine-singular|Dioscorus}, καὶ Εὐδοκίαν{Εὐδοκία|noun-accusative-feminine-singular|Eudocia} καὶ Παλαιστίνη{Παλαιστίνη|noun-nominative-feminine-singular|Palestine} καὶ ἀλλαχοῦ{} τὴν κατὰ Θεὸν τηνικαῦτα{} ἐν Παλαιστίνῃ{Παλαιστίνη|noun-dative-feminine-singular|Palestine} καὶ ἀλλαχοῦ{} τὴν κατὰ Θεὸν πολιτείαν{} ῥίστως{ῥίστως|adverb|excellently [as printed; Lang optime]} μετήεσαν{μετέρχομαι|verb-imperfect-active-indicative-third-person-plural|they followed, betook themselves to [printed μετήεσαν, = μετῄεσαν]}.",
+   "english": "Further, the things concerning Eutyches and Dioscorus, and Eudocia and Palestine; and elsewhere the god-pleasing way of life at that time in Palestine and elsewhere, they followed excellently.",
+   "reasoning": "One period under μετήεσαν, 'they followed'. No raised point inside: the members are zeugma noun-phrase (τὰ κατὰ τὸν Εὐτυχῆ καὶ Διόσκορον καὶ Εὐδοκίαν καὶ) and the main clause with its verb; the author's period at n312:123 closes the volume.",
+   "notes": [
+    [
+     "grammar",
+     "Παλαιστίνη stands in the nominative where the parallel Εὐδοκίαν is accusative; kept as printed."
+    ],
+    [
+     "textual",
+     "The first glyph of ῥίστως is ambiguous on the plate between ῥ and η; the transcription reads ῥίστως, an adverb otherwise unattested; Lang's 'optime' gives the sense."
+    ],
+    [
+     "latin",
+     "Lang: 'Commemorabuntur etiam Eutyches et Dioscorus, heretici. Item Eudocia et Pulcheria, regine seu imperatrices. Denique qui ea tempestate in Palestina alibi Deo placentem vitam, monasticam scilicet, optime sunt professi et secuti.'"
+    ]
+   ]
+  },
+  {
+   "number": "071",
+   "patrologia_graeca": "145:616B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Πρὸς τούτοις ὁ μετ’{μετά|preposition|after [with accusative]} ἐκεῖνον{ἐκεῖνος|pronoun-accusative-masculine-singular|that one [the preceding emperor]} πεντεκαιδέκατος{πεντεκαιδέκατος|adjective-nominative-masculine-singular|fifteenth} τὰ κατὰ τὸν αοίδιμον{ἀοίδιμος|adjective-accusative-masculine-singular|undying [renowned in song]} Μαρκιανόν{Μαρκιανός|noun-accusative-masculine-singular|Marcian}, καὶ τὸν μέγαν Λέοντα{Λέων|noun-accusative-masculine-singular|Leo [the Great]}, καὶ τὴν τετάρτην{τέταρτος|adjective-accusative-feminine-singular|fourth} ἐκδιηγήσεται{ἐκδιηγέομαι|verb-future-middle-indicative-third-person-singular|will narrate fully} σύνοδον{}, ἄρδην{} τὰ ταύτης πάντα διαλαμβάνων{διαλαμβάνω|participle-present-active-nominative-masculine-singular|comprehending [ἄρδην: fully]}, ὅσα{} τε ἐν Ἀντιοχείᾳ{Ἀντιόχεια|noun-dative-feminine-singular|Antioch} καὶ κατὰ τὴν Ἀλεξάνδρου{} ἐπὶ{} συστάσει{σύστασις|noun-dative-feminine-singular|setting together, holding [ἐπὶ συστάσει: at the holding of]} ταύτης προέβη{προέρχομαι|verb-aorist-active-indicative-third-person-singular|went before, happened}· ἔτι{} δὲ καὶ τὰ περὶ τῆς ἐν τῷ τρισαγίῳ{τρισάγιος|adjective-dative-neuter-singular|thrice-holy [printed τρισαγίῳ]} ὕμνῳ{ὕμνος|noun-dative-masculine-singular|hymn} προσθήκης{προσθήκη|noun-genitive-feminine-singular|addition} γεγενημένα{}.",
+   "english": "Beyond these things the fifteenth after that one will narrate fully the things concerning undying Marcian and great Leo, and the fourth council, comprehending fully all its proceedings, as many as happened at Antioch and at Alexandria in connection with the holding of this [council]; further, the things concerning the addition to the thrice-holy hymn.",
+   "reasoning": "One period under ἐκδιηγήσεται, 'will narrate fully'. The raised point at προέβη does not divide: the member after it (161-172) is a noun phrase with a perfect participle (ἔτι δὲ καὶ τὰ περὶ τῆς ἐν τῷ τρισαγίῳ ὕμνῳ προσθήκης), no finite verb.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints αοίδιμον without the rho of ἀοίδιμος; kept as printed and annotated under the intended lemma."
+    ],
+    [
+     "grammar",
+     "κατὰ τὴν Ἀλεξάνδρου: Ἀλεξάνδρου with a genitive, likely an ellipsis for a place noun; Lang reads 'per Alexandriam'."
+    ],
+    [
+     "lexical",
+     "τρισαγίῳ is printed for τρισάγιος, 'thrice-holy', the Trisagion hymn; the addition is 'Only-begotten Son, crucified in the flesh'."
+    ],
+    [
+     "latin",
+     "Lang: 'Hunc qui sequetur decimus quintus, hec complectetur: celeberrimi imperatoris Marciani et Leonis Magni res, et quarte synodi acta, omnia abunde exponens: et insuper, que Antiochis et Alexandrie in seditione evenere. Item que circa adjectionem ter sancti hymni sunt facta.'"
+    ]
+   ]
+  },
+  {
+   "number": "072",
+   "patrologia_graeca": "145:616B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ὁ μέντοι{μέντοι|conjunction|nevertheless, however} ἑξκαιδέκατος{ἑξκαιδέκατος|adjective-nominative-masculine-singular|sixteenth} τὰ περὶ Ζήνωνος{Ζήνων|noun-genitive-masculine-singular|Zeno} καὶ Βασιλίσκου{Βασίλισκος|noun-genitive-masculine-singular|Basiliscus}, καὶ τῶν ἐγκυκλίων{ἐγκύκλιος|adjective-genitive-neuter-plural|encyclical} τούτου γραμμάτων{γράμμα|noun-genitive-neuter-plural|letters}, ἔτι{} δὲ καὶ τὰ κατὰ τὸν Δίκορον{Δίκορος|adjective-accusative-masculine-singular|Dicorus [epithet of Anastasius I]} Ἀναστάσιον{Ἀναστάσιος|noun-accusative-masculine-singular|Anastasius} τῇ ἱερωσύνῃ{ἱερωσύνη|noun-dative-feminine-singular|priesthood} ἐπισυμβάντα{συμβαίνω|participle-aorist-active-accusative-neuter-plural|befalling [printed compound ἐπι-]} συνδιαλήψεται{συνδιαλαμβάνω|verb-future-middle-indicative-third-person-singular|will take along with, will comprehend}·",
+   "english": "But the sixteenth will also take in the things concerning Zeno and Basiliscus, and his encyclical letters; further, the things that befell Dicorus Anastasius in his priesthood.",
+   "reasoning": "One period under συνδιαλήψεται, 'will comprehend'. The raised point at συνδιαλήψεται divides: the next member (198-234) has its own finite future verb ἐρεῖ, so 073 stands alone.",
+   "notes": [
+    [
+     "lexical",
+     "ἑξκαιδέκατος is printed with ξ for the usual ἑκκαιδέκατος, 'sixteenth'; a known variant."
+    ],
+    [
+     "lexical",
+     "Δίκορον Δίκορος, 'Dicorus', the epithet of Anastasius I."
+    ],
+    [
+     "latin",
+     "Lang: 'In decimo sexto erunt res Zenonis et Basilisci, hujusque circulares littere; et que tempore Anastasii Dicori Ecclesie evenerunt.'"
+    ]
+   ]
+  },
+  {
+   "number": "073",
+   "patrologia_graeca": "145:616B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ἔπειτα{ἔπειτα|adverb|then, next} καὶ τὰ περὶ Σευήρου{Σευήρος|noun-genitive-masculine-singular|Severus} καὶ Πέτρου τοῦ Κναφέως{Κναφεύς|noun-genitive-masculine-singular|Gnapheus [monastic epithet]}, Πέτρου τε τοῦ Μόγγου{Μόγγος|noun-genitive-masculine-singular|Mongus [monastic epithet]} καὶ Τιμοθέου{Τιμόθεος|noun-genitive-masculine-singular|Timothy} τοῦ Αἰλούρου{Αἴλουρος|noun-genitive-masculine-singular|Ailuros [monastic epithet]}, καὶ τῶν ἄλλων{} ἐπὶ{} τούτοις αἱρεσιωτῶν{αἱρεσιώτης|noun-genitive-masculine-plural|heretics}, ἐρεῖ{λέγω|verb-future-active-indicative-third-person-singular|will tell} πρὸς ἀκρίβειαν{ἀκρίβεια|noun-accusative-feminine-singular|exactness [πρὸς ἀκρίβειαν: exactly]}· καὶ ὅσα{} δὴ{} αὖθις{αὐθις|adverb|again} ἐπὶ{} συστάσει{σύστασις|noun-dative-feminine-singular|holding [ἐπὶ συστάσει: at the holding of]} τῆς ἁγίας τετάρτης{τέταρτος|adjective-genitive-feminine-singular|fourth} συνόδου{σύνοδος|noun-genitive-feminine-singular|council} ἐπράχθη{}.",
+   "english": "Then he will tell with exactness the things concerning Severus and Peter the Gnapheus, and Peter Mongus and Timothy Ailuros, and the other heretics alongside these; and as many things as were done again at the holding of the holy fourth council.",
+   "reasoning": "One period under ἐρεῖ, 'will tell'. The raised point at ἀκρίβειαν does not divide: the member after it is a ὅσα relative clause whose verb ἐπράχθη sits inside the clause.",
+   "notes": [
+    [
+     "lexical",
+     "The epithets Κναφέως, Μόγγου, Αἰλούρου are the monastic surnames of the monophysite leaders Severus, Peter, and Timothy."
+    ],
+    [
+     "latin",
+     "Lang: 'Deinde res quoque Severi, Petri Gnaphei, Petri Mongi, Timothei Ailuri, et aliorum insuper hereticorum. Et item qua denuo per seditionem de quarta sancta synodo sunt acta, accurate proponet.'"
+    ]
+   ]
+  },
+  {
+   "number": "074",
+   "patrologia_graeca": "145:616C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Τὸν ἑπτακαιδέκατον{ἑπτακαιδέκατος|adjective-accusative-masculine-singular|seventeenth} Ἰουστῖνος{Ἰουστῖνος|noun-nominative-masculine-singular|Justin [I]} ὁ πρῶτος{} καὶ ὁ μετ’{μετά|preposition|after [with accusative]} ἐκεῖνον{ἐκεῖνος|pronoun-accusative-masculine-singular|that one [Justin I]} μέγιστος{μέγιστος|adjective-nominative-masculine-singular|greatest} Ἰουστινιανὸς{Ἰουστινιανός|noun-nominative-masculine-singular|Justinian} σὺν τῇ ἁγίᾳ πέμπτῃ{πέμπτος|adjective-dative-feminine-singular|fifth} συνόδῳ{} καὶ τοῖς ἐν αὐτῇ{} πεπραγμένοις{πράσσω|participle-perfect-middle-passive-dative-neuter-plural|having been done}, πρὸς δὲ τοῖς κατὰ Βελλισάριον{Βελλισάριος|noun-accusative-masculine-singular|Belisarius [printed with double lambda]} ἔχθραις{ἔχθρα|noun-dative-feminine-plural|hostilities} ἀναπληρώσει{ἀναπληρόω|verb-future-active-indicative-third-person-singular|will fill up, will add to} μοι{}· ἔτι{} δὲ καὶ ὁ νεώτερος{νεώτερος|adjective-nominative-masculine-singular|younger [Justin II]} Ἰουστῖνος{Ἰουστῖνος|noun-nominative-masculine-singular|Justin [II]}, καὶ ὅσοι{} βίῳ{} τηνικαῦτα{} ἰσαγγέλῳ{ἰσαγγέλιος|adjective-dative-neuter-singular|equal to angels} διαπρέποντες{διαπρέπω|participle-present-active-nominative-masculine-plural|shining, distinguished} ἦσαν.",
+   "english": "Justin I and Justinian the greatest after him will fill up the seventeenth for me with the holy fifth council and the things done in it, and moreover with the hostilities concerning Belisarius; further, the younger Justin, and as many as at that time shone with a life equal to angels.",
+   "reasoning": "One period under ἀναπληρώσει, 'will fill up'. The raised point at ἀναπληρώσει does not divide: the member after it is a zeugma noun-phrase (μοι ἔτι δὲ καὶ ὁ νεώτερος) plus a ὅσοι relative clause (266-276) whose verb ἦσαν sits inside the relative.",
+   "notes": [
+    [
+     "lexical",
+     "Βελλισάριον is printed with the double lambda; Lang has 'Bellisarii', the same traditional spelling."
+    ],
+    [
+     "latin",
+     "Lang: 'Decimus septimus ex rebus Justini primi, et Soceris ejus maximi Justiniani, et actis quinte sancte synodi cunstabunt. His adjicientur Bellisarii res gestae: item Justini junioris res, et qui eodem tempore vita angelis equali clari fuere monachi.'"
+    ]
+   ]
+  },
+  {
+   "number": "075",
+   "patrologia_graeca": "145:616C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ὁ δέ γε{} δέκατός{δέκατος|adjective-nominative-masculine-singular|tenth} τε καὶ ὄγδοος{ὄγδοος|adjective-nominative-masculine-singular|eighth} λαμπρῶς{} περιίξη{περιέχω|verb-future-active-indicative-third-person-singular|will go through [printed περιίξη for περιέξει]}: μοι{}, ὅσα{} ἐπὶ{} Τιβερίου{Τιβέριος|noun-genitive-masculine-singular|Tiberius} καὶ Μαυρικίου{Μαυρίκιος|noun-genitive-masculine-singular|Maurice} τῶν αὐτοκρατόρων{αὐτοκράτωρ|noun-genitive-masculine-plural|emperors} ταῖς ἐκκλησίαις{} ἐγένετο{}· ἔτι{} δὲ καὶ τὰ περὶ τῶν Περσῶν{Πέρσης|noun-genitive-masculine-plural|Persians} Ὁρμίσδα{Ὁρμίσδας|noun-genitive-masculine-singular|Hormisdas}, Χοσρόου{Χοσρόης|noun-genitive-masculine-singular|Chosroes} τε καὶ Χαγάνου{Χαγάνος|noun-genitive-masculine-singular|Khagan} γεγενημένα{}· καὶ ὡς Μαυρίκιος{Μαυρίκιος|noun-nominative-masculine-singular|Maurice} ποινὰς{ποινή|noun-accusative-feminine-plural|penalties} Θεῷ εἰσπραττόμενος{εἰσπράττω|participle-present-middle-nominative-masculine-singular|exacting, taking}, ξίφει{ξίφος|noun-dative-neuter-singular|with the sword} τὸν βίον{} μετήλλαξεν{μεταλλάσσω|verb-aorist-active-indicative-third-person-singular|he changed}·",
+   "english": "But the tenth and eighth will go through brilliantly for me as many things as happened in the churches under the emperors Tiberius and Maurice; further, the things concerning the Persians, Hormisdas, and Chosroes and Khagan, that have come to pass; and how Maurice, exacting the penalties owed to God, changed his life by the sword.",
+   "reasoning": "One period under περιίξη, 'will go through'. The raised points at ἐγένετο and γεγενημένα do not divide: the members after them are a ὅσα relative clause (287-296) and a noun phrase with a perfect participle (297-309); the ὡς member (310-319) keeps its verb μετήλλαξεν inside the clause; all depend on the main verb. The raised point at μετήλλαξεν divides: the next member (320-356) has its own finite future verb διαλήψεται, so 076 stands alone.",
+   "notes": [
+    [
+     "textual",
+     "γε δέκατός τε καὶ: the plate prints both numbers and Lang agrees ('Decimus et octavus tomus'); the sequence of volumes in this table of contents has run 13, 14, 15, 16, 17, so the numbers puzzle; kept as printed."
+    ],
+    [
+     "textual",
+     "The plate prints Ὁρμίσδα in a chain of genitives (Χοσρόου, Χαγάνου) where the expected genitive of Ὁρμίσδας is Ὁρμίσδου; kept as printed."
+    ],
+    [
+     "grammar",
+     "εἰσπραττόμενος is a present middle participle but the sense is active, 'exacting', as Lang reads 'poenas Deo persolvens', paying the penalties to God; the English follows the sense."
+    ],
+    [
+     "latin",
+     "Lang: 'Decimus et octavus tomus clare explicebit, que aub Tiberio et Mauricio imperatoribus in ecclesiis sunt acta; item res Hormisde, Chosros et Chagani Persarum; et ut Mauricius ponas Deo persolvens, gladio perierit.'"
+    ]
+   ]
+  },
+  {
+   "number": "076",
+   "patrologia_graeca": "145:616D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "εἶτα{} περὶ τινων σχισμάτων{σχίσμα|noun-genitive-neuter-plural|schisms} καὶ αἱρέσεων{} μερικῶν{μερικός|adjective-genitive-neuter-plural|particular, single} διαλήψεται{}· Μονοφυσιτῶν{Μονοφυσιτής|noun-genitive-masculine-plural|Monophysites}, Τριθεϊτῶν{Τριθεϊτής|noun-genitive-masculine-plural|Tritheists}, Ἀγνοητῶν{Ἀγνοητής|noun-genitive-masculine-plural|Ignorantians} καὶ Θεοπασχιτῶν{Θεοπασχίτης|noun-genitive-masculine-plural|Theopaschites}· ἔτι{} δὲ περὶ τῶν Ἰακωβιτῶν{Ἰακωβίτης|noun-genitive-masculine-plural|Jacobites} καὶ Ἀρμενίων{Ἀρμένιος|noun-genitive-masculine-plural|Armenians}, καὶ τῶν ἐν αὐτοῖς διαιρέσεων{διαίρεσις|noun-genitive-feminine-plural|divisions}· καὶ ὅπως{} ὁ μετὰ Μαυρίκιον{Μαυρίκιος|noun-accusative-masculine-singular|Maurice [accusative after μετά, temporal]} κακῶς{} τυραννήσας{τυραννέω|participle-aorist-active-nominative-masculine-singular|having tyrannized} Φωκᾶς{Φωκᾶς|noun-nominative-masculine-singular|Phocas} αἰσχρῶς{αἰσχρῶς|adverb|shamefully} ἀπηλλάγη{ἀπαλλάττω|verb-aorist-middle-indicative-third-person-singular?|he departed from} τοῦ ζῆν.",
+   "english": "Then he will treat of certain particular schisms and heresies: of Monophysites, Tritheists, Ignorantians, and Theopaschites; further, concerning the Jacobites and Armenians, and the divisions among them; and how Phocas, having tyrannized ill after Maurice, departed shamefully from life.",
+   "reasoning": "One period under διαλήψεται, 'will treat of'. The raised points at διαλήψεται and διαιρέσεων do not divide: the members after them are a zeugma genitive list of the heresy names (328-332) and a περὶ phrase (333-344); the ὅπως member (345-356) keeps its verb inside the clause; all depend on the main verb. The author's period at n312:356 closes the chapter.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints ἀπηλλάγη, an anomalous aorist stem for ἀπαλλάττω (the expected forms are ἀπηλλάξατο or ἀπηλλάχθη); kept as printed, with the parse marked uncertain."
+    ],
+    [
+     "textual",
+     "The iota of Θεοπασχιτῶν is worn at the line end on the plate, completing as τῶν· on the next line; the reading is certain from the transcription."
+    ],
+    [
+     "textual",
+     "The iota of τινων is worn on the plate; the reading τινων is certain from the context."
+    ],
+    [
+     "textual",
+     "The psili of αὐτοῖς is worn on the plate; the reading αὐτοῖς is certain."
+    ],
+    [
+     "latin",
+     "Lang: 'Deinde quedam commemorabuntur de singularibus quibusdam dissidiis. Postremo quam turpiter Phocas, ... sit jugulatus.'"
     ]
    ]
   }

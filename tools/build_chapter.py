@@ -26,7 +26,7 @@ import sys
 import unicodedata
 
 TOKEN_PATTERN = re.compile(r"([^\s{}]+)(\{[^}]*\})?([^\s{}]*)")
-EDGE_PUNCTUATION_PATTERN = re.compile(r"([\[\(]*)(.*?)([\]\),.;·]*)")
+EDGE_PUNCTUATION_PATTERN = re.compile(r"([\[\(]*)(.*?)([\]\),.;·:]*)")
 STATUSES_READ_BY_A_PERSON = ("revised", "final")
 
 
