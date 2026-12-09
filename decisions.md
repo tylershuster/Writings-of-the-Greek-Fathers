@@ -384,3 +384,44 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
   annotations (of which the two later Φώτιον at 61 and 76 are in-run repeats
   and κολάου at 0 is the trailing half of the broken word); zero gaps at
   generation. Builder and checker pass with 0 problems.
+
+## 2026-12-08: Lang comparison, book 1 chapter 1
+
+- Lang's Latin was read against the English for all nine plates (n306-n314),
+  checking the Greek wherever Lang diverges. Plate crops confirmed the worn
+  glyphs of n307 (021 οὕτως and ἀξιόπιστον) and the garble ὃϊεντνέχθαι of 019;
+  all three already carried notes. n306 (000-010) needed nothing.
+- English fixes, each against the Greek:
+  - 019 "not grounded" to "not sound": the plate shows ἐῤῥωμένον and the lemma
+    gloss and English had followed Lang's 'minime sanas' loosely.
+  - 030 "for the sake of writing" to "in the midst of writing": τῷ συγγράφειν
+    is a dative of respect, not of purpose; Lang 'inter scribendum'.
+  - 042 πλεῖστα is adverbial: "benefit greatly", not "benefit very many".
+  - 049 the inserted ἴσον δ' εἰπεῖν, "to say the least", restored.
+  - 054 subject and object swapped: οἱ διάδοχοι is the subject of καταλιπόντες
+    and τίνας its object.
+  - 056 the persecution is "under" Severus and Decius, not "against"; the
+    martyrs stand "in the west and the east", not "in the evening and morning";
+    and Cyprian is "the bishop of Africa" after Lang 'Cypriano Africe episcopo':
+    the printed Ἄφρων is garbled and the English "of Antioch" had no basis.
+  - 058 τούτων θείᾳ δυναστείᾳ περιγενόμενος: "having obtained the victory over
+    them by divine power", not "having obtained divine power".
+  - 063 "orthodox" removed from the luminaries: no Greek counterpart, imported
+    from Lang.
+  - 064 τὸν νέον restored: "Valentinian the younger".
+  - 067 kept: the loose reading of τὸν Χρυσοῦν τὴν γλῶτταν is already documented
+    in its lexical note.
+  - 077 "the whole reign" (ἀρχή), not "the whole beginning"; Sergius, Pyrrhus,
+    Paul, Peter and Maximus are those who arose concerning the heresy.
+  - 078 "Constantine Copronymus", not "Copronymus Constans".
+  - Epithet glosses corrected: Ῥινοτμήτος is Justinian II, Πωγωνάτος Constantine
+    IV, Κοπρώνυμος Constantine V; the 079 grammar note now names Constantine V.
+- Notes added or extended: 051 latin (Lang's 'octo' has no Greek counterpart);
+  056 lexical (Ἄφρων garbled); 070 grammar (the corrupt member Εὐδοκίαν καὶ
+  Παλαιστίνη with its repeated ἀλλαχοῦ); 081 latin (Lang 'in pictis imaginibus
+  defendendis' against the Greek τῶν γραπτῶν μάλιστα).
+- n314 (083-090) needed no fix: the English follows the Greek against Lang at
+  088 (οἷς λόγου δύναμις καὶ πείρας) and 090 (τὸ ... τιμῶν ἀσφαλές).
+- Tables: status.tsv chapter-1 row to checked with 3150 Greek tokens; 18 rows
+  added to names.tsv and 6 to glossary.tsv; the chapter-1 digest regenerated
+  for 000-090 (864 lemma annotations), its constructions list extended.
