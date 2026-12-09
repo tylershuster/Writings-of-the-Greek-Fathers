@@ -1493,6 +1493,130 @@
      "Lang: 'Deinde quedam commemorabuntur de singularibus quibusdam dissidiis. Postremo quam turpiter Phocas, ... sit jugulatus.'"
     ]
    ]
+  },
+  {
+   "number": "077",
+   "patrologia_graeca": "145:617A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ὁ δ’ ἐννεακαιδέκατος{ἐννεακαιδέκατος|adjective-nominative-masculine-singular|the nineteenth [volume]} αὐτόν τε Ἡράκλειον{Ἡράκλειος|noun-accusative-masculine-singular|Heraclius}, τούς τε παῖδας{παῖς|noun-accusative-masculine-plural|children} καὶ ἐγγόνους{ἐγγονός|noun-accusative-masculine-plural|descendants} αὐτοῦ καὶ τὰ ἐπ’ αὐτοῖς γενόμενα περιέξει{}· τά τε τῆς Περσῶν{} κινήσεως{κίνησις|noun-genitive-feminine-singular|upheaval} καθ’ ἡμῶν{}, τοῦ τε ἀκαθίστου{ἀκαθίστος|adjective-genitive-masculine-singular|unseated [τὸν ἀκαθίστον Ὕμνον, the Akathist Hymn]} Ὕμνου{ὕμνος|noun-genitive-masculine-singular|hymn}, καὶ τῆς Ἱεροσολύμων{} ἁλώσεως{ἁλώσις|noun-genitive-feminine-singular|capture}· καὶ ὡς ὁ μυσαρὸς{μυσαρός|adjective-nominative-masculine-singular|vile} τηνικαῦτα{} ἀνεφάνη{ἀναφαίνω|verb-aorist-passive-indicative-third-person-singular|appeared} Μωάμεθ{Μωάμεθ|noun-nominative-masculine-singular|Muhammad}· ἔτι{} δὲ καὶ τὰ περὶ τῆς αἱρέσεως{} τῶν Μονοθελητῶν{Μονοθελητής|noun-genitive-masculine-plural|Monotheletes}, καὶ τῶν ἐπ’ αὐτῇ{} γενομένων, Σεργίου{Σέργιος|noun-genitive-masculine-singular|Sergius} τε καὶ Πύῤῥου{Πύῤῥος|noun-genitive-masculine-singular|Pyrrhus}, Παύλου τε καὶ Πέτρου, Μαξίμου{Μαξίμος|noun-genitive-masculine-singular|Maximus} τε τοῦ θείου{θεῖος|adjective-genitive-masculine-singular|god-bearing} καὶ ὁμολογητοῦ{ὁμολογητής|noun-genitive-masculine-singular|confessor}· περί τε τῆς εὐσεβοῦς{εὐσεβής|adjective-genitive-feminine-singular|pious} βασιλείας Κωνσταντίνου{} τοῦ Πωγωνάτου{Πωγωνάτος|noun-genitive-masculine-singular|Pogonatus [epithet of Constantine II]}· καὶ τὰ κατὰ τὴν ἁγίαν ἕκτην{ἕκτος|adjective-accusative-feminine-singular|sixth} καὶ οἰκουμενικὴν{} σύνοδον{}, καὶ τὰ ἐν αὐτῇ{} πραχθέντα{πράττω|participle-aorist-passive-accusative-neuter-plural|done}, καὶ μετ’{} αὐτὴν{}, ἐπὶ{} Ἰουστινιανοῦ{Ἰουστινιανός|noun-genitive-masculine-singular|Justinian} τοῦ Ῥινοτμήτου{Ῥινοτμήτος|noun-genitive-masculine-singular|Rhinotmetus [epithet of Heraclius]}, καὶ τῶν καθεξῆς{} βασιλέων, ἄχρι{} δὴ{} καὶ αὐτῆς{} ὅλης ἀρχῆς Ἀναστασίου{Ἀναστάσιος|noun-genitive-masculine-singular|Anastasius} τοῦ Δικόρου{Δίκορος|adjective-genitive-masculine-singular|Dicorus [epithet of Anastasius I]} καὶ Θεοδοσίου{} τοῦ Ἀτραμυτηνοῦ{Ἀτραμυτηνός|noun-genitive-masculine-singular|Atramytenus [epithet of Theodosius]} τῶν αὐτοκρατόρων{}.",
+   "english": "But the nineteenth will narrate both Heraclius, his children and grandchildren, and the things that happened under him; also the upheaval of the Persians against us, and the unseated Hymn, and the capture of Jerusalem; and how the vile Muhammad then appeared; further also the affairs concerning the heresy of the Monotheletes, and the things that happened upon it, Sergius and Pyrrhus, Paul and Peter, Maximus the god-bearing and confessor; and concerning the pious empire of Constantine the Pogonatus; and concerning the holy sixth and ecumenical council, and the things done in it, and after it, under Justinian the Rhinotmetus, and the emperors in order, until the whole beginning of the emperors Anastasius the Dicros and Theodosius the Atramytenus.",
+   "reasoning": "One period at 115. Every interior raised point (17·, 32·, 39·, 67·, 75·) joins a noun phrase, a ὡς clause, or an ἔτι member to the περιέξει· member; the ὡς clause (33-39) keeps its verb subordinate; nothing stands alone.",
+   "notes": [
+    [
+     "grammar",
+     "τὸν ἀκαθίστον Ὕμνον is the Akathist Hymn, the hymn sung standing, associated with the deliverance of 626 during the Persian war; the genitive in the enumeration names it."
+    ]
+   ]
+  },
+  {
+   "number": "078",
+   "patrologia_graeca": "145:617B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ἡ μέντοι{} περιοχὴ{} τοῦ εἰκοστοῦ{εἰκοστός|adjective-genitive-masculine-singular|twentieth} τόμου{τόμος|noun-genitive-masculine-singular|volume} ἔσται{} Λέων{λέων|noun-nominative-masculine-singular|Leo} Κόνων{Κόνων|noun-nominative-masculine-singular|Konon [Leo III's original name]} ὁ Ἴσαυρος{Ἴσαυρος|noun-nominative-masculine-singular|Isaurian} καὶ Εἰκονομάχος{Εἰκονομάχος|noun-nominative-masculine-singular|Iconomach}· ὅθεν{} τε ἡ τῶν Εἰκονομάχων{Εἰκονομάχος|noun-genitive-masculine-plural|of the Iconomachs} αἵρεσις{αἵρεσις|noun-nominative-feminine-singular|heresy} ἀνεφύη{ἀναφύω|verb-aorist-passive-indicative-third-person-singular|sprang up}· πρὸς δὲ καὶ ὁ Κοπρώνυμος{Κοπρώνυμος|noun-nominative-masculine-singular|Kopronymos [epithet of Constantine II]} Κωνσταντῖνος{}, καὶ τὰ δι’ αὐτοῦ γεγενημένα{} ἀθέως{ἀθέως|adverb|ungodlyly}·",
+   "english": "But the content of the twentieth volume will be Leo Konon the Isaurian and the Iconomach; whence also the heresy of the Iconomachs sprang up; and also Copronymus Constans, and the things done ungodly through him.",
+   "reasoning": "Split at 147·: the next member (148-167) stands alone with its own finite μεμνήσεται; the ὅθεν clause (129-135) is subordinate and merges.",
+   "notes": [
+    [
+     "lexical",
+     "Κόνων is Leo III's original name; the author appends it to the imperial name. Confirmed against Gibbon and standard sources."
+    ]
+   ]
+  },
+  {
+   "number": "079",
+   "patrologia_graeca": "145:617B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ἐν ταυτῷ{} δὲ καὶ Γερμανοῦ{Γερμανός|noun-genitive-masculine-singular|Germanus}, καὶ τοῦ Δαμασκόθεν{Δαμασκόθεν|adverb|from Damascus [John of Damascus]} Ἰωάννου{}, Στεφάνου{Στέφανος|noun-genitive-masculine-singular|Stephen} τε τοῦ νέου{}, καὶ τῶν λοιπῶν θεομισῶν{θεομισής|adjective-genitive-neuter-plural|god-hating} αὐτοῦ ἔργων, μεμνήσεται{μιμνήσκω|verb-perfect-middle-indicative-third-person-singular|will mention [perfect form with future force]}· καὶ ὡς διεφθάρη{} αὐτός τε καὶ ὁ παῖς{παῖς|noun-nominative-masculine-singular|boy [Leo IV the Khazar]} Λέων{} ὁ ἐκ τῆς Χαζάρας{Χαζάρα|noun-genitive-feminine-singular|Khazar woman} τὴν ἐπωνυμίαν{ἐπωνυμία|noun-accusative-feminine-singular|surname} κεκληρωμένος{κληρόω|participle-perfect-middle-passive-nominative-masculine-singular|having received}.",
+   "english": "In this also will be mentioned Germanus, and John of Damascus, Stephen the Young, and the remaining god-hating works of his; and how he himself and the boy Leo who had received the surname from the Khazar woman were destroyed.",
+   "reasoning": "One member with μεμνήσεται plus the merged ὡς clause (168-183); period at 183.",
+   "notes": [
+    [
+     "grammar",
+     "θεομισῶν agrees with ἔργων (neuter plural); LSJ gives the active sense 'hating God'. αὐτοῦ is taken as Constans II, the nearest masculine singular antecedent."
+    ],
+    [
+     "grammar",
+     "The boy Leo who received the surname from the Khazar woman is Leo IV 'the Khazar', son of Constantine V."
+    ]
+   ]
+  },
+  {
+   "number": "080",
+   "patrologia_graeca": "145:617B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ἔτι συνδιαλήψεται{} καὶ τὰ περὶ τῆς εὐσεβοῦς{} βασιλείας Κωνσταντίνου{} καὶ Εἰρήνης· καὶ τὰ κατὰ τὴν ἁγίαν ἑβδόμην{ἕβδομος|adjective-accusative-feminine-singular|seventh} καὶ οἰκουμενικὴν{} σύνοδον{}· καὶ τῆς τῶν ἁγίων εἰκόνων{εἰκών|noun-genitive-feminine-plural|icons} τιμῆς{τιμή|noun-genitive-feminine-singular|veneration}· πρὸς δὲ Ταρασίου{Τάρασιος|noun-genitive-masculine-singular|Tarasios} καὶ Νικηφόρου{Νικηφόρος|noun-genitive-masculine-singular|Nikephoros}· ἔτι{} δὲ Πλάτωνος{Πλάτων|noun-genitive-masculine-singular|Plato} καὶ Θεοδώρου{Θεόδωρος|noun-genitive-masculine-singular|Theodore} τοῦ Στουδίτου{Στουδίτης|noun-genitive-masculine-singular|Studite}· καὶ τῶν γεγονότων ἐν τούτοις σχισμάτων{}· καὶ ὡς ὁ ἀπὸ{} γενικῶν{γενικός|adjective-genitive-masculine-plural|of the rank-and-file [ὁ ἀπὸ γενικῶν, Nikephoros I]} Νικηφόρος{}, Σταυράκιός{Σταυράκιος|noun-nominative-masculine-singular|Staurakios [son of Nikephoros I]} τε καὶ ὁ Ῥαγκαβὲ{Ῥαγκαβᾶς|noun-nominative-masculine-singular|Rangabe [family name of Michael I]} Μιχαὴλ{Μιχαήλ|noun-nominative-masculine-singular|Michael}, τὸν βίον{} μετήλλαξαν{μεταλλάσσω|verb-aorist-active-indicative-third-person-plural|changed [their lives]}.",
+   "english": "Further he will treat also of the pious empire of Constantine and Irene; and concerning the affairs of the holy seventh and ecumenical council; and concerning the veneration of the icons of the saints; and toward Tarasius and Nikephoros; further also of Plato and Theodore the Studite; and of the schisms that have occurred in these matters; and how Nikephoros of the rank-and-file, and Staurakios, and Rangabe Michael changed their lives.",
+   "reasoning": "συνδιαλήψεται (185) governs all members; the ὡς clause (228-242) keeps μετήλλαξαν subordinate; period at 242.",
+   "notes": [
+    [
+     "lexical",
+     "ὁ ἀπὸ γενικῶν Νικηφόρος is Nikephoros I; the Prosopography of the Byzantine Empire describes his origin as ἀπὸ ἀσηκρητῶν, but the printed γενικῶν is kept as printed."
+    ],
+    [
+     "textual",
+     "Ῥαγκαβὲ is printed with a grave-like mark on the final epsilon; the plate matches the transcription."
+    ],
+    [
+     "grammar",
+     "Σταυράκιος is Staurakios, son and co-emperor of Nikephoros I; with Michael I Rangabe he is one of the three whose lives were 'changed'."
+    ]
+   ]
+  },
+  {
+   "number": "081",
+   "patrologia_graeca": "145:617C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ὁ εἰκοστόπρωτος{εἰκοστόπρωτος|adjective-nominative-masculine-singular|twenty-first [volume]} τὰ κατὰ τὸν δυσσεβῆ{} Λέοντα{} τὸν Ἀρμένιον{Ἀρμένιος|adjective-accusative-masculine-singular|Armenian} διηγήσεται{}· ὅπως{} τε ἡ δευτέρα{δεύτερος|adjective-nominative-feminine-singular|second} γέγονεν εἰκονομαχία{εἰκονομαχία|noun-nominative-feminine-singular|iconoclasm}· καὶ τίς ὁ ταύτης πατήρ· καὶ ὡς ὑπερόριος{ὑπερόριος|adjective-nominative-masculine-singular|from abroad} διὰ ταύτην ὁ πατριάρχης{πατριάρχης|noun-nominative-masculine-singular|patriarch} Νικηφόρος{} ἐγένετο{}, καὶ ὁ Στουδίτης{Στουδίτης|noun-nominative-masculine-singular|Studite} Θεόδωρος{}, καὶ ἄλλα πλεῖστοι{}· περὶ τὰ τῆς βασιλείας τοῦ Ἀμορέου{Ἀμορεύς|noun-genitive-masculine-singular|Amorian [Michael II] [printed genitive -έου]} Μιχαὴλ{}, καὶ περὶ Μεθοδίου{Μεθόδιος|noun-genitive-masculine-singular|Methodios} τοῦ πατριάρχου{πατριάρχης|noun-genitive-masculine-singular|patriarch}· καὶ τὰ ἐν τῇ βασιλείᾳ Θεοφίλου{Θεόφιλος|noun-genitive-masculine-singular|Theophilos} πραχθέντα{}· καὶ τῆς παῤῥησίας{παῤῥησία|noun-genitive-feminine-singular|parrhesia} τῶν τηνικαῦτα{} ἁγίων ἀνδρῶν, τῶν γραπτῶν{γραπτός|adjective-genitive-masculine-plural|written [the documented ones]} μάλιστα{}, καὶ Μεθοδίου{} τοῦ ἱεροῦ, καὶ Ἰωσὴφ{Ἰωσήφ|noun-nominative-masculine-singular|Joseph} τοῦ ὑμνογράφου{ὑμνογράφος|noun-genitive-masculine-singular|hymnographer}· καὶ ὡς ἐν τέλει{} δενόμενος{δενόμενος|participle-present-middle-nominative-masculine-singular?|meeting his end [printed δενόμενος; no lexicon entry]} ὁ Θεόφιλος{Θεόφιλος|noun-nominative-masculine-singular|Theophilos}, ταῖς ἱεραῖς{ἱερός|adjective-dative-feminine-plural|holy} εἰκόσι{εἰκών|noun-dative-feminine-plural|icons} προσέθετο{προστίθημι|verb-aorist-middle-indicative-third-person-singular|drew near}.",
+   "english": "The twenty-first will narrate the affairs concerning impious Leo the Armenian; how the second iconoclasm has come to be; and who its father; and how the patriarch Nikephoros became from abroad because of this, and the Studite Theodore, and very many others; concerning the affairs of the empire of Michael the Amorian, and concerning Methodios the patriarch; and the things done in the empire of Theophilos; and the parrhesia of the holy men of that time, especially the written ones, and of Methodios the hieros, and of Joseph the hymnographer; and how Theophilos, meeting his end, drew near to the holy icons.",
+   "reasoning": "One period at 327. The verbless rhetorical question (259-263) does not stand alone; the ὅπως and ὡς clauses (253-258, 264-279, 317-327) are subordinate; the noun phrases merge.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints the genitive Ἀμορέου; the expected forms are Ἀμορέως from Ἀμορεύς or Ἀμορίου from Ἀμόρειος; kept as printed."
+    ],
+    [
+     "textual",
+     "δενόμενος has no lexicon entry; the context requires 'meeting his end'; the parse is marked uncertain and the printed form kept."
+    ],
+    [
+     "grammar",
+     "γραπτῶν and ῥησίας are line-end hyphen joins on the plate (γρα-/πτῶν, παρ-/ῥησίας); the joins are unambiguous."
+    ]
+   ]
+  },
+  {
+   "number": "082",
+   "patrologia_graeca": "145:617D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Τῷ δὲ εἰκοστῷ{εἰκοστός|adjective-dative-masculine-singular|twentieth} δευτέρῳ{δεύτερος|adjective-dative-masculine-singular|second} ἔσται{} διηγουμένῳ{}, ὅσα{} ἐπὶ{} Μιχαὴλ{} καὶ Θεοδώρας{Θεοδώρα|noun-genitive-feminine-singular|Theodora [the empress]} τῆς ἁγίας αὐτοῦ μητρὸς τῇ Ἐκκλησίᾳ{} ἐπράχθη{}·",
+   "english": "And to the twenty-second, as it is narrated, will belong the things done in the church under Michael and Theodora his holy mother.",
+   "reasoning": "Split at 345·: the next member (346-352) stands alone with its own finite ἐγένετο; the ὅσα clause (334-345) is subordinate.",
+   "notes": []
+  },
+  {
+   "number": "083",
+   "patrologia_graeca": "145:617D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "καὶ ἡ ἀναστήλωσις{ἀναστήλωσις|noun-nominative-feminine-singular|restoration} τῶν ἁγίων εἰκόνων{εἰκών|noun-genitive-feminine-plural|icons} ἐγένετο{}· περί τε Ἰωαννικίου{Ἰωαννίκιος|noun-genitive-masculine-singular|Ioannikios} τοῦ μεγάλου{}, καὶ τῆς διακρίσεως{διάκρισις|noun-genitive-feminine-singular|discernment} Μεθοδίου{}, καὶ τῆς τῶν ἀνιέρων{ἀνιέρως|adjective-genitive-masculine-plural|without priests [obscure]} καθαιρέσεως{καθάιρεσις|noun-genitive-feminine-singular|deposition} ἱερέων{ἱερεύς|noun-genitive-masculine-plural|priests}, καὶ τῶν τότε σχισμάτων{}· περί τε Λιζικιανῶν{Λιζικιανός|noun-genitive-masculine-plural|Lizikians [sect]} καὶ Μανιχαίων{Μανιχαῖος|noun-genitive-masculine-plural|Manichaeans}· καὶ ὡς τὸ τῶν Βουλγάρων{Βούλγαρος|noun-genitive-masculine-plural|Bulgars} ἔθνος{ἔθνος|noun-nominative-neuter-singular|nation} τὸν Χριστιανισμὸν{} προσεδέξατο{προσδέχομαι|verb-aorist-middle-indicative-third-person-singular|received}· ἔτι{} δὲ καὶ περὶ Ἰγνατίου{Ἰγνάτιος|noun-genitive-masculine-singular|Ignatios} καὶ Φωτίου{Φώτιος|noun-genitive-masculine-singular|Photios} τῶν πατριαρχῶν{πατριάρχης|noun-genitive-masculine-plural|patriarchs}· καὶ τὰ μεταξὺ{μεταξύ|adverb|between} τῶν δύο τούτων συμβάντα{}· καὶ τὰ μέσον{μέσος|adjective-accusative-neuter-singular|between [τὰ μέσον]} Φωτίου{} καὶ Νι-{Νικηφόρος|noun-genitive-masculine-singular|Nikephoros [word broken at the page end]}",
+   "english": "And the restoration of the holy icons has occurred; also concerning Ioannikios the Great, and the discernment of Methodios, and the deposition of the priests without priests, and the schisms of that time; also concerning the Lizikians and the Manichaeans; and how the nation of the Bulgars received Christianity; further also concerning the patriarchs Ignatios and Photios; and the things that have happened between these two; and the things between Photius and Ni-",
+   "reasoning": "ἐγένετο (352) is the finite main verb; every following member (noun phrases, the ὡς clause with subordinate προσεδέξατο) merges; the page breaks mid-word at 407 (Νι-) and continues onto n314.",
+   "notes": [
+    [
+     "textual",
+     "The page breaks mid-word at Νι- (token 407); the completion is on n314 and the lemma Nikephoros is a provisional guess."
+    ],
+    [
+     "grammar",
+     "τῶν ἀνιέρων καθαιρέσεως ἱερέων is obscure; rendered 'the deposition of the priests without priests'; the lemma is taken as ἀνιέρως."
+    ]
+   ]
   }
  ]
 }

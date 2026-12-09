@@ -298,3 +298,41 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
   065–076 checked/probable. Builder and checker pass with 0 problems; the
   chapter now carries 77 sentences (75 checked, 2 drafted: 006 and 019;
   confidence 25 secure / 50 probable / 2 doubtful).
+
+## 2026-12-08 — n313 (chapter 1, sentences 077–083)
+
+- Scope: n313 appends 077–083; 083 breaks mid-word at `Νι-` (token 407) and
+  continues onto n314. Periods fall at n313:115/183/242/327; the page ends
+  mid-word.
+- Split rule as locked in n310: 077 merges every interior raised point into
+  `περιέξει·` (noun phrases, ὡς clauses, ἔτι members); 078 splits at 147·
+  (next member has μεμνήσεται); 079 one member plus merged ὡς clause; 080 all
+  members under συνδιαλήψεται, ὡς clause merged; 081 merges (the verbless
+  `τίς ὁ ταύτης πατήρ` does not stand alone); 082 splits at 345· (next member
+  has ἐγένετο); 083 merges (all noun phrases and subordinate ὡς clauses).
+- Refs: 077 = 617A; 078–080 = 617B (the B marker sits at the line of Ἡ μέντοι
+  περιοχή); 081 = 617C; 082–083 = 617D (the D marker sits at the line of Τ δὲ
+  εἰκοστ δευτέρῳ). Plate-verified this pass.
+- Plate confirmations: Κόνων prints as transcribed (Leo III's original name,
+  per Gibbon and standard sources — no crux); Ἀμορέου prints -έου in a genitive
+  chain (expected -έως/-ίου; textual note); δενόμενος prints without a lexicon
+  entry (parse marked `?`, textual note); Ῥαγκαβὲ keeps its grave-like mark;
+  γραπτῶν and ῥησίας and Χριστιανισμὸν are unambiguous line-end hyphen joins.
+- Lemma and parse decisions: 38 ἀνεφάνη and 135 ἀνεφύη → verb-aorist-passive
+  (the passive aorist stems ἀνεφαν-/ἀνεφυ-, cf. Perseus ἀνεφύησαν); 167
+  μεμνήσεται → μιμνήσκω perfect with future force; 242 μετήλλαξαν → μεταλλάσσω
+  per the committed 075 precedent; 164 θεομισῶν → θεομισής (LSJ active "hating
+  God") agreeing with ἔργων; 27 ἀκαθίστου → the Akathist Hymn (grammar note);
+  232 γενικῶν kept as printed with a lexical note (PBE: ἀπὸ ἀσηκρητῶν for
+  Nikephoros I); 234 Σταυράκιος = Staurakios son of Nikephoros I; 407 Νι- gets
+  a provisional lemma Νικηφόρος flagged in the gloss (n314 completes).
+- Bare kf rows (15 added, 221 total): the four γίνομαι forms γενόμενα /
+  γενομένων / γεγονότων / γέγονεν under γίνομαι, Παύλου→Παῦλος, βασιλείας and
+  βασιλείᾳ→βασιλεία, ἀρχῆς→ἀρχή, λοιπῶν→λοιπός, Εἰρήνης→εἰρήνη, ἄλλα→λλος,
+  τίς→τις, πατήρ→πατήρ, μητρὸς→μήτηρ, Ἐκκλησίᾳ→ἐκκλησία.
+- Classification of the 408 n313 tokens: 63 repeats, 221 bare via table, 124
+  annotations (including in-run repeats of Λέων, εὐσεβοῦς, βασιλείας,
+  πραχθέντα, Μεθοδίου, Μιχαήλ, Φωτίου); zero gaps at generation. 077–083
+  checked/probable. Builder and checker pass with 0 problems; the chapter now
+  carries 84 sentences (82 checked, 2 drafted: 006 and 019; confidence 25
+  secure / 57 probable / 2 doubtful).
