@@ -425,3 +425,54 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Tables: status.tsv chapter-1 row to checked with 3150 Greek tokens; 18 rows
   added to names.tsv and 6 to glossary.tsv; the chapter-1 digest regenerated
   for 000-090 (864 lemma annotations), its constructions list extended.
+
+## 2026-12-09 — n314–n316 (chapter 2, sentences 000–024)
+
+- Scope: the title at n314 line 5 is sentence 000; the body runs from n314
+  line 6 to `αὐτάρκως εἰρήσθω.` at n316:246, before ΚΕΦΑΛ. Γ΄. The stream is
+  n314 lines idx 4–5, n315 idx 0–1 (the two file lines are one Greek column,
+  printed page 621), and n316 idx 0. 25 sentences, 000–024.
+- Plate geometry settled by pixel measurement. PG numbers the columns of these
+  spreads individually — [Latin 619 | Greek 620], [Greek 621 | Latin 622],
+  [Latin 623 | Greek 624] — and the band letters sit in the inner, gutter-side
+  margin of the Greek column, not the outer one. Measured letter lines: on 621,
+  A at line 1, B at the `ἐπαφήσομεν· μᾶλλον` line, C at the `μεθ᾽ ὧν` line, D
+  at the `Περὶ μὲν δὴ` line; on 624, A at line 1, B at line 17 (`τῆς εἰς
+  Χριστὸν`), C at line 32 (`τερος, κἂν`). References: 000–002 620D, 003–005
+  621A, 006–010 621B, 011 621C, 012–014 621D, 015–019 624A, 020–024 624B. A
+  sentence starting above a letter keeps the previous band (010, 024); 014 and
+  024 run past a page or band edge and keep their starting band.
+- Quotation region: 007 merges `ἡμν δ᾽ ἀπόχρη…` with John 1:1, the ὡς-clause
+  being dependent apposition, and ends at the period after Λόγος; 008 is John
+  1:3 alone, detached by that period and ending at the raised point after
+  γέγονε where Nikephoros's discourse resumes. Raised points interior to a
+  quotation do not split. Scripture notes for John 1:1 and 1:3.
+- Split rulings under the n308/n310 rule: `Ὁ δ᾽ αὖ … προστιθεὶς ἦν·` ends a
+  sentence; `καί γε λόγος ἀρχαῖος αἰρεῖ … κληρώσασθαι· εἴ γε … χρηματίζων τὰ
+  κρείττονα.` is one sentence; verbless members merge (`Θεὸν καὶ αὐτὸ τέλειον …
+  ταυτοδύναμον·`, `τὰ τρία ἕν·`, `μία φύσις … δύναμις·`, `καὶ τὸ ὁριώμενον
+  σύμπαν·`, `τό τε ψυχῇ καὶ μὴ χρώμενον.`); members with a finite verb split
+  (`σύναμα δὲ … ἐκπορευτῶς·`, `μεθ᾽ ὧν … ὄντα·`, `καὶ ὡς ὢν ἀεὶ Θεὸς …
+  γεννᾷ … διάνοιαν·`).
+- Readings kept as printed, with textual notes: `τῳ` (Migne's error for τῷ;
+  the plate shows it without the circumflex), `κατονομάζουσα` (the letter after
+  κατονομά- is X-like; the sense requires ζ; the second OCR read κυ), `αἰρεῖ`
+  (accent and breathing illegible at the scan; the second OCR read αἱρεῖ),
+  `προβάλλεδ᾽` (= προβάλλει δ᾽, δ elided; the note sits on 010), `ὁριώμενον` (011; probably a misprint for ὁρώμενον, kept as printed), `οἵ` (016; printed with a rough breathing and acute where a smooth breathing is required), and `ὡσανεῖ` (018; a varia on the final iota, the plate inconclusive). `παντί` keeps its acute,
+  plate-confirmed; the grave-to-acute fix stands.
+- Transcription fixes applied to the scan files, which git ignores, so they
+  show in no diff: n315 `οἷονέι`→`οἱονεί` (the plate shows a bare rough breathing on the second iota and no circumflex; both OCRs read U+1F31, and the corpus attests οἱονεί 1759x against the circumflex variant οἷονει 3x), a stray U+18A0→`ἤ`, `ἐπεξίῳ`→
+  `ἐπεξίοι`, `αὐτάρχης`→`αὐτάρκης`; n316 `Πατρικήν` confirmed against the
+  plate. Each verified present on disk after the fix.
+- Glossary cross-check before commit: every glossary term was stem-matched
+  against the chapter's Greek. One departure, noted: γέννησις in 003 is rendered
+  'generation' of the Son's beginningless and pre-eternal origin, where the
+  glossary fixes 'birth' for the nativity at book 1 chapter 13 (lexical note, per
+  CONVENTIONS §5). Λόγος keeps the glossary's 'Word': 009 'the true God, the
+  Word' and 024 'the Word with us', correcting an earlier 'Logos'; lower-case
+  λόγος in 004, 006, 013, 019 renders 'discourse' or 'word' by context, as the
+  glossary's own reason column allows. Ἐν ἀρχῇ in 007 is 'in the beginning', the
+  temporal sense the glossary allows for ἀρχή; the remaining ἀρχ- hits are
+  compounds (ἀρχαιότητος, ἀρχηγός, ἄναρχος, ἀρχαῖος), different words. εὐσέβεια
+  in 017 keeps 'piety'; τὰ καθ' ἡμᾶς and τὸ Θεῖον occur only adjectivally, not
+  as the fixed substantives.

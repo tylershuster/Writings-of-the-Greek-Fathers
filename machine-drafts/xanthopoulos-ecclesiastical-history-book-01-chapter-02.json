@@ -1,0 +1,311 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 2,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.2",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 2",
+ "description": "Patrologia Graeca 145, columns 620D-624B. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n314-n316). This chapter is complete: it holds the chapter heading and all twenty-five sentences, 000-024. The chapter runs to roughly 675 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:620D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Περὶ τῆς ἀρχαιότητος{ἀρχαιότης|noun-genitive-feminine-singular|antiquity, ancient origin} τοῦ καθ᾽ ἡμᾶς{ἐγώ|pronoun-accusative-masculine-plural|us} τῶν Χριστιανῶν{Χριστιανός|noun-genitive-masculine-plural|Christians} δόγματος,{δόγμα|noun-genitive-neuter-singular|doctrine, teaching} καὶ περὶ θεολογίας{θεολογία|noun-genitive-feminine-singular|theology, discourse about God} καὶ ἀϊδιότητος{ἀιδιότης|noun-genitive-feminine-singular|eternity} τοῦ Υἱοῦ·{υἱός|noun-genitive-masculine-singular|Son} καὶ ὡς τοῖς πρὸ{πρό|preposition|before [with genitive]} τοῦ νόμου{νόμος|noun-genitive-masculine-singular|law} καὶ ἐν τῷ νόμῳ{νόμος|noun-dative-masculine-singular|law} θεοφιλέσι{θεοφιλής|adjective-dative-masculine-plural|God-loving, pious} τὸ κατὰ Χριστὸν προέγνωστο{προγιγνώσκω|verb-pluperfect-middle-indicative-third-person-singular?|had been foreknown [obscure; tense uncertain]} μυστήριον.{μυστήριον|noun-nominative-neuter-singular|mystery}",
+   "english": "On the antiquity of the doctrine of the Christians in our time, and on the theology and eternity of the Son; and how to the God-loving men before the law and under the law the mystery concerning Christ had been foreknown.",
+   "reasoning": "Chapter heading in two members joined by καί. καθ᾽ ἡμᾶς governs the accusative and means 'in our time'. θεολογίας is 'discourse about God', where Lang has divinitate. ὡς opens an indirect question depending on the heading; προέγνωστο is pluperfect, its tense flagged uncertain in the annotation. τοῖς … θεοφιλέσι is dative of the persons to whom the mystery was foreknown; πρὸ τοῦ νόμου καὶ ἐν τῷ νόμῳ = 'before the law and under the law' (Lang: ante legem et post legem latam).",
+   "notes": []
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:620D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Τὸ μὲν οὖν τὰ Χριστιανῶν{Χριστιανός|noun-genitive-masculine-plural|Christians} ἀρχαιολογεῖν,{ἀρχαιολογέω|infinitive-present-active|to trace the antiquity of} τίνες{τίς|pronoun-nominative-masculine-plural|who, what sort of men [lemma corrected from τίνω]} ὄντες,{εἰμί|participle-present-active-nominative-masculine-plural|being} καὶ ὅθεν,{ὅθεν|adverb|from where} καὶ ὅπως ἐπὶ τόσον{τόσος|adjective-accusative-neuter-singular|to such an extent [adverbial]} τὸ κατ᾽{κατά|preposition|according to, concerning [elided]} αὐτοὺς ἐπιδέδωκε,{ἐπιδίδωμι|verb-perfect-active-indicative-third-person-singular|has handed down, has set forth} καὶ εἰς τόδε{ὅδε|pronoun-accusative-neuter-singular|this [εἰς τόδε: to this point]} προελήλυθε{προέρχομαι|verb-perfect-active-indicative-third-person-singular|has come, has advanced} δόξης, ἄκαιρόν{ἄκαιρος|adjective-accusative-neuter-singular|unseasonable, untimely} τε καὶ ἄλλως{ἄλλως|adverb|moreover, otherwise} περιττὸν{περισσός|adjective-accusative-neuter-singular|superfluous} οἶμαι{οἴομαι|verb-present-middle-indicative-first-person-singular|I think, I suppose [lemma corrected from οἴμη]} τῷ παρόντι{πάρειμι|participle-present-active-dative-neuter-singular|present [τῷ παρόντι: at the present]} διερευνᾶσθαι,{διερευνάω|infinitive-present-middle|to investigate thoroughly} τῶν ἱερῶν{ἱερός|adjective-genitive-neuter-plural|holy, sacred [lemma corrected from ἱερά]} λογίων{λόγιον|noun-genitive-neuter-plural|oracles, sacred sayings} καὶ πράξεων,{πρᾶξις|noun-genitive-feminine-plural|deeds, actions} καὶ μυρίων{μυρίος|adjective-genitive-neuter-plural|many, countless [lemma corrected from μύρω]} ἄλλων τῶν καθεξῆς,{καθεξῆς|adverb|following in order, successive} διαῤῥηδὴν{διαῤῥηδής|adverb|frankly, openly [obscure adverbial form]} ταῦτα μετ᾽{μετά|preposition|with, after [elided; with genitive: with; with accusative: after]} ἀκριβείας{ἀκρίβεια|noun-genitive-feminine-singular|accuracy [μετ' ἀκριβείας: carefully]} διεξιόντων,{διέξειμι|participle-present-active-genitive-masculine-plural|running through, traversing} ὡς ἄνωθέν{ἄνωθεν|adverb|from above, from the beginning} τε καὶ ἐξαρχῆς,{ἐξαρχῆς|adverb|from the beginning, at first [obscure]} καὶ ὁμοῦ{ὁμοῦ|adverb|at the same time, together [lemma corrected from ὁμός]} ταῖς τοῦ κόσμου{κόσμος|noun-genitive-masculine-singular|world} κρηπῖσι,{κρηπίς|noun-dative-feminine-plural|foundations, bases} τὸ ἡμέτερον{ἡμέτερος|pronoun-nominative-neuter-singular|our} δόγμα{δόγμα|noun-nominative-neuter-singular|doctrine, teaching} συγκατεβλήθη·{συγκαταβάλλω|verb-aorist-passive-indicative-third-person-singular|was laid down together, was settled [obscure]}",
+   "english": "But to trace the antiquity of the Christians — who they were, and whence, and how to such an extent what concerning them was set forth has prevailed, and has advanced to this repute of glory — I think unseasonable and moreover superfluous at the present, since the holy oracles and deeds, and the myriad other things in their order, run through these matters openly and with precision, [showing] that from above and from the beginning, and together with the very foundations of the world, our doctrine was laid down;",
+   "reasoning": "Infinitive subject (ἀρχαιολογεῖν … διερευνᾶσθαι) with predicate ἄκαιρόν … περιττὸν οἶμαι. τίνες ὄντες = 'who they were'. ὅπως ἐπὶ τόσον … ἐπιδέδωκε: ἐπιδέδωκε is pluperfect, rendered here intransitively ('has prevailed'). The genitive absolute (ἱερῶν λογίων … διεξιόντων) gives the cause; ὡς then introduces the content of their witness: our doctrine was laid down (συγκατεβλήθη, aorist passive) together with the world's foundations. διαῤῥηδὴν is an obscure adverb, 'openly, frankly'.",
+   "notes": []
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:620D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "μᾶλλον δὲ καὶ χρόνου ἐπέκεινα{ἐπέκεινα|preposition|beyond [with genitive]} καὶ αἰῶνος{αἰών|noun-genitive-masculine-singular|age, eternity} ἦν· εἴ{εἰ|conjunction|if [printed εἴ with rough breathing]} γε{γε|particle|indeed, at least} χρὴ{χρή|verb-present-active-indicative-third-person-singular|it is necessary [impersonal]} πρὸς τὸν ἀρχηγὸν{ἀρχηγός|noun-accusative-masculine-singular|author, pioneer, leader} τῆς πίστεως ἡμῶν{ἐγώ|pronoun-genitive-masculine-plural|of us} ἀφορᾶν{ἀφοράω|infinitive-present-active|to look toward, contemplate} Θεὸν Λόγον, τὸν Κύριον{κύριος|noun-accusative-masculine-singular|Lord} ἡμῶν{ἐγώ|pronoun-genitive-masculine-plural|of us} Ἰησοῦν Χριστόν.",
+   "english": "but rather it was even beyond time and beyond age; for if indeed it is needful to look to the Author of our faith, God the Word, our Lord Jesus Christ.",
+   "reasoning": "μᾶλλον δὲ strengthens the preceding: the doctrine is not merely as old as the world's foundations but beyond time and age itself. εἴ γε introduces a grounding condition; χρὴ is impersonal ('it is needful'). ἀφορᾶν πρὸς τὸν ἀρχηγόν = 'to look to the Author'; the apposition Θεὸν Λόγον, τὸν Κύριον ἡμῶν Ἰησοῦν Χριστόν names that Author. Lang: si quidem ad ducem auctoremque fidei nostrae Deum Verbum Dominum nostrum Christum respicere oporteat.",
+   "notes": []
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:621A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Διττοῦ{διττός|adjective-genitive-neuter-singular|twofold [variant of διπλός; agrees with μυστηρίου; Lang: duplex]} γὰρ ὄντος{εἰμί|participle-present-active-genitive-neuter-singular|being [genitive absolute with μυστηρίου]} τοῦ κατ᾽{κατά|preposition|according to, concerning [elided]} αὐτὸν μυστηρίου,{μυστήριον|noun-genitive-neuter-singular|mystery} καὶ τοῦ μὲν οἱονεί{οἱονεί|adverb|as it were [standard adverb; attested 1759x in the corpus; Lang: tanquam]} τινος{τις|pronoun-genitive-feminine-singular|of a certain [agreeing with κεφαλῆς]} κεφαλῆς{κεφαλή|noun-genitive-feminine-singular|head} ἐγνωσμένου,{γιγνώσκω|participle-perfect-middle-passive-genitive-neuter-singular|having been known} ὅσα{ὅσος|pronoun-nominative-neuter-plural|as many things as} γε{γε|particle|indeed, at least} περὶ τὴν ἄναρχον{ἄναρχος|adjective-accusative-feminine-singular|beginningless [agreeing with γέννησιν]} αὐτοῦ καὶ προαιώνιον{προαιώνιος|adjective-accusative-feminine-singular|pre-eternal [agreeing with γέννησιν]} γέννησιν{γέννησις|noun-accusative-feminine-singular|generation, begetting} ἀνατρέχει·{ἀνατρέχω|verb-present-active-indicative-third-person-singular|reverts, refers [to]} τοῦ δὲ, ὡς ἂν τις{τις|pronoun-nominative-masculine-singular|someone, anyone} εἴποι,{λέγω|verb-aorist-active-optative-third-person-singular|he might say [lemma corrected from εἶπον]} ὑστέρου{ὕστερος|adjective-genitive-neuter-singular|later [substantive; contrasting with the former head]} καὶ τελευταίου,{τελευταῖος|adjective-genitive-neuter-singular|last [substantive]} ὅσα{ὅσος|pronoun-nominative-neuter-plural|as many things as} περὶ τὴν κάτω{κάτω|adverb|down, below [adverbial; lemma corrected from κάτος]} καὶ ἐν ὑστέρῳ{ὕστερος|adjective-dative-neuter-singular|later [substantive; ἐν ὑστέρῳ τῶν χρόνων: in later times]} τῶν χρόνων ἐκ παρθένου{παρθένος|noun-genitive-feminine-singular|virgin [ἐκ παρθένου: from a virgin]} σάρκωσιν,{σάρκωσις|noun-accusative-feminine-singular|incarnation, taking of flesh} περίγειόν{περίγειος|adjective-accusative-neuter-singular?|surrounding, adjacent [obscure; modifies πολιτείαν καὶ ἀγωγήν]} τε πολιτείαν{πολιτεία|noun-accusative-feminine-singular|polity, civil condition} καὶ ἀγωγήν·{ἀγωγή|noun-accusative-feminine-singular|way of life, conduct} τὰ μὲν πρῶτα{πρῶτος|adjective-accusative-neuter-plural|first [τὰ πρῶτα: the first things; lemma corrected from πρότερος]} λέγειν{λέγω|infinitive-present-active|to speak} τε καὶ διακριβολογεῖσθαι{διακριβολογέομαι|infinitive-present-middle|to reason disputationally, discuss carefully} ἥκιστά{ἥκιστα|adverb|least of all [printed ἥκιστά; Lang: minime; sense contested]} γε{γε|particle|indeed, at least} προσῆκον{προσήκω|participle-present-active-accusative-neuter-singular?|fitting, appropriate [syntax difficult]} παρέστη·{παρίστημι|verb-aorist-active-indicative-third-person-singular|stood by, presented itself, was at hand}",
+   "english": "For the mystery concerning him being twofold — and one, as it were, of a certain head being acknowledged, to which revert as many things indeed as concern his beginningless and pre-eternal generation; the other, as one might say, later and last, to which belong as many things as pertain to the taking of flesh from a Virgin in the lower world and in later times, and to the neighboring commonwealth and manner of life — to speak of and to discuss these first things presented themselves as least of all fitting;",
+   "reasoning": "Genitive absolute (Διττοῦ … ὄντος μυστηρίου) with two members. τοῦ μὲν … κεφαλῆς ἐγνωσμένου: 'one, as it were, of a certain head being acknowledged'; ὅσα … ἀνατρέχει = 'as many things as revert to' his beginningless and pre-eternal generation (γέννησιν is rendered 'generation' where the glossary fixes 'birth' for the nativity at book 1 chapter 13 — a departure, so a lexical note). τοῦ δὲ … ὑστέρου καὶ τελευταίου: the second, 'later and last'. περίγειόν is obscure and modifies πολιτείαν καὶ ἀγωγήν, 'the neighboring commonwealth and manner of life'. The conclusion (τὰ μὲν πρῶτα … παρέστη): to discuss the first things ἥκιστά γε προσῆκον παρέστη, 'presented itself as least of all fitting' (Lang: minime persequi … convenit).",
+   "notes": [
+    [
+     "lexical",
+     "γέννησις is fixed as 'birth' for the nativity at book 1 chapter 13; here, of the Son's beginningless and pre-eternal origin, it is rendered 'generation'."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:621A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "περὶ γὰρ ἐκείνων εἴ{εἰ|conjunction|if [printed εἴ with rough breathing]} τις{τις|pronoun-nominative-masculine-singular|someone, anyone} ἐπεξίοι,{ἐπέξειμι|verb-present-active-optative-third-person-singular|he should go over, treat of [with περί]} ὁ λόγος πάρεργον{πάρεργον|noun-nominative-neuter-singular|by-work, subsidiary task [predicate with ὤν]} ὤν,{εἰμί|participle-present-active-nominative-masculine-singular|being [agreeing with ὁ λόγος]} πλέον{πολύς|adjective-accusative-neuter-singular|greater, more [comparative agreeing with ἔργον; lemma corrected from πλέος]} ἂν ἔργον{ἔργον|noun-accusative-neuter-singular|task, work [lemma corrected from ἔργνυμι]} ἤ{ἤ|conjunction|than [comparative particle after πλέον; printed with smooth breathing]} ὧν ἕνεκα{ἕνεκα|preposition|for the sake of, on account of [with genitive]} λέγειν{λέγω|infinitive-present-active|to speak} προὔθετο{προτίθημι|verb-aorist-middle-indicative-third-person-singular|set before, proposed [middle; aorist and imperfect homographic]} παράσχοι.{παρέχω|verb-aorist-active-optative-third-person-singular|should supply, afford [with ἄν]}",
+   "english": "For if any one should treat of those things, the discourse, being a by-work, would supply more work than the very business for the sake of which it proposed to speak.",
+   "reasoning": "Condition εἴ τις ἐπεξίοι (peri with genitive, 'treat of'). ὁ λόγος πάρεργον ὤν: the discourse, being a by-work. πλέον ἂν ἔργον … παράσχοι ἤ: 'would supply more work than'; ὧν ἕνεκα λέγειν προὔθετο = 'for the sake of which things it proposed to speak' (προὔθετο, middle, aorist or imperfect homographic). The syntax of the comparison is left as printed.",
+   "notes": []
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:621A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ἐπεὶ{ἐπεί|conjunction|since, when} γὰρ οὐ χρόνῳ, ἀλλ᾽{ἀλλά|conjunction|but [elided]} οὐδ᾽{οὐδέ|conjunction|and not, nor [elided]} αἰῶνι{αἰών|noun-dative-masculine-singular|age, eternity} μεσίτῃ{μεσίτης|noun-dative-masculine-singular|mediator, go-between [with γενέσθαι]} ἐκείνοις γενέσθαι{γίγνομαι|infinitive-aorist-middle|to become, to come to pass} ξυνέπεσεν,{συμπίτνω|verb-aorist-active-indicative-third-person-singular|fell to [one's] lot, happened [with dative]} οὐδέ τινι{τις|pronoun-dative-masculine-singular|to someone} παρεῖναι{πάρειμι|infinitive-present-active|to be present} καὶ θεᾶσθαι{θεάομαι|infinitive-present-middle|to behold, contemplate [deponent middle]} καὶ διηγεῖσθαι{διηγέομαι|infinitive-present-middle|to narrate, set forth [deponent middle]} ἐξεχωρήθη{ἐκχωρέω|verb-aorist-passive-indicative-third-person-singular|withdrew, departed [passive; syntax difficult]} τὰ ὑπὲρ ἔννοιαν{ἔννοια|noun-accusative-feminine-singular|conception, understanding [ὑπὲρ ἔννοιαν: beyond conception]} δρώμενα,{δράω|participle-present-middle-passive-accusative-neuter-plural?|things being done [case and syntax uncertain]} ταῦτα μὲν τῷ ἀκινδύνῳ{ἀκίνδυνος|adjective-dative-neuter-singular?|safe, without danger [τῷ ἀκινδύνῳ τῆς σιωπῆς: by the safe way of silence]} τῆς σιωπῆς{σιωπή|noun-genitive-feminine-singular|silence [lemma corrected from σιωπάω]} τιμᾶν{τιμάω|infinitive-present-active|to honour} ἐπαφήσομεν·{ἐπαφάω|verb-future-active-indicative-first-person-plural|we shall touch upon}",
+   "english": "For since those things did not come to pass in time, nor in any intervening age, nor was it allotted to anyone to be present and to behold and to narrate the doings beyond thought, we shall honor these by the safe way of silence;",
+   "reasoning": "Ἐπεὶ γὰρ opens the reason. ξυνέπεσεν with dative (ἐκείνοις χρόνῳ, αἰῶνι μεσίτῃ): 'those things did not come to pass in time, nor in any intervening age'. ἐξεχωρήθη is a difficult passive; rendered 'it was allotted'. τὰ ὑπὲρ ἔννοιαν δρώμενα: 'the doings beyond thought' (δρώμενα, case and syntax uncertain). ταῦτα μὲν … τιμᾶν ἐπαφήσομεν: 'we shall honor these by the safe way of silence' (τῷ ἀκινδύνῳ τῆς σιωπῆς, dative of means).",
+   "notes": []
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:621B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "μᾶλλον δὲ μηδὲ{μηδέ|conjunction|and not, nor [printed with varia; standard spelling μηδέ]} πολυπραγμονεῖν{πολυπραγμονέω|infinitive-present-active|to be busy with many things, to be curious} ταῖς ἐννοίαις{ἔννοια|noun-dative-feminine-plural|thoughts, notions [ταῖς ἐννοίαις ἡμῶν: in our thoughts]} ἡμῶν{ἐγώ|pronoun-genitive-masculine-plural|of us} τὰ τοιαῦτα{τοιοῦτος|pronoun-accusative-neuter-plural|such things [τὰ τοιαῦτα]} σφοδρῶς{σφοδρῶς|adverb|earnestly, vehemently} ἐπιτάξομεν,{ἐπιτάσσω|verb-future-active-indicative-first-person-plural|we shall command, order} ἅτε{ἅτε|conjunction|since, because} νοῦ{νοῦς|noun-genitive-masculine-singular|mind [lemma corrected from νέομαι]} καὶ λόγου καὶ διανοίας{διάνοια|noun-genitive-feminine-singular|thought, intention} ὑπέρτερα·{ὑπέρτερος|adjective-accusative-neuter-plural|higher, above [comparative with genitive; agrees with τὰ τοιαῦτα; lemma corrected from ὑπέρ]}",
+   "english": "rather we shall strictly enjoin not to busy our thoughts with such things, since they are above mind and word and understanding;",
+   "reasoning": "μᾶλλον δὲ … μηδὲ: 'rather … not even'. πολυπραγμονεῖν ταῖς ἐννοίαις ἡμῶν τὰ τοιαῦτα: 'to busy our thoughts with such things'. σφοδρῶς ἐπιτάξομεν: 'we shall strictly enjoin'. ἅτε … ὑπέρτερα: 'since they are above' mind, word and understanding (comparative with genitive). μηδὲ is printed with varia; standard spelling μηδέ.",
+   "notes": []
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:621B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ἡμῖν{ἐγώ|pronoun-dative-masculine-plural|to us} δ᾽ ἀπόχρη{ἀποχράω|verb-perfect-active-indicative-third-person-singular?|it suffices [impersonal; form with present meaning]} μόνα{μόνος|adjective-accusative-neuter-plural|only, alone [τὰ μόνα: only the...]} τὰ ἐκ τῶν θείων{θείος|adjective-genitive-feminine-plural|divine [τῶν θείων Γραφῶν: of the divine Scriptures]} παράγειν{παράγω|infinitive-present-active|to bring forth, produce} Γραφῶν·{γραφή|noun-genitive-feminine-plural|Scriptures [lemma corrected from γράφος]} ὡς, Ἐν ἀρχῇ{ἀρχή|noun-dative-feminine-singular|beginning [Ἐν ἀρχῇ: in the beginning]} ἦν ὁ Λόγος· καὶ Λόγος ἦν πρὸς τὸν Θεόν· καὶ Θεὸς{θεός|noun-nominative-masculine-singular|God} ἦν ὁ Λόγος.",
+   "english": "But to us it suffices to bring forward only the things from the divine Scriptures, as, <q class=\"scripture\" data-reference=\"John 1:1\">In the beginning was the Word, and the Word was with God, and God was the Word.</q>",
+   "reasoning": "ἡμῖν ἀπόχρη (impersonal, present meaning): 'it suffices us'. μόνα τὰ ἐκ τῶν θείων Γραφῶν παράγειν: 'to bring forward only the things from the divine Scriptures'. ὡς then introduces the quotation itself, John 1:1. The Greek ends καὶ Θεὸς ἦν ὁ Λόγος ('and God was the Word'), where the King James Version has 'and the Word was God'; the English follows the Greek. Marked with <q class=\"scripture\"> and a scripture note.",
+   "notes": [
+    [
+     "scripture",
+     "John 1:1. The Greek ends καὶ Θεὸς ἦν ὁ Λόγος, 'and God was the Word', where the King James Version has 'and the Word was God'; the English follows the Greek."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:621B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Πάντα δι᾽{διά|preposition|through, by [elided; with genitive]} αὐτοῦ ἐγένετο·{γίγνομαι|verb-aorist-middle-indicative-third-person-singular|came to pass, was made} καὶ χωρὶς{χωρίς|preposition|without [with genitive]} αὐτοῦ ἐγένετο{γίγνομαι|verb-aorist-middle-indicative-third-person-singular|came to pass, was made} οὐδὲ ἕν,{εἷς|adjective-nominative-neuter-singular|one} ὃ γέγονε·{γίγνομαι|verb-perfect-active-indicative-third-person-singular|has come to pass, has been made}",
+   "english": "<q class=\"scripture\" data-reference=\"John 1:3\">All things came to pass through him; and without him not even one thing came to pass that has come to pass.</q>",
+   "reasoning": "John 1:3 quoted whole. Πάντα δι᾽ αὐτοῦ ἐγένετο: 'all things came to pass through him' (διά with genitive). χωρὶς αὐτοῦ οὐδὲ ἕν, ὃ γέγονε: 'without him not even one thing came to pass that has come to pass'. The Greek uses γίνομαι where the King James Version has 'were made' / 'made'; the English follows the Greek. Marked with <q class=\"scripture\"> and a scripture note.",
+   "notes": [
+    [
+     "scripture",
+     "John 1:3. The Greek uses γίνομαι, 'came to pass' (ἐγένετο, γέγονε), where the King James Version has 'were made' and 'made'; the English follows the Greek."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:621B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "καὶ ὡς ὢν{εἰμί|participle-present-active-nominative-masculine-singular|being [agreeing with Λόγος]} ἀεὶ{ἀεί|adverb|always} Θεὸς,{θεός|noun-nominative-masculine-singular|God} ὁ ἄναρχός{ἄναρχος|adjective-nominative-masculine-singular|beginningless [agreeing with Λόγος]} τε καὶ προαιώνιος,{προαιώνιος|adjective-nominative-masculine-singular|pre-eternal [agreeing with Λόγος]} ὡς ἐκείνῳ μόνῳ{μόνος|adjective-dative-masculine-singular|only, alone [ἐκείνῳ μόνῳ: to him alone]} γνωστὸν,{γνωστός|adjective-nominative-neuter-singular|known [substantive; ὡς ἐκείνῳ μόνῳ γνωστόν: as known to him alone]} πρὸ{πρό|preposition|before [with genitive]} τῶν αἰώνων{αἰών|noun-genitive-masculine-plural|ages [πρὸ τῶν αἰώνων: before the ages]} γεννᾷ{γεννάω|verb-present-active-indicative-third-person-singular|begets} τὸν ἑαυτοῦ{ἑαυτοῦ|pronoun-genitive-masculine-singular|his own [reflexive of the third person]} Υἱὸν τὸν ἀληθῆ{ἀληθής|adjective-accusative-masculine-singular|true [agreeing with Υἱόν]} Θεὸν Λόγον ἀνεννοήτως,{ἀνεννοήτως|adverb|without thought, without conception [adverbial; from ἀνεννόητος]} ἀκαταλήπτως,{ἀκατάληπτως|adverb|incomprehensibly [adverbial; from ἀκατάληπτος]} ὑπὲρ πάντα νοῦν{νοῦς|noun-accusative-masculine-singular|mind [ὑπὲρ πάντα νοῦν: above every mind; lemma corrected from νέω]} καὶ διάνοιαν·{διάνοια|noun-accusative-feminine-singular|thought, intention}",
+   "english": "And as being God always, the beginningless and pre-existent one, as known to him alone, begets before the ages his own Son, the true God, the Word, without conception, incomprehensibly, above every mind and thought.",
+   "reasoning": "ὁ ἄναρχός τε καὶ προαιώνιος is the subject of γεννᾷ; ὡς ὢν ἀεὶ Θεὸς and ὡς ἐκείνῳ μόνῳ γνωστόν are circumstantial (the latter, 'as known to him alone', its referent left as in the Greek). πρὸ τῶν αἰώνων γεννᾷ τὸν ἑαυτοῦ Υἱόν: 'begets before the ages his own Son'. The three adverbs ἀνεννοήτως, ἀκαταλήπτως, ὑπὲρ πάντα νοῦν καὶ διάνοιαν modify the begetting: 'without conception, incomprehensibly, above every mind and thought'. τὸν ἀληθῆ Θεὸν Λόγον stands in apposition to Υἱόν: 'the true God, the Word' — the glossary fixes Λόγος as 'Word' as a title of Christ, so the transliteration 'Logos' is not used here or in 024.",
+   "notes": []
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:621B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "σύναμα{σύναμα|adverb|together, together with [obscure adverb; attested 2x; OLT parallel suggests 'together with']} δὲ καὶ τὸ πανάγιον{πανάγιος|adjective-nominative-neuter-singular|all-holy [agreeing with Πνεῦμα]} αὐτοῦ Πνεῦμα{πνεῦμα|noun-nominative-neuter-singular|Spirit} προβάλλεδ᾽{προβάλλω|verb-present-active-indicative-third-person-singular|he sets forth [fused: προβάλλει δ᾽, δ elided]} οὐ γεννητῶς,{γεννητῶς|adverb|by way of generation [adverbial from γεννητός]} ἀλλ᾽{ἀλλά|conjunction|but [elided]} ἐκπορευτῶς·{ἐκπορευτῶς|adverb|by way of procession [obscure adverbial; parallel to γεννητῶς]} Θεὸν καὶ αὐτὸ{αὐτός|pronoun-accusative-neuter-singular|that, it [syntax uncertain]} τέλειον{τέλειος|adjective-accusative-neuter-singular|perfect [agreeing with αὐτό]} ὁμοούσιόν{ὁμοούσιος|adjective-accusative-neuter-singular|consubstantial [agreeing with αὐτό; τούτοις: with these]} τε τούτοις καὶ ταυτοδύναμον·{ταυτοδύναμον|adjective-accusative-neuter-singular|having the same power, self-existent [obscure word; agrees with αὐτό]} τὰ τρία{τρεῖς|adjective-nominative-neuter-plural|three [τὰ τρία: the three; neuter of τρεῖς]} ἕν·{εἷς|adjective-nominative-neuter-singular|one} μία{εἷς|adjective-nominative-feminine-singular|one [agreeing with φύσις]} φύσις{φύσις|noun-nominative-feminine-singular|nature} καὶ οὐσία{οὐσία|noun-nominative-feminine-singular|essence, substance} καὶ δύναμις·{δύναμις|noun-nominative-feminine-singular|power}",
+   "english": "And together [with these] he sets forth his all-holy Spirit, not by way of generation but by way of procession; and that [Spirit] also perfect God, consubstantial with these and having the same power; the three [are] one; one nature and essence and power.",
+   "reasoning": "σύναμα is an obscure adverb, 'together [with these]' (OLT parallel suggests 'together with'). προβάλλεδ᾽ = προβάλλει δέ, δ elided; textual note. οὐ γεννητῶς ἀλλ᾽ ἐκπορευτῶς: 'not by way of generation but by way of procession' (two obscure adverbials, ἐκπορευτῶς parallel to γεννητῶς). Θεὸν καὶ αὐτὸ τέλειον ὁμοούσιόν τε τούτοις καὶ ταυτοδύναμον: 'and that [Spirit] also perfect God, consubstantial with these and having the same power' (ταυτοδύναμον obscure). τὰ τρία ἕν … μία φύσις καὶ οὐσία καὶ δύναμις: 'the three [are] one; one nature and essence and power'.",
+   "notes": [
+    [
+     "textual",
+     "προβάλλεδ᾽ stands for προβάλλει δέ fused together, the coronis marking the elision. Lang has profert, 'he brings forth'."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:621C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "μεθ᾽{μετά|preposition|by, by means of [with genitive; elided; ὧν: by whom; lemma corrected from μεθό]} ὧν καὶ δι᾽{διά|preposition|through, by [elided; with genitive]} ὧν τάς τε ἀγγελικὰς{ἀγγελικός|adjective-accusative-feminine-plural|angelic [agreeing with δυνάμεις]} δυνάμεις{δύναμις|noun-accusative-feminine-plural|powers, mighty beings [ἀγγελικὰς δυνάμεις: the angelic powers]} καὶ τὸν κόσμον{κόσμος|noun-accusative-masculine-singular|world [τοῦτον: this]} τοῦτον παράγει{παράγω|verb-present-active-indicative-third-person-singular|produces, brings into being [Lang: produxit]} τε καὶ δημιουργεῖ{δημιουργέω|verb-present-active-indicative-third-person-singular|creates, fashions [Lang: condidit]} μὴ πρότερον{πρότερον|adverb|before, previously [adverbial; μὴ πρότερον ὄντα: not pre-existing; table lemma πρότερος]} ὄντα·{εἰμί|participle-present-active-accusative-masculine-singular|being [agreeing with κόσμον; μὴ πρότερον ὄντα: not pre-existing]} καὶ τὸ ὁριώμενον{ὁριώμενον|participle-present-middle-passive-nominative-neuter-singular?|obscure form; probably for ὁρώμενον, being seen [unparseable, unattested, absent from LSJ; Lang: conspicitur, visum omne; textual note]} σύμπαν·{σύμπας|adjective-nominative-neuter-singular?|the whole, all [agreeing with τὸ ὁριώμενον; syntax obscure]} τό τε ψυχῇ{ψυχή|noun-dative-feminine-singular|soul [with χρωμένῳ; lemma corrected from ψύχω]} καὶ μὴ χρώμενον.{χράομαι|participle-present-middle-nominative-neuter-singular?|using, employing [with dative ψυχῇ; τό ... χρώμενον ... καὶ μὴ χρώμενον: syntax obscure]}",
+   "english": "by whom and through whom he brings into being and fashions both the angelic powers and this world, not pre-existing; and the whole that is seen, and that which uses a soul and that which does not.",
+   "reasoning": "Dense. μεθ᾽ ὧν καὶ δι᾽ ὧν: 'by whom and through whom' (elided prepositions with genitive). τάς τε ἀγγελικὰς δυνάμεις καὶ τὸν κόσμον τοῦτον παράγει τε καὶ δημιουργεῖ μὴ πρότερον ὄντα: 'he brings into being and fashions both the angelic powers and this world, not pre-existing' (μὴ πρότερον ὄντα agrees with κόσμον). The closing is obscure: τὸ ὁριώμενον σύμπαν, 'the whole that is seen' — ὁριώμενον is probably for ὁρώμενον (textual note; Lang conspicitur, visum omne) — and τό τε ψυχῇ χρώμενον καὶ μὴ χρώμενον, 'that which uses a soul and that which does not', its construction left as printed.",
+   "notes": [
+    [
+     "textual",
+     "ὁριώμενον is probably a misprint for ὁρώμενον, 'being seen'; it is neither parsed nor attested in the texts. Lang has conspicitur, visum omne."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:621D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Περὶ μὲν δὴ{δή|particle|indeed, now [printed with varia; standard δή]} τοῦ ἄνω{ἄνω|adverb|above, from above [adverbial; τοῦ ἄνω γένους: of the origin from above; lemma corrected from ἄνοος]} γένους{γένος|noun-genitive-neuter-singular|origin, race, kind [τοῦ ἄνω γένους Χριστοῦ: of Christ's origin from above; with περί]} Χριστοῦ τοῦ τῆς πίστεως ἡμῶν{ἐγώ|pronoun-genitive-masculine-plural|of us} ἀρχηγοῦ,{ἀρχηγός|noun-genitive-masculine-singular|author, leader, prince [τῆς πίστεως ἡμῶν ἀρχηγός: the author of our faith; cf. Hebrews 12:2]} καὶ τῆς ἀξίας{ἀξία|noun-genitive-feminine-singular|worth, dignity [τῆς ἀξίας τούτου: of the worth of this one; noun from ἄξιος]} τούτου καὶ φύσεως,{φύσις|noun-genitive-feminine-singular|nature [καὶ φύσεως: and nature; with περί]} τοσαῦτά{τοσοῦτος|pronoun-nominative-neuter-plural|so many things, so much [subject of λελέχθω; τοσαῦτά μοι λελέχθω: so much has been said to me]} μοι{ἐγώ|pronoun-dative-masculine-singular|to me [τοσαῦτά μοι λελέχθω: to me]} λελέχθω.{λέγω|verb-perfect-middle-imperative-third-person-singular|let it have been said [rare perfect of λέγω 'to say'; cf. attested λέλεγμαι 'said, aforesaid'; closing formula]}",
+   "english": "As for then the origin from above of Christ, the author of our faith, and of the worth and nature of this one, so much has been said to me.",
+   "reasoning": "Closing formula of the first part. Περί with genitive: 'as for the origin from above of Christ'. τοῦ ἄνω γένους: 'the origin from above' (ἄνω used adverbially). τοῦ τῆς πίστεως ἡμῶν ἀρχηγοῦ: 'the author of our faith' (cf. Hebrews 12:2). τοσαῦτά μοι λελέχθω: 'so much has been said to me' — λελέχθω is a rare perfect (imperative) of λέγω, a closing formula; cf. attested λέλεγμαι.",
+   "notes": []
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:621D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Τίς γὰρ ἂν αὐτάρκης{αὐτάρκης|adjective-nominative-masculine-singular|sufficient [agreeing with λόγος; τίς ἂν αὐτάρκης ἐκείνοις γένοιτο λόγος: what discourse would be sufficient for those things?]} ἐκείνοις γένοιτο{γίγνομαι|verb-aorist-middle-optative-third-person-singular|would become, would be [with ἄν; potential optative]} λόγος, καθὰ{καθά|conjunction|as, just as [καθὰ δή που: as indeed somewhere]} δή{δή|particle|indeed, now} που{πού|adverb|somewhere, in some [place] [that is, in some oracle or other; after καθὰ δή]} καὶ ὁ θεῖος{θεῖος|adjective-nominative-masculine-singular|divine [agreeing with χρησμός]} ὑποφαίνει{ὑποφαίνω|verb-present-active-indicative-third-person-singular|suggests, intimates [properly shews beneath; ὁ θεῖος ὑποφαίνει χρησμός: the divine oracle suggests]} χρησμὸς,{χρησμός|noun-nominative-masculine-singular|oracle [ὁ θεῖος χρησμός: the divine oracle; the words that follow quote Isaiah 53:8]} Τὴν δὲ γενεὰν{γενεά|noun-accusative-feminine-singular|generation [τὴν δὲ γενεὰν αὐτοῦ ... τίς διηγήσεται: who will narrate his generation?; Isaiah 53:8]} αὐτοῦ, λέγων,{λέγω|participle-present-active-nominative-masculine-singular|saying [agreeing with χρησμός; lemma corrected from λέγος]} τίς διηγήσεται;{διηγέομαι|verb-future-middle-indicative-third-person-singular|will narrate, tell [deponent middle; τίς διηγήσεται; quotation of Isaiah 53:8]}",
+   "english": "For what discourse would be sufficient for those things, as the divine oracle also intimates somewhere, saying, “Who will narrate his generation?”",
+   "reasoning": "Τίς γὰρ ἂν αὐτάρκης ἐκείνοις γένοιτο λόγος: 'for what discourse would be sufficient for those things?' (potential optative with ἄν). καθὰ δή που: 'as indeed somewhere'. ὁ θεῖος … χρησμός ὑποφαίνει: 'the divine oracle intimates' (ὑποφαίνει, properly 'shews beneath'). The words that follow quote Isaiah 53:8 (τὴν δὲ γενεὰν αὐτοῦ … τίς διηγήσεται); treated as an allusion, with no scripture markup, per the locked ruling. After the quotation the sentence breaks; 014 continues the thought.",
+   "notes": []
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:621D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Οὐδὲ γάρ τις{τις|pronoun-nominative-masculine-singular|someone, anyone} τὸν Πατέρα{πατήρ|noun-accusative-masculine-singular|Father [τὸν Πατέρα ... γνοίη; cf. Matthew 11:27]} κατ᾽{κατά|preposition|according to, concerning [elided]} ἀξίαν{ἀξία|noun-accusative-feminine-singular|worth [κατ᾽ ἀξίαν: according to worth; adverbial accusative]} γνοίη{γιγνώσκω|verb-aorist-active-optative-third-person-singular|might know, come to know [with οὐδείς: no one would know; negated optative]} εἰ μὴ ὁ Υἱός· ἀλλ'{ἀλλά|conjunction|but [elided]} οὐδὲ τὸν Υἱὸν αὖθις,{αὖθις|adverb|again, moreover [οὐδὲ τὸν Υἱὸν αὖθις: again no one [knows] the Son]} εἰ μὴ ὁ γεννήσας{γεννάω|participle-aorist-active-nominative-masculine-singular|having begotten [ὁ γεννήσας Πατήρ: the Father who begat; cf. Matthew 11:27]} Πατήρ·",
+   "english": "For no one would know the Father as he ought, if not the Son; but nor again the Son, if not the Father who begat him.",
+   "reasoning": "Οὐδὲ γάρ τις τὸν Πατέρα κατ᾽ ἀξίαν γνοίη εἰ μὴ ὁ Υἱός: 'for no one would know the Father as he ought, if not the Son' (negated optative γνοίη with οὐδείς; κατ᾽ ἀξίαν, adverbial accusative, 'according to worth'). ἀλλ᾽ οὐδὲ τὸν Υἱὸν αὖθις, εἰ μὴ ὁ γεννήσας Πατήρ: 'but nor again the Son, if not the Father who begat him'. This paraphrases Matthew 11:27; treated as an allusion, with no scripture markup, per the locked ruling.",
+   "notes": []
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:624A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "πρὸς ὃν κατὰ τὸν πάλαι{πάλαι|adverb|long ago [adverbial; table lemma πάλα is wrong]} Μωσέα{Μωσῆς|noun-accusative-masculine-singular|Moses [accusative after κατά; Μωσέα is one of the patristic variant forms of the name (μωσέα 179 / μωσέως 428 / μωσῆς 443 attestations); the standard lemma is Μωσῆς]} κοινολογούμενος{κοινολογέομαι|participle-present-middle-nominative-masculine-singular|speaking with, conversing [deponent middle; πρὸς ὃν ... κοινολογούμενος ὁ Πατήρ: the Father speaking with him, namely the Son, by Moses]} ὁ Πατὴρ τῇ παραγωγῇ{παραγωγή|noun-dative-feminine-singular|bringing in, production [τῇ παραγωγῇ τοῦ παντὸς τοῦδε: in the production of this whole world; Lang: in creatione; table lemma παραγωγεύς is wrong]} τοῦ παντὸς τοῦδε,{ὅδε|pronoun-genitive-masculine-singular|of this [agreeing with παντός; τοῦ παντὸς τοῦδε: of this whole world]} Ποιήσωμεν,{ποιέω|verb-aorist-active-subjunctive-first-person-plural|let us make [hortatory subjunctive; Genesis 1:26]} φησὶν,{φημί|verb-present-active-indicative-third-person-singular|he says [quotation formula; Genesis 1:26]} ἄνθρωπον{ἄνθρωπος|noun-accusative-masculine-singular|man [Genesis 1:26]} κατ'{κατά|preposition|according to, concerning [elided]} εἰκόνα{εἰκών|noun-accusative-feminine-singular|image [κατ᾽ εἰκόνα καὶ καθ᾽ ὁμοίωσιν ἡμετέραν: according to our image and likeness; Genesis 1:26]} ἡμετέραν{ἡμέτερος|adjective-accusative-feminine-singular|our [agreeing with εἰκόνα and ὁμοίωσιν]} καὶ καθ'{κατά|preposition|according to, after [elided; governs the accusative here and in 024]} ὁμοίωσιν.{ὁμοίωσις|noun-accusative-feminine-singular|likeness [καθ᾽ ὁμοίωσιν ἡμετέραν: according to our likeness; Genesis 1:26]}",
+   "english": "with whom, the Father, conversing of old through Moses, in the bringing in of this whole world, says: “Let us make man according to our image and after our likeness.”",
+   "reasoning": "πρὸς ὃν (the Son, from 014): κοινολογούμενος ὁ Πατὴρ, 'the Father conversing' (deponent middle) κατὰ τὸν πάλαι Μωσέα, 'through Moses of old' (Μωσέα is a patristic variant of Μωσῆς). τῇ παραγωγῇ τοῦ παντὸς τοῦδε: 'in the bringing in of this whole world' (Lang: in creatione hujus universi). Ποιήσωμεν … ἄνθρωπον κατ᾽ εἰκόνα ἡμετέραν καὶ καθ᾽ ὁμοίωσιν quotes Genesis 1:26; φησὶν is the quotation formula. The quotation is rendered in plain quotes, not marked as scripture, being outside the locked quotation region (007-008).",
+   "notes": []
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:624A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Τοῦτον μὲν οὖν καὶ ὅσοι{ὅσος|pronoun-nominative-masculine-plural|as many as [ὅσοι ... λαμπρῶς ἔγνωσαν: as many as ... gloriously knew]} ἀρετῇ{ἀρετή|noun-dative-feminine-singular|virtue [ἀρετῇ καὶ θεοσεβείᾳ: by virtue and godliness; dative of means; table lemma ἀρετάω is wrong]} καὶ θεοσεβείᾳ{θεοσέβεια|noun-dative-feminine-singular|godliness [with ἀρετῇ: by virtue and godliness]} τῶν ἄλλων διενεγκεῖν{διαφέρω|infinitive-aorist-active|to surpass [τῶν ἄλλων διενεγκεῖν: to surpass others; with λέγοντα: saying that he surpassed]} λέγοντα:{λέγω|participle-present-active-accusative-masculine-singular|saying [syntax obscure: the participle stands in the accusative, perhaps for λέγοντες with ὅσοι]} ἄνωθεν,{ἄνωθεν|adverb|from above [here: from a higher source, from heaven]} οἵ{ὅς|pronoun-nominative-masculine-plural|those [οἵ τε ... καὶ ...: both those ... and; printed with rough breathing and acute (U+1F35); the relative pronoun requires smooth breathing; Migne's error; textual note]} τε περὶ τὸν Ἀβραὰμ{Ἀβραάμ|noun-accusative-masculine-singular|Abraham [περὶ τὸν Ἀβραὰμ: about Abraham; printed with grave U+1F70, accentuation-clean]} φημὶ{φημί|verb-present-active-indicative-first-person-singular|I say [clarifying οἵ τε περὶ τὸν Ἀβραὰμ: I mean those about Abraham and Moses]} καὶ Μωσέα,{Μωσῆς|noun-accusative-masculine-singular|Moses [accusative after κατά; Μωσέα is one of the patristic variant forms of the name (μωσέα 179 / μωσέως 428 / μωσῆς 443 attestations); the standard lemma is Μωσῆς]} καὶ ὅσοι{ὅσος|pronoun-nominative-masculine-plural|as many as [ὅσοι ... λαμπρῶς ἔγνωσαν: as many as ... gloriously knew]} γε{γε|particle|indeed, at least} πρὸ{πρό|preposition|before [with genitive]} ἐκείνων καὶ μετ'{μετά|preposition|with, after [elided; with genitive: with; with accusative: after]} ἐκείνους δίκαιοι{δίκαιος|adjective-nominative-masculine-plural|righteous [δίκαιοι ... γεγένηνται: they became righteous]} τῷ ἐξηλλαγμένῳ{ἐξαλλάσσω|participle-perfect-middle-passive-dative-masculine-singular|changed, altered [τῷ ἐξηλλαγμένῳ τῶντρόπων: by the changed manner of life; articular participle]} τῶν τρόπων{τρόπος|noun-genitive-masculine-plural|manner, way [τῶντρόπων: of the manner of life; crasis for τῶν τρόπων]} γεγένηνται,{γίγνομαι|verb-perfect-middle-indicative-third-person-plural|they have become [δίκαιοι ... γεγένηνται: they became righteous]} προφῆται{προφήτης|noun-nominative-masculine-plural|prophets [table lemma προφάω is wrong]} καὶ ἄλλως{ἄλλως|adverb|moreover, otherwise} εὐάρεστοι,{εὐάρεστος|adjective-nominative-masculine-plural|pleasing [ἄλλως εὐάρεστοι: and otherwise pleasing, i.e. to God]} ὄμμασι{ὄμμα|noun-dative-neuter-plural|to the eyes [ὄμμασι διανοίας: to the eyes of the mind; dative of means]} διανοίας{διάνοια|noun-genitive-feminine-singular|thought, intention} ἀκραιφνῶς{ἀκραιφνῶς|adverb|purely [with φαντασθέντες: purely presented]} φαντασθέντες,{φαντάζομαι|participle-aorist-middle-passive-nominative-masculine-plural|having been presented [ὄμμασι διανοίας ἀκραιφνῶς φαντασθέντες: having been purely presented to the eyes of the mind]} λαμπρῶς{λαμπρῶς|adverb|brightly, gloriously [λαμπρῶς ἔγνωσαν: they gloriously knew]} ἔγνωσαν·{γιγνώσκω|verb-aorist-active-indicative-third-person-plural|they knew [λαμπρῶς ἔγνωσαν: they gloriously knew him]}",
+   "english": "Him indeed, and as many as gloriously knew him — declaring that he surpasses others in virtue and godliness: from above, both those about Abraham, I mean, and Moses, and as many as became righteous both before those and after those by the changed manner of life, prophets and otherwise pleasing to God, having been purely presented to the eyes of the mind;",
+   "reasoning": "Dense. Main clause Τοῦτον μὲν οὖν καὶ ὅσοι … λαμπρῶς ἔγνωσαν: 'Him indeed, and as many as gloriously knew him'. ἀρετῇ καὶ θεοσεβείᾳ τῶν ἄλλων διενεγκεῖν λέγοντα is obscure — the participle is accusative, perhaps for λέγοντες with ὅσοι, 'declaring that he surpasses others in virtue and godliness'. ἄνωθεν ('from above, from a higher source') stands oddly between λέγοντα and οἵ τε; it is probably taken with ὄμμασι διανοίας ἀκραιφνῶς φαντασθέντες, 'having been purely presented to the eyes of the mind from above'. οἵ is printed with rough breathing and acute (U+1F35), but the relative requires smooth breathing — Migne's error; textual note. The sentence runs on to 017.",
+   "notes": [
+    [
+     "textual",
+     "οἵ is printed with a rough breathing and an acute; a smooth breathing is required. A Migne error; the form is kept as printed."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:624A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "καὶ οἷα{οἷος|pronoun-accusative-neuter-plural|such [things] [οἷα ... γέρας: such honour; the neuter plural stands with γέρας]} Θεοῦ παιδὶ{παῖς|noun-dative-masculine-singular|to the son [Θεοῦ παιδὶ γνησίῳ: to the genuine Son of God; printed with grave U+1F76, accentuation-clean]} γνησίῳ,{γνήσιος|adjective-dative-masculine-singular|genuine, true [agreeing with παιδί]} γέρας{γέρας|noun-accusative-neuter-singular|honour, tribute [γέρας ἐξαίσιον εὐσεβείας: an extraordinary honour of piety; attested 2x]} ἐξαίσιον{ἐξαίσιος|adjective-accusative-neuter-singular|extraordinary, amazing [agreeing with γέρας]} εὐσεβείας{εὐσέβεια|noun-genitive-feminine-singular|of piety [γέρας ... εὐσεβείας: honour of piety]} ἀπένειμαν.{ἀπονέμω|verb-aorist-active-indicative-third-person-plural|they awarded [with οἷα γέρας: they awarded such honour]}",
+   "english": "and they awarded such an extraordinary tribute of piety to the genuine Son of God.",
+   "reasoning": "καί continues 016. οἷα … γέρας: 'such honour' — the neuter plural οἷα stands with γέρας (honour, tribute). ἐξαίσιον εὐσεβείας: 'extraordinary … of piety'. ἀπένειμαν (with οἷα γέρας): 'they awarded'. Θεοῦ παιδὶ γνησίῳ: 'to the genuine Son of God' (γνησίῳ agrees with παιδί; printed with grave, accentuation-clean). The locked rendering: 'and they awarded such an extraordinary tribute of piety to the genuine Son of God'.",
+   "notes": []
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:624A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ὁ δ'{δέ|conjunction|but, and [elided; context-neutral: 018 Ὁ δέ = but he; 023 ἐκεῖνον δέ = but him]} αὖ{αὖ|adverb|moreover, again [Ὁ δὲ αὖ = but moreover he]} τῆς πίστεως ἀμειβόμενος{ἀμείβω|participle-present-middle-nominative-masculine-singular|requiting, repaying [deponent middle; τῆς πίστεως ἀμειβόμενος: in requital of faith]} τὴν Πατρικήν{πατρικός|adjective-accusative-feminine-singular|paternal [agreeing with γνῶσιν; τὴν Πατρικήν ... γνῶσιν: the paternal knowledge]} τε καὶ αὐτοῦ γνῶσιν,{γνῶσις|noun-accusative-feminine-singular|knowledge [τὴν Πατρικήν τε καὶ αὐτοῦ γνῶσιν: the paternal and his own knowledge]} ὡσανεὶ{ὡσανεί|adverb|as it were [printed with varia U+1F76 on the final iota; the plate is inconclusive; textual note]} ἐντελεστέραν,{ἐντελής|adjective-accusative-feminine-singular|more complete [comparative; ὡσανεὶ ἐντελεστέραν: as it were more complete]} προστιθεὶς{προστίθημι|participle-present-active-nominative-masculine-singular|adding [προστιθεὶς ἦν: imperfect periphrastic, 'he was adding'; construction obscure]} ἦν·",
+   "english": "But moreover, in requital of faith, he was adding, as it were, a more complete knowledge, both the paternal and his own;",
+   "reasoning": "Dense. Ὁ δὲ αὖ: 'but moreover he' (the Son). τῆς πίστεως ἀμειβόμενος: 'in requital of faith' (deponent middle). τὴν Πατρικήν τε καὶ αὐτοῦ γνῶσιν: 'the paternal and his own knowledge'. ὡσανεὶ ἐντελεστέραν προστιθεὶς ἦν: 'he was adding, as it were, a more complete knowledge' (imperfect periphrastic; construction obscure). ὡσανεὶ is printed with a varia (U+1F76) on the final iota and the plate is inconclusive — textual note.",
+   "notes": [
+    [
+     "textual",
+     "ὡσανεὶ is printed with a varia on the final iota; the plate is inconclusive. The form is kept as printed."
+    ]
+   ]
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:624A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "καί γε{γε|particle|indeed, at least} λόγος ἀρχαῖος{ἀρχαῖος|adjective-nominative-masculine-singular|ancient [agreeing with λόγος; λόγος ἀρχαῖος: an ancient discourse]} αἰρεῖ{αἱρέω|verb-present-active-indicative-third-person-singular|takes, chooses, holds [printed αἰρεῖ; the accent and breathing are illegible at the scan; the second OCR read αἱρεῖ; textual note]} μηδένα{μηδείς|pronoun-accusative-masculine-singular|no one [μηδένα ... κληρώσασθαι: that no one obtains]} τῶν ἄνωθεν{ἄνωθεν|adverb|from above [here: from a higher source, from heaven]} εὐηρεστηκότων{ἀρέσκω|participle-perfect-active-genitive-masculine-plural|well-pleasing, having pleased well [obscure perfect active participle, an εὐ- compound of ἀρέσκω 'to please' with an epenthetic η; unparseable, attested 1x; warning accepted; ἄνωθεν εὐηρεστηκότων Θεῷ: those well-pleasing to God from above]} Θεῷ δίχα{δίχα|preposition|apart from [with genitive; δίχα τῆς εἰς Χριστὸν πίστεως: apart from faith in Christ]} τῆς εἰς Χριστὸν πίστεως τὸ τοῦ βίου{βίος|noun-genitive-masculine-singular|of life [τὸ τοῦ βίου πέρας: the end of life]} πέρας{πέρας|noun-accusative-neuter-singular|end, goal [τὸ τοῦ βίου πέρας κληρώσασθαι: to obtain the end of life; table lemma πέρα is wrong]} κληρώσασθαι·{κληρόω|infinitive-aorist-middle|to obtain by lot, to obtain [with τὸ ... πέρας]} εἴ{εἰ|conjunction|if [printed εἴ with rough breathing]} γε{γε|particle|indeed, at least} τοῦτο τεκμηριώσασθαι{τεκμηριόω|infinitive-aorist-middle|to prove, confirm by tokens [εἴ γε τοῦτο τεκμηριώσασθαι ἔξεστιν: if it is permitted to prove this]} ἔξεστιν,{ἔξεστι|verb-present-active-indicative-third-person-singular|it is permitted [impersonal]} οἷς διαφόρους{διάφορος|adjective-accusative-feminine-plural|various [agreeing with ὁράσεις]} πληθύνων{πληθύνω|participle-present-active-nominative-masculine-singular|multiplying [subject: the Word; οἷς διαφόρους πληθύνων ὁράσεις: to whom he multiplied various visions]} ὁράσεις,{ὅρασις|noun-accusative-feminine-plural|visions [διαφόρους ... ὁράσεις: various visions]} πρὸς ὅπερ{ὅσπερ|pronoun-accusative-neuter-singular|to which [thing] [πρὸς ὅπερ φέρειν ἕκαστος οἷός τε ἦν: toward which each was able to bear]} φέρειν{φέρω|infinitive-present-active|to bear [ kl]} ἕκαστος{ἕκαστος|pronoun-nominative-masculine-singular|each [ kl; ἕκαστος ... οἷός τε ἦν: each was able]} οἷός{οἷος|pronoun-nominative-masculine-singular|able [οἷός τε ἦν: he was able]} τε ἦν, καὶ ἐν ἀνθρώπου{ἄνθρωπος|noun-genitive-masculine-singular|of man [ἐν ἀνθρώπου σχήματι: in the form of man]} σχήματι{σχῆμα|noun-dative-neuter-singular|form [ἐν ἀνθρώπου σχήματι: in the form of man]} ὤφθαι{ὁράω|infinitive-aorist-passive|to have appeared [aorist passive form with active sense; lemma corrected from ἄφθα]} τῷ τε Ἀβραὰμ{Ἀβραάμ|noun-accusative-masculine-singular|Abraham [περὶ τὸν Ἀβραὰμ: about Abraham; printed with grave U+1F70, accentuation-clean]} διαφόρως{διάφορος|adverb|differently [τῷ τε Ἀβραὰμ διαφόρως καὶ τοῖς ...: both differently to Abraham and to those ...]} καὶ τοῖς ἐξ ἐκείνου πιστεύεται,{πιστεύω|verb-present-middle-passive-indicative-third-person-singular|he is believed, is trusted [with ὤφθαι: he is believed to have appeared; construction dense]} καὶ ποτὲ{ποτέ|adverb|once, ever [καὶ ποτὲ μὲν ... ποτὲ δὲ: and sometimes ... sometimes]} μὲν δι'{διά|preposition|through, by [elided; with genitive]} ἑαυτοῦ,{ἑαυτοῦ|pronoun-genitive-masculine-singular|his own [reflexive of the third person]} ποτὲ{ποτέ|adverb|once, ever [καὶ ποτὲ μὲν ... ποτὲ δὲ: and sometimes ... sometimes]} δὲ διὰ τῶν λειτουργῶν{λειτουργός|noun-genitive-masculine-plural|ministers, servants [τῶν λειτουργῶν αὐτοῦ ἀγγέλων: through his ministering angels; genitive agreeing with ἀγγέλων; the parser's participle analysis is wrong]} αὐτοῦ ἀγγέλων{ἄγγελος|noun-genitive-masculine-plural|angels [τῶν ... ἀγγέλων: of the angels]} χρηματίζων{χρηματίζω|participle-present-active-nominative-masculine-singular|speaking, giving oracles [subject: the Word; χρηματίζων τὰ κρείττονα: speaking of higher things]} τὰ κρείττονα.{κρείσσων|adjective-accusative-neuter-plural|better, higher [τὰ κρείττονα: the higher things; comparative]}",
+   "english": "And indeed an ancient discourse holds that no one of those well-pleasing to God from above obtains the end of life apart from faith in Christ — if indeed it is permitted to prove this: to whom he multiplied various visions, toward which each was able to bring [his gift]; and that he appeared in the form of a man is believed, both differently to Abraham and to them that are of him; and sometimes through himself, and sometimes through his ministering angels, giving oracles of higher things.",
+   "reasoning": "Dense. καί γε λόγος ἀρχαῖος αἰρεῖ μηδένα … κληρώσασθαι: 'an ancient discourse holds that no one … obtains'. τῶν ἄνωθεν εὐηρεστηκότων Θεῷ: 'of those well-pleasing to God from above' (εὐηρεστηκότων is an obscure εὐ- compound of ἀρέσκω, unparseable, attested 1x; warning accepted). δίχα τῆς εἰς Χριστὸν πίστεως: 'apart from faith in Christ'. τὸ τοῦ βίου πέρας: 'the end of life'. εἴ γε τοῦτο τεκμηριώσασθαι ἔξεστιν: 'if indeed it is permitted to prove this'. οἷς διαφόρους πληθύνων ὁράσεις, πρὸς ὅπερ φέρειν ἕκαστος οἷός τε ἦν: 'to whom he multiplied various visions, toward which each was able to bring [his gift]' (construction left as printed). καὶ ἐν ἀνθρώπου σχήματι ὤφθαι … πιστεύεται: 'and that he appeared in the form of a man is believed' (ὤφθαι, aorist passive form with active sense); τῷ τε Ἀβραὰμ διαφόρως καὶ τοῖς ἐξ ἐκείνου: 'both differently to Abraham and to them that are of him'. χρηματίζων τὰ κρείττονα: 'giving oracles of higher things' (subject: the Word). αἰρεῖ is printed with the accent and breathing illegible at the scan; the second OCR read αἱρεῖ — textual note.",
+   "notes": [
+    [
+     "textual",
+     "αἰρεῖ is printed with the accent and breathing illegible at the scan; a second OCR read αἱρεῖ. The form is kept as printed."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:624B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ὡς ῥάδιον{ῥάδιος|adjective-nominative-neuter-singular|easy [predicate with εἶναι; Ὡς ῥάδιον εἶναι παντί τῳ: how easy it is for anyone; attested 2x]} εἶναι παντί τῳ{ὁ|article-dative-masculine-singular|the [article reinforcing παντί; παντί τῳ: to anyone; printed τῳ is the uncontracted form of τῷ; Migne's error; table lemma τις is wrong; textual note]} καὶ τοῦτο ἐντεῦθεν{ἐντεῦθεν|adverb|from this point, here [with πιστώσασθαι]} πιστώσασθαι.{πιστόω|infinitive-aorist-middle|to confirm [middle form with active sense; complementary infinitive with ῥάδιον εἶναι; object τοῦτο]}",
+   "english": "How easy it is for anyone to confirm this also from here.",
+   "reasoning": "Ὡς ῥάδιον εἶναι (predicate with εἶναι): 'how easy it is'. παντί τῳ: the article τῳ reinforces παντί, 'to anyone'; τῳ is the uncontracted form of τῷ — Migne's error, textual note (the table lemma τις is wrong). καὶ τοῦτο ἐντεῦθεν πιστώσασθαι: 'to confirm this also from here' (πιστώσασθαι, middle with active sense, complementary infinitive with ῥάδιον εἶναι). The locked rendering: 'How easy it is for anyone to confirm this also from here.'",
+   "notes": [
+    [
+     "textual",
+     "τῳ is printed for the article τῷ, which it reinforces in παντί τῳ, 'to anyone'; the plate shows it without the circumflex, a Migne error. The token table's lemma of τις is wrong."
+    ]
+   ]
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:624B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Τὸν μὲν γὰρ ἄγγελον{ἄγγελος|noun-accusative-masculine-singular|angel [accusative; object of προσαγορεύειν (021) and of καλεῖ (022)]} οὐ Κύριον,{κύριος|noun-accusative-masculine-singular|Lord} οὐδὲ μὴν{μήν|adverb|not [reinforces the negation with οὐδὲ: οὐδὲ μὴν Θεόν: nor even God; adverb; table lemma μείς is wrong]} Θεὸν προσαγορεύειν{προσαγορεύω|infinitive-present-active|to address, to call [complementary infinitive with ἔθος ἐστὶ; object τὸν ἄγγελον]} ἔθος{ἔθος|noun-nominative-neuter-singular|custom [subject of ἐστὶ; ἔθος ἐστὶ τῆς Γραφῆς: it is the custom of Scripture]} ἐστὶ{εἰμί|verb-present-active-indicative-third-person-singular|it is [with ἔθος as subject; printed with grave U+1F76, accentuation-clean]} τῆς Γραφῆς·{γραφή|noun-genitive-feminine-singular|Scripture [genitive with ἔθος ἐστὶ: the custom of Scripture; table lemma γραφεύς is wrong]}",
+   "english": "For it is the custom of Scripture to address the angel not as Lord, nor even as God;",
+   "reasoning": "Τὸν μὲν γὰρ ἄγγελον … προσαγορεύειν ἔθος ἐστὶ τῆς Γραφῆς: 'for it is the custom of Scripture to address the angel' (ἔθος ἐστὶ with complementary infinitive; ἄγγελον is object). οὐ Κύριον, οὐδὲ μὴν Θεόν: 'not as Lord, nor even as God' — μὴν reinforces the negation with οὐδὲ ('nor even'; the table lemma μείς is wrong). The locked rendering: 'For it is the custom of Scripture to address the angel not as Lord, nor even as God'.",
+   "notes": []
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:624B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ἀλλ'{ἀλλά|conjunction|but [elided]} ἁπλῶς{ἁπλῶς|adverb|simply [with οὕτως: ἁπλῶς οὕτως ἄγγελον καλεῖ: he calls him angel simply so]} οὕτως ἄγγελον{ἄγγελος|noun-accusative-masculine-singular|angel [accusative; object of προσαγορεύειν (021) and of καλεῖ (022)]} ψιλῷ{ψιλός|adjective-dative-neuter-singular|bare, mere [agreeing with ὀνόματι; ψιλῷ ... ὀνόματι: by the bare name; dative of means]} καλεῖ{καλέω|verb-present-active-indicative-third-person-singular|he calls [subject: ἡ Γραφή (implied); object complement ἄγγελον]} τῷ ὀνόματι·{ὄνομα|noun-dative-neuter-singular|name [dative of means with ψιλῷ; τῷ ὀνόματι: by the name]}",
+   "english": "but he calls him angel simply by this bare name;",
+   "reasoning": "ἀλλ᾽ ἁπλῶς οὕτως: 'but simply so'. ἄγγελον ψιλῷ καλεῖ τῷ ὀνόματι: 'he calls him angel by the bare name' (ψιλῷ … ὀνόματι, dative of means; subject ἡ Γραφή implied from 021). The locked rendering: 'but he calls him angel simply by this bare name'.",
+   "notes": []
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:624B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ἐκεῖνον{ἐκεῖνος|pronoun-accusative-masculine-singular|him [object of ἐξαίρει; = the Logos]} δ'{δέ|conjunction|but, and [elided; context-neutral: 018 Ὁ δέ = but he; 023 ἐκεῖνον δέ = but him]} ἀεὶ{ἀεί|adverb|always} σεμνοῖς{σεμνός|adjective-dative-neuter-plural|honorific [agreeing with ὀνόμασι]} καὶ ὑπερβεβηκόσιν{ὑπερβαίνω|participle-perfect-active-dative-neuter-plural|exceeding, transcendent [agreeing with ὀνόμασι; perfect active participle with active sense]} ἐξαίρει{ἐξαίρω|verb-present-active-indicative-third-person-singular|exalts [subject: ἡ Γραφή (implied); with ὀνόμασιν]} ὀνόμασι,{ὄνομα|noun-dative-neuter-plural|names [dative of means with σεμνοῖς καὶ ὑπερβεβηκόσιν]} καὶ Θεὸν καὶ Κύριον{κύριος|noun-accusative-masculine-singular|Lord} ἀριδήλως{ἀρίδηλος|adverb|clearly [adverbial form; modifies κατονομάζουσα]} κατονομάζουσα.{κατονομάζω|participle-present-active-nominative-feminine-singular|naming by name [subject: ἡ Γραφή (implied); printed with ζ (U+03B6); the plate letter resembles X and the second OCR read κυ, but sense requires ζ; textual note]}",
+   "english": "but him it always exalts with honorific and transcendent names, naming him clearly both God and Lord.",
+   "reasoning": "ἐκεῖνον δ᾽ ἀεὶ σεμνοῖς καὶ ὑπερβεβηκόσιν ἐξαίρει ὀνόμασι: 'but him it always exalts with honorific and transcendent names' (subject ἡ Γραφή implied; ὑπερβεβηκόσιν, perfect active participle with active sense). καὶ Θεὸν καὶ Κύριον ἀριδήλως κατονομάζουσα: 'and names him clearly both God and Lord' (κατονομάζουσα, subject ἡ Γραφή). κατονομάζουσα is printed with ζ (U+03B6); the plate letter resembles X and the second OCR read κυ, but sense requires ζ — textual note.",
+   "notes": [
+    [
+     "textual",
+     "κατονομάζουσα is printed with ζ; on the plate the letter is X-like and a second OCR read κυ, but the sense requires ζ. The form is kept as printed."
+    ]
+   ]
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:624B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ὡς μὲν οὖν προαιώνιος{προαιώνιος|adjective-nominative-masculine-singular|pre-eternal [agreeing with Λόγος]} ὁ καθ'{κατά|preposition|according to, after [elided; governs the accusative here and in 024]} ἡμᾶς{ἐγώ|pronoun-accusative-masculine-plural|us} Λόγος, καὶ τῶν αἰώνων{αἰών|noun-genitive-masculine-plural|ages [πρὸ τῶν αἰώνων: before the ages]} πάντων καὶ χρόνων ἀρχαιότερος,{ἀρχαῖος|adjective-nominative-masculine-singular|older [comparative with genitive; τῶν αἰώνων πάντων καὶ χρόνων ἀρχαιότερος: older than all ages and times; agrees with Λόγος]} καὶ ὡς τισὶ{τις|pronoun-dative-masculine-plural|to some [dative with ὤφθη; τισὶ τῶν παλαιτέρων: to some of the ancients; printed with grave U+1F76, accentuation-clean]} τῶν παλαιτέρων{παλαιός|adjective-genitive-masculine-plural|older, ancient [comparative used substantively; partitive genitive with τισὶ; τισὶ τῶν παλαιτέρων: to some of the ancients]} μυστικώτερον{μυστικός|adverb|more mysteriously [comparative adverb with ὤφθη]} ὤφθη,{ὁράω|verb-aorist-passive-indicative-third-person-singular|he appeared [aorist passive form with active sense; subject: the Logos]} εἰ καὶ μὴ σύμπασιν,{σύμπας|adjective-dative-masculine-plural|to all [dative with τισὶ; εἰ καὶ μὴ σύμπασιν: if not to all]} αὐτάρκως{αὐτάρκως|adverb|sufficiently [modifies εἰρήσθω; attested 356x]} εἰρήσθω.{λέγω|verb-perfect-middle-passive-imperative-third-person-singular|let it have been said [formulaic close; perfect middle imperative with passive sense; table lemma ἐρῶ is the future, wrong]}",
+   "english": "That the Word with us is pre-eternal, and older than all ages and times, and that he appeared more mysteriously to some of the ancients, if not to all — let this suffice to have been said.",
+   "reasoning": "Chapter conclusion. Ὡς μὲν οὖν … αὐτάρκως εἰρήσθω: 'that … let this suffice to have been said' (ὡς with the content; εἰρήσθω, perfect middle imperative with passive sense; the table lemma ἐρῶ is the future, wrong). ὁ καθ᾽ ἡμᾶς Λόγος: 'the Word with us' (καθ᾽ governs the accusative, as in 000; Λόγος as a title of Christ is 'Word' per the glossary, set at book 1 chapter 13). προαιώνιος … καὶ τῶν αἰώνων πάντων καὶ χρόνων ἀρχαιότερος: 'pre-eternal … and older than all ages and times' (comparative with genitive). ὡς τισὶ τῶν παλαιτέρων μυστικώτερον ὤφθη, εἰ καὶ μὴ σύμπασιν: 'and that he appeared more mysteriously to some of the ancients, if not to all' (ὤφθη, aorist passive form with active sense). The locked rendering: 'That the Word with us is pre-eternal, and older than all ages and times, and that he appeared more mysteriously to some of the ancients, if not to all — let this suffice to have been said.'",
+   "notes": []
+  }
+ ]
+}
