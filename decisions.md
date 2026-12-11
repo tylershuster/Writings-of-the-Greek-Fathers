@@ -476,3 +476,87 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
   compounds (ἀρχαιότητος, ἀρχηγός, ἄναρχος, ἀρχαῖος), different words. εὐσέβεια
   in 017 keeps 'piety'; τὰ καθ' ἡμᾶς and τὸ Θεῖον occur only adjectivally, not
   as the fixed substantives.
+
+## 2026-12-10 — n316–n318 (chapter 3, sentences 000–024)
+
+- Scope: the chapter title at n316 idx 4 is sentence 000, the question
+  `Δι᾽ ἣν αἰτίαν μὴ ἄνωθεν ὁ Χριστὸς ἐνηνθρώπησεν…` (22 tokens); the body runs
+  from n316 idx 6 through n317 and n318 idx 0, closing at `χρηματίσαντι;`. 25
+  sentences, 000–024; 714 tokens, 692 in the body and 22 in the title, 349 BARE
+  and 365 ANN, 78 bare rows and 312 annotated keys. Segmentation was locked
+  before translation and not reopened: a raised point splits only where the next
+  member stands alone with its own finite verb, and no section holds an interior
+  period.
+- Plate geometry, verified pixel by pixel and by cropping the IIIF plates. The
+  chapter opens at 624C on n316, where chapter 2 closed at 624B, and closes at
+  628B on n318; the Greek columns are 624, 625 and 628. References: 000–002
+  624C, 003–007 624D, 008 625A, 009 625B, 010–015 625C, 016–018 625D, 019–022
+  628A, 023–024 628B. Crops were cut from the archive's JP2 tiles and read with
+  sips; every band boundary was confirmed on the image before its reference was
+  set, and the closing band was rechecked against the built file's
+  `data-patrologia-graeca` before commit.
+- Transcription fixes, applied to the scan files git ignores: `'Οπηνίκα` →
+  `Ὁπηνίκα` and `ἤλλαξατο` → `ἠλλάξατο` (breathing and accent); elision
+  apostrophes normalised to U+1FBD; and `Ἐθειώρουν`/`Ἐθεωίρουν` → `Ἐθεώρουν`
+  (n318 flag 113, a plate misprint). Morpheus returns numbered lemmas for some
+  forms; the numbers were stripped before the lemma was kept, and the corrected
+  lemmas are recorded here rather than in the tables, the checker not validating
+  annotated lemmas, so each was checked by hand against the morphology.
+- Readings kept as printed, with textual notes: `αὐτρῖς` (007, for αὐτοῖς),
+  `Θεὸν` (008, accusative where the sense wants a nominative subject of
+  ἀμύνεσθαι; Lang reads Deus … vindicare), `ἁρᾶς` (018, a rough breathing where
+  the genitive of ἀρά takes a smooth ἀρᾶς, attested 67 times), and `οὐτοῦ`
+  (021, for αὐτοῦ). Each is a Migne error; the second OCR or the sense confirms
+  the reading, and the form is kept as printed.
+- The Daniel quotation (021–023) follows Theodotion, not the King James version:
+  θρόνοι ἐτέθησαν, 'thrones were set' (021, Daniel 7:9); Κριτήριον ἐκάθισε καὶ
+  βίβλοι ἠνεῴχθησαν (022, Daniel 7:10); ὡς υἱὸς ἀνθρώπου … ἡ ἀρχὴ καὶ ἡ τιμὴ
+  καὶ ἡ βασιλεία (023, Daniel 7:13–14). Nikephoros is not verbatim, so the Greek
+  is translated literally and a scripture note gives the reference and the
+  difference.
+- Four corrections to the annotation this session, each confirmed against the
+  morphology and the chapter-1 precedent: `Ἡκιστα` reaccented U+1F29 → U+1F2D
+  (the accent on the capital, as in chapter 1's Ἄ, Ἔ, Ἴ, Ὅ, Ὑ; the old form is
+  unknown to the morphology); `δηλαδή` U+03AE → U+1F74 (the hOCR read a grave,
+  and the morphology knows the grave); `σφῶν` re-parsed as
+  pronoun-genitive-masculine-plural (chapters 1 and 2 take ἑαυτοῦ masculine);
+  and `ἐφαρμόσειεν` re-parsed as
+  verb-aorist-active-optative-third-person-singular (the parse pattern requires
+  a voice). The English of 002 was reassembled from its part file as 'and it was
+  especially unfitting': μάλιστά γε falls under the negative οὐχ and strengthens
+  it, a ruling locked earlier; the assembled english.py had carried a garbled
+  outlier, and the parts hold the locked rendering. ἣν (000, token idx 1) is
+  kept as printed with a rough breathing and a grave (U+1F23); the bare-row table
+  lists ἥν (U+1F25), and normalise_form bridges the grave to the acute, so the
+  build matches; both OCRs read the rough breathing, so no textual note is wanted.
+- Kept bare as known words with easy forms: the comparatives μείζονα and
+  μειζόνων, the numeral ἑνός, the crasis κἀκείνῳ, and common adverbs and
+  relatives. Annotated in full: σαββάτου, the names ἀβραὰμ, Δανιὴλ and Μωσέως,
+  the mi-verbs ἐδόθη, ἐτέθησαν and φησὶ, and μὴν taken as a particle.
+- Glossary cross-check before commit: every glossary lemma was stem-matched
+  against the chapter's Greek. Five terms occur, and γέννησις is the one
+  departure: in 019, of the paradoxical beginning of Christ's economy, it is
+  rendered 'generation' where the glossary fixes 'birth' for the nativity at book
+  1 chapter 13, following Lang's *nativitatem mirificam* (lexical note, per
+  CONVENTIONS §5). Λόγος keeps the glossary's 'Word': 009 'the bountiful Word of
+  God himself' and 017 'the Word of God, who is without beginning and
+  pre-existent' are both the theological Logos. ἀρχή keeps 'rule' (023, ἡ ἀρχὴ
+  καὶ ἡ τιμὴ καὶ ἡ βασιλεία, Daniel 7:14), and βίβλος keeps 'book' (022, βίβλοι
+  ἠνεῴχθησαν, Daniel 7:10). θεοσέβεια is registered below. No departure but
+  γέννησις.
+- Names and terms registered: Δανιήλ (Daniel) into names.tsv at 021, the text
+  printing the patristic Δανιὴλ against the standard lemma, biblical like Μωσῆς
+  and Ἀβραάμ. Ῥωμαῖος (Roman) into names.tsv at 019, the text printing the
+  genitive plural Ῥωμαίων of τῆς Ῥωμαίων βασιλείας; marked english-usage as
+  Πέρσης is, being the demonym of the §6 example Ῥώμη. θεοσέβεια (godliness)
+  into glossary.tsv at its true first occurrence, chapter 2 sentence 016, where
+  it is already annotated 'godliness' but chapter 2 never registered it; the
+  chapter-3 gloss calls it a new term, and the registration backfills the gap.
+  Σωτήρ is left for a chapter-1 pass: it first occurs at chapter 1 sentence 001
+  (Σωτῆρος) and is unregistered there, and though chapter 3 sentence 024 prints
+  Σωτῆρι glossed 'Savior', no chapter-3 note calls it new, so it is not a
+  chapter-3 addition.
+- Checker: 0 problems, 51 warnings, the chapter-2 baseline; chapter 3
+  contributes none. The accent warnings predicted for Παλαιὸς, γέννησίν,
+  βιοτὴν, ἄναρχός, Δανιὴλ and Ἐθεώρουν did not arise — the accentuation pass
+  returns no flags on the chapter's Greek.
