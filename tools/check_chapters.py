@@ -1,6 +1,14 @@
 #!/usr/bin/env python3
 """Check every chapter file against CONVENTIONS.md. Exit status 1 on any failure.
 
+Besides the markup, it checks that every capitalised lemma is in names.tsv or glossary.tsv, that every
+known word's form is in known-word-forms.tsv under its lemma, and that the stage in status.tsv is not
+ahead of the lowest status of the chapter's sentences.
+
+Also warn of an article, pronoun, preposition, conjunction or particle annotated in full although its
+form is in known-word-forms.tsv under the same lemma: such a word is not hard for a reader of the New
+Testament and is left unannotated (CONVENTIONS.md section 9).
+
 Also warn of each Greek word that breaks a rule of accentuation or breathing (tools/accentuation.py),
 or, where the downloads in references/ exist, whose form is neither parsed nor attested
 (tools/morphology.py), unless a textual note of its sentence names it or its lemma is in names.tsv. Such a
@@ -17,6 +25,7 @@ from html.parser import HTMLParser
 
 import accentuation
 import morphology
+from build_chapter import normalise_form, read_table
 
 STATUSES = {"transcribed", "segmented", "annotated", "drafted", "checked", "revised", "final"}
 CONFIDENCES = {"secure", "probable", "doubtful"}
@@ -35,6 +44,12 @@ KNOWN_LEMMAS = {
     line.split("\t")[0] for line in open("known-lemmas.tsv", encoding="utf-8").read().strip().split("\n")[1:]
 }
 NAMES = {line.split("\t")[0] for line in open("names.tsv", encoding="utf-8").read().strip().split("\n")[1:]}
+GLOSSARY_TERMS = {
+    line.split("\t")[0] for line in open("glossary.tsv", encoding="utf-8").read().strip().split("\n")[1:]
+}
+KNOWN_FORMS = read_table("known-word-forms.tsv")
+SIMPLE_CLASSES = {"article", "pronoun", "preposition", "conjunction", "particle"}
+STATUS_ORDER = ["transcribed", "segmented", "annotated", "drafted", "checked", "revised", "final"]
 
 
 def alternatives(values):
@@ -67,6 +82,17 @@ class BalanceChecker(HTMLParser):
             self.problems.append(f"unbalanced closing tag </{tag}>")
 
 
+def table_stages():
+    """The stage recorded in status.tsv for each chapter identifier."""
+    with open("status.tsv", encoding="utf-8") as table:
+        rows = [line.rstrip("\n").split("\t") for line in table]
+    stage = rows[0].index("stage")
+    return {row[0]: row[stage] for row in rows[1:] if len(row) > stage}
+
+
+STAGES = table_stages()
+
+
 def check_chapter(chapter_path):
     """The chapter's problems, which fail the check, and its warnings."""
     problems, warnings = [], []
@@ -88,6 +114,16 @@ def check_chapter(chapter_path):
     sections = re.findall(r"<section\b([^>]*)>(.*?)</section>", chapter_text, flags=re.S)
     if not sections:
         problems.append("no sentences found")
+    statuses = [status for status in re.findall(r'<p lang="en" data-status="([^"]*)"', chapter_text)
+                if status in STATUS_ORDER]
+    chapter_identifier = f"{surname}-{work_directory}-book-{book}-chapter-{chapter}"
+    recorded = STAGES.get(chapter_identifier)
+    if statuses and recorded in STATUS_ORDER:
+        lowest = min(statuses, key=STATUS_ORDER.index)
+        if STATUS_ORDER.index(recorded) > STATUS_ORDER.index(lowest):
+            problems.append(f"status.tsv gives the stage {recorded}, but a sentence is only {lowest}")
+    elif statuses:
+        problems.append(f"status.tsv has no stage for {chapter_identifier}")
     seen_identifiers = set()
     for section_attributes, section_body in sections:
         identifier_match = re.search(r'id="([^"]+)"', section_attributes)
@@ -137,10 +173,15 @@ def check_chapter(chapter_path):
             word_attributes = known_marker + other_attributes
             is_known = word_attributes.startswith(" known")
             has_annotation = "data-lemma=" in word_attributes
+            lemma_match = re.search(r'data-lemma="([^"]*)"', word_attributes)
+            lemma = html.unescape(lemma_match.group(1)) if lemma_match else None
+            if lemma and lemma[:1].isupper() and lemma not in NAMES and lemma not in GLOSSARY_TERMS:
+                problems.append(f"{identifier}: capitalised lemma {lemma} is in neither names.tsv nor glossary.tsv")
             if is_known:
-                lemma = re.search(r'data-lemma="([^"]*)"', word_attributes)
-                if not lemma or lemma.group(1) not in KNOWN_LEMMAS:
+                if not lemma or lemma not in KNOWN_LEMMAS:
                     problems.append(f"{identifier}: known word {form} lacks a lemma from known-lemmas.tsv")
+                elif KNOWN_FORMS.get(normalise_form(html.unescape(form))) != lemma:
+                    problems.append(f"{identifier}: known word {form} is not in known-word-forms.tsv under {lemma}")
                 if "data-parse=" in word_attributes or "data-gloss=" in word_attributes:
                     problems.append(f"{identifier}: known word {form} carries a parse or gloss")
             if not is_known:
@@ -149,6 +190,9 @@ def check_chapter(chapter_path):
                     problems.append(f"{identifier}: {form} lacks lemma, parse or gloss")
                 elif not PARSE_PATTERN.fullmatch(parse.group(1)):
                     problems.append(f"{identifier}: {form} has a parse outside the vocabulary: {parse.group(1)}")
+                elif (parse.group(1).split("-")[0] in SIMPLE_CLASSES and lemma in KNOWN_LEMMAS
+                      and KNOWN_FORMS.get(normalise_form(html.unescape(form))) == lemma):
+                    warnings.append(f"{identifier}: {form} is annotated, but its form is in known-word-forms.tsv")
                 if 'tabindex="0"' not in word_attributes:
                     problems.append(f"{identifier}: {form} lacks tabindex")
     return problems, warnings

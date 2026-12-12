@@ -14,18 +14,27 @@ LINKED_FILES = {
 }
 
 
+def versions():
+    return {path: hashlib.sha256(open(path, "rb").read()).hexdigest()[:12] for path in LINKED_FILES}
+
+
+def stamp(text):
+    """The page's text with its links to style.css and scans.js stamped. The page builders call this, so a
+    page they write is already stamped."""
+    for path, version in versions().items():
+        text = LINKED_FILES[path].sub(rf'\1?version={version}"', text)
+    return text
+
+
 def main():
-    versions = {path: hashlib.sha256(open(path, "rb").read()).hexdigest()[:12] for path in LINKED_FILES}
     changed_count = 0
     for html_path in ["index.html"] + sorted(glob.glob("*/*/book-[0-9][0-9]/chapter-[0-9][0-9].html")):
         original_text = open(html_path, encoding="utf-8").read()
-        stamped_text = original_text
-        for path, pattern in LINKED_FILES.items():
-            stamped_text = pattern.sub(rf'\1?version={versions[path]}"', stamped_text)
+        stamped_text = stamp(original_text)
         if stamped_text != original_text:
             open(html_path, "w", encoding="utf-8").write(stamped_text)
             changed_count += 1
-    described = "; ".join(f"{path} version {version}" for path, version in versions.items())
+    described = "; ".join(f"{path} version {version}" for path, version in versions().items())
     print(f"{described}; {changed_count} files updated")
 
 

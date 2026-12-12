@@ -16,6 +16,7 @@ import html
 import re
 
 import plates
+from update_stylesheet_version import stamp
 
 # Each work: directory, the identifier prefix of its rows in status.tsv, title as HTML, where it stands
 # in the Patrologia Graeca, and how many books it has.
@@ -275,7 +276,7 @@ A sentence counts as read by a person only when its status is <code>revised</cod
 </body>
 </html>
 """
-    open("index.html", "w", encoding="utf-8").write(page)
+    open("index.html", "w", encoding="utf-8").write(stamp(page))
     print("index.html written")
 
 

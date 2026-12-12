@@ -38,7 +38,11 @@ them against the image. The two models do not fit in memory together on a 48 GB
 computer, so read every page first, stop llama-server, then correct them.
 
 The correcting model sometimes overrules both OCRs and is wrong: where the two
-agree on a word against its draft, the tool takes their word. It then lists in
+agree on a word against its draft, the tool takes their word. The second OCR is of
+another printing; where it has an attested form close to a draft's form that is
+neither parsed nor attested, the scan most often shows a misprint or broken type
+of the archive.org printing, and the flag gives the other printing's form for the
+textual note (decisions.md, 2026-12-12). It then lists in
 nPAGE-flags.tsv each word of the draft where either OCR reads otherwise, a rule
 of accentuation or breathing breaks (accentuation.py), or a form is neither
 parsed by Morpheus nor attested in the reference texts (morphology.py, which
@@ -510,14 +514,27 @@ def compare_page(arguments, page, directory, vote=False):
     # OCRs mark elision with different apostrophes; the draft's stays.
     votes = [[reading and reading.rstrip(accentuation.APOSTROPHES) for reading in source] for source in votes]
     bare = [word.rstrip(accentuation.APOSTROPHES) for word in words]
-    replaced = {}
-    if vote and len(votes) == 2:
-        for number, word in enumerate(bare):
-            first, second = votes[0][number], votes[1][number]
-            if first and first == second and first != word and similar(first, word):
+    names = [name for name, source_words in sources]
+    second = votes[names.index("second_ocr")] if "second_ocr" in names else None
+    replaced, attested = {}, {}
+    for number, word in enumerate(bare):
+        first, other = (votes[0][number], votes[1][number]) if len(votes) == 2 else (None, None)
+        if first and first == other and first != word and similar(first, word):
+            if vote:
                 replaced[number] = words[number]
                 words[number] = first + words[number][len(word):]
                 bare[number] = first
+        # The second OCR is of another printing (sources.md). Where it has an attested form and the draft a form
+        # neither parsed nor attested, the scan most often shows a misprint or broken type of its own printing:
+        # the draft keeps what the scan shows, and the other printing's form is listed for the textual note.
+        # As below, the first word, a word before a hyphen and an elided word are not judged by their form.
+        elif (second and second[number] and second[number] != word and not word[:1].isupper() and number > 0
+              and text[matches[number].end():matches[number].end() + 1] not in accentuation.HYPHENS
+              and not word.endswith(tuple(accentuation.APOSTROPHES))
+              and text[matches[number].end():matches[number].end() + 1] not in accentuation.APOSTROPHES
+              and similar(second[number], word) and morphology.unknown(word)
+              and not morphology.unknown(second[number])):
+            attested[number] = second[number]
     for number in sorted(replaced, reverse=True):
         match = matches[number]
         text = text[:match.start()] + words[number] + text[match.end():]
@@ -543,6 +560,9 @@ def compare_page(arguments, page, directory, vote=False):
         readings = [source[number] for source in votes]
         if number in replaced:
             reasons.insert(0, f"taken from both OCRs; the correcting model read {replaced[number]}")
+        elif number in attested:
+            reasons.insert(0, f"the other printing has the attested form {attested[number]}; check the scan and, "
+                              "if it shows the draft's form, cite that form in the textual note")
         elif len(readings) == 2 and readings[0] and readings[0] == readings[1] != bare[number]:
             reasons.insert(0, "both OCRs read otherwise")
         elif any(reading != bare[number] for reading in readings):
@@ -559,6 +579,7 @@ def compare_page(arguments, page, directory, vote=False):
         writer.writeheader()
         writer.writerows(rows)
     taken = f"{len(replaced)} words taken from both OCRs; " if vote else ""
+    taken += f"{len(attested)} unattested words where the other printing has an attested form; "
     unattested = sum("neither parsed nor attested" in row["problem"] for row in rows)
     unchecked = "" if sources else "; with no OCR to compare, every word needs checking"
     print(f"n{page}: {taken}{len(rows)} of {len(words)} words to check against the image, {unattested} of them "

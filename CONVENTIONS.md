@@ -34,6 +34,10 @@ names in the survey of existing translations (section 13).
   image at full resolution.
 - A word is recorded as printed so, against the expected form, only when its
   image at full resolution shows it.
+- The second OCR is of another printing. Where it has an attested form and the
+  draft an unattested one, the flag gives the other printing's form. The draft
+  keeps what the scan shows, and the word's `textual` note cites the other
+  printing's form.
 - Migne's Latin column and editorial footnotes are consulted, not transcribed and
   not translated. Where either affects a translation decision, a `latin` or
   `textual` note says so.
@@ -134,6 +138,8 @@ names in the survey of existing translations (section 13).
   `doubtful`, given an independent second pass. Still a machine draft.
 - `revised`: a person has read the sentence against the Greek.
 - `final`: a person has settled it. Nothing is `final` without `revised`.
+- The stage of a chapter in `status.tsv` is never ahead of the lowest status of
+  its sentences. The checker tests this.
 
 ### Confidence (`data-confidence`)
 
@@ -193,7 +199,9 @@ translation.
   Byzantium*. Each exception is marked as such in `names.tsv`; a name not on the
   list is transliterated.
 - Every name is entered in `names.tsv` at first occurrence with its Greek form,
-  English form, and identification.
+  English form, and identification. A lemma is capitalised only when it is a
+  name or a term in `glossary.tsv`, such as Λόγος; the checker refuses a
+  capitalised lemma that is in neither table.
 
 ## 7. Scripture
 
@@ -232,7 +240,9 @@ translation.
   case with the acute accent; the builder matches a grave to an acute.
 - A word with a known lemma is annotated in full all the same when its form is
   hard for a reader with basic Koine: a participle, an irregular stem, a rare
-  tense. That is a judgement made sentence by sentence.
+  tense. That is a judgement made sentence by sentence. An article, pronoun,
+  preposition, conjunction or particle whose form is in the table is never such
+  a word; the checker warns of one annotated in full.
 - The builder refuses a word left unannotated whose form is missing from the
   table or whose lemma is below the threshold. The checker tests the same on
   every push.
@@ -249,11 +259,12 @@ translation.
 | `phase-0-findings.md` | What the setup work established |
 | `machine-drafts/SURNAME-WORK-book-BB-chapter-CC.json` | The data a chapter was first built from; a record, not the canonical text |
 | `tools/build_chapter.py` | Builds a chapter file from its machine draft; will not overwrite a person's revisions |
-| `tools/check_chapters.py` | Checks every chapter file against these conventions, and warns of Greek words that break a rule of accentuation or breathing or whose form is neither parsed nor attested |
+| `tools/check_chapters.py` | Checks every chapter file against these conventions, `names.tsv`, `known-word-forms.tsv` and the stage in `status.tsv`, and warns of Greek words that break a rule of accentuation or breathing or whose form is neither parsed nor attested |
+| `tools/update_chapter_tables.py` | Writes the new lemmas and new forms of each digest and the Greek word count of each chapter in `status.tsv` |
 | `tools/accentuation.py` | Finds Greek words that break a rule of accentuation or breathing, for the checker and the transcription tool |
 | `tools/morphology.py` | Finds Greek forms that the Morpheus parser cannot analyse and the reference texts do not attest, for the checker and the transcription tool |
 | `tools/build_contents_page.py` | Regenerates `index.html` from the chapter files, `status.tsv` and `pages.tsv`: for each book begun, pages transcribed, pages translated whole or in part, sentences translated, and every chapter |
-| `tools/update_stylesheet_version.py` | Stamps each page's links to `style.css` and `scans.js` with a version |
+| `tools/update_stylesheet_version.py` | Stamps each page's links to `style.css` and `scans.js` with a version; the page builders stamp the pages they write |
 | `tools/plates.py` | Maps a Patrologia Graeca column to its page in each scan and its side of the page, and gives the addresses of the page and its image at archive.org |
 | `tools/update_page_table.py` | Records in `pages.tsv` the pages with a machine transcription in `scans/`; run by `tools/transcribe_page.py` after each stage |
 | `style.css` | The stylesheet |
@@ -262,7 +273,7 @@ translation.
 | `tools/transcribe_page.py` | Drafts the transcription of a page with local vision models: one reads the Greek column, another corrects that reading and a second OCR against the page image; lists the words of the draft to check first |
 | `scans/` | Page images, OCR, readings and transcription drafts downloaded or written by `tools/transcribe_page.py`; ignored by git |
 | `references/` | The Morpheus parser, the Open Greek and Latin texts and the Liddell-Scott-Jones lexicon, downloaded as `README.md` says, and the forms counted from them; ignored by git, as their licences differ from the project's |
-| `.github/workflows/check-and-build.yml` | Runs the checker, the contents page builder, the survey builder and the version stamp on every push |
+| `.github/workflows/check-and-build.yml` | Runs the checker, the digest and word-count writer, the contents page builder, the survey builder and the version stamp on every push to main and every pull request |
 | `status.tsv` | Every chapter: PG columns, stage, word count, hours spent |
 | `pages.tsv` | Every scan page with a machine transcription: scan, page, Greek column, and whether it has been read or also corrected; rows are only added or advanced |
 | `glossary.tsv` | Greek term, English rendering, alternatives, reason, first occurrence |
@@ -270,7 +281,7 @@ translation.
 | `known-lemmas.tsv` | Lemmas occurring 50 or more times in the New Testament, with counts |
 | `known-word-forms.tsv` | Each unannotated form and its lemma |
 | `decisions.md` | Dated log of contested readings, rule changes, and corrected errors |
-| `digests/SURNAME-WORK-book-BB-chapter-CC.md` | Per-chapter list of new lemmas, new forms, constructions |
+| `digests/SURNAME-WORK-book-BB-chapter-CC.md` | Per chapter: new lemmas and new forms, written by `tools/update_chapter_tables.py`, and constructions, written by hand |
 | `grammar/` | Short treatments of constructions, written when first frequent |
 | `existing-translations/volumes.json` | The survey of existing English translations, one record per volume |
 | `existing-translations/AGENTS.md` | The survey's rating rules and research procedure |

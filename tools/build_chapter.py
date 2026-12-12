@@ -26,6 +26,7 @@ import sys
 import unicodedata
 
 import plates
+from update_stylesheet_version import stamp
 
 TOKEN_PATTERN = re.compile(r"([^\s{}]+)(\{[^}]*\})?([^\s{}]*)")
 EDGE_PUNCTUATION_PATTERN = re.compile(r"([\[\(]*)(.*?)([\]\),.;·:]*)")
@@ -164,7 +165,7 @@ def main():
         if any(f'data-status="{status}"' in existing_text for status in STATUSES_READ_BY_A_PERSON):
             raise SystemExit(f"{chapter_path} holds sentences revised by a person; not overwriting without --force")
     os.makedirs(os.path.dirname(chapter_path), exist_ok=True)
-    open(chapter_path, "w", encoding="utf-8").write(build_chapter(draft))
+    open(chapter_path, "w", encoding="utf-8").write(stamp(build_chapter(draft)))
     print(f"{chapter_path} written, {len(draft['sentences'])} sentences")
 
 

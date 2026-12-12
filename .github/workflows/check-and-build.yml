@@ -3,6 +3,7 @@ name: Check chapters and rebuild the contents page
 on:
   push:
     branches: [main]
+  pull_request:
 
 permissions:
   contents: write
@@ -17,6 +18,8 @@ jobs:
           python-version: "3.12"
       - name: Check every chapter against the conventions
         run: python3 tools/check_chapters.py
+      - name: Write the generated part of the digests and the word counts in status.tsv
+        run: python3 tools/update_chapter_tables.py
       - name: Rebuild the contents page
         run: python3 tools/build_contents_page.py
       - name: Check the survey of existing translations and rebuild its CSV
@@ -24,6 +27,7 @@ jobs:
       - name: Stamp the stylesheet version
         run: python3 tools/update_stylesheet_version.py
       - name: Commit regenerated files
+        if: github.event_name == 'push'
         run: |
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "github-actions[bot]"

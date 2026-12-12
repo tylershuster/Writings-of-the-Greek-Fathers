@@ -798,3 +798,52 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - The status.tsv row carried the end column 638; the chapter's last sentence,
   018, closes at 636C on n322, and the row is corrected to 636, with the stage
   checked, 709 Greek words, and the note closing the chapter.
+
+## 2026-12-12: process review after five chapters
+
+- The unattested forms kept as printed were tested against the second OCR. In
+  chapters 1-5, 23 of 58 unattested lower-case forms have a close attested form
+  in the Open Greek and Latin OCR of the Princeton scan: ἐκκλήξει / ἐκπλήξει,
+  κπθεστάναι / καθεστάναι, ὁμολοδίᾳ / ὁμολογίᾳ, ἡγούμενοτ / ἡγούμενοι, αὐτρῖς /
+  αὐτοῖς and others; at 1.5 sentence 018 it reads μὴ for πὴ. The line images of
+  the archive.org scan at full resolution show the forms as transcribed, so the
+  transcription stands. They are misprints or broken type of the 1904 Garnier
+  reprint, which the other printing does not share. `tools/transcribe_page.py`
+  now flags such a word with the other printing's form and does not replace it;
+  section 2 says the textual note cites that form. The existing notes do not yet
+  cite it. Whether the base text is the Garnier reprint as scanned or Migne's
+  printing where the two differ is not settled here.
+- The checker now refuses a capitalised lemma in neither `names.tsv` nor
+  `glossary.tsv`, a known word whose form is not in `known-word-forms.tsv` under
+  its lemma, and a `status.tsv` stage ahead of the lowest sentence status. It
+  warns of an article, pronoun, preposition, conjunction or particle annotated in
+  full whose form is in the table. Sections 4, 6 and 9 say so.
+- `names.tsv` lacked 127 names that the chapters lemmatize, 120 of them in
+  chapter 1. They are entered. Ἐνώς is corrected from Enoch to Enos, after
+  Brenton, in the table and in 1.5 sentence 007. Stephen, Leo, Michael,
+  Nicholas, Alexander, Basil the Macedonian and Leo the Wise are marked
+  english-usage.
+- The chapter 1 English gave Latin forms where section 6 transliterates. 64
+  name forms are brought to section 6, among them Eusebios, Sozomenos,
+  Theodoretos, Sokrates, Evagrios, Theodosios, Prokopios, Herakleios, Photios,
+  Tarasios, Kopronymos and Severos of Antioch; Basil of Cilicia is "Basil the
+  Cilician". The notes and reasoning keep the forms they had.
+- Lemmas corrected, none changing a translation: Σευῆρος (twice misaccented),
+  Ταράσιος, Κύρρος (for Κυριστός), Φιλοστόργιος, Ἀγαθίας, Ζώσιμος, Ἱππόλυτος,
+  Ἑρμείας, Ἄφρος (for Ἄφρων), Σαμοσατεύς, Οὐαλεντινιανός, Μονοφυσίτης,
+  Τριθεΐτης, Ἀγνοήτης, Μονοθελήτης, Μάξιμος and Ῥινότμητος. Sixteen common nouns
+  and adverbs lemmatized with a capital take the dictionary's lower case, among
+  them σωτήρ, πνεῦμα, εὐαγγέλιον, σάββατον, ἐκκλησία, ἀρετή and ὁπηνίκα.
+- 176 articles, pronouns, prepositions, conjunctions and particles whose forms
+  were already in `known-word-forms.tsv` were annotated in full. They are left
+  unannotated now.
+- Chapter 1 was recorded as checked, but sentences 006 and 019 are drafted and
+  await the blind second pass. Its stage is drafted. Its header said the file
+  held only sentences 001-013; that sentence is removed.
+- The digests listed every annotated lemma of their chapter, not the new ones,
+  and listed no forms. `tools/update_chapter_tables.py` now writes their new
+  lemmas and new forms in the order of the work, and the Greek word counts in
+  `status.tsv`. The constructions stay hand-written. The workflow runs the tool,
+  and it now checks pull requests as well as pushes to main.
+- The page builders stamp the stylesheet version on the pages they write, so a
+  local build no longer leaves `index.html` changed.

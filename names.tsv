@@ -15,21 +15,21 @@ greek	english	exception	identification	first_occurrence
 Ἰουδαῖος	Jew	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-04-sentence-021
 Νικηφόρος	Nikephoros		the author	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-001
 Κάλλιστος	Kallistos		the author's father; ὁ Καλλίστου is 'the son of Kallistos'	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-001
-Ἡράκλειος	Heraclius		Heraclius, emperor 610-641	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-077
+Ἡράκλειος	Herakleios		Heraclius, emperor 610-641	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-077
 Μωάμεθ	Muhammad		the Arab founder of Islam	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-077
-Στέφανος	Stephen		Stephen the Younger (079); Stephen II, Patriarch, successor of Photios (084)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-079
-Λέων	Leo		Leo III Konon the Isaurian (078); Leo IV the Khazar (079); Leo V the Armenian (081); Leo VI the Wise (084)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-078
+Στέφανος	Stephen	english-usage	Stephen the Younger (079); Stephen II, Patriarch, successor of Photios (084)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-079
+Λέων	Leo	english-usage	Leo III Konon the Isaurian (078); Leo IV the Khazar (079); Leo V the Armenian (081); Leo VI the Wise (084)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-078
 Σταυράκιος	Staurakios		son and co-emperor of Nikephoros I	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-080
 Ταράσιος	Tarasios		Patriarch of Constantinople	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-080
-Μιχαήλ	Michael		Michael I Rangabe (080); Michael III (082-083)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-080
+Μιχαήλ	Michael	english-usage	Michael I Rangabe (080); Michael III (082-083)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-080
 Μεθόδιος	Methodios		Patriarch of Constantinople	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-081
 Θεόφιλος	Theophilos		emperor 829-842	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-081
 Θεοδώρα	Theodora		mother of Michael III	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-082
-Νικόλαος	Nicholas		Nicholas I, pope	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
+Νικόλαος	Nicholas	english-usage	Nicholas I, pope	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
 Βάρδας	Bardas		Caesar under Michael III	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
-Βασίλειος ὁ Μακεδών	Basil the Macedonian		Basil I, emperor 867-886	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
-Λέων ὁ Σοφός	Leo the Wise		Leo VI, emperor 886-912	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
-Ἀλέξανδρος	Alexander		son of Leo VI	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
+Βασίλειος ὁ Μακεδών	Basil the Macedonian	english-usage	Basil I, emperor 867-886	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
+Λέων ὁ Σοφός	Leo the Wise	english-usage	Leo VI, emperor 886-912	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
+Ἀλέξανδρος	Alexander	english-usage	son of Leo VI	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
 Φώτιος	Photios		Patriarch of Constantinople	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
 Ἰγνάτιος	Ignatios		Patriarch of Constantinople	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
 Εὐθύμιος	Euthymios		Patriarch of Constantinople	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
@@ -40,7 +40,134 @@ greek	english	exception	identification	first_occurrence
 Ἡσαΐος	Isaiah	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-04-sentence-022
 Μελχισεδέκ	Melchizedek	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-04-sentence-025
 Σήθ	Seth	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-05-sentence-007
-Ἐνώς	Enoch	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-05-sentence-007
+Ἐνώς	Enos	biblical	Enos, son of Seth	xanthopoulos-ecclesiastical-history-book-01-chapter-05-sentence-007
 Νῶε	Noah	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-05-sentence-007
 Ἰσαάκ	Isaac	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-05-sentence-012
 Ἰακώβ	Jacob	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-05-sentence-012
+Πάμφιλος	Pamphilos		Pamphilos of Caesarea, martyr, teacher of Eusebios	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-022
+Εὐσέβιος	Eusebios		Eusebios of Caesarea, church historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-022
+Κωνσταντῖνος	Constantine	english-usage	Constantine I the Great here; later emperors of the name	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-022
+Φίλων	Philo	english-usage	Philo of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-023
+Ἰωσῆπος	Josephus	english-usage	Flavius Josephus	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-023
+Κλήμης	Clement	english-usage	Clement of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-023
+Ἡγήριππος	Hegesippos		Hegesippos, second-century chronicler; printed Ἡγηρίππου for Ἡγησίππου	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-023
+Ἱππόλυτος	Hippolytos		Hippolytos of Rome	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-023
+Παπίας	Papias		Papias of Hierapolis	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-023
+Ἑρμείας	Hermeias		Salamanes Hermeias Sozomenos, church historian; printed Ἐρμείας	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-025
+Σωζόμενος	Sozomenos		Sozomenos, church historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-025
+Σαλαμίνιος	Salaminios		a name given to Sozomenos	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-025
+Κύρρος	Kyrrhos		Kyrrhos in Syria, see of Theodoretos; printed Κυριστῷ	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-025
+Θεοδώρητος	Theodoretos		Theodoretos of Kyrrhos, church historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-025
+Φιλοστόργιος	Philostorgios		Philostorgios, Eunomian church historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-026
+Σωκράτης	Sokrates		Sokrates Scholastikos, church historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-027
+Θεοδόσιος	Theodosios		Theodosios II here; Theodosios I and III elsewhere in the chapter	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-027
+Βυζάντιος	Byzantine	english-usage	of Byzantion, said of Theodoros Anagnostes	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-029
+Θεόδωρος	Theodoros		Theodoros Anagnostes, church historian; Theodoros the Stoudite at sentence 080	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-029
+Κίλιξ	Cilician	english-usage	said of Basil of Cilicia; printed Κλίλιξ	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-029
+Βασίλειος	Basil	english-usage	Basil of Cilicia, church historian, printed Βασίλῦιος	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-029
+Εὐάγριος	Evagrios		Evagrios Scholastikos, church historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-029
+Ἰουστῖνος	Justin	english-usage	Justin I here; Justin II elsewhere in the chapter	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
+Εὐστάθιος	Eustathios		Eustathios of Epiphaneia, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
+Σύρος	Syrian	english-usage	a Syrian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
+Ζώσιμος	Zosimos		Zosimos, historian; printed Ζωσιμου	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
+Πρίσκος	Priskos		Priskos of Panion, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
+Ἰωάννης	John	english-usage	John of Epiphaneia here; John of Damascus at sentence 079	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
+Προκόπιος	Prokopios		Prokopios of Caesarea, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
+Καισάρεια	Caesarea	english-usage	Caesarea in Palestine	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
+Ἀγαθίας	Agathias		Agathias, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
+Σευῆρος	Severus	english-usage	Septimius Severus, emperor, at sentence 056; Severos of Antioch, written Severos, at sentence 073	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-056
+Δέκιος	Decius	english-usage	Decius, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-056
+Ὠριγένης	Origen	english-usage	Origen of Alexandria; printed Ὡριγένης	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-056
+Κυπριανός	Cyprian	english-usage	Cyprian of Carthage	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-056
+Ἄφρος	Africa	english-usage	the Africans; printed Ἄφρων, Lang Africae	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-056
+Διονύσιος	Dionysios		Dionysios of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-056
+Χριστιανός	Christian	english-usage	a Christian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-056
+Μάνης	Mani	english-usage	Mani, founder of Manichaeism	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
+Ναυᾶτος	Novatian	english-usage	Novatian of Rome	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
+Ἀπολλινάριος	Apollinaris	english-usage	Apollinaris of Laodikeia	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
+Σαμοσατεύς	Samosatean	english-usage	of Samosata, said of Paul of Samosata	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
+Παῦλος	Paul	biblical	Paul of Samosata at sentence 057; another Paul at 077	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
+Ἀλεξάνδρεια	Alexandria	english-usage	Alexandria in Egypt	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
+Διοκλητιανός	Diocletian	english-usage	Diocletian, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-058
+Μαξιμιανός	Maximian	english-usage	Maximian, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-058
+Μαξέντιος	Maxentius	english-usage	Maxentius, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-058
+Μαξιμῖνος	Maximinus	english-usage	Maximinus Daia, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-058
+Λικίνιος	Licinius	english-usage	Licinius, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-058
+Ἄρειος	Arius	english-usage	Arius of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-059
+Νίκαια	Nicaea	english-usage	Nicaea in Bithynia	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-059
+Ἀρειανός	Arian	english-usage	a follower of Arius	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-059
+Ἀθανάσιος	Athanasios		Athanasios of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-059
+Ἑλένη	Helena	english-usage	Helena, mother of Constantine I	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-059
+Κωνστάντιος	Constantius	english-usage	Constantius II, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-060
+Παλαιστίνη	Palestine	english-usage	Palestine	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-060
+Αἴγυπτος	Egypt	biblical	Egypt	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-060
+Ἰουλιανός	Julian	english-usage	Julian, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-061
+Ἰοβιανός	Jovian	english-usage	Jovian, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-062
+Οὐαλεντινιανός	Valentinian	english-usage	Valentinian I at sentence 063; Valentinian II, printed Οὐαλεντιανόν, at 064	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-063
+Οὐάλης	Valens	english-usage	Valens, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-063
+Γρατιανός	Gratian	english-usage	Gratian, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-064
+Ἰσπανία	Spain	english-usage	Spain	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-064
+Ἀρκάδιος	Arcadius	english-usage	Arcadius, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-066
+Ὀνώριος	Honorius	english-usage	Honorius, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-066
+Πουλχερία	Pulcheria	english-usage	Pulcheria, empress	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-068
+Ἔφεσος	Ephesus	biblical	Ephesus	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-069
+Εὐτυχής	Eutyches	english-usage	Eutyches, archimandrite	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-070
+Διόσκορος	Dioskoros		Dioskoros of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-070
+Εὐδοκία	Eudokia		Eudokia, empress, wife of Theodosios II	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-070
+Μαρκιανός	Marcian	english-usage	Marcian, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-071
+Ἀντιόχεια	Antioch	biblical	Antioch in Syria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-071
+Ζήνων	Zeno	english-usage	Zeno, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
+Βασίλισκος	Basiliskos		Basiliskos, usurper	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
+Δίκορος	Dikoros		epithet of the emperor Anastasios I	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
+Ἀναστάσιος	Anastasios		Anastasios I at sentence 072; Anastasios II at 077	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
+Πέτρος	Peter	biblical	Peter the Fuller and Peter Mongos at sentence 073; another Peter at 077	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
+Κναφεύς	Knapheus		Peter the Fuller, patriarch of Antioch	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
+Μόγγος	Mongos		Peter Mongos, patriarch of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
+Τιμόθεος	Timothy	english-usage	Timothy Ailouros, patriarch of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
+Αἴλουρος	Ailouros		epithet of Timothy of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
+Ἰουστινιανός	Justinian	english-usage	Justinian I at sentence 074; Justinian II at 077	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-074
+Βελλισάριος	Belisarios		Belisarios, general; printed Βελλισάριον	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-074
+Τιβέριος	Tiberius	english-usage	Tiberius II, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
+Μαυρίκιος	Maurice	english-usage	Maurice, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
+Ὁρμίσδας	Hormisdas		Hormizd IV, Persian king	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
+Χοσρόης	Chosroes		Chosroes II, Persian king	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
+Χαγάνος	Khagan	english-usage	the khagan of the Avars	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
+Μονοφυσίτης	Monophysite	english-usage	a Monophysite	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-076
+Τριθεΐτης	Tritheist	english-usage	a Tritheist	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-076
+Ἀγνοήτης	Ignorantian		an Agnoete; the English follows the draft's rendering	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-076
+Θεοπασχίτης	Theopaschite	english-usage	a Theopaschite	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-076
+Ἰακωβίτης	Jacobite	english-usage	a Jacobite	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-076
+Ἀρμένιος	Armenian	english-usage	an Armenian; Leo V the Armenian at sentence 081	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-076
+Φωκᾶς	Phokas		Phokas, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-076
+Μονοθελήτης	Monothelete	english-usage	a Monothelete	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-077
+Σέργιος	Sergios		Sergios I, patriarch of Constantinople	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-077
+Πύῤῥος	Pyrrhos		Pyrrhos, patriarch of Constantinople	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-077
+Μάξιμος	Maximos		Maximos the Confessor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-077
+Πωγωνάτος	Pogonatos		epithet of Constantine IV	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-077
+Ῥινότμητος	Rhinotmetos		epithet of Justinian II	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-077
+Ἀτραμυτηνός	Atramytenos		epithet of Theodosios III, of Adramyttion	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-077
+Κόνων	Konon		Konon, the name of Leo III before his reign	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-078
+Ἴσαυρος	Isaurian	english-usage	said of Leo III	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-078
+Κοπρώνυμος	Kopronymos		epithet of Constantine V	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-078
+Γερμανός	Germanos		Germanos I, patriarch of Constantinople	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-079
+Δαμασκόθεν	of Damascus	english-usage	said of John of Damascus	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-079
+Χαζάρα	Khazar woman	english-usage	Irene of Khazaria, wife of Constantine V	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-079
+Πλάτων	Platon		Platon of Sakkoudion	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-080
+Στουδίτης	Stoudites		Theodoros the Stoudite	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-080
+Ῥαγκαβᾶς	Rangabe	english-usage	Michael I Rangabe, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-080
+Ἀμορεύς	Amorian	english-usage	said of Michael II	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-081
+Ἰωσήφ	Joseph	biblical	Joseph the Hymnographer	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-081
+Ἰωαννίκιος	Ioannikios		Ioannikios the Great, monk of Olympos	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
+Λιζικιανός	Lizikian		a sect named with the Manichaeans; identification uncertain	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
+Μανιχαῖος	Manichaean	english-usage	a Manichaean	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
+Βούλγαρος	Bulgar	english-usage	a Bulgar	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
+Καῖσαρ	Caesar	english-usage	the title caesar, said of Bardas	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
+Μακεδών	Macedonian	english-usage	said of Basil I	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
+Ῥῶς	Rus	english-usage	the Rus	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
+Ἀαρών	Aaron	biblical	Aaron, brother of Moses	xanthopoulos-ecclesiastical-history-book-01-chapter-04-sentence-003
+Ναυῆ	Nave	biblical	Nun, father of Joshua, in the Septuagint form	xanthopoulos-ecclesiastical-history-book-01-chapter-04-sentence-005
+Ἱερεμίας	Jeremiah	biblical	Jeremiah the prophet	xanthopoulos-ecclesiastical-history-book-01-chapter-04-sentence-010
+Δαυΐδ	David	biblical	David the king	xanthopoulos-ecclesiastical-history-book-01-chapter-04-sentence-011
+Ἑβραῖος	Hebrew	biblical	a Hebrew	xanthopoulos-ecclesiastical-history-book-01-chapter-04-sentence-026
+Ἕλλην	Greek	english-usage	a Greek	xanthopoulos-ecclesiastical-history-book-01-chapter-04-sentence-027
+Βηθλεεμίτης	Bethlehemite	biblical	an inhabitant of Bethlehem	xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-002

@@ -1,8 +1,17 @@
 {
-  "enabledMcpjsonServers": ["searxng"],
+  "enabledMcpjsonServers": [
+    "searxng"
+  ],
   "permissions": {
     "allow": [
-      "Bash(python3 tools/build.py)",
+      "Bash(python3 tools/check_chapters.py)",
+      "Bash(python3 tools/build_chapter.py:*)",
+      "Bash(python3 tools/build_contents_page.py)",
+      "Bash(python3 tools/update_chapter_tables.py)",
+      "Bash(python3 tools/update_stylesheet_version.py)",
+      "Bash(python3 tools/build_existing_translations.py)",
+      "Bash(python3 tools/update_page_table.py)",
+      "Bash(python3 tools/transcribe_page.py compare:*)",
       "mcp__searxng"
     ]
   }
