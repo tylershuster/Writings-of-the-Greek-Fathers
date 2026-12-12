@@ -560,3 +560,21 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
   contributes none. The accent warnings predicted for Παλαιὸς, γέννησίν,
   βιοτὴν, ἄναρχός, Δανιὴλ and Ἐθεώρουν did not arise — the accentuation pass
   returns no flags on the chapter's Greek.
+
+## 2026-12-11: chapter layout and contents page
+
+- The chapter file has three columns: the page scan, the Greek, and the
+  English. The scan is the archive.org plate, hotlinked through its IIIF
+  service at twice the column's width, so the Greek column fills the view and
+  the Latin is a sideways scroll away. Nothing from the scan is committed.
+- An optional script, `scans.js`, holds the scan column on the plate and
+  marginal-letter band of the sentence being read, placing it within the band
+  by its order among the sentences that begin there. The band positions were
+  measured on n339 and are approximate on other plates. Section 4 no longer
+  says that no script runs; it says no script is required to read a file.
+- The stylesheet is no longer "kept minimal". It gains a dark scheme.
+- `pages.tsv` records which pages have a machine transcription, since `scans/`
+  is not committed. The contents page reads it to show, for each book begun,
+  pages transcribed, pages translated whole or in part, and every chapter of
+  the book from `status.tsv`. A page is translated in part when the chapter
+  files cover some of its four bands and not all of them.

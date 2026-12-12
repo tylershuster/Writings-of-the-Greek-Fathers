@@ -25,9 +25,12 @@ import re
 import sys
 import unicodedata
 
+import plates
+
 TOKEN_PATTERN = re.compile(r"([^\s{}]+)(\{[^}]*\})?([^\s{}]*)")
 EDGE_PUNCTUATION_PATTERN = re.compile(r"([\[\(]*)(.*?)([\]\),.;·:]*)")
 STATUSES_READ_BY_A_PERSON = ("revised", "final")
+SCAN_IMAGE_WIDTHS = (1000, 2000)
 
 
 def normalise_form(form):
@@ -71,6 +74,29 @@ def build_greek_paragraph(greek_source, earlier_annotations, sentence_number, kn
     return " ".join(pieces)
 
 
+def build_scan_column(draft):
+    """The plates holding the chapter's Greek columns, for the scan column beside the text."""
+    volume, first_column, _ = plates.parse_reference(draft["sentences"][0]["patrologia_graeca"])
+    _, last_column, _ = plates.parse_reference(draft["sentences"][-1]["patrologia_graeca"])
+    lines = ['<aside class="scans" aria-label="Page scans">', "<h2>Scan</h2>"]
+    for column in plates.greek_columns(volume, first_column, last_column):
+        plate = plates.find_plate(volume, column)
+        if plate is None:
+            continue
+        identifier, page, side = plate
+        source_set = ", ".join(f"{plates.image_address(identifier, page, width)} {width}w" for width in SCAN_IMAGE_WIDTHS)
+        lines += [
+            f'<figure class="scan" data-patrologia-graeca-column="{volume}:{column}" data-greek-side="{side}">',
+            f'  <div class="plate"><a href="{plates.page_address(identifier, page)}">'
+            f'<img src="{plates.image_address(identifier, page, SCAN_IMAGE_WIDTHS[0])}" srcset="{source_set}" '
+            f'sizes="60vw" loading="lazy" alt="Page n{page} of the scan, Greek column {column} on the {side}"></a></div>',
+            f'  <figcaption>Column {column}, page n{page} at archive.org</figcaption>',
+            "</figure>",
+        ]
+    lines.append("</aside>")
+    return lines
+
+
 def build_chapter(draft):
     identifier_stem = f'{draft["identifier_prefix"]}-book-{draft["book"]:02d}-chapter-{draft["chapter"]:02d}'
     lines = [
@@ -81,6 +107,7 @@ def build_chapter(draft):
         '<meta name="viewport" content="width=device-width, initial-scale=1">',
         f'<title>{html.escape(draft["plain_title"])}</title>',
         '<link rel="stylesheet" href="../../../style.css">',
+        '<script src="../../../scans.js" defer></script>',
         "</head>",
         '<body class="chapter">',
         "<header>",
@@ -91,6 +118,9 @@ def build_chapter(draft):
         "Hide the English, to attempt each sentence first</label></p>",
         "</header>",
         "<main>",
+        *build_scan_column(draft),
+        '<div class="sentences">',
+        '<div class="column-headings"><h2>Greek</h2><h2>English</h2></div>',
     ]
     earlier_annotations = {}
     known_forms = read_table("known-word-forms.tsv")
@@ -118,7 +148,7 @@ def build_chapter(draft):
                 lines.append(f'    <aside class="note" data-type="{note_type}">{html.escape(note_text, quote=False)}</aside>')
             lines.append("  </details>")
         lines.append("</section>")
-    lines += ["</main>", "</body>", "</html>", ""]
+    lines += ["</div>", "</main>", "</body>", "</html>", ""]
     return "\n".join(lines)
 
 
