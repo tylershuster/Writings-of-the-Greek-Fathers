@@ -666,3 +666,17 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
   ῥάστου warning stays in the baseline: chapter 1's lexical note calls ῥάστου a
   rare noun 'framework, warp' where the lemma is unattested; reported, not
   fixed.
+
+## 2026-12-11 — chapter 1 sentence 046: the ῥάστου note corrected
+
+- The lexical note called ῥάστου a rare noun; the lemma ῥάστς parses nowhere and the
+  form is in no table, and the gloss 'framework, warp' is drawn from Lang's contextu,
+  not from a lexicon. The note is rewritten as a textual note: the plate at 609B prints
+  ῥάστου on the full-resolution strip (n309 flag 161), the first OCR reads ῥήστου, the
+  second engine and the cleaned layer ῥάστου; the phrase recurs at chapter 4 sentence
+  020 (629C, n319 flag 356), whose plate shows the same word without any iota subscript.
+  Kept as printed. The chapter-1 sentence 046 ῥάστου warning leaves the baseline with
+  this; the διανρέχουσαν warning of the same sentence stays, its lemma διανρέχω parsing
+  nowhere. The chapter-4 note's description of n319 flag 356 — 'a second reading has a
+  circumflex' — is wrong: the flag's reading is an alpha with oxia and iota subscript
+  (U+1FB4), and the plate shows no subscript; reported, not corrected.
