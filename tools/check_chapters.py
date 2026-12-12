@@ -1,13 +1,22 @@
 #!/usr/bin/env python3
 """Check every chapter file against CONVENTIONS.md. Exit status 1 on any failure.
 
+Also warn of each Greek word that breaks a rule of accentuation or breathing (tools/accentuation.py),
+or, where the downloads in references/ exist, whose form is neither parsed nor attested
+(tools/morphology.py), unless a textual note of its sentence names it or its lemma is in names.tsv. Such a
+word is most often misread, and is checked against the page image. Warnings do not change the exit status.
+
 Run from the repository root:  python3 tools/check_chapters.py
 """
 import glob
+import html
 import re
 import sys
 import unicodedata
 from html.parser import HTMLParser
+
+import accentuation
+import morphology
 
 STATUSES = {"transcribed", "segmented", "annotated", "drafted", "checked", "revised", "final"}
 CONFIDENCES = {"secure", "probable", "doubtful"}
@@ -25,6 +34,7 @@ VOID_ELEMENTS = {"meta", "link", "input", "br"}
 KNOWN_LEMMAS = {
     line.split("\t")[0] for line in open("known-lemmas.tsv", encoding="utf-8").read().strip().split("\n")[1:]
 }
+NAMES = {line.split("\t")[0] for line in open("names.tsv", encoding="utf-8").read().strip().split("\n")[1:]}
 
 
 def alternatives(values):
@@ -58,7 +68,8 @@ class BalanceChecker(HTMLParser):
 
 
 def check_chapter(chapter_path):
-    problems = []
+    """The chapter's problems, which fail the check, and its warnings."""
+    problems, warnings = [], []
     chapter_text = open(chapter_path, encoding="utf-8").read()
     if unicodedata.normalize("NFC", chapter_text) != chapter_text:
         problems.append("text is not in Unicode normalization form C")
@@ -105,6 +116,22 @@ def check_chapter(chapter_path):
         for note_type in re.findall(r'<aside class="note" data-type="([^"]*)"', section_body):
             if note_type not in NOTE_TYPES:
                 problems.append(f"{identifier}: unknown note type {note_type}")
+        textual_notes = " ".join(
+            re.findall(r'<aside class="note" data-type="textual">(.*?)</aside>', section_body, re.S))
+        for greek in re.findall(r'<p lang="grc">(.*?)</p>', section_body, re.S):
+            text = unicodedata.normalize("NFC", html.unescape(re.sub(r"<[^>]+>", "", greek)))
+            names = {html.unescape(form) for lemma, form in re.findall(r'data-lemma="([^"]*)"[^>]*>([^<]*)<', greek)
+                     if lemma in NAMES}
+            broken = set()
+            for offset, word, problem in accentuation.problems(text, page=False):
+                if word not in textual_notes:
+                    warnings.append(f"{identifier}: {word}: {problem}")
+                    broken.add(word)
+            for word in morphology.GREEK_WORD.findall(text):
+                bare = word.rstrip(accentuation.APOSTROPHES)
+                if (bare not in broken | names and bare not in textual_notes and not word.isupper()
+                        and morphology.unknown(word)):
+                    warnings.append(f"{identifier}: {word}: neither parsed nor attested")
         words = re.findall(r'<span class="word( known)?"([^>]*)>([^<]*)</span>', section_body)
         for known_marker, other_attributes, form in words:
             word_attributes = known_marker + other_attributes
@@ -124,17 +151,22 @@ def check_chapter(chapter_path):
                     problems.append(f"{identifier}: {form} has a parse outside the vocabulary: {parse.group(1)}")
                 if 'tabindex="0"' not in word_attributes:
                     problems.append(f"{identifier}: {form} lacks tabindex")
-    return problems
+    return problems, warnings
 
 
 def main():
     chapter_paths = sorted(glob.glob("*/*/book-[0-9][0-9]/chapter-[0-9][0-9].html"))
-    failure_count = 0
+    failure_count = warning_count = 0
     for chapter_path in chapter_paths:
-        for problem in check_chapter(chapter_path):
+        problems, warnings = check_chapter(chapter_path)
+        for problem in problems:
             print(f"{chapter_path}: {problem}")
-            failure_count += 1
-    print(f"{len(chapter_paths)} chapter files checked, {failure_count} problems")
+        for warning in warnings:
+            print(f"{chapter_path}: warning: {warning}")
+        failure_count += len(problems)
+        warning_count += len(warnings)
+    unchecked = "" if morphology.available() else "; word forms not checked, as references/ lacks the downloads"
+    print(f"{len(chapter_paths)} chapter files checked, {failure_count} problems, {warning_count} warnings{unchecked}")
     sys.exit(1 if failure_count else 0)
 
 

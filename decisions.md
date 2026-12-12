@@ -385,6 +385,23 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
   and κολάου at 0 is the trailing half of the broken word); zero gaps at
   generation. Builder and checker pass with 0 problems.
 
+## 2026-12-08: words to check first in a transcription
+
+- Committed Greek of chapter 1 kept misreadings that images of the words at full
+  resolution show plainly: the plate prints Πατρῷον αὖθις ἀνῄει, committed as
+  Πατρῶν αὐθις ἀνῆει and noted as corrupt, and παρανάλωμα, committed as
+  παράλωμα after its να was lost at a line break; both OCRs had παρανάλωμα.
+  Reading the page image after the draft does not catch such errors reliably.
+- `tools/transcribe_page.py` now takes the OCRs' word where both agree against
+  the correcting model, and lists in `nPAGE-flags.tsv` the words to check first,
+  with an image of each line at full resolution (`phase-0-findings.md`).
+- `tools/accentuation.py` tests the rules of accentuation and breathing.
+  `tools/check_chapters.py` reports a broken rule as a warning, not a failure,
+  since a misprint of Migne's stays in the text; a word named in a textual note
+  of its sentence is not reported.
+- A word is recorded as printed so only when its image at full resolution shows
+  it (`CONVENTIONS.md` section 2).
+
 ## 2026-12-08: Lang comparison, book 1 chapter 1
 
 - Lang's Latin was read against the English for all nine plates (n306-n314),
@@ -425,6 +442,23 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Tables: status.tsv chapter-1 row to checked with 3150 Greek tokens; 18 rows
   added to names.tsv and 6 to glossary.tsv; the chapter-1 digest regenerated
   for 000-090 (864 lemma annotations), its constructions list extended.
+
+## 2026-12-09: forms neither parsed nor attested
+
+- Three downloads go into `references/`, which git ignores, since their
+  licences (MPL-2.0 and CC-BY-SA-4.0) differ from the project's CC0:
+  - the Morpheus parser in its Python port, `jmyerston/pymorpheus`;
+  - the Open Greek and Latin texts, `OpenGreekAndLatin/First1KGreek`, which
+    include Eusebios, Sokrates, Sozomenos, Theodoretos and Evagrios;
+  - the Liddell-Scott-Jones lexicon, `PerseusDL/lexica`.
+  `PerseusDL/morpheus`, the C original, carries no licence.
+- `tools/morphology.py` reports a form that the parser cannot analyse and that
+  the texts and the lexicon have fewer than two times. A form met once may be
+  one of their own OCR errors.
+- The flag list of `tools/transcribe_page.py` and the warnings of
+  `tools/check_chapters.py` include such forms. The checker passes over a word
+  whose lemma is in `names.tsv`. CI has no downloads, so there the checker tests
+  the rules of accentuation only.
 
 ## 2026-12-09 — n314–n316 (chapter 2, sentences 000–024)
 

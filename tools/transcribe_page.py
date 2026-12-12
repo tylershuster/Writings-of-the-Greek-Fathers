@@ -6,6 +6,10 @@ Run from the repository root, in two stages, each with its own model server:
     python3 tools/transcribe_page.py read IDENTIFIER PAGE [PAGE ...]
     python3 tools/transcribe_page.py correct IDENTIFIER PAGE [PAGE ...]
 
+and, with no model, to list again the words of existing drafts to check:
+
+    python3 tools/transcribe_page.py compare IDENTIFIER PAGE [PAGE ...]
+
 IDENTIFIER is an archive.org item, e.g. patrologicursus11migngoog. PAGE is the
 archive.org page index, the number in .../page/n340. For each page the tool
 fetches the item's OCR of that page and finds the Greek column from the positions
@@ -33,6 +37,18 @@ Open Greek and Latin OCR of another scan, fetched from GitHub. The model correct
 them against the image. The two models do not fit in memory together on a 48 GB
 computer, so read every page first, stop llama-server, then correct them.
 
+The correcting model sometimes overrules both OCRs and is wrong: where the two
+agree on a word against its draft, the tool takes their word. It then lists in
+nPAGE-flags.tsv each word of the draft where either OCR reads otherwise, a rule
+of accentuation or breathing breaks (accentuation.py), or a form is neither
+parsed by Morpheus nor attested in the reference texts (morphology.py, which
+needs the downloads in references/). Each comes with what each OCR read and the
+address of an image of the word's line at full resolution. On PG 145 about one
+word in six is listed, and the list held 25 of the 28 errors left in the drafts
+of the test pages; 6 of the 10 forms neither parsed nor attested were wrong.
+The compare stage writes the list again for drafts that already exist and
+leaves the drafts as they are, since they may have been corrected by hand.
+
 Files go to scans/IDENTIFIER/, which git ignores (CONVENTIONS.md section 11):
     nPAGE-ocr.html     the page's archive.org OCR, in hOCR
     nPAGE-greek.jpg    the image sent to the models
@@ -40,10 +56,11 @@ Files go to scans/IDENTIFIER/, which git ignores (CONVENTIONS.md section 11):
     nPAGE-read.txt     the read stage's transcription
     ogl/               Open Greek and Latin OCR pages, and the page each matched
     nPAGE-greek.txt    the corrected transcription
+    nPAGE-flags.tsv    the words of it to check first against the image
 
 The transcription is a draft for the first pipeline stage and is read against
-the page image before use. On PG 145 it had about 3.3 words in 100 wrong, most
-of them in accents and breathings (phase-0-findings.md, 2026-12-07). On about
+the page image before use. On PG 145 it had about 2.8 words in 100 wrong, most
+of them in accents and breathings (phase-0-findings.md, 2026-12-08). On about
 one page in seven the correcting model writes a letter of another script, or a
 spacing accent, in place of an accented Greek letter. The tool retries once when
 that happens, reports any that remain with their line, and then exits with
@@ -53,6 +70,8 @@ Requests use temperature 0 and no reasoning, which tested best.
 """
 import argparse
 import base64
+import csv
+import difflib
 import gzip
 import html
 import json
@@ -64,6 +83,9 @@ import unicodedata
 import urllib.error
 import urllib.request
 from pathlib import Path
+
+import accentuation
+import morphology
 
 ARCHIVE = "https://archive.org/download"
 IIIF = "https://iiif.archive.org/iiif"
@@ -81,6 +103,8 @@ MAXIMUM_OUTPUT_TOKENS = 16000
 READ_OUTPUT_TOKENS = 5000  # a full column needs under 3,000; more means the model is repeating itself
 RETRY_TEMPERATURE = 0.3
 COMPLETE = (0.85, 1.25)  # a whole reading has this share of the Greek letters the archive.org OCR finds in the column
+SAME_WORD = 0.6  # least similarity of letters at which two OCRs' word may replace the draft's
+LINE_MARGIN = 40  # pixels above and below a word in the image of its line
 
 # Open Greek and Latin OCR of another scan of the same volume (sources.md): the repository, the path of a
 # page's Greek-column hOCR with the page number as {}, and that scan's page number minus archive.org's at
@@ -355,7 +379,7 @@ def ask(server, model, image, prompt, temperature):
         raise RuntimeError("the model reached the output limit before finishing")
     text = "".join(block["text"] for block in message["content"] if block["type"] == "text").strip()
     # The model often keeps a line-end hyphen although told to join the word.
-    return re.sub(r"(\w)[-‐]\s+(\w)", r"\1\2", text)
+    return accentuation.join_hyphens(text)
 
 
 def unexpected_characters(text):
@@ -409,6 +433,138 @@ def read_page(arguments, page, directory):
     return 0
 
 
+def greek_words(text):
+    return GREEK_WORD.findall(unicodedata.normalize("NFC", accentuation.join_hyphens(text)))
+
+
+def alignment(words, others):
+    """For each of words, the index of the word of others in the same place, or None. Words are matched by
+    their letters, so that a word read with other accents still lines up, and an unmatched stretch of
+    equal length on both sides is paired word by word."""
+    indexes = [None] * len(words)
+    matcher = difflib.SequenceMatcher(None, [accentuation.letters(word) for word in words],
+                                      [accentuation.letters(word) for word in others], autojunk=False)
+    for tag, start, end, other_start, other_end in matcher.get_opcodes():
+        if tag == "equal" or (tag == "replace" and end - start == other_end - other_start):
+            for offset in range(end - start):
+                indexes[start + offset] = other_start + offset
+    return indexes
+
+
+def similar(word, other):
+    return difflib.SequenceMatcher(None, accentuation.letters(word), accentuation.letters(other)).ratio() >= SAME_WORD
+
+
+def line_images(identifier, page, ocr, column, words):
+    """For each of words, the IIIF address of an image at full resolution of its line on the page, found
+    through the archive.org OCR's positions of its words; None where nothing places it."""
+    page_width, page_height = map(int, PAGE_PATTERN.search(ocr).groups()) if ocr else (0, 0)
+    boxes, texts = [], []
+    for x0, y0, x1, y1, text in WORD_PATTERN.findall(ocr or ""):
+        x0, y0, x1, y1 = map(int, (x0, y0, x1, y1))
+        if GREEK_LETTER.search(html.unescape(text)) and (not column or column[0] <= x0 and x1 <= column[0] + column[2]):
+            boxes.append((x0, y0, x1, y1))
+            texts.append(html.unescape(text))
+    archive_words = [word for text in texts for word in greek_words(text)[:1]]
+    indexes = alignment(words, archive_words) if archive_words else [None] * len(words)
+    placed = [number for number, index in enumerate(indexes) if index is not None]
+    images = []
+    for number in range(len(words)):
+        if not placed:
+            images.append(None)
+            continue
+        nearest = min(placed, key=lambda known: abs(known - number))
+        x0, y0, x1, y1 = boxes[indexes[nearest]]
+        if column:
+            left, width = column[0], column[2]
+        else:
+            left = max(0, x0 - 600)
+            width = min(page_width, x1 + 600) - left
+        top, bottom = max(0, y0 - LINE_MARGIN), min(page_height, y1 + LINE_MARGIN)
+        images.append(f"{IIIF}/{identifier}${page}/{left},{top},{width},{bottom - top}/full/0/default.jpg")
+    return images
+
+
+def compare_page(arguments, page, directory, vote=False):
+    """Compare the draft of a page with the OCRs it was corrected from, and list in nPAGE-flags.tsv every
+    word where either OCR reads otherwise or a rule of accentuation breaks, each with an image of its line,
+    so that the reading against the page image starts with them. With vote, a fresh draft takes the OCRs'
+    word where both agree against it, as the correcting model was wrong in each such case measured; without
+    it the draft, which may since have been corrected by hand, is left as it is."""
+    draft_path = directory / f"n{page}-greek.txt"
+    text = unicodedata.normalize("NFC", accentuation.join_hyphens(draft_path.read_text(encoding="utf-8")))
+    ocr = page_ocr(arguments.identifier, page, directory)
+    column = greek_column(ocr) if ocr else None
+    reading_path = directory / f"n{page}-read.txt"
+    reading = reading_path.read_text(encoding="utf-8") if reading_path.exists() else None
+    other = second_ocr(arguments.identifier, page, reading or hocr_text(ocr or ""), directory)
+    # As in the correct stage, a reading of a whole page is not used as an OCR.
+    sources = [(name, greek_words(source)) for name, source in (("reading", reading if column else None),
+                                                                ("second_ocr", other)) if source]
+    matches = list(GREEK_WORD.finditer(text))
+    words = [match.group() for match in matches]
+    votes = []
+    for name, source_words in sources:
+        votes.append([None if index is None else source_words[index] for index in alignment(words, source_words)])
+    # OCRs mark elision with different apostrophes; the draft's stays.
+    votes = [[reading and reading.rstrip(accentuation.APOSTROPHES) for reading in source] for source in votes]
+    bare = [word.rstrip(accentuation.APOSTROPHES) for word in words]
+    replaced = {}
+    if vote and len(votes) == 2:
+        for number, word in enumerate(bare):
+            first, second = votes[0][number], votes[1][number]
+            if first and first == second and first != word and similar(first, word):
+                replaced[number] = words[number]
+                words[number] = first + words[number][len(word):]
+                bare[number] = first
+    for number in sorted(replaced, reverse=True):
+        match = matches[number]
+        text = text[:match.start()] + words[number] + text[match.end():]
+    if vote:
+        draft_path.write_text(text.rstrip("\n") + "\n", encoding="utf-8")
+    final_matches = list(GREEK_WORD.finditer(text))
+    starts = {match.start(): number for number, match in enumerate(final_matches)}
+    problems = {}
+    for offset, word, problem in accentuation.problems(text):
+        if offset in starts:
+            problems.setdefault(starts[offset], []).append(problem)
+    for number, match in enumerate(final_matches):
+        following = text[match.end():match.end() + 1]
+        # The first word, and a word before a hyphen, may be parts of words broken across pages.
+        if number == 0 or following in accentuation.HYPHENS or match.group().isupper():
+            continue
+        if morphology.unknown(match.group() + (following if following in accentuation.APOSTROPHES else "")):
+            problems.setdefault(number, []).insert(0, "neither parsed nor attested")
+    images = line_images(arguments.identifier, page, ocr, column, words)
+    rows = []
+    for number, word in enumerate(words):
+        reasons = list(problems.get(number, []))
+        readings = [source[number] for source in votes]
+        if number in replaced:
+            reasons.insert(0, f"taken from both OCRs; the correcting model read {replaced[number]}")
+        elif len(readings) == 2 and readings[0] and readings[0] == readings[1] != bare[number]:
+            reasons.insert(0, "both OCRs read otherwise")
+        elif any(reading != bare[number] for reading in readings):
+            reasons.insert(0, "an OCR reads otherwise")
+        if reasons:
+            row = {"number": number + 1, "word": word, "problem": "; ".join(reasons), "image": images[number] or ""}
+            for (name, source_words), reading in zip(sources, readings):
+                row[name] = reading or ""
+            rows.append(row)
+    flags_path = directory / f"n{page}-flags.tsv"
+    with flags_path.open("w", encoding="utf-8", newline="") as flags:
+        writer = csv.DictWriter(flags, ["number", "word", "reading", "second_ocr", "problem", "image"],
+                                dialect="excel-tab", restval="")
+        writer.writeheader()
+        writer.writerows(rows)
+    taken = f"{len(replaced)} words taken from both OCRs; " if vote else ""
+    unattested = sum("neither parsed nor attested" in row["problem"] for row in rows)
+    unchecked = "" if sources else "; with no OCR to compare, every word needs checking"
+    print(f"n{page}: {taken}{len(rows)} of {len(words)} words to check against the image, {unattested} of them "
+          f"neither parsed nor attested, listed in {flags_path}{unchecked}", flush=True)
+    return 0
+
+
 def correct_page(arguments, page, directory):
     reading_path = directory / f"n{page}-read.txt"
     reading = reading_path.read_text(encoding="utf-8").strip() if reading_path.exists() else None
@@ -447,6 +603,7 @@ def correct_page(arguments, page, directory):
           f"written to {output}", flush=True)
     for line, character in remaining:
         print(f"n{page}: line {line}: unexpected character {character!r} (U+{ord(character):04X})", flush=True)
+    compare_page(arguments, page, directory, vote=True)
     return len(remaining)
 
 
@@ -460,7 +617,8 @@ def main():
     correct_stage.add_argument("--server", default="http://127.0.0.1:8000",
                                help="Anthropic Messages API server (default: %(default)s)")
     correct_stage.add_argument("--model", help="model name (default: the server's first model)")
-    for stage in (read_stage, correct_stage):
+    compare_stage = stages.add_parser("compare", help="compare drafts with their OCRs again, with no model")
+    for stage in (read_stage, correct_stage, compare_stage):
         stage.add_argument("identifier", help="archive.org item, e.g. patrologicursus11migngoog")
         stage.add_argument("pages", nargs="+", type=int, help="archive.org page indexes, e.g. 340")
     arguments = parser.parse_args()
@@ -469,7 +627,7 @@ def main():
     if arguments.stage == "correct":
         arguments.model = arguments.model or default_model(arguments.server)
         print(f"Model: {arguments.model}", flush=True)
-    work = read_page if arguments.stage == "read" else correct_page
+    work = {"read": read_page, "correct": correct_page, "compare": compare_page}[arguments.stage]
     problems = 0
     for page in arguments.pages:
         try:

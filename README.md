@@ -70,9 +70,41 @@ Then stop llama-server, start Splash, and correct them:
 python3 tools/transcribe_page.py correct patrologicursus11migngoog 339 340 341
 ```
 
-Everything goes to `scans/`, which git ignores. The draft has about 3.3 wrong
+Everything goes to `scans/`, which git ignores. The draft has about 2.8 wrong
 words in 100, mostly accents and breathings, and is read against the page image
-before use. See `phase-0-findings.md`, 2026-12-07.
+before use, starting with the words listed in `nPAGE-flags.tsv`: about one in
+six, where an OCR reads otherwise or a rule of accentuation breaks, each with the
+address of an image of its line at full resolution. To list them again for
+drafts that exist, with no model:
+
+```sh
+python3 tools/transcribe_page.py compare patrologicursus11migngoog 339 340 341
+```
+
+The list also takes in each form that the Morpheus parser cannot analyse and
+that neither the Open Greek and Latin texts nor the Liddell-Scott-Jones lexicon
+attests. Most such forms are misread. These need downloads, about 1.5 GB, into
+`references/`, which git ignores because their licences differ from the
+project's:
+
+```sh
+git clone --depth 1 https://github.com/jmyerston/pymorpheus.git references/pymorpheus
+```
+
+```sh
+git clone --depth 1 https://github.com/OpenGreekAndLatin/First1KGreek.git references/First1KGreek
+```
+
+```sh
+git clone --depth 1 https://github.com/PerseusDL/lexica.git references/lexica
+```
+
+The first use counts the forms of the texts into `references/attested-forms.tsv`,
+in about half a minute.
+
+`tools/check_chapters.py` warns of the same rule breaks and forms in committed
+Greek; without the downloads, as in CI, it tests the rules only. See
+`phase-0-findings.md`, 2026-12-08 and 2026-12-09.
 
 ## Licence
 

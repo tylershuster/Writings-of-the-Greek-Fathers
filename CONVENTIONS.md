@@ -29,7 +29,11 @@ names in the survey of existing translations (section 13).
 - Local vision models draft the transcription with `tools/transcribe_page.py`.
   One trained on printed Greek reads the column; another corrects that reading
   and a second OCR of another scan, listed in `sources.md`, against the page
-  image. The draft is then read against the image like any other transcription.
+  image. The draft is then read against the image like any other transcription,
+  starting with the words the tool lists in `nPAGE-flags.tsv`, each seen in its
+  image at full resolution.
+- A word is recorded as printed so, against the expected form, only when its
+  image at full resolution shows it.
 - Migne's Latin column and editorial footnotes are consulted, not transcribed and
   not translated. Where either affects a translation decision, a `latin` or
   `textual` note says so.
@@ -235,12 +239,15 @@ translation.
 | `phase-0-findings.md` | What the setup work established |
 | `machine-drafts/SURNAME-WORK-book-BB-chapter-CC.json` | The data a chapter was first built from; a record, not the canonical text |
 | `tools/build_chapter.py` | Builds a chapter file from its machine draft; will not overwrite a person's revisions |
-| `tools/check_chapters.py` | Checks every chapter file against these conventions |
+| `tools/check_chapters.py` | Checks every chapter file against these conventions, and warns of Greek words that break a rule of accentuation or breathing or whose form is neither parsed nor attested |
+| `tools/accentuation.py` | Finds Greek words that break a rule of accentuation or breathing, for the checker and the transcription tool |
+| `tools/morphology.py` | Finds Greek forms that the Morpheus parser cannot analyse and the reference texts do not attest, for the checker and the transcription tool |
 | `tools/build_contents_page.py` | Regenerates `index.html` from the chapter files |
 | `tools/update_stylesheet_version.py` | Stamps each page's stylesheet link with a version |
 | `tools/build_existing_translations.py` | Checks the survey of existing translations and regenerates its CSV |
-| `tools/transcribe_page.py` | Drafts the transcription of a page with local vision models: one reads the Greek column, another corrects that reading and a second OCR against the page image |
+| `tools/transcribe_page.py` | Drafts the transcription of a page with local vision models: one reads the Greek column, another corrects that reading and a second OCR against the page image; lists the words of the draft to check first |
 | `scans/` | Page images, OCR, readings and transcription drafts downloaded or written by `tools/transcribe_page.py`; ignored by git |
+| `references/` | The Morpheus parser, the Open Greek and Latin texts and the Liddell-Scott-Jones lexicon, downloaded as `README.md` says, and the forms counted from them; ignored by git, as their licences differ from the project's |
 | `.github/workflows/check-and-build.yml` | Runs the checker and the three build tools above on every push |
 | `status.tsv` | Every chapter: PG columns, stage, word count, hours spent |
 | `glossary.tsv` | Greek term, English rendering, alternatives, reason, first occurrence |

@@ -280,3 +280,81 @@ and Latin scan has no OCR of those pages: its page 409 is an empty file and page
 441 is missing. n337 had neither and was transcribed from the whole page image.
 Stray characters remain on 11 pages, mostly Mongolian letters and spacing
 accents in place of accented Greek letters.
+
+## 2026-12-08: words to check first
+
+The correcting model sometimes overrules both OCRs, and the drafts break rules
+of accentuation that no printed form breaks. Measured on four of the test pages
+(n306, n339, n340, n341; 1,011 words) against the checked transcription; n307
+is left out, its draft having since been corrected by hand.
+
+- Where the reading and the Open Greek and Latin OCR agree on a word against the
+  draft, taking their word changed 5 words. The 4 inside the scored text were
+  all corrections; the draft went from 3.2 to 2.8 wrong words per 100.
+- Listing each word where either OCR reads otherwise, or a rule of accentuation
+  or breathing breaks, listed 18 per cent of the words and 25 of the 28 errors
+  left. The three missed: a numeral, εἴποντο for εἵποντο, ἔμπλεω for ἔμπλεῳ.
+- Over the 74 drafts of book 1 the list holds 17 per cent of the words: 198
+  where both OCRs agree against the draft, and 195 rule breaks, such as ἧκομεν,
+  ποιοῦμενοι, ὅς before another word, πρὶνὴ for πρὶν ἢ.
+- In the committed Greek of chapters 1 and 13 the rules find 10 words, all in
+  chapter 1, such as αὐθις, ἕᾶσαι, οῦτω.
+- Images of the words at full resolution, from the IIIF service, settle what a
+  whole column at 4 megapixels leaves in doubt. They show Πατρῷον αὖθις ἀνῄει
+  (n310), committed as Πατρῶν αὐθις ἀνῆει, and the line beginning λωμα that
+  makes παρανάλωμα (n311), committed as παράλωμα. They also confirm the misprint
+  Κλίλιξ Βασίλῦιος (n308).
+
+Conclusion: the reading against the image should start with the listed words,
+seen at full resolution, and a misprint should be recorded only from such an
+image.
+
+## 2026-12-09: forms neither parsed nor attested
+
+The Morpheus parser (`pymorpheus`) analyses a form in about a hundredth of a
+second. It rejects misread accents and breathings, such as αὐθις, ἀνῆει,
+ἧκομεν and ποιοῦμενοι. It accepts misreadings that are real forms, such as
+παράλωμα, εἴποντο and Πατρῶν, which only the OCRs or the image catch. The Open
+Greek and Latin texts and the lexicon have 1,037,324 distinct forms; 458,574
+occur twice or more. Counting them takes about half a minute.
+
+- On the four test pages, 10 forms are neither parsed nor attested. 6 are
+  wrong against the checked transcription, and μεμεῖσθαι and ἐπῆει are probably
+  wrong in it as well. All but one were already listed because an OCR differs.
+  Against about one listed word in nine being wrong, this ranks these words
+  first.
+- Over the 74 drafts of book 1, 430 words are neither parsed nor attested. 120
+  of them are listed for that reason alone. Most are misreadings, such as
+  πραγματεύασθαι, κατασραφέντων, Δὐγούστου, ἀμαρτεῖν, εὐρήσομεν and
+  ἀναφανείσθαι. The rest are late names and terms, such as Ῥινοτμήτου,
+  Μονοφυσιτῶν and θεάνθρωπος. On n337, which had no OCR, the list grows from 7
+  words to 17.
+- The committed Greek of chapter 13 has no such form. Chapter 1 has 37 that no
+  textual note names. Among them are διανρέχουσαν, πραγματεύασθαι, ὁφηγήσεται,
+  εὐσεβεστάτον, περιίξη and ἑνόν, which three OCRs read ἐνόν.
+
+Conclusion: in the reading against the image, a form neither parsed nor
+attested comes first. Committed Greek that has such forms is read against the
+image again.
+
+## 2026-12-09: reading the listed lines again
+
+CLLG's Qwen3VL-8B read the 167 lines on which the listed words of the four test
+pages fall. Each line was an image at full resolution, and the model saw no
+draft. This was meant as a third reading. 155 listed words could be scored; 21
+of them are wrong in the draft.
+
+- The model reads single lines worse than whole columns. It garbled many words
+  (ὀωφῳρόρων for δωροφόρων, ἐπλαβὴ for δηλαδὴ), sometimes left out the accents,
+  and for 41 words gave nothing that lined up with the draft.
+- Where its reading differed from the draft (39 words), it was right 6 times.
+  As a third vote, with two of three readings deciding, it changed 16 words:
+  6 corrected and 8 made wrong.
+- It agreed with the draft on 75 words, 4 of them wrong. Leaving those off the
+  list would halve the list and lose 3 of the 20 errors that are not words
+  broken across pages.
+- Each line took about 30 seconds: some 20 minutes a page, or 26 hours for
+  book 1.
+
+Conclusion: the line readings are not used. A reading of the line image adds
+nothing that the list and a look at the image do not give.
