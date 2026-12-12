@@ -560,3 +560,109 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
   contributes none. The accent warnings predicted for Παλαιὸς, γέννησίν,
   βιοτὴν, ἄναρχός, Δανιὴλ and Ἐθεώρουν did not arise — the accentuation pass
   returns no flags on the chapter's Greek.
+
+## 2026-12-11 — n318–n320 (chapter 4, sentences 000–027)
+
+- Scope: the chapter heading ΚΕΦΑΛ. Δʹ. stands at the head of 628C on n318 and is
+  plate-only, kept by the first OCR at idx 0 and dropped by the cleaned text
+  layer; the chapter's proposition, Lang's title member `Quod nomina Dei …
+  fuerint : propterea … sunt dicti`, is sentence 000 in Greek (`Ὅτι καὶ αἱ
+  κλήσεις … Χριστοὶ σκιωδῶς ὠνομάζοντο.`), so unlike chapter 3, whose title
+  question stood apart as sentence 000, heading and body share the column and no
+  tokens are set aside for a title. 28 sentences, 000–027; 928 tokens, 462 ANN
+  and 466 BARE, the 462 being 438 annotated keys and 24 `{}` repeats of earlier
+  annotations, and the bare tokens resolving through known-word-forms.tsv, to
+  which the chapter adds 48 rows. Segmentation was locked before translation and
+  not reopened: a raised point splits only where the next member stands alone
+  with its own finite verb, and the long period of 021 runs to its raised point
+  at `Πνεύματι·`.
+- Plate geometry, verified against the plates and the flags. The chapter opens
+  at 628C on n318, where chapter 3 closed at 628B, and closes at 632D on n320;
+  the Greek columns are 628, 629 and 632, the jump from 629D to 632A being real
+  and locked (chapter 3 skipped 626–627 and chapter 4 skips 630–631). n318 is a
+  Greek–Latin spread: the left page carries Lang's Latin 621 facing the Greek
+  628, and the scan set `patrologicursus11migngoog` carries the Latin against
+  the Greek. References: 000–003 628C, 004–005 628D, 006–009 629A, 010–015
+  629B, 016–020 629C, 021 629D, 022 632A, 023–026 632B, 027 632C. Two sentences
+  straddle a plate: 005 runs n318→n319 at `αὐτός | αὖθις` and 021 runs
+  n319→n320 at `βασιλείαν | ἀχθεὶς`, the participle being a genuine aorist
+  passive of ἄγω.
+- Transcription fixes: part 4a's lemma for 013's ἐλαίῳ was corrected from λαίον
+  to ἔλαιον before assembly; 021's lemma for παρὰ Ἰουδαίοις was set to the
+  accented Ἰουδαῖος the tables carry, the unaccented spelling having been typed;
+  and the note markup that had leaked into the glosses of 011 and 012 was removed
+  and the chapter rebuilt. The χρισθείς of 026 was settled against the plate:
+  the cleaned text layer and the flags' word column print χρισθείς (iota-tonos
+  U+03AF), but the plate shows the iota-varia (U+1F76), confirmed on an enlarged
+  IIIF crop whose stroke falls to the right, and both OCR passes (n320-read.txt
+  and the flags' second_ocr column) read χρισθεὶς; the draft keeps the plate
+  form at 021 and 026 alike, and n320 flag 176 records the split. The flags'
+  columns read: word = the cleaned layer, reading = n3XX-read.txt (first OCR),
+  second_ocr = the second engine.
+- Readings kept as printed, with textual notes, fourteen in all: the Migne
+  errors `συρβολικῶς` (000, for συμβολικῶς), `καινότερρα` and `νὸν` (003),
+  `εεῖον` and `ἡγούμενοτ` (004), `τοσαύνη` and `κατα` (021), the corrupt clause
+  `ὡς ἐκ τοῦ ῥήστου ἐκεῖναί τούτοις` (027, which Lang passes over) and `ἀγήρω`
+  (027, the transcription reading ἀγήρῳ against the plate); the plate's own
+  printing kept without correction: `προάναρχος` (002, the author's own
+  compound, attested nowhere), `ἐπιτραυτό` (011, a condensation of ἐπὶ τὸ αὐτό
+  as in the LXX), `άστου` (020, rough breathing and acute, a second reading
+  having the circumflex ᾴστου, n319 flag 356), `παράσχών` and `ὤν` (021, n320
+  flag 74 for the grave ῶν), and `ἀξιόπιστον` (022, against the sense, Lang's
+  *certissimam fidem facit* confirming the citation).
+- The citations are LXX throughout and are translated literally with a scripture
+  note: Lamentations 4:20 (010, ὁ χριστὸς κυρίου … συνελήφθη, which the text
+  attributes to Jeremiah though the words do not support the attribution),
+  Psalm 2:2 (011), Psalm 2:7 (012), Isaiah 61:1 (022, ἔχρισέ με … καὶ τὰ ἑξῆς,
+  cited again at Luke 4:18), Psalm 44:7 (023) and Psalm 110:4 (025, Σὺ εἶ
+  ἱερεὺς εἰς τὸν αἰῶνα κατὰ τὴν τάξιν Μελχισεδέκ, CIX of Lang's numbering).
+- Corrections to the annotation this session, each confirmed against the
+  morphology and Lang: `σου` (023, token 15) re-parsed as the genitive of σύ,
+  'of you, thy' (Lang tuus); `κρεῖττον` (024, token 6) as the comparative of
+  ἀγαθός (Lang longissime praestat); and the gloss of καθυπογράφει (024) cites
+  Lang 'indicat et describit', where the OCR line reads 'gatis subindioat et
+  describit', subindioat being an OCR error for subindicat — the citation keeps
+  the sense and is left as the draft has it, the OCR being uncertain.
+- σκευαστός is annotated afresh at 013, 021 and 026, lemma σκευαστός, adjective
+  dative neuter singular; at 021 it stands substantively for σκευαστῷ ἐλαίῳ.
+  The rendering splits, 'fashioned' at 013 and 021 for the oil made according
+  to the law (Lang factitio) and 'prepared' at 026 against the factitium of the
+  rest (Lang *divino naturaliter unctus esset Spiritu* at 021); the departure is
+  recorded here rather than as a lexical note, the two senses being the one
+  word's.
+- θείος and θεος: the chapter's θείῳ, Θείῳ and θείου (005, 014, 016, 023) take
+  the lemma θεος, while the chapter's own comparative θειότεραι (002) takes
+  θείος with the perispomenon iota, as chapter 1's θείου does; chapter 2's
+  θείων takes the same lemma with the iota-tonos, a spelling the chapters do not
+  agree on. The divergences are recorded and not corrected, the build resolving
+  each form through its lemma.
+- Particles: που carries two annotations, the adverb 'somewhere, at least' with
+  πάντως at 015 and the particle 'anywhere, at least' in the negative clause at
+  027; τοί (015, with γε, Lang *omnino in sense*) and μέντοι (027, adversative,
+  as at chapter 3 sentence 014) follow the established formats. The earlier
+  'que' label was a serialization artifact; no standalone que exists in the
+  chapter.
+- The capital-codepoints of mid-sentence capitals (Ἡ U+1F29, Ἰ U+1F38, and
+  Θείῳ as printed at 014) are the established plate-transcription convention
+  present in every committed chapter and are left as printed.
+- Kept bare as known words: the title-names and proper names in their cases
+  (Χριστός, Λόγος, Σωτήρ, Θεός, Μωσῆς and the plate's Μωϋσῆς and Μωσέα, Δαυΐδ,
+  Ναυῆ, Ἡσαΐος, Μελχισεδέκ), the pronouns and relatives, and the common
+  adverbs and particles. Annotated in full: κλῆσις, θεάνθρωπος, σεμνύνω,
+  δηλονότι, σκευαστός, the citation verbs ἔχρισέ and εἶ, and the particles μὴν
+  (repeating as {} at 016 and 021), τοί, που and μέντοι.
+- Glossary cross-check before commit: no chapter-4 entries. Λόγος keeps the
+  glossary's 'Word', fixed at chapter 13; κλῆσις, σεμνύνω and σκευαστός are new
+  lemmas of the chapter's own and are registered in the tables, not the
+  glossary; no departure from a fixed gloss arises.
+- Names and terms registered: Ἡσαΐος (Isaiah) into names.tsv at 022 and
+  Μελχισεδέκ (Melchizedek) at 025; the first occurrence of Ἰουδαῖος moves from
+  chapter 13 sentence 016 to chapter 4 sentence 021, its true first in book
+  order once 021's lemma was corrected.
+- Checker: 0 problems, 51 warnings, the baseline; chapter 4 contributes none.
+  The three warnings the chapter raised were resolved by the textual notes above
+  (n319 flag 356, n320 flag 74, and the rough-breathing alignment ρ→ρ U+1FE5 in
+  the glosses and reasoning, as in chapter 1). The chapter-1 sentence 046
+  ῥάστου warning stays in the baseline: chapter 1's lexical note calls ῥάστου a
+  rare noun 'framework, warp' where the lemma is unattested; reported, not
+  fixed.
