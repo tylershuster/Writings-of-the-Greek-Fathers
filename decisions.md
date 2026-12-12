@@ -732,3 +732,69 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
   pages transcribed, pages translated whole or in part, and every chapter of
   the book from `status.tsv`. A page is translated in part when the chapter
   files cover some of its four bands and not all of them.
+
+## 2026-12-12 — n321–n322 (chapter 5, sentences 000–018)
+
+- Scope: the chapter heading ΚΕΦΑΛ. Εʹ. stands at the head of 633A on n321, kept
+  by the first OCR (n321-read.txt) and dropped by the cleaned text layer, as in
+  chapter 4; the chapter's proposition is sentence 000 in Greek (Ὡς καὶ ἡ τοῦ
+  Χριστοῦ διδασκαλία ...), a Ὡς clause stating the theme in oratio obliqua, so
+  heading and body share the column and no tokens are set aside for a title.
+  19 sentences, 000–018; 709 tokens, 358 ANN and 351 BARE, the 358 being 238
+  distinct annotated lemmas with every occurrence annotated in full — the chapter
+  uses no {} repeats. Segmentation was locked before translation and not reopened.
+- Plate geometry, verified against the plates and pages.tsv. The chapter opens
+  at 633A on n321, where chapter 4 closed at 632D on n320, and closes at 636C on
+  n322; the Greek columns are 633 and 636, the jump from 633D to 636A being real
+  and locked — chapter 5 skips 634–635, the Latin columns, as chapter 4 skipped
+  630–631. References: 000–002 633A, 003–005 633B, 006–010 633C, 011 633D,
+  012–015 636A, 016–017 636B, 018 636C. One sentence straddles the plate: 011
+  runs n321→n322 at `τροφῶν παραφυκα- | κῆς`, the word printed across the column
+  join, the textual note recording it.
+- Readings kept as printed, with textual notes, fourteen in all. The Migne
+  errors: `πολιτεῖα` (000, a circumflex for the acute of πολιτεία), `ἄθρόον`
+  (004, two accents for the one), `οἳ` (008, a grave for the acute), `ὁμολοδίᾳ`
+  (010, a delta for the gamma of ὁμολογία, the plate showing the delta), and
+  `πὴ` (018, a grave for the acute). The corrupt forms: `ἐκκλήξει` and `εἰπαῖν`
+  (004), `ἀνογράφονται` (007), `κατωθεν` unaccented (009), `παραφυκα-κῆς` (011,
+  across the column join), `πατρῷαν` unattested (017), `κπθεστάναι` (018,
+  probably for καταστῆναι), and `πυῶ-σὸν` (018, for the accusative of the noun
+  for 'torch'). And the plate's own printing kept without correction:
+  `εἰκόνιστο` (003, the rare form, attested once in the corpus, 'was modeled').
+- The πὴ of 018 is settled against the plates and the tables: the cleaned layer
+  and the first OCR print π with the eta-varia U+1F74, the grave, both n322
+  passes agreeing; the lemma πή (π with the eta-tonos U+03AE) stands in
+  attested-forms.tsv with a count of 93, and the table carries no grave accents
+  in any encoding. The grave is therefore kept as an error of the print, the
+  form printed as it stands with a textual note, by parity with οἳ at 008.
+- The citations are LXX throughout and are translated literally with a scripture
+  note: Isaiah 66:8 (004, Εἰ ὤδινε γῆ ἐν μιᾷ ἡμέρᾳ, καὶ εἰ ἐτέχθη ἔθνος
+  εἰσάπαξ), Psalm 105:15 (012–013, Μὴ ἅπτεσθε τῶν Χριστῶν μου, καὶ ἐν τοῖς
+  προφήταις μου μὴ πονηρεύεσθε, the oracle running across the sentence break,
+  013 being its second member), Genesis 15:6 (015, Ἐπίστευσε δὲ Ἀβραὰμ τῷ Θεῷ,
+  καὶ ἐλογίσθη αὐτῷ εἰς δικαιοσύνην), and Genesis 28:14 (016, Καὶ
+  ἐνευλογηθήσονται ἐν σοὶ πᾶσαι αἱ φυλαὶ τῆς γῆς, quoted also by Peter in Acts
+  3:25).
+- Syntax readings settled: Ἤδεσαν (012) the pluperfect of οἶδα with the present
+  sense, 'They knew him utterly to be Christ God'; χρηματίζειν (012) 'receive a
+  divine oracle' in the series of theophanic modes; χρεὼν (018) impersonal with
+  φᾶναι; μετ' αὐτόν (012) the accusative of sequence; πλὴν adversative with μὲν
+  (007); καί γε (016) 'and indeed, even'; κἂν (017) 'and, also'; τοί γε (011);
+  ἀνδρῶς (001) the adverb 'manly, excellently' against Lang's rectissime; the
+  syntax of οὐ γάρ τοι μέλλον ἢ ἐκείνοις (011) obscure, μέλλον the neuter
+  substantive; and ὅσοι μεμαρτύρηται (009) constructio ad sensum.
+- Names registered: Σήθ (Seth), Ἐνώς (Enoch) and Νῶε (Noah) at 007, Ἰσαάκ
+  (Isaac) and Ἰακώβ (Jacob) at 012 into names.tsv, all biblical, the lemmas
+  extracted from the chapter JSON and matched by their English gloss, first
+  occurrences verified across the six machine-draft files; Μωσῆς was already
+  registered at chapter 2. The printed names carry legitimate graves and
+  circumflexes — correct Migne accentuation, not errors — each with a single
+  accent, so the accentuation check does not fire.
+- Checker: 0 problems, 50 warnings, the baseline; chapter 5 contributes none.
+  The corrupt forms the parser cannot read are quoted in the textual notes, which
+  suppress the warnings by design, and the five new names parse and are attested;
+  the warnings the draft stage expected did not reach the checker. The
+  chapter-1 διανρέχουσαν warning stays in the baseline.
+- The status.tsv row carried the end column 638; the chapter's last sentence,
+  018, closes at 636C on n322, and the row is corrected to 636, with the stage
+  checked, 709 Greek words, and the note closing the chapter.
