@@ -38,7 +38,7 @@ requests, citing the sentence identifier.
 
 - `PLAN.md`: phases and pipeline.
 - `CONVENTIONS.md`: markup, identifiers, translation rules.
-- `status.tsv`, `glossary.tsv`, `names.tsv`, `known-lemmas.tsv`, `known-word-forms.tsv`, `decisions.md`:
+- `status.tsv`, `pages.tsv`, `glossary.tsv`, `names.tsv`, `known-lemmas.tsv`, `known-word-forms.tsv`, `decisions.md`:
   working records.
 - `nikephoros-kallistos-xanthopoulos/ecclesiastical-history/`: the *Ecclesiastical History*, one HTML file per chapter.
 - `machine-drafts/`: the data each chapter was first built from.

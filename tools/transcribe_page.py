@@ -86,6 +86,7 @@ from pathlib import Path
 
 import accentuation
 import morphology
+import update_page_table
 
 ARCHIVE = "https://archive.org/download"
 IIIF = "https://iiif.archive.org/iiif"
@@ -635,6 +636,7 @@ def main():
         except (OSError, RuntimeError, ValueError) as error:
             print(f"n{page}: failed: {error}", flush=True)
             problems += 1
+    print(f"pages.tsv written, {update_page_table.update()} pages", flush=True)
     sys.exit(1 if problems else 0)
 
 

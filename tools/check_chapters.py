@@ -30,7 +30,7 @@ GENDERS = {"masculine", "feminine", "neuter"}
 NUMBERS = {"singular", "dual", "plural"}
 INDECLINABLES = {"preposition", "conjunction", "adverb", "particle", "interjection"}
 DECLINED = {"noun", "adjective", "pronoun", "article"}
-VOID_ELEMENTS = {"meta", "link", "input", "br"}
+VOID_ELEMENTS = {"meta", "link", "input", "br", "img"}
 KNOWN_LEMMAS = {
     line.split("\t")[0] for line in open("known-lemmas.tsv", encoding="utf-8").read().strip().split("\n")[1:]
 }

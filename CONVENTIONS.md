@@ -92,15 +92,25 @@ names in the survey of existing translations (section 13).
   and `data-lemma` only. All other words carry `data-lemma`, `data-parse`,
   `data-gloss`.
 - Punctuation sits outside the spans.
-- The stylesheet sets Greek on the left and English on the right, sentence
-  beside sentence, and marks the pair under the pointer or holding focus.
+- The stylesheet sets three columns: the page scans, the Greek, and the English,
+  sentence beside sentence, and marks the pair under the pointer or holding
+  focus. The scan column stays in view while the text scrolls. A window too
+  narrow for the three scrolls sideways rather than stacking them.
+- The scan column shows each plate holding the chapter's Greek columns, loaded
+  from archive.org's IIIF image service and linked to the page there. No page
+  image is committed (section 11). The builder finds the plate of a column
+  with `tools/plates.py`.
 - Reasoning and notes each sit in a `details` element, closed by default.
 - A checkbox at the head of the chapter hides the English so the reader can
   attempt each sentence first. It uses the CSS `:has()` selector; no script runs.
 - Every `span.word` that carries annotation has `tabindex="0"` so its gloss can be
   reached from the keyboard.
 - A word repeated within a chapter is annotated every time it occurs.
-- One stylesheet, `style.css`, kept minimal. No scripts are required to read a file.
+- One stylesheet, `style.css`, with a dark scheme that follows the reader's
+  system setting.
+- No scripts are required to read a file. One optional script, `scans.js`,
+  keeps the scan column on the place in the plate where the sentence being read
+  begins; without it the scan column scrolls by hand.
 - Greek is Unicode NFC, polytonic, with Migne's accents and breathings.
 
 ### Note types (`data-type`)
@@ -242,14 +252,19 @@ translation.
 | `tools/check_chapters.py` | Checks every chapter file against these conventions, and warns of Greek words that break a rule of accentuation or breathing or whose form is neither parsed nor attested |
 | `tools/accentuation.py` | Finds Greek words that break a rule of accentuation or breathing, for the checker and the transcription tool |
 | `tools/morphology.py` | Finds Greek forms that the Morpheus parser cannot analyse and the reference texts do not attest, for the checker and the transcription tool |
-| `tools/build_contents_page.py` | Regenerates `index.html` from the chapter files |
-| `tools/update_stylesheet_version.py` | Stamps each page's stylesheet link with a version |
+| `tools/build_contents_page.py` | Regenerates `index.html` from the chapter files, `status.tsv` and `pages.tsv`: for each book begun, pages transcribed, pages translated whole or in part, sentences translated, and every chapter |
+| `tools/update_stylesheet_version.py` | Stamps each page's links to `style.css` and `scans.js` with a version |
+| `tools/plates.py` | Maps a Patrologia Graeca column to its page in each scan and its side of the page, and gives the addresses of the page and its image at archive.org |
+| `tools/update_page_table.py` | Records in `pages.tsv` the pages with a machine transcription in `scans/`; run by `tools/transcribe_page.py` after each stage |
+| `style.css` | The stylesheet |
+| `scans.js` | The optional script that moves the scan column with the text |
 | `tools/build_existing_translations.py` | Checks the survey of existing translations and regenerates its CSV |
 | `tools/transcribe_page.py` | Drafts the transcription of a page with local vision models: one reads the Greek column, another corrects that reading and a second OCR against the page image; lists the words of the draft to check first |
 | `scans/` | Page images, OCR, readings and transcription drafts downloaded or written by `tools/transcribe_page.py`; ignored by git |
 | `references/` | The Morpheus parser, the Open Greek and Latin texts and the Liddell-Scott-Jones lexicon, downloaded as `README.md` says, and the forms counted from them; ignored by git, as their licences differ from the project's |
-| `.github/workflows/check-and-build.yml` | Runs the checker and the three build tools above on every push |
+| `.github/workflows/check-and-build.yml` | Runs the checker, the contents page builder, the survey builder and the version stamp on every push |
 | `status.tsv` | Every chapter: PG columns, stage, word count, hours spent |
+| `pages.tsv` | Every scan page with a machine transcription: scan, page, Greek column, and whether it has been read or also corrected; rows are only added or advanced |
 | `glossary.tsv` | Greek term, English rendering, alternatives, reason, first occurrence |
 | `names.tsv` | Greek form, English form, identification, first occurrence |
 | `known-lemmas.tsv` | Lemmas occurring 50 or more times in the New Testament, with counts |

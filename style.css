@@ -1,45 +1,157 @@
-/* Minimal working stylesheet. Print design is a later job. */
-body { max-width: 44em; margin: 2em auto; padding: 0 1em; line-height: 1.6; font-family: serif; }
-body.chapter { max-width: 76em; }
-.metadata, .controls { font-size: 0.9em; color: #444; }
-table { border-collapse: collapse; }
-th, td { text-align: left; padding: 0.2em 0.8em 0.2em 0; border-bottom: 1px solid #ddd; }
+/* The project's one stylesheet: the contents page and the chapter files. Print design is a later job. */
+
+:root {
+  color-scheme: light dark;
+  --paper: #fbfaf6;
+  --paper-raised: #f3f0e7;
+  --ink: #1f1d1a;
+  --ink-muted: #5f5a52;
+  --rule: #e3ded3;
+  --rubric: #8b2a1d;
+  --highlight: #f6eed3;
+  --highlight-edge: #b8860b;
+  --doubtful: #c0392b;
+  --probable: #d9b44a;
+  /* Page states, an ordinal ramp of one hue, light to dark as the work advances; validated against --paper. */
+  --page-untouched: #e6e1d6;
+  --page-transcribed: #6aabf1;
+  --page-partial: #2370cd;
+  --page-translated: #0e3d7e;
+  --serif: "Gentium Plus", "Gentium Book Plus", "Noto Serif", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --greek: "Gentium Plus", "Gentium Book Plus", "GFS Didot", "Noto Serif", "Palatino Linotype", Palatino, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --monospace: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1c1a17;
+    --paper-raised: #25221e;
+    --ink: #ece6da;
+    --ink-muted: #a39c8f;
+    --rule: #3a362f;
+    --rubric: #e0806b;
+    --highlight: #2e2a20;
+    --highlight-edge: #d9a536;
+    --page-untouched: #34302a;
+    --page-transcribed: #1757ac;
+    --page-partial: #519ced;
+    --page-translated: #b6d5f8;
+  }
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.6 var(--serif); }
+a { color: var(--rubric); text-underline-offset: 0.15em; }
+a:focus-visible, [tabindex]:focus-visible, summary:focus-visible { outline: 2px solid var(--highlight-edge); outline-offset: 2px; }
+h1, h2, h3 { font-weight: normal; line-height: 1.25; }
+h1 { font-size: 2rem; margin: 0.2em 0 0.4em; }
+code { font: 0.88em var(--monospace); }
+.metadata, .controls { font: 0.9rem/1.5 var(--sans); color: var(--ink-muted); }
+[lang="grc"] { font-family: var(--greek); }
+
+/* The contents page. */
+body.contents { max-width: 62rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
+body.contents > header { border-bottom: 1px solid var(--rule); padding-bottom: 1rem; }
+body.contents > header h1 { color: var(--rubric); font-variant: small-caps; letter-spacing: 0.02em; }
+body.contents > header p { max-width: 44rem; }
+section.work > h2 { font-size: 1.6rem; margin: 2rem 0 0.2rem; }
+section.book { margin: 1.5rem 0 2.5rem; padding: 1.25rem 1.5rem 1.5rem; background: var(--paper-raised); border-radius: 6px; }
+section.book > h3 { font-size: 1.35rem; margin: 0 0 0.2rem; }
+footer { margin-top: 3rem; border-top: 1px solid var(--rule); }
+
+/* Headline figures for a book. */
+dl.figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 1rem; margin: 1.25rem 0; }
+dl.figures .figure { background: var(--paper); border-radius: 6px; padding: 0.75rem 1rem; }
+dl.figures dt { font: 0.85rem/1.3 var(--sans); color: var(--ink-muted); }
+dl.figures dd { margin: 0.25rem 0 0; font-family: var(--sans); }
+dl.figures .value { font-size: 2rem; font-weight: 600; line-height: 1.1; }
+dl.figures .detail { display: block; font-size: 0.85rem; color: var(--ink-muted); }
+
+/* One cell for each page of a book, coloured by how far its Greek column has got. */
+ol.page-strip { display: grid; grid-template-columns: repeat(auto-fill, minmax(0.8rem, 1fr)); gap: 2px; list-style: none; padding: 0; margin: 1rem 0 0.5rem; }
+ol.page-strip li { height: 1.75rem; border-radius: 2px; background: var(--page-untouched); }
+ol.page-strip li a { display: block; height: 100%; border-radius: inherit; }
+ol.page-strip li a:hover { box-shadow: inset 0 0 0 2px var(--highlight-edge); }
+ol.page-strip li.transcribed, .swatch.transcribed { background: var(--page-transcribed); }
+ol.page-strip li.partial, .swatch.partial { background: var(--page-partial); }
+ol.page-strip li.translated, .swatch.translated { background: var(--page-translated); }
+.swatch.untouched { background: var(--page-untouched); }
+ul.legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; list-style: none; padding: 0; margin: 0 0 1.5rem; font: 0.85rem var(--sans); color: var(--ink-muted); }
+.swatch { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 2px; margin-right: 0.4rem; vertical-align: -0.1rem; }
+
+/* Tables. */
+table { border-collapse: collapse; width: 100%; font: 0.9rem/1.4 var(--sans); font-variant-numeric: tabular-nums; }
+th { text-align: left; font-weight: 600; color: var(--ink-muted); border-bottom: 1px solid var(--ink-muted); }
+th, td { padding: 0.35rem 1rem 0.35rem 0; }
+td { border-bottom: 1px solid var(--rule); }
+tr.not-begun td { color: var(--ink-muted); }
+
+/* A chapter: scan, Greek and English side by side. The scan column holds still while the text scrolls
+   past it; a window narrower than the three columns scrolls sideways rather than stacking them. */
+body.chapter { min-width: 64rem; }
+body.chapter > header { padding: 1.25rem 2rem 1rem; border-bottom: 1px solid var(--rule); }
+body.chapter > header nav { font: 0.9rem var(--sans); }
+body.chapter > header h1 { font-size: 1.6rem; }
+body.chapter > header .metadata { max-width: 60rem; margin: 0.25rem 0; }
+body.chapter > main { display: grid; grid-template-columns: minmax(18rem, 1fr) minmax(44rem, 2fr); }
+
+aside.scans { position: sticky; top: 0; height: 100vh; overflow-y: auto; background: var(--paper-raised); border-right: 1px solid var(--rule); }
+aside.scans > h2, .column-headings h2 { margin: 0; font: 600 0.78rem/2.5rem var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-muted); }
+aside.scans > h2 { position: sticky; top: 0; z-index: 3; padding: 0 1rem; background: var(--paper-raised); border-bottom: 1px solid var(--rule); }
+figure.scan { margin: 0 0 1rem; }
+figure.scan figcaption { padding: 0.3rem 1rem; font: 0.8rem var(--sans); color: var(--ink-muted); }
+/* Each plate is shown at twice the column's width, so its Greek column fills the view; the Latin is a sideways scroll away. */
+figure.scan .plate { overflow-x: auto; }
+figure.scan[data-greek-side="right"] .plate { direction: rtl; }
+figure.scan .plate a { display: block; position: relative; width: 200%; direction: ltr; }
+figure.scan .plate img { display: block; width: 100%; height: auto; aspect-ratio: auto 4409 / 6767; background: var(--paper); }
+@media (prefers-color-scheme: dark) { figure.scan .plate img { filter: invert(0.88) hue-rotate(180deg); } }
+.scan-marker { position: absolute; left: 3%; width: 47%; height: 3%; border-left: 4px solid var(--highlight-edge); background: color-mix(in srgb, var(--highlight-edge) 18%, transparent); pointer-events: none; transition: top 0.12s linear; }
+figure.scan[data-greek-side="right"] .scan-marker { left: 50%; }
+figure.scan:not(.current) .scan-marker { display: none; }
+
+.sentences { min-width: 0; }
+.column-headings { position: sticky; top: 0; z-index: 3; display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.5rem; padding: 0 2rem 0 1.75rem; background: var(--paper); border-bottom: 1px solid var(--rule); }
 
 /* One sentence: Greek left, English right, reasoning and notes beneath. */
-section.sentence { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.5em; padding: 0.6em 0.8em; border-top: 1px solid #ddd; border-left: 3px solid transparent; }
-section.sentence::before { content: attr(id) " \00b7  Patrologia Graeca " attr(data-patrologia-graeca); grid-column: 1 / -1; font: 0.72em monospace; color: #777; }
-section.sentence > p { margin: 0.2em 0 0.4em; }
-section.sentence > p[lang="grc"] { grid-column: 1; font-size: 1.12em; }
+section.sentence { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.5rem; padding: 0.75rem 2rem 0.6rem 1.6rem; border-bottom: 1px solid var(--rule); border-left: 3px solid transparent; scroll-margin-top: 3rem; }
+section.sentence::before { content: "Patrologia Graeca " attr(data-patrologia-graeca) " \00b7  " attr(id); grid-column: 1 / -1; font: 0.7rem var(--monospace); color: var(--ink-muted); margin-bottom: 0.2rem; }
+section.sentence > p { margin: 0.2em 0 0.5em; }
+section.sentence > p[lang="grc"] { grid-column: 1; font-size: 1.15em; line-height: 1.65; }
 section.sentence > p[lang="en"] { grid-column: 2; }
 section.sentence > details { grid-column: 1 / -1; }
 
 /* The pair under the pointer, the pair holding keyboard focus, and the pair a link points at. */
-section.sentence:hover, section.sentence:focus-within, section.sentence:target { background: #fbf6e3; border-left-color: #b8860b; }
+section.sentence:hover, section.sentence:focus-within, section.sentence:target { background: var(--highlight); border-left-color: var(--highlight-edge); }
 
 /* Translation state. */
-p[lang="en"][data-confidence="doubtful"] { border-right: 3px solid #c0392b; padding-right: 0.5em; }
-p[lang="en"][data-confidence="probable"] { border-right: 3px solid #d9b44a; padding-right: 0.5em; }
-p[lang="en"]::after { content: " [" attr(data-status) ", " attr(data-confidence) "]"; font: 0.7em monospace; color: #777; }
+p[lang="en"][data-confidence="doubtful"] { border-right: 3px solid var(--doubtful); padding-right: 0.6em; }
+p[lang="en"][data-confidence="probable"] { border-right: 3px solid var(--probable); padding-right: 0.6em; }
+p[lang="en"]::after { content: " " attr(data-status) " \00b7  " attr(data-confidence); font: 0.68rem var(--sans); color: var(--ink-muted); white-space: nowrap; margin-left: 0.4em; }
 body:has(#hide-english:checked) section.sentence > p[lang="en"] { visibility: hidden; }
 body:has(#hide-english:checked) section.sentence:focus-within > p[lang="en"] { visibility: visible; }
 
 /* Word annotation: lemma, parse and gloss appear under the word. */
-.word[data-gloss] { border-bottom: 1px dotted #999; cursor: help; position: relative; }
+.word[data-gloss] { border-bottom: 1px dotted var(--ink-muted); cursor: help; position: relative; }
 .word[data-gloss]:hover::after, .word[data-gloss]:focus::after {
   content: attr(data-lemma) "  \00b7  " attr(data-parse) "  \00b7  " attr(data-gloss);
-  position: absolute; left: 0; top: 1.5em; z-index: 2; width: max-content; max-width: 24em;
-  background: #222; color: #fff; padding: 0.25em 0.6em; border-radius: 3px; font: 0.8rem/1.4 sans-serif; }
+  position: absolute; left: 0; top: 1.6em; z-index: 4; width: max-content; max-width: 24em;
+  background: #222; color: #fff; padding: 0.3em 0.65em; border-radius: 4px; font: 0.8rem/1.4 var(--sans);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.25); }
 .supplied { font-style: italic; }
 
-details > summary { cursor: pointer; font-size: 0.82em; color: #555; }
+details > summary { cursor: pointer; font: 0.8rem var(--sans); color: var(--ink-muted); width: max-content; }
+details[open] > summary { color: var(--ink); }
 details p { margin: 0.3em 0 0.5em 1.2em; font-size: 0.92em; max-width: 60em; }
 aside.note { font-size: 0.9em; margin: 0.3em 0 0.3em 1.2em; max-width: 60em; }
-aside.note::before { content: attr(data-type) ": "; font-variant: small-caps; font-weight: bold; }
-
-@media (max-width: 720px) {
-  section.sentence { grid-template-columns: 1fr; }
-  section.sentence > p[lang="en"] { grid-column: 1; }
-}
+aside.note::before { content: attr(data-type) ": "; font-variant: small-caps; font-weight: bold; color: var(--rubric); }
 
 /* Wording taken from the project's English Bible, as distinct from the project's own translation. */
 q.scripture { font-variant: small-caps; }
+
+@media print {
+  body.chapter { min-width: 0; }
+  body.chapter > main { display: block; }
+  aside.scans, .column-headings { display: none; }
+}
