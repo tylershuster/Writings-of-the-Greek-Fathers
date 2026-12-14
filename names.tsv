@@ -161,8 +161,8 @@ greek	english	exception	identification	first_occurrence
 Λιζικιανός	Lizikian		a sect named with the Manichaeans; identification uncertain	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
 Μανιχαῖος	Manichaean	english-usage	a Manichaean	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
 Βούλγαρος	Bulgar	english-usage	a Bulgar	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
-Καῖσαρ	Caesar	english-usage	the title caesar, said of Bardas	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
-Μακεδών	Macedonian	english-usage	said of Basil I	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
+Καῖσαρ	Caesar	english-usage	the title caesar; in ch1 said of Bardas; in ch6 S074 = Gaius Julius Caesar	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
+Μακεδών	Macedonian	english-usage	the Macedonians, here the Seleucid rulers; said of Basil I in chapter 1	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
 Ῥῶς	Rus	english-usage	the Rus	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
 Ἀαρών	Aaron	biblical	Aaron, brother of Moses	xanthopoulos-ecclesiastical-history-book-01-chapter-04-sentence-003
 Ναυῆ	Nave	biblical	Nun, father of Joshua, in the Septuagint form	xanthopoulos-ecclesiastical-history-book-01-chapter-04-sentence-005
@@ -171,3 +171,94 @@ greek	english	exception	identification	first_occurrence
 Ἑβραῖος	Hebrew	biblical	a Hebrew	xanthopoulos-ecclesiastical-history-book-01-chapter-04-sentence-026
 Ἕλλην	Greek	english-usage	a Greek	xanthopoulos-ecclesiastical-history-book-01-chapter-04-sentence-027
 Βηθλεεμίτης	Bethlehemite	biblical	an inhabitant of Bethlehem	xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-002
+Ἑβραϊκός	Hebrew	english-usage	adjective, used substantively of the Hebrew records	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-000
+Ἰούδας	Judah	biblical	the son of Jacob and the tribe	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-000
+Σωτήρ	Saviour	biblical	of Christ	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-001
+Μωυσῆς	Moses	biblical	the lawgiver	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-004
+Ἑβραος	Hebrew	biblical	the people of the Hebrews	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-009
+Σαοῦλ	Saul	biblical	the first king of the Jews	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-010
+Σαμουήλ	Samuel	biblical	the prophet who anointed Saul	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-010
+Σολομών	Solomon	biblical	the son and successor of David	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-011
+Βαβυλών	Babylon	biblical	the city	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-012
+Βαβυλώνιος	Babylonian	biblical	inhabitant of Babylon	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-012
+Ναβουχοδονόσορ	Nebuchadnezzar	biblical	king of Babylon	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-012
+Χαλδαῖος	Chaldean	biblical	inhabitant of Chaldea, here Babylon	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-013
+Μῆδος	Median	biblical	of or belonging to the Medes	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-013
+Ἀστυάγης	Astyages	biblical	the last king of the Medes	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-013
+Κῦρος	Cyrus	biblical	Cyrus the Great, founder of the Persian empire	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-013
+Δαρείος	Darius	biblical	the name of Persian kings	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-014
+Ἀρσάμου	Arsamos		the name as printed, genitive in apposition to Δαρείου	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-014
+Πτολεμαῖος	Ptolemy		king of Egypt, of the Macedonian line	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-014
+Κλεοπάτρα	Cleopatra		the name of Queens of Egypt	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-016
+Πάρθος	Parthian		inhabitant of Parthia; the genitive plural Πάρθων at S092	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-016
+Ἀρσάκης	Arsaces		founder of the Arsacid line	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-016
+Ἀρσακίδας	Arsacid		of the line of Arsaces	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-016
+Ἀρτάβανος	Artabanus		the name of Persian kings	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-017
+Ἀρταξάρης	Artaxerxes		the father of Xerxes, a Magus	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-019
+Μαμμαίας	Mammaeus		the family of Alexander	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-021
+Ἀντίοχος	Antiochus		the name of kings of Syria	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
+Ἐπιφανής	Epiphanes		epithet of Antiochus IV	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
+Συρία	Syria		the country and kingdom	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
+Ὀνίας	Onias		the high priest	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
+Τωβίας	Tobias		the name of the father of the expelled sons	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
+Ἡλιουπολίτης	Helioupolis		the district name, dative of the region	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-025
+Βαχχίδης	Bacchides		the governor who served the impiety; the plate prints Βαχχ-, the other printing Βακχ-	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-027
+Ματθίας	Matthias		the father of Judas the Maccabee	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-028
+Ἀσσαμωναῖος	Hasmonaean		of the family of Mattathias	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-028
+Μωδεεὶμ	Modein		the village of Matthias	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-028
+Ῥώμη	Rome		the city	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-029
+Ἰωνάθης	Jonathan		the brother and successor of Judas	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
+Τρύφων	Tryphon		the governor and usurper	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
+Σίμων	Simon		the son of Mattathias, called Thasi	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
+Κενδεβαῖος	Cendebeus		the general of the king	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
+Ὑρκανός	Hyrcanus		the name of John Hyrcanus; the plate prints Ὑρκαν- with kappa, the older spelling Ὑρχαν- also occurs	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-036
+Ἀριστόβουλος	Aristobulus		Aristobulus; the elder son, the first to put on the diadem	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-040
+Ἀντίγονος	Antigonus		Antigonus; a son, brother of Aristobulus	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-040
+Λάθουρος	Lathurus		Lathurus; the epiclete (surname) of Ptolemy, son of Cleopatra	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-047
+Σαλίνη	Salina		Salina, wife of Alexander Jannaeus, also called Alexandra; the plate prints the dative Σαλίνῃ	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-048
+Ἀλέξανδρα	Alexandra		Alexandra (= Salome Alexandra), queen; the feminine form beside Ἀλέξανδρος, wife of Alexander Jannaeus	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-048
+Ἀρέτας	Aretas		Aretas; the ruler whom the text calls Πάρθος (the Parthian)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-049
+Δαμασκηνός	Damascene		Δαμασκηνοί, the men of Damascus	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-049
+Κοίλη	Coile		Coile, the region of Coele-Syria; here written alone with Κυρίας	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-049
+Κυρίας	Kyria		Kyria; the plate prints Κυρίας where the second OCR reads Συρίας, the region of Coele-Syria expected; identification uncertain	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-049
+Πάρθινος	Parthian		adjective from Πάρθος, used of Aretas	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-049
+Ἀντίπατρος	Antipater		Antipater Idumaean, father of Herod the Great	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-053
+Ἰδουμαῖος	Idumaean		Idumaean, the nation from which Herod's family was drawn	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-055
+Τίγρανης	Tigranes		Tigranes; the plate prints Τίγράνην with two accents; the other printing has Τιγράνην	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-057
+Πομπήϊος	Pompey	english-usage	Gnaeus Pompeius; the plate also prints the iota spellings Πομπηΐου (S060) and Πομπηΐῳ (S062)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-057
+Ἀρμενία	Armenia		Armenia, the region in which Pompey fought Tigranes	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-057
+Σκαῦρος	Scaurus		Marcus Aemilius Scaurus, Pompey's legate; the dative Σκαύρῳ in S061	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-061
+Ἀννίπατρος	Annipatrus		the plate reads Ἀννίπατρος; the other printing has the attested form Ἀντίπατρος	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-062
+Γαβίνιος	Gabinius		Aulus Gabinius, Roman proconsul of Syria	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-064
+Ἄραβ	Arab		the people; the plate prints the accusative plural Ἄραβας in S062	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-062
+Εὐφράτης	Euphrates	biblical	the river; the plate prints the dative Εὐφράτῃ in S068	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-068
+Κράσος	Crassus		the proconsul who succeeded Gabinius; the plate prints Κράσος; the attested form is Κράσσος; the scan OCR read Κράτος	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-069
+Κάσσιος	Cassius		Gaius Cassius Longinus; the proconsul who succeeded Crassus	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-069
+Πειθόλαος	Peitholaus		Peitholaus, killed with the Aristobulus faction	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-070
+Ἀραβία	Arabia		Arabia; the region from which Antipater took his wife	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-071
+Κύπρις	Cypros		Cypros; the wife of Antipater and mother of Herod; the plate prints the accusative Κύπριν in S071	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-071
+Φασάηλος	Phasael		Phasael; the brother of Herod the Great; the plate prints the acute on the alpha	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-071
+Ἰώσηπος	Joseph		Joseph; the brother of Herod the Great	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-071
+Φερώρας	Pheroras		Pheroras; the brother of Herod the Great	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-071
+Ἀντώνιος	Antony	english-usage	Mark Antony; the genitive Ἀντωνίου in S074	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-074
+Ἰόνιος	Ionian		the Ionian (sea); the plate prints the masculine accusative τὸν Ἰόνιον in S074	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-074
+Σκιπίων	Scipio		Scipio; the agent in the killing of Alexander in S075	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-075
+Φιλιππίων	Philippion		uncertain; as printed in S076 in the periphrasis Φιλιππίων ὁ Πτολεμαίου	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-076
+Μιθριδάτης	Mithridates		Mithridates; the king fought by Caesar in S078	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-078
+Γαλιλαία	Galilee	biblical	the region; the province over which Antipater appointed Herod	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-080
+Ἐζεκίας	Hezekiah		the arch-robber killed by Herod in S081	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-081
+Ἰούλιος	Julius		the gens name of Caesar; S082 Ἰουλίου Καίσαρος	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-082
+Βροῦτος	Brutus		Decimus Brutus or Marcus Junius Brutus; one of the killers of Caesar in S082	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-082
+Ἀπάμεια	Apamea		the city in Syria; the forces around Apamea in S082	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-082
+Μάλιχος	Malichus		a certain Malichus who killed Antipater by poison in S082	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-082
+Αὔγουστος	Augustus		Octavian Augustus; S083 prints Δὐγούστου in the genitive (plate confirmed, n328 flag 195)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-083
+Ἰταλία	Italy		the country to which Augustus went in S083	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-083
+Ἀσία	Asia		the region to which Antony went in S083	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-083
+Μαριάμμη	Mariamne		Mariamne I, daughter of Aristobulus and wife of Herod the Great; S083	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-083
+Λυσανίας	Lysanias		Lysanias, who held his father's principality in S086	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-086
+Πάκορος	Pacorus		Pacorus, the Parthian prince persuaded in S086	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-086
+Φαρνάβαζος	Pharnazes		Pharnazes, the Parthian commander persuaded in S086	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-086
+Μινναῖος	Minnaius		Minnaius, father of Philippion; S085 τῷ Μινναίου	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-085
+Σόσσιος	Sosius		Sosius, the Roman legate who helped Herod against Jerusalem in S089; the plate prints the accusative Σόσσιον in S089 and the dative Σοσσίῳ in S090	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-089
+Ἄκτιον	Actium		Actium; the promontory where Augustus defeated Antony in S094	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-094
+Ἀραδία	Aradia		the place in S094; the other printing has the attested Ἀραβία (n329 flag 206); the plate prints Ἀραδίας	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-094

@@ -159,6 +159,9 @@ Hyphen-separated, lower case, fixed order, every term written in full.
 - Noun, adjective, pronoun, article: `noun-CASE-GENDER-NUMBER`, and likewise
   `adjective-`, `pronoun-`, `article-`
 - Indeclinables: `preposition`, `conjunction`, `adverb`, `particle`, `interjection`
+- Numerals: `numeral`, for cardinals, ordinals, and numbers written as Greek
+  letters (σξʹ for 260); the case a numeral takes in the sentence sits in the
+  gloss, not in the tag
 - Tense: `present imperfect future aorist perfect pluperfect future-perfect`
 - Voice: `active middle passive middle-passive`
 - Mood: `indicative subjunctive optative imperative`

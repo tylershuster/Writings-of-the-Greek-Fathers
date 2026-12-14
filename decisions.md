@@ -847,3 +847,161 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
   and it now checks pull requests as well as pushes to main.
 - The page builders stamp the stylesheet version on the pages they write, so a
   local build no longer leaves `index.html` changed.
+
+## 2026-12-12: the numeral parse tag
+
+- A `numeral` parse tag is added for cardinals, ordinals, and numbers written as
+  Greek letters (σξʹ for 260, οʹ for 70). A numeral takes no case, gender or
+  number suffix; the case it plays in the sentence is stated in the gloss. Section
+  4 of CONVENTIONS says so, and `tools/check_chapters.py` accepts the bare tag.
+- This was forced by chapter 6. Numerals such as σξʹ and οʹ, and cardinals like
+  ὀκτώ, εἴκοσι and τετρακόσιοι, had been given a bare `noun` or `noun-nominative`
+  tag, which the parse vocabulary rejects; they are reparsed to `numeral`. The
+  gloss keeps the sense, e.g. ἔτη οʹ with `numeral` and "seventy [ἔτη οʹ: seventy
+  years]", the seventy years of the captivity in Babylon.
+
+## 2026-12-13 — n323–n329 (chapter 6, sentences 000–098)
+
+- Scope and geometry. The heading line ΚΕΦΑΛ. ϛʹ. stands at the head of 637A on
+  n323 and is excluded from the joined text; sentence 000 is the argument line
+  (Ἱστορία κεφαλαιώδης ἐν ἐπιτομῇ ...), heading and argument sharing the column
+  as in chapter 5. 99 sentences, 000–098; 2653 Greek words by the word-span count
+  of the built HTML. The chapter opens at 637A on n323, where chapter 5 closed at
+  636C on n322, and closes at 649D on n329; the Greek columns are 637, 640, 641,
+  644, 645, 648, 649, and the jumps from 637D to 640A, 641D to 644A, 645D to 648A
+  and 648D to 649A are real and locked — chapter 6 skips the Latin columns, as
+  chapters 4 and 5 skipped theirs. References: 000–016 637A–D, 017–028 640A–D,
+  029–040 641A–D, 041–057 644A–D, 058–076 645A–D, 077–089 648A–D, 090–098
+  649A–D.
+- Confidence. 35 secure, 41 probable, 23 doubtful; all 99 sentences checked. The
+  doubtful sentences were each resolved by plate verification or a textual note in
+  the passes over n323–n329, so the stage stands at checked, as chapter 13 does
+  with a doubtful sentence among them.
+- Readings kept as printed, with textual notes citing the other printing's
+  attested form, by the rule of 2026-12-12. The genuine misprints of the plate,
+  confirmed by crops: `πχὸς` (092, χ for ρ in πρὸς), `ἀχίβδηλον` (096, χ for κ),
+  `πλείστθν` (094, a genuine θ with the crossbar), and `Ἀντήνιον` (090, broken type
+  for Ἀντώνιον, annotated with the lemma Ἀντώνιος). The corrupt or unattested
+  forms: `ὀστάτῳ` (016, both OCRs ὑστάτῳ), `δυοσεβήματι` (027, the other printing
+  δυσσεβήματι), `στίψει` (031, the other printing στίφει), `ἀδελφιῷ` (034, the
+  other printing ἀδελφοῦ), `δηοῦν` (034, the other printing δῃοῦν), `μυριάριθμον`
+  (035, unattested, no variant to cite), `ἐκτεῖνος` (037, the other printing
+  ἐκείνος), `προῤῥυπτον`, `ἐκπιισθέντες` and `ᾐττήθησαν` (040, the archive OCR
+  reading προῷπτον, ἐκριπισθέντες and ἥττηνται), `ἡρεμήσειν` (029, the archive OCR
+  a smooth ἠ, the other printing ἡριμήσειν), `ἦτ` (055, the other printing ἦν),
+  `ἐχείριζεν` (057, unattested, both OCRs agreeing), `ἀρχιληστὴν` (081, the other
+  printing ἀρχιλῃστὴν), `φερολογοῦντι` (082, the other printing φρολογοῦντι),
+  `θυγατριδὴν` (083, the other printing θυγατριδῆν), `ἡγάγετο` (083, unattested),
+  `ἐσύτερον` (089, 092, the other printing ἐσύστερον), `πελέχει` (092, the other
+  printing πελέκει), `πλειστάκαις` (089, both OCRs πλειστάκις), `διαδεγμένος`
+  (086, unattested), `δίδωσιφ` (090, the other printing δίδωσιν), `Ἀντωνιός` (094,
+  the other printing Ἀντώνιός), `ναῦτα` (096, the other printing ταῦτα) and
+  `προσδοχία` (096, the other printing προσδοκία). And the name forms kept:
+  `Βαχχίδης`/`Βαχχίδην` (027–028, the plate printing Βαχχ- where the other printing
+  has Βακχ-, crops confirming; the transcription corrected from Βακχ- to the
+  plate), `Ἀννίπατρος` (062, the other printing Ἀντίπατρος), `Κράσος` (069, the
+  archive OCR Κράτος), `Δὐγούστου` (083, plate and other printing Δὐ- for the
+  attested Αὔγουστος) and `Ἀραδίας` (094, the other printing Ἀραβίας).
+- The accent complaints that stand, kept as printed: `ὅπηνίκα` (097), the plate
+  showing two accents and an acute before the antepenult with proofing marks over
+  the word, the other printing the attested ὀπηνίκα; `προΐών` (097), dialytika and
+  acute on the iota and an acute on the omega, the second OCR reading προῖὼν, a
+  suspected Migne misprint; `ἤρξεν` (097, the other printing ἦρξεν); `ἔνος` (097,
+  the plate showing nu without the crossbar, the second OCR reading ἔτος, the
+  attested form for 'year', a suspected Migne misprint); `Τίγράνην` (057, the
+  plate showing two accents, the other printing Τιγράνην); and `πάσχειν` (095),
+  which the plate genuinely prints with two accents: a fresh-eyes crop re-check
+  confirms the slanted acute on the line-end alpha of πᾰ-|σχεῖν and the clear
+  acute on the iota, the other printing has the attested πάσχειν, and the form is
+  kept, the checker's two-accents warning accepted and not corrected.
+- The remaining chapter-6 warnings are accepted as printed: `πρὶνὴ` with two
+  accents at 003 and 051 (the digest registers it as a form of πρίν), the
+  unaccented `σξ` at 015, `ἑτεροι` at 022, `Ἀντιγονος` at 085, `Αὐγουστος` and
+  `αὐθις` at 094, the acutes before another word in `ὅς` at 025 and 082 and in
+  `μητρί` at 037, and `Πομπήῖον` with two accents at 078; Ὡς and ὡς are annotated
+  in full at 083 and 089 though their forms are in known-word-forms.tsv; and
+  `μὲτά` at 056 keeps its plate printing, grave on the epsilon and acute on the
+  final alpha, with a textual note.
+- The contested reading corrected from the plate: `σῖτον` (068). The word is split
+  at 8x, ambiguous between alpha-iota and sigma-iota; the context (χρήματα καὶ
+  σῖτον, ὅπλα τε καὶ ἐπικούρους, money and grain, weapons and auxiliaries) demands
+  grain, and the transcription is corrected to σῖτον, the other printing's
+  attested form.
+- The stem Ὑρκαν-: the plate prints Ὑρκαν- with kappa throughout; the
+  transcription's χ is corrected to κ in all 26 tokens, five case forms, across 21
+  sentences, and the acute is dropped from the upsilon. The lemma Ὑρκανός is
+  registered, the older spelling Ὑρχαν- noted in the table.
+- The seams kept as printed: at 084 the plate breaks the verb across the line,
+  προσ- at the line end and έσιεν, the first OCR reading ἐσιεν as a separate
+  token; the transcription had collapsed the seam to προσέσεν, dropping the iota,
+  and the joined form is also no word; the printed broken form is kept and the
+  translation follows the sense, 'he gave so much weight'. At 089 plate and other
+  printing both divide `δια-φόρως` across the column break, the joined form a
+  corruption; the printed form is kept and the translation follows Lang's sense,
+  'variis certaminibus cum Antigono congressus'.
+- The chronology of 042: μετὰ τετρακοσιοστὸν καὶ ἑβδομηκοστὸν πρῶτον ἔτος, 'after
+  the four-hundred-and-seventieth first year'; 471 years before Aristobulus (c.
+  104 BC) gives c. 575 BC, before the return from Babylon (c. 538 BC), so the
+  reckoning or the text is uncertain; πρὸς δὲ μῆνας τρεῖς, 'and three months
+  more', the exact force unclear. The translation follows the printed number; the
+  ordinals parse as adjectives, following the committed πρῶτος precedent.
+- The numerals: σξʹ (015) is 260, with πρὸς τρισίν, 263 years; ἔτη οʹ (012) is
+  seventy years, the seventy years of the captivity in Babylon; χ᾽ (046) is 600,
+  its syntactic role obscure, likely a marginal chronological marker. The cardinals
+  ὀκτώ, εἴκοσι, τετρακόσια and the like take the numeral parse tag of the entry
+  above; 32 tokens carry it in this chapter.
+- The worn mark over ὃς (034, n325): the plate shows a raised hat-like mark over
+  the omicron, a worn acute or circumflex-like, no clean grave visible; the
+  transcription's rough and grave are kept, the other printing has the attested
+  ὅς, and the mark's ambiguity is recorded here.
+- Uncertainties kept without correction: `αἴσχιτα` (028), the plate reading seven
+  clusters with the acute on the iota, the count uncertain at 6x, one read seeing
+  eight, column 2 αἴσχιτα and column 3 αἰσχιτα; `ἐπιμᾶλλον` (034), the mark over
+  the alpha looking flat, macron or acute unresolved, both OCRs reading the acute,
+  the corrected form, from ἐπιμελλων, parsing; and `χρανθείς` (095) and `ὢν`
+  (038, 054, 097), kept without note — the acute on the iota of χρανθείς clear at
+  enlarged crop, the second OCR's grave an artifact, both being orthographic
+  variants of the aorist passive participle, and the breathing and accent of ὢν
+  unclear at print resolution, the draft's smooth and grave kept.
+- The lexical notes of 050: `ἐπεκέκλητο`, anomalous in shape, taken as 'he was
+  called' with the pluperfect middle tag, the alternative an imperfect middle
+  (ἐπεκαλεῖτο); and `ἀνεῖπεν`, anomalous, the sense 'proclaimed himself king' kept
+  with the lemma ἀναγορεύω used for the sense, the form left as printed.
+- Scripture: the chapter opens with the prophecy of Genesis 49:10 (000, «Οὐκ
+  ἐκλείψει ἄρχων ἐξ Ἰούδα ...»), quoted in guillemets as the plate prints it, the
+  translation following the Greek; the guillemets are edge punctuation to the
+  builder, so they stand apart from the quoted words.
+- Names and glossary: 91 names registered with chapter-6 first occurrences,
+  biblical (Ἰούδας, Σωτήρ, Μωυσῆς, Σαοῦλ, Σαμουήλ, Σολομών, Βαβυλών,
+  Ναβουχοδονόσορ, Χαλδαῖος, Μῆδος, Ἀστυάγης, Κῦρος, Δαρείος) and the dynasts of
+  the Maccabean age (Ὑρκανός, Ἀριστόβουλος, Ἀντίγονος, Βαχχίδης, Ματθίας,
+  Ἀσσαμωναῖος, Ἰωνάθης, Τρύφων, Ἀντίπατρος, Ἀννίπατρος, Κράσος, Σκαῦρος,
+  Γαβίνιος, Ἀρέτας, Πτολεμαῖος, Μινναῖος), with Καῖσαρ and Μακεδών entered at
+  their chapter-1 first occurrences; Ῥωμαϊκός, Περσικός and γαμβρός into
+  glossary.tsv. Six rows of names.tsv had their first_occurrence orphaned onto a
+  continuation line and are rejoined, and the duplicate Πάρθος row is merged into
+  the first, keeping the first occurrence at 016.
+- The known tables: the seven new closed-class rows of known-word-forms.tsv come
+  with eight new rows in known-lemmas.tsv — δή, οἷος, γέ, μὴν, ὕστερον,
+  πρότερον, σφετέρος, ἡρεμέω — each with a New Testament occurrence count of 0,
+  below the table's threshold of 50, and the table stands at 317 rows against the
+  309 CONVENTIONS names. Four are required by the builder, which refuses an
+  unannotated token whose lemma is not in the table, and the chapter leaves δὴ,
+  οἷά, γε, μήν unannotated under the closed-class rule of 2026-12-12. The other
+  four are registered without a pressing necessity — their forms in this chapter
+  (ὕστερον, πρότερον, σφετέρου, ἡρεμήσειν) are annotated in full, and no form of
+  them is in known-word-forms.tsv — and are kept. The new rows take δή, οἷος, γέ
+  and μὴν off the "New lemmas" lists of the committed chapters 1–4 and 13 when
+  their digests regenerate, and that regeneration is part of this commit.
+- The status.tsv row carried the end column 652, the contents-list estimate that
+  overlaps chapter 7's range (651–654); the chapter's last sentence, 098, closes
+  at 649D on n329, and the row is corrected to 649, with the stage checked, 2653
+  Greek words, and the note closing the chapter. The description's word count,
+  first written as 2610 from the assembly's looser split, is brought to the
+  authoritative 2653.
+- Checker: 0 problems, 90 warnings. Chapter 6 contributes 22, all of them the
+  kept-print forms and accepted annotations listed above. The seven new
+  closed-class rows of known-word-forms.tsv (δή, τινος, οἷά, αὐτό, γε, μήν, οἵ)
+  turn 35 full annotations in the committed chapters 1–5 and 13 into 'annotated,
+  but its form is in known-word-forms.tsv' warnings; they are accepted as in the
+  baseline, the committed chapters not reopened for them.

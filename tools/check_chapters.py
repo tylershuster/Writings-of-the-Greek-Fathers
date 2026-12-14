@@ -37,7 +37,7 @@ PERSONS = {"first-person", "second-person", "third-person"}
 CASES = {"nominative", "genitive", "dative", "accusative", "vocative"}
 GENDERS = {"masculine", "feminine", "neuter"}
 NUMBERS = {"singular", "dual", "plural"}
-INDECLINABLES = {"preposition", "conjunction", "adverb", "particle", "interjection"}
+STANDALONE_TAGS = {"preposition", "conjunction", "adverb", "particle", "interjection", "numeral"}
 DECLINED = {"noun", "adjective", "pronoun", "article"}
 VOID_ELEMENTS = {"meta", "link", "input", "br", "img"}
 KNOWN_LEMMAS = {
@@ -58,7 +58,7 @@ def alternatives(values):
 
 PARSE_PATTERN = re.compile(
     "(?:"
-    + alternatives(INDECLINABLES)
+    + alternatives(STANDALONE_TAGS)
     + f"|verb-{alternatives(TENSES)}-{alternatives(VOICES)}-{alternatives(MOODS)}-{alternatives(PERSONS)}-{alternatives(NUMBERS)}"
     + f"|participle-{alternatives(TENSES)}-{alternatives(VOICES)}-{alternatives(CASES)}-{alternatives(GENDERS)}-{alternatives(NUMBERS)}"
     + f"|infinitive-{alternatives(TENSES)}-{alternatives(VOICES)}"

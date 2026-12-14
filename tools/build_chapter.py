@@ -29,7 +29,7 @@ import plates
 from update_stylesheet_version import stamp
 
 TOKEN_PATTERN = re.compile(r"([^\s{}]+)(\{[^}]*\})?([^\s{}]*)")
-EDGE_PUNCTUATION_PATTERN = re.compile(r"([\[\(]*)(.*?)([\]\),.;·:]*)")
+EDGE_PUNCTUATION_PATTERN = re.compile(r"([\[\(«]*)(.*?)([\]\),.;·:»]*)")
 STATUSES_READ_BY_A_PERSON = ("revised", "final")
 SCAN_IMAGE_WIDTHS = (1000, 2000)
 
