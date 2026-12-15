@@ -1150,3 +1150,12 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Lang's footnotes at 002 and 007 (Philippians 2:7; Rufinus) are recorded in latin notes; the Rufinus quotation was not checked against an edition.
 - Names: Ματθαῖος, Βηθανία, Λουκᾶς and Μαρία are entered. The Mount of Olives is lemmatised under lowercase ἐλαία.
 - Known forms added: ἔθνη, πάσας, υἱοῦ, ἁγίου, ἐντολάς, αἰῶνος, ὄρος, καλῷ, ἀγγέλους, ἀδελφοῖς, γυναιξί, οὗ, δεξιῶν, ἐξουσίας, διδασκάλου.
+
+## 2026-12-14 — n373–n375 (chapter 35, sentences 000–026)
+
+- The heading ΚΕΦΑΛ. ΛΕʹ stands at 737D on n373, after margin letter D; the chapter fills column 740 on n374 and ends in the first lines of 741A on n375. Margin letters on n374, from the OCR and the fragments at the edge of the column crop: B at «καὶ τὸν ποθούμενον», C at «ρᾶτο τοῦ Σίμωνος», D at «θητὴν, καὶ περὶ τῆς τελευτῆς».
+- Kept as the plate clearly prints them, with textual notes, and translated as the other printing reads: πεπονηκότι for πεπονηκόσι (002) and the three-letter word read as εἷς for εἴη (004), the reading Lang renders. Also kept: ἐσεῖται (018), ποιμάνοι (016) and ἐφημένῃ (019), which both OCRs or the second OCR read; ἐφημένῃ is lemmatised under ἐφίημι, after Lang.
+- Corrected from the plate or the OCRs: Μετὰ δὲ (001), ἕῳ (003), ἐδάφους (008), διεπέραινον (012), ἐρῴη (015), ζώννυσθαι (019), μαθητὴν (020), ἀναδιφᾷν, παρούσῃ, δευτέρᾳ (021), θάνατον (022), θανεῖται and οἱονεὶ (026). The letter numerals νʹ and ρʹ replace ν᾽ and ρ᾽.
+- John 21:23 at 025 is quoted verbatim and takes the King James wording; the expanded John 21:22 at 021 is translated literally.
+- Names: Θωμᾶς, Ναθαναήλ, Τιβεριάς and Ζεβεδαῖος are entered; the identifications of Πέτρος, Σίμων and Ἰωάννης are widened to the apostles.
+- Known forms added: θαλάσσης, ὅλη, ἄρτον, χερσίν, χεῖρας, πολλῶν, ἔργῳ, μαθητήν, θέλω, ἐάν, ζωῇ, ἔρχομαι, τί, σέ, σοί, ἐμοί, καθώς, εἶπεν, φησίν, σώματι, ἵν᾽, ὅπου, δεξιοῖς, ἄλλοις, ἔχουσιν, κύριον, τούτῳ, γ᾽.

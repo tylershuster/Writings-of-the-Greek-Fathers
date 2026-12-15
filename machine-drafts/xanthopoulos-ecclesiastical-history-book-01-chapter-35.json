@@ -1,0 +1,471 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 35,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.35",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 35",
+ "description": "Patrologia Graeca 145, columns 737D-741A. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n373-n375). This chapter is complete: it holds the chapter heading and all twenty-seven sentences, 000-026. The chapter runs to roughly 518 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:737D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὡς{ὡς|adverb|how [introducing the title]} μετὰ τοῦτο ἐπὶ τῆς Τιβεριάδος{Τιβεριάς|noun-genitive-feminine-singular|Tiberias [with θαλάσσης]} θαλάσσης ἐφάνη{φαίνω|verb-aorist-passive-indicative-third-person-singular|appeared [second aorist passive]} Πέτρῳ,{Πέτρος|noun-dative-masculine-singular|Peter} Θωμᾷ,{Θωμᾶς|noun-dative-masculine-singular|Thomas} καὶ Ναθαναὴλ{Ναθαναήλ|noun-dative-masculine-singular|Nathanael [indeclinable; the case is from ἐφάνη]} ἐν τῇ ἄγρᾳ{ἄγρα|noun-dative-feminine-singular|catch, fishing} τῶν ἰχθύων,{ἰχθύς|noun-genitive-masculine-plural|fish} ἔνθα{ἔνθα|adverb|where} δὴ καὶ τροφῆς{τροφή|noun-genitive-feminine-singular|food [partitive genitive with μετέσχεν]} μετέσχεν.{μετέχω|verb-aorist-active-indicative-third-person-singular|partook [second aorist]}",
+   "english": "How after this he appeared by the sea of Tiberias to Peter, Thomas and Nathanael at the catch of the fish, where indeed he also partook of food.",
+   "reasoning": "Chapter title: ἐφάνη with three datives, and a relative clause of place, ἔνθα δή. μετέχω takes the partitive genitive τροφῆς.",
+   "notes": [
+    [
+     "textual",
+     "The title type prints ἄγρα without a visible iota subscript; the draft takes the dative ἄγρᾳ that ἐν requires."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:737D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Μετὰ δὲ τοῦτο Πέτρῳ{Πέτρος|noun-dative-masculine-singular|Peter [dative with ὀπτάνεται]} πάλιν,{πάλιν|adverb|again} Θωμᾷ{Θωμᾶς|noun-dative-masculine-singular|Thomas} τε καὶ Ναθαναὴλ,{Ναθαναήλ|noun-dative-masculine-singular|Nathanael [indeclinable]} τοῖς τε Ζεβεδαίου{Ζεβεδαῖος|noun-genitive-masculine-singular|Zebedee} παισὶ,{παῖς|noun-dative-masculine-plural|sons} δυσὶ{δύο|numeral|two [dative]} τε ἄλλοις ἐπὶ τῆς Τιβεριάδος{Τιβεριάς|noun-genitive-feminine-singular|Tiberias} θαλάσσης περὶ τὴν τῶν ἰχθύων{ἰχθύς|noun-genitive-masculine-plural|fish} διαπονουμένοις{διαπονέω|participle-present-middle-passive-dative-masculine-plural|labouring [middle; with περί and the accusative]} ἄγραν,{ἄγρα|noun-accusative-feminine-singular|catch [after περί]} ὀπτάνεται.{ὀπτάνομαι|verb-present-middle-passive-indicative-third-person-singular|is seen [historic present; with the dative]}",
+   "english": "And after this he is seen again by Peter, Thomas and Nathanael, the sons of Zebedee, and two others, as they laboured at the catch of the fish by the sea of Tiberias.",
+   "reasoning": "ὀπτάνεται, as at chapter 36, 001, takes the dative of those who see. The list is joined by τε ... καί and τε ... τε; διαπονουμένοις agrees with all of them, and encloses περὶ τὴν τῶν ἰχθύων ... ἄγραν.",
+   "notes": [
+    [
+     "scripture",
+     "John 21:1-2."
+    ],
+    [
+     "textual",
+     "The plate reads Μετὰ δὲ, as the second OCR has it (n373 flags, word 395); the draft had τὸ."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:740A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Νὺξ{νύξ|noun-nominative-feminine-singular|night} μὲν γὰρ ὅλη αὐτοῖς ἀνηλίσκετο,{ἀναλίσκω|verb-imperfect-middle-passive-indicative-third-person-singular|was spent [passive]} πλεῖστα{πολύς|adjective-accusative-neuter-plural|very much [superlative; adverbial object of πεπονηκότι]} πεπονηκότι,{πονέω|participle-perfect-active-dative-masculine-singular|having toiled [printed singular; read as the plural πεπονηκόσι, agreeing with αὐτοῖς]} μηδὲν δ᾽ ὅλως{ὅλως|adverb|at all} τῶν ἠλπισμένων{ἐλπίζω|participle-perfect-middle-passive-genitive-neuter-plural|things hoped for [substantive with τῶν]} ἔχουσιν.",
+   "english": "For the whole night had been spent by them, though they had toiled very much, but had nothing at all of what they hoped for.",
+   "reasoning": "γάρ explains the labour of 001. αὐτοῖς is a dative of the agent or of disadvantage with ἀνηλίσκετο, and has two participles, πεπονηκότι and ἔχουσιν, joined by μέν ... δέ in sense. Confidence probable: the printed πεπονηκότι is singular, and is read with the second OCR's plural; it cannot agree with αὐτοῖς as printed.",
+   "notes": [
+    [
+     "textual",
+     "The plate clearly prints πεπονηκότι (n374 flags, word 18); the second OCR, of another printing, has πεπονηκόσι, the plural that agrees with αὐτοῖς and ἔχουσιν. The printed form is kept and translated as the plural."
+    ],
+    [
+     "scripture",
+     "John 21:3 and Luke 5:5 (δι᾽ ὅλης νυκτὸς κοπιάσαντες οὐδὲν ἐλάβομεν)."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:740A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἅμα{ἅμα|adverb|at, together with [with the dative ἕῳ]} δ᾽ ἕῳ{ἕως|noun-dative-feminine-singular|dawn [Attic declension]} τοῦ Ἰησοῦ ἐπιστάντος,{ἐφίστημι|participle-aorist-active-genitive-masculine-singular|having come and stood [intransitive second aorist; genitive absolute]} καὶ χαλᾷν{χαλάω|infinitive-present-active|to let down [Migne's -ᾷν]} τὸ δίκτυον{δίκτυον|noun-accusative-neuter-singular|net} τοῖς δεξιοῖς ἐγκελευομένου,{ἐγκελεύομαι|participle-present-middle-genitive-masculine-singular|bidding [genitive absolute]} πλῆθος{πλῆθος|noun-nominative-neuter-singular|multitude [subject of εἵλκετο]} τοσοῦτον{τοσοῦτος|adjective-nominative-neuter-singular|so great} ἰχθύων{ἰχθύς|noun-genitive-masculine-plural|fish} εἵλκετο,{ἕλκω|verb-imperfect-middle-passive-indicative-third-person-singular|was drawn [passive]} ὡς μηδ᾽ ἕλκειν{ἕλκω|infinitive-present-active|to draw} αὐτοὺς τὴν σαγήνην{σαγήνη|noun-accusative-feminine-singular|drag-net} ἱκανῶς{ἱκανῶς|adverb|sufficiently [ἱκανῶς ἔχειν: to be able]} ἔχειν.",
+   "english": "And at dawn, when Jesus had come and stood there and bidden them let down the net on the right side, so great a multitude of fish was drawn in that they were not even able to draw the drag-net.",
+   "reasoning": "Two genitives absolute, ἐπιστάντος and ἐγκελευομένου, with τοῦ Ἰησοῦ; τοῖς δεξιοῖς, 'on the right', is a dative of place. ὡς μηδ᾽ ... ἱκανῶς ἔχειν is a result clause with the infinitive, αὐτούς its subject and ἕλκειν the infinitive governed by ἱκανῶς ἔχειν.",
+   "notes": [
+    [
+     "scripture",
+     "John 21:4-6."
+    ],
+    [
+     "textual",
+     "The draft had ἔφ (n374 flags, word 27); the plate and the second OCR show ω with the iota subscript, and the draft takes ἕῳ, the dative of ἕως, 'dawn'."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:740A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Τῷ τοίνυν{τοίνυν|particle|therefore} παραδόξῳ{παράδοξος|adjective-dative-neuter-singular|the marvel [substantive with τῷ; dative of cause]} τῆς ἄγρας{ἄγρα|noun-genitive-feminine-singular|catch} ὅστις{ὅστις|pronoun-nominative-masculine-singular|who [indirect question]} εἷς{εἰμί|verb-present-active-optative-third-person-singular|he might be [printed εἷς; read as εἴη]} γνωσθεὶς{γινώσκω|participle-aorist-passive-nominative-masculine-singular|having been recognised} ὁ ἐπὶ τοῦ αἰγιαλοῦ,{αἰγιαλός|noun-genitive-masculine-singular|shore} Πέτρον{Πέτρος|noun-accusative-masculine-singular|Peter [object of εἶχεν]} μὲν αὐτίκα{αὐτίκα|adverb|at once} εἶχεν{ἔχω|verb-imperfect-active-indicative-third-person-singular|held, took} ὁ πλοῦς·{πλοῦς|noun-nominative-masculine-singular|voyage, swim [contracted; subject of εἶχεν]}",
+   "english": "So by the marvel of the catch the one on the shore was recognised for who he was, and at once the swim took hold of Peter;",
+   "reasoning": "Τῷ ... παραδόξῳ τῆς ἄγρας is a dative of cause. ὅστις εἴη, as the second OCR reads, is an indirect question depending on γνωσθείς, and γνωσθεὶς ὁ ἐπὶ τοῦ αἰγιαλοῦ stands as a nominative absolute, without a finite verb of its own. Πέτρον ... εἶχεν ὁ πλοῦς, 'the swim held Peter', is the main clause. Confidence probable: the construction of γνωσθείς is loose, and is translated as Lang takes it ('quisnam esset ... cognoscitur').",
+   "notes": [
+    [
+     "textual",
+     "The plate prints a word of three letters ending in ς, the ι with the accent above it (n374 flags, word 56); the draft read εἷς. The second OCR, of another printing, has εἴη, which the syntax needs and Lang renders ('quisnam esset'). The printed form is kept and translated as εἴη."
+    ],
+    [
+     "scripture",
+     "John 21:7."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:740A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "πήχεσι{πῆχυς|noun-dative-masculine-plural|cubits [dative of degree of difference]} γὰρ διακοσίοις{διακόσιοι|numeral|two hundred} τῆς γῆς ἀφειστήκεισαν·{ἀφίστημι|verb-pluperfect-active-indicative-third-person-plural|they stood off [with the genitive of separation]}",
+   "english": "for they were two hundred cubits off from the land;",
+   "reasoning": "A parenthesis at raised points, after John 21:8. The dative πήχεσι διακοσίοις gives the distance; τῆς γῆς is a genitive of separation.",
+   "notes": [
+    [
+     "scripture",
+     "John 21:8 (ἀπὸ πηχῶν διακοσίων)."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:740A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τῷ θερμῷ{θερμός|adjective-dative-neuter-singular|heat, warmth [substantive with τῷ; dative of cause]} τοῦ πόθου{πόθος|noun-genitive-masculine-singular|longing} διαπλοϊζόμενος,{διαπλοΐζομαι|participle-present-middle-nominative-masculine-singular|crossing over by water, swimming across} ὀθονίῳ{ὀθόνιον|noun-dative-neuter-singular|linen cloth [dative of means]} ἐκ τοῦ σχεδὸν{σχεδόν|adverb|near at hand [substantive with τοῦ]} εὑρεθέντι,{εὑρίσκω|participle-aorist-passive-dative-neuter-singular|found [agreeing with ὀθονίῳ]} τὰ περὶ τοὺς μηροὺς{μηρός|noun-accusative-masculine-plural|thighs} κύκλῳ{κύκλος|noun-dative-masculine-singular|round about [adverbial dative]} διαζωσάμενος,{διαζώννυμι|participle-aorist-middle-nominative-masculine-singular|having girded himself} ἀναφυσῶν{ἀναφυσάω|participle-present-active-nominative-masculine-singular|blowing out [the water]} ὡς ἥδιστα{ἡδύς|adjective-accusative-neuter-plural|most gladly [superlative, adverbial with ὡς]} καὶ ἀναπεμπόμενος,{ἀναπέμπω|participle-present-middle-nominative-masculine-singular|sending up [middle; the breath or the water]} πρὸς Χριστὸν ἵετο.{ἵημι|verb-imperfect-middle-indicative-third-person-singular|hastened [middle]}",
+   "english": "and in the warmth of his longing, crossing over through the water, having girded the parts about his thighs round with a linen cloth found close at hand, blowing out the water most gladly and sending up his breath, he hastened to Christ.",
+   "reasoning": "Five participles, διαπλοϊζόμενος, διαζωσάμενος, ἀναφυσῶν and ἀναπεμπόμενος, the last two joined by ὡς ἥδιστα καί, lead to ἵετο, the middle of ἵημι, 'rushed'. ὀθονίῳ ... εὑρεθέντι is a dative of means within the participle phrase τὰ περὶ τοὺς μηροὺς κύκλῳ διαζωσάμενος. The objects of ἀναφυσῶν and ἀναπεμπόμενος are not expressed; Lang supplies 'aquam spiritu attrahens atque remittens'.",
+   "notes": [
+    [
+     "scripture",
+     "John 21:7 (τὸν ἐπενδύτην διεζώσατο ... καὶ ἔβαλεν ἑαυτὸν εἰς τὴν θάλασσαν), expanded."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:740A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οἱ λοιποὶ{λοιπός|adjective-nominative-masculine-plural|the rest} δὲ τῷ ἀκατίῳ{ἀκάτιον|noun-dative-neuter-singular|small boat [dative of means]} πρὸς τὸ ξηρὸν{ξηρός|adjective-accusative-neuter-singular|dry land [substantive with τό]} διελαύνοντες{διελαύνω|participle-present-active-nominative-masculine-plural|rowing across} ἧκον.{ἥκω|verb-imperfect-active-indicative-third-person-plural|came}",
+   "english": "And the rest came, rowing across in the small boat to the dry land.",
+   "reasoning": "A single clause: ἧκον with the participle διελαύνοντες and the dative of means τῷ ἀκατίῳ.",
+   "notes": [
+    [
+     "scripture",
+     "John 21:8 (τῷ πλοιαρίῳ ἦλθον)."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:740A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὡς οὖν ἀπέβησαν,{ἀποβαίνω|verb-aorist-active-indicative-third-person-plural|disembarked [root aorist]} καὶ τὸν ποθούμενον{ποθέω|participle-present-middle-passive-accusative-masculine-singular|the one longed for [substantive with τόν]} ἡδέως{ἡδέως|adverb|gladly} ἠσπάζοντο,{ἀσπάζομαι|verb-imperfect-middle-indicative-third-person-plural|greeted} ἰδοὺ ἐπ᾽ ἐδάφους{ἔδαφος|noun-genitive-neuter-singular|ground} ὁρῶσιν{ὁράω|verb-present-active-indicative-third-person-plural|they see} ἀνθρακιὰν{ἀνθρακιά|noun-accusative-feminine-singular|fire of coals} καὶ ὀψάριον{ὀψάριον|noun-accusative-neuter-singular|fish} καὶ ἄρτον προκείμενα,{πρόκειμαι|participle-present-middle-accusative-neuter-plural|set out [neuter plural for the three objects]} χερσὶν ἁγίων,{ἅγιος|adjective-genitive-masculine-plural|holy [with ἀγγέλων]} οἶμαι,{οἴομαι|verb-present-middle-indicative-first-person-singular|I think [parenthetic]} ἀγγέλων{ἄγγελος|noun-genitive-masculine-plural|angels [genitive absolute with ἐξειργασμένων]} τὸ ἄριστον{ἄριστον|noun-accusative-neuter-singular|breakfast [object of ἐξειργασμένων]} ἐκεῖνο ἐξειργασμένων.{ἐξεργάζομαι|participle-perfect-middle-genitive-masculine-plural|having prepared [genitive absolute]}",
+   "english": "So when they had disembarked, and were gladly greeting the one they longed for, behold, they see on the ground a fire of coals and a fish and bread set out, holy angels, i think, having prepared that breakfast with their hands.",
+   "reasoning": "Two temporal clauses under Ὡς, the aorist ἀπέβησαν and the imperfect ἠσπάζοντο. ἰδού introduces the historic present ὁρῶσιν. προκείμενα is neuter plural for three nouns of differing gender. The last phrase is a genitive absolute, ἁγίων ... ἀγγέλων ... ἐξειργασμένων, with the instrumental χερσίν and the parenthetic οἶμαι.",
+   "notes": [
+    [
+     "scripture",
+     "John 21:9 (βλέπουσιν ἀνθρακιὰν κειμένην καὶ ὀψάριον ἐπικείμενον καὶ ἄρτον)."
+    ],
+    [
+     "textual",
+     "The draft had ἑδάφους with the rough breathing, a form neither parsed nor attested (n374 flags, word 119); the draft takes ἐδάφους."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:740B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐνεγκεῖν{φέρω|infinitive-aorist-active|to bring [suppletive aorist]} μέντοι{μέντοι|particle|moreover} καὶ ἀπὸ τῶν ἄρτι{ἄρτι|adverb|just now} νεαλῶν{νεαλής|adjective-genitive-masculine-plural|fresh [with ἰχθύων]} ἰχθύων{ἰχθύς|noun-genitive-masculine-plural|fish} διεκελεύοντο{διακελεύομαι|verb-imperfect-middle-passive-indicative-third-person-plural|they were bidden [passive]} πρὸς ἑστίασιν·{ἑστίασις|noun-accusative-feminine-singular|feast, meal}",
+   "english": "Moreover they were bidden to bring some of the fish just caught for the meal;",
+   "reasoning": "διεκελεύοντο is read as passive, 'they were bidden', with the infinitive ἐνεγκεῖν, as Lang takes it ('jubentur'). ἀπὸ τῶν ... ἰχθύων is partitive.",
+   "notes": [
+    [
+     "scripture",
+     "John 21:10."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:740B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ δῆτ᾽{δῆτα|particle|indeed, accordingly} ἀναβάντες,{ἀναβαίνω|participle-aorist-active-nominative-masculine-plural|having gone up [into the boat]} εἷλκον{ἕλκω|verb-imperfect-active-indicative-third-person-plural|they drew} τὸ δίκτυον.{δίκτυον|noun-accusative-neuter-singular|net}",
+   "english": "and accordingly, going up, they drew the net.",
+   "reasoning": "καὶ δῆτ᾽ marks the obedience to 009. The plural follows the sense; in John 21:11 Simon Peter alone goes up.",
+   "notes": [
+    [
+     "scripture",
+     "John 21:11 (ἀνέβη Σίμων Πέτρος καὶ εἵλκυσε τὸ δίκτυον), with the plural."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:740B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἔμπλεων{ἔμπλεως|adjective-nominative-neuter-singular|full [Attic declension; predicate]} δ᾽ ἄρα{ἄρα|particle|then, so it proved} ἦν ἰχθύων{ἰχθύς|noun-genitive-masculine-plural|fish [genitive with ἔμπλεων]} μεγέθει{μέγεθος|noun-dative-neuter-singular|size [dative of respect]} τε μεγίστων{μέγας|adjective-genitive-masculine-plural|very great [superlative]} καὶ ἀριθμῷ{ἀριθμός|noun-dative-masculine-singular|number [dative of respect]} πλείστων·{πολύς|adjective-genitive-masculine-plural|very many [superlative]}",
+   "english": "And it proved full of fish very great in size and very many in number;",
+   "reasoning": "The subject is τὸ δίκτυον of 010; Ἔμπλεων, predicate, takes the genitive ἰχθύων, with two superlatives each qualified by a dative of respect.",
+   "notes": []
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:740B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "εἰς τρεῖς{τρεῖς|numeral|three} γὰρ καὶ νʹ{νʹ|numeral|fifty} καὶ ρʹ{ρʹ|numeral|a hundred} τὸν ἀριθμὸν{ἀριθμός|noun-accusative-masculine-singular|number [accusative of respect]} διεπέραινον.{διαπεραίνω|verb-imperfect-active-indicative-third-person-plural|they came to, they totalled}",
+   "english": "for they came in number to a hundred and fifty and three.",
+   "reasoning": "εἰς with the numbers, the units first, gives the total reached; τὸν ἀριθμόν is an accusative of respect. The subject of διεπέραινον is the fish.",
+   "notes": [
+    [
+     "scripture",
+     "John 21:11 (ἑκατὸν πεντήκοντα τριῶν)."
+    ],
+    [
+     "textual",
+     "The draft had διεπέρανον, neither parsed nor attested (n374 flags, word 172); the plate and the second OCR read διεπέραινον. The draft's νʹ and ρʹ, printed with a keraia, are the letter numerals."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:740B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ τὸ δὴ θαυμάσιον,{θαυμάσιος|adjective-nominative-neuter-singular|marvel [substantive with τό; ἐστί understood]} ὅτι γε καὶ πολλῶν καὶ τηλικούτων{τηλικοῦτος|adjective-genitive-masculine-plural|so large} ὄντων{εἰμί|participle-present-active-genitive-masculine-plural|being [genitive absolute, the fish understood]} τὸ μέγεθος,{μέγεθος|noun-accusative-neuter-singular|size [accusative of respect]} τὸ δίκτυον{δίκτυον|noun-nominative-neuter-singular|net [subject]} διεῤῥωγὸς{διαρρήγνυμι|participle-perfect-active-nominative-neuter-singular|broken through [periphrastic with ἦν]} οὐδαμῶς{οὐδαμῶς|adverb|in no way} ἦν.",
+   "english": "And the marvel was this, that though they were so many and so large in size, the net was in no way broken.",
+   "reasoning": "Καὶ τὸ δὴ θαυμάσιον, with ἐστί understood, is explained by the ὅτι clause, which has a concessive genitive absolute, πολλῶν καὶ τηλικούτων ὄντων, and the periphrastic perfect διεῤῥωγὸς ... ἦν.",
+   "notes": [
+    [
+     "scripture",
+     "John 21:11 (καὶ τοσούτων ὄντων οὐκ ἐσχίσθη τὸ δίκτυον)."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:740B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ὡς ἐντεῦθεν{ἐντεῦθεν|adverb|from this} τἀσφαλὲς{ἀσφαλής|adjective-accusative-neuter-singular|the certainty [crasis of τὸ ἀσφαλές; object of ἐσχηκότων]} ἐσχηκότων{ἔχω|participle-perfect-active-genitive-masculine-plural|having gained [genitive absolute, the disciples understood]} αὐτὸν εἶναι τῷ τεραστίῳ{τεράστιος|adjective-dative-neuter-singular|the portent [substantive with τῷ; dative of means]} τὸν Κύριον, παρ᾽ ἀλλήλων ἐν ἡδοναῖς{ἡδονή|noun-dative-feminine-plural|pleasures, delight} καθεστάναι,{καθίστημι|infinitive-perfect-active|to be set, to be [intransitive perfect]} καὶ ἄμφω{ἄμφω|adjective-accusative-neuter-plural|both [the fish and the bread]} αὐτοῖς ἐκείνου τῶν παρακειμένων{παράκειμαι|participle-present-middle-genitive-neuter-plural|things set beside them [substantive with τῶν; partitive]} εἰς βρῶσιν{βρῶσις|noun-accusative-feminine-singular|eating, food} μεταδιδόντος.{μεταδίδωμι|participle-present-active-genitive-masculine-singular|imparting [genitive absolute]}",
+   "english": "So that, since from this they had gained by the portent the certainty that he was the Lord, they were in delight with one another, he also imparting to them both of the things set beside them for food.",
+   "reasoning": "Ὡς with the infinitive καθεστάναι is a result clause continuing 013. ἐσχηκότων is a genitive absolute whose subject, the disciples, is understood; its object is τἀσφαλές, explained by the accusative and infinitive αὐτὸν εἶναι ... τὸν Κύριον. A second genitive absolute, ἐκείνου ... μεταδιδόντος, closes the sentence. Confidence probable: παρ᾽ ἀλλήλων, literally 'from one another', is taken as 'with one another', and ἄμφω is read as the object, 'both', the fish and the bread of 008; Lang renders neither ('magna inter se affecti sunt voluptate ... cum eis ... communicavit cibum').",
+   "notes": [
+    [
+     "scripture",
+     "John 21:12-13."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:740B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπεὶ{ἐπεί|conjunction|when} δὲ τὸ θαυμαστὸν{θαυμαστός|adjective-nominative-neuter-singular|wonderful [with ἄριστον]} ἐκεῖνο ἄριστον{ἄριστον|noun-nominative-neuter-singular|breakfast [subject of εἶχεν]} πέρας{πέρας|noun-accusative-neuter-singular|end [object of εἶχεν]} εἶχεν,{ἔχω|verb-imperfect-active-indicative-third-person-singular|had [πέρας ἔχειν: to come to an end]} οὐχ ἅπαξ,{ἅπαξ|adverb|once} ἀλλὰ καὶ δὶς{δίς|adverb|twice} καὶ τρὶς{τρίς|adverb|thrice} ὁ Κύριος ἀπεπειρᾶτο{ἀποπειράομαι|verb-imperfect-middle-indicative-third-person-singular|tested [with the genitive]} τοῦ Σίμωνος,{Σίμων|noun-genitive-masculine-singular|Simon} εἰ πλείω{πολύς|adverb|more [comparative πλείων, neuter plural adverbial]} τῶν ἄλλων ἐρῴη{ἐράω|verb-present-active-optative-third-person-singular|he loved [contract optative; oblique optative of the indirect question]} αὐτοῦ, οὐ γνῶναι{γινώσκω|infinitive-aorist-active|to learn} τοῦτο βουλόμενος{βούλομαι|participle-present-middle-nominative-masculine-singular|wishing} (πῶς{πῶς|adverb|how} γὰρ ᾧ{ὅς|pronoun-dative-masculine-singular|to whom [relative; antecedent understood]} δῆλα{δῆλος|adjective-nominative-neuter-plural|plain [predicate, ἐστί understood]} καὶ τὰ μήπω{μήπω|adverb|not yet} γενόμενα;{γίνομαι|participle-aorist-middle-nominative-neuter-plural|things come to pass [substantive with τά]}), ἀλλ᾽ ἵν᾽ ὁμολογίᾳ{ὁμολογία|noun-dative-feminine-singular|confession [dative of means]} τρισσῇ{τρισσός|adjective-dative-feminine-singular|threefold} τὸ τριττὸν{τριττός|adjective-accusative-neuter-singular|threefoldness [substantive with τό]} ἰάσαιτο{ἰάομαι|verb-aorist-middle-optative-third-person-singular|might heal [optative of purpose after a past tense]} τῆς ἀρνήσεως.{ἄρνησις|noun-genitive-feminine-singular|denial}",
+   "english": "And when that wonderful breakfast had come to an end, the Lord tested Simon not once, but twice and thrice, whether he loved him more than the others, not wishing to learn this (for how, he to whom even the things not yet come to pass are plain?), but so that by a threefold confession he might heal the threefold denial.",
+   "reasoning": "ἀπεπειρᾶτο takes the genitive τοῦ Σίμωνος and the indirect question εἰ ... ἐρῴη, the optative being oblique after the past tense; ἐράω takes the genitive αὐτοῦ, and τῶν ἄλλων is the genitive of comparison. The parenthesis is elliptic: πῶς γάρ, with γνῶναι βούλοιτο understood, and the relative ᾧ, its antecedent the Lord. ἵνα takes the optative ἰάσαιτο after the past tense.",
+   "notes": [
+    [
+     "scripture",
+     "John 21:15-17; Peter's threefold denial, John 18:17-27."
+    ],
+    [
+     "textual",
+     "The draft had ἐρῷη, neither parsed nor attested (n374 flags, word 239); the plate and the first OCR read ἐρῴη, the optative of ἐράω."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:740C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ὡς δ᾽ ἐκεῖνος θᾶττον{ταχύς|adverb|readily, the more quickly [comparative]} ὡμολόγει,{ὁμολογέω|verb-imperfect-active-indicative-third-person-singular|confessed} ἐν τούτῳ ἤκουεν{ἀκούω|verb-imperfect-active-indicative-third-person-singular|he heard [with the infinitive]} ἱκανῶς{ἱκανῶς|adverb|sufficiently [ἱκανῶς ἔχειν: to be able]} ἔχειν τὸ γνήσιον{γνήσιος|adjective-accusative-neuter-singular|genuineness [substantive with τό; object of παριστᾷν]} παριστᾷν,{παρίστημι|infinitive-present-active|to show, to prove [the -άω form, with Migne's -ᾷν]} εἴ γε ποιμάνοι{ποιμαίνω|verb-aorist-active-optative-third-person-singular?|should shepherd [printed ποιμάνοι]} ἔργῳ τὰ λογικὰ{λογικός|adjective-accusative-neuter-plural|rational [with πρόβατα]} πρόβατα.{πρόβατον|noun-accusative-neuter-plural|sheep}",
+   "english": "And when he readily confessed, he heard that in this he would be able to show his genuineness, if indeed he should shepherd in deed the rational sheep.",
+   "reasoning": "ἤκουεν takes the infinitive ἱκανῶς ἔχειν ... παριστᾷν with Peter as its understood subject, 'that he would be able to prove'; ἐν τούτῳ points to the condition εἴ γε ποιμάνοι, an optative in reported speech. Confidence probable: ἐν τούτῳ may instead be temporal, 'thereupon', with Lang ('hactenus'); the sense is unchanged.",
+   "notes": [
+    [
+     "textual",
+     "ποιμάνοι, printed with the acute on the penult and read by both OCRs (n374 flags, word 277), is taken as an aorist optative of ποιμαίνω, a late form for ποιμήνειε; it could also be the liquid future optative ποιμανοῖ, which would suit the reported speech equally."
+    ],
+    [
+     "scripture",
+     "John 21:15-17 (βόσκε τὰ ἀρνία μου ... ποίμαινε τὰ πρόβατά μου)."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:740C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὸ δ᾽ ἔσται,{εἰμί|verb-future-middle-indicative-third-person-singular|will be} εἰ καὶ τὴν ψυχὴν{ψυχή|noun-accusative-feminine-singular|life [object of τιθέναι]} ὡς ἐκεῖνος βούλοιτο{βούλομαι|verb-present-middle-optative-third-person-singular|should be willing} τιθέναι{τίθημι|infinitive-present-active|to lay down} ὑπὲρ αὐτῶν·",
+   "english": "And this will be, if he should be willing, as that one, to lay down his life also for them;",
+   "reasoning": "Τό refers to the shepherding of 016. ὡς ἐκεῖνος, 'as he', is Christ. A mixed condition, the future ἔσται with εἰ and the optative βούλοιτο.",
+   "notes": [
+    [
+     "scripture",
+     "John 10:11 (τὴν ψυχὴν αὐτοῦ τίθησιν ὑπὲρ τῶν προβάτων)."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:740C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐπίσης{ἐπίσης|adverb|likewise} γὰρ καὶ αὐτῷ ἐσεῖται{εἰμί|verb-future-middle-indicative-third-person-singular|it will befall [printed ἐσεῖται, the Doric future]} τῶν προβάτων{πρόβατον|noun-genitive-neuter-plural|sheep [genitive with ὑπερισταμένῳ]} ὑπερισταμένῳ,{ὑπερίστημι|participle-present-middle-dative-masculine-singular|standing over, defending [with the genitive]} διὰ σταυροῦ{σταυρός|noun-genitive-masculine-singular|cross} δοξάσαι{δοξάζω|infinitive-aorist-active|to glorify} τὸν Θεόν·",
+   "english": "for to him also, defending the sheep, it will likewise fall to glorify God through a cross;",
+   "reasoning": "ἐσεῖται, impersonal with the dative αὐτῷ and the infinitive δοξάσαι, 'it will be his lot to'. ὑπερισταμένῳ, middle, takes the genitive τῶν προβάτων.",
+   "notes": [
+    [
+     "textual",
+     "Both OCRs and the plate read ἐσεῖται (n374 flags, word 299), the Doric future of εἰμί; the draft had ἔσεται. The printed form is kept."
+    ],
+    [
+     "scripture",
+     "John 21:19 (σημαίνων ποίῳ θανάτῳ δοξάσει τὸν θεόν)."
+    ]
+   ]
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:740C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "τοῦτο γὰρ ᾐνίξατο{αἰνίσσομαι|verb-aorist-middle-indicative-third-person-singular|hinted at} τὸ νέον{νέος|adjective-accusative-masculine-singular|young [predicate with ὄντα]} μὲν ὄντα{εἰμί|participle-present-active-accusative-masculine-singular|being [subject of the infinitive]} ὅπου γ᾽ ἐθέλειν{ἐθέλω|infinitive-present-active|to wish [the infinitive of the reported clause]} ἰέναι,{εἶμι|infinitive-present-active|to go} γηρῶντα{γηράω|participle-present-active-accusative-masculine-singular|growing old} δὲ ἄλλῳ{ἄλλος|adjective-dative-masculine-singular|by another [dative of agent]} ζώννυσθαι{ζώννυμι|infinitive-present-middle-passive|to be girded [passive]} χεῖρας ἐκτείνοντα,{ἐκτείνω|participle-present-active-accusative-masculine-singular|stretching out} καὶ τὴν πρὸς θάνατον{θάνατος|noun-accusative-masculine-singular|death} ἄγεσθαι,{ἄγω|infinitive-present-middle-passive|to be led [passive; with the cognate τὴν (ὁδόν) understood]} ὅπου{ὅπου|adverb|where} τῇ φύσει{φύσις|noun-dative-feminine-singular|nature [dative of agent with θελητόν]} μὴ θελητὸν,{θελητός|adjective-nominative-neuter-singular|willed, wished [predicate, ἐστί understood]} τὸ ζῆν{ζάω|infinitive-present-active|to live [articular; object of ἐφημένῃ]} ἐφημένῃ{ἐφίημι|participle-perfect-middle-dative-feminine-singular|desiring [printed ἐφημένῃ, for ἐφειμένῃ; agreeing with φύσει]} διηνεκῶς.{διηνεκῶς|adverb|continually}",
+   "english": "for this he hinted at: that while he was young he wished to go wherever he would, but when he grew old he would be girded by another, stretching out his hands, and be led the way to death, where it is not willed by nature, which desires to live continually.",
+   "reasoning": "ᾐνίξατο has as object τοῦτο, explained by an articular accusative and infinitive, τὸ ... ὄντα ... ἐθέλειν ἰέναι, ... γηρῶντα ... ζώννυσθαι ... ἄγεσθαι, Peter the understood subject. τὴν πρὸς θάνατον is a cognate accusative with ὁδόν understood. ὅπου ... θελητόν answers John's 'whither thou wouldest not'; τῇ φύσει has the participle ἐφημένῃ in agreement. Confidence probable: the clause ὅπου γ᾽ ἐθέλειν ἰέναι is compressed, and ἐθέλειν is taken as the reported verb with ἰέναι dependent on it.",
+   "notes": [
+    [
+     "scripture",
+     "John 21:18 (ὅτε ἦς νεώτερος, ἐζώννυες σεαυτὸν καὶ περιεπάτεις ὅπου ἤθελες· ὅταν δὲ γηράσῃς, ἐκτενεῖς τὰς χεῖράς σου, καὶ ἄλλος σε ζώσει καὶ οἴσει ὅπου οὐ θέλεις), paraphrased."
+    ],
+    [
+     "textual",
+     "The draft had ζῶινυσθαι and ἑφτμέθ᾽ (n374 flags, words 322 and 337). The second OCR reads ζώννυσθαι and ἐφημένῃ, and the plate, divided and smudged at the line ends, agrees as far as it can be read. ἐφημένῃ is kept and lemmatised under ἐφίημι, as for ἐφειμένῃ, 'desiring', which is how Lang takes it ('vitam quam longissime producere cupiens')."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:740C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὡς δὲ τῶν εἰρημένων{λέγω|participle-perfect-middle-passive-genitive-neuter-plural|things said [substantive with τῶν; from the stem ἐρ-]} συνῆκε,{συνίημι|verb-aorist-active-indicative-third-person-singular|understood [with the genitive]} τὸν κατόπιν{κατόπιν|adverb|behind} ἑπόμενον{ἕπομαι|participle-present-middle-accusative-masculine-singular|following} Ἰησοῦ θεασάμενος{θεάομαι|participle-aorist-middle-nominative-masculine-singular|having seen} τὸν ἐπιστήθιον{ἐπιστήθιος|adjective-accusative-masculine-singular|who lay on the breast [two-termination; with μαθητήν]} μαθητὴν, καὶ περὶ τῆς τελευτῆς{τελευτή|noun-genitive-feminine-singular|end, death} ἐκείνου διεπυνθάνετο.{διαπυνθάνομαι|verb-imperfect-middle-indicative-third-person-singular|enquired}",
+   "english": "And when he understood what had been said, having seen the disciple who lay on the breast following Jesus behind, he also enquired about that one's end.",
+   "reasoning": "συνῆκε takes the genitive τῶν εἰρημένων. θεασάμενος governs τὸν ... ἐπιστήθιον μαθητήν, with the attributive participle phrase τὸν κατόπιν ἑπόμενον Ἰησοῦ before it.",
+   "notes": [
+    [
+     "scripture",
+     "John 21:20-21 (ὃς καὶ ἀνέπεσεν ἐν τῷ δείπνῳ ἐπὶ τὸ στῆθος αὐτοῦ)."
+    ],
+    [
+     "textual",
+     "The draft had μιθητὴν (n374 flags, word 351); the plate and the second OCR read μαθητὴν."
+    ]
+   ]
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:740D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ὁ δ᾽ ὡς μάτην{μάτην|adverb|in vain} καὶ εἰκῇ{εἰκῇ|adverb|at random} τοῖς ἀνεφίκτοις{ἀνέφικτος|adjective-dative-neuter-plural|things beyond reach [substantive with τοῖς]} τῶν Θεοῦ κριμάτων{κρίμα|noun-genitive-neuter-plural|judgments} τὸ βάθος{βάθος|noun-accusative-neuter-singular|depth [object of the infinitives]} ἀναδιφᾷν{ἀναδιφάω|infinitive-present-active|to search into [Migne's -ᾷν]} καὶ ἐξιχνιάζειν{ἐξιχνιάζω|infinitive-present-active|to track out} ἐθέλοντα{ἐθέλω|participle-present-active-accusative-masculine-singular|wishing [ὡς with the participle; Peter understood]} ἐπισκώπτων,{ἐπισκώπτω|participle-present-active-nominative-masculine-singular|chiding, rallying [Lang: objurgato]} Ἐὰν αὐτὸν, φησὶ,{φημί|verb-present-active-indicative-third-person-singular|he says [parenthetic]} θέλω τῇ παρούσῃ{πάρειμι|participle-present-active-dative-feminine-singular|present [attributive with ζωῇ]} ἐμμένειν{ἐμμένω|infinitive-present-active|to remain in [with the dative]} ζωῇ μετὰ σώματος{σῶμα|noun-genitive-neuter-singular|body} ἕως ἔρχομαι, ἐπεξιὼν{ἐπέξειμι|participle-present-active-nominative-masculine-singular|going against, visiting [in judgment; compound of εἶμι]} τὰ κατὰ τὴν Ἱερουσαλὴμ,{Ἱερουσαλήμ|noun-accusative-feminine-singular|Jerusalem [indeclinable]} ἢ καὶ ἐν τῇ δευτέρᾳ{δεύτερος|adjective-dative-feminine-singular|second} δηλαδὴ{δηλαδή|adverb|that is} παρουσίᾳ,{παρουσία|noun-dative-feminine-singular|coming} τί τοῦτο πρὸς σέ;",
+   "english": "But he, chiding him as one wishing in vain and at random to search into and track out the depth among the things beyond reach of God's judgments, says: If I will that he remain in the present life with the body until I come, visiting the affairs of Jerusalem, or else, that is, at the second coming, what is this to you?",
+   "reasoning": "Ὁ δ᾽ is the Lord, with the participle ἐπισκώπτων and the parenthetic φησί. ὡς ... ἐθέλοντα gives the ground of the chiding, Peter the understood object, with two infinitives, ἀναδιφᾷν καὶ ἐξιχνιάζειν, and their object τὸ βάθος. The words of John 21:22 are expanded with glosses: τῇ παρούσῃ ἐμμένειν ζωῇ μετὰ σώματος for μένειν, and two senses of ἕως ἔρχομαι, the visitation of Jerusalem in 70 and the second coming. Confidence probable: τοῖς ἀνεφίκτοις is a dative of place, 'among', which the English takes; it may instead be the dative object of the infinitives, with τὸ βάθος in apposition.",
+   "notes": [
+    [
+     "scripture",
+     "John 21:22 (ἐὰν αὐτὸν θέλω μένειν ἕως ἔρχομαι, τί πρὸς σέ;), expanded; the depth and the untraceable judgments of God, Romans 11:33 (ὦ βάθος ... ὡς ἀνεξερεύνητα τὰ κρίματα αὐτοῦ καὶ ἀνεξιχνίαστοι αἱ ὁδοὶ αὐτοῦ)."
+    ],
+    [
+     "historical",
+     "The first sense of 'until I come', the coming in judgment on Jerusalem, refers to the destruction of the city in 70; Lang's 'casum Hierosolymorum' makes it explicit."
+    ],
+    [
+     "textual",
+     "The draft had ἀναδι:ρᾶν, παροσῇ and δευτέρῃ (n374 flags, words 371-372, 382 and 398); the plate shows ἀναδιφᾷν, with the ι printed as two dots, and the first OCR reads παρούσῃ and δευτέρᾳ, which the draft takes. Both OCRs read εἰκῆ without the subscript (word 363); the draft takes the attested εἰκῇ."
+    ]
+   ]
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:740D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Σὺ, καθὼς ὡρίσθης,{ὁρίζω|verb-aorist-passive-indicative-second-person-singular|you were appointed} ἀκολούθως{ἀκολούθως|adverb|following, in accord with [with the dative]} ἐμοὶ πρὸς τὸν διὰ σταυροῦ{σταυρός|noun-genitive-masculine-singular|cross} θάνατον εὐτρεπίζου.{εὐτρεπίζω|verb-present-middle-imperative-second-person-singular|make yourself ready}",
+   "english": "You, as you were appointed, make yourself ready, following me, for the death through a cross.",
+   "reasoning": "The second half of the Lord's answer, a paraphrase of σύ μοι ἀκολούθει. ἀκολούθως ἐμοί, 'in accord with me', keeps the play on following and the like death.",
+   "notes": [
+    [
+     "scripture",
+     "John 21:22 (σὺ ἀκολούθει μοι), paraphrased."
+    ],
+    [
+     "textual",
+     "The draft had θανατὸν (n374 flags, word 414), neither parsed nor attested; the draft takes θάνατον."
+    ]
+   ]
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:740D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ δὲ Ἰωάννου{Ἰωάννης|noun-genitive-masculine-singular|John} ἤ τινος τῶν ἄλλων οὐ σοὶ, ἀλλ᾽ ἐμοὶ μελήσει.{μέλω|verb-future-active-indicative-third-person-singular|it will be a care [impersonal, with the dative]}",
+   "english": "And about John or any of the others, the care will be not yours, but mine.",
+   "reasoning": "Impersonal μελήσει with the datives σοί and ἐμοί and περί with the genitive. ἤ keeps its acute before the enclitic τινος.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints ἤ with the acute before the enclitic τινος and σοὶ with the grave before the comma (n374 flags, words 419 and 424); both are Migne's practice and are kept."
+    ]
+   ]
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:740D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Κἀντεῦθεν{κἀντεῦθεν|adverb|and thence [crasis of καὶ ἐντεῦθεν]} καὶ φήμη{φήμη|noun-nominative-feminine-singular|report, rumour} διέπτη,{διαπέτομαι|verb-aorist-active-indicative-third-person-singular|flew abroad [root aorist διέπτην]} μὴ τὸν μαθητὴν ἐκεῖνον θάνατον{θάνατος|noun-accusative-masculine-singular|death [object of κατιδεῖν]} κατιδεῖν.{καθοράω|infinitive-aorist-active|to see [suppletive aorist κατεῖδον]}",
+   "english": "And thence a report also flew abroad, that that disciple would not see death.",
+   "reasoning": "μή with the infinitive, after a word of saying, gives the content of φήμη.",
+   "notes": [
+    [
+     "scripture",
+     "John 21:23 (ἐξῆλθεν οὖν ὁ λόγος οὗτος εἰς τοὺς ἀδελφοὺς ὅτι ὁ μαθητὴς ἐκεῖνος οὐκ ἀποθνήσκει)."
+    ]
+   ]
+  },
+  {
+   "number": "025",
+   "patrologia_graeca": "145:740D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Τήν γε μὴν τῶν πολλῶν ὑπόνοιαν{ὑπόνοια|noun-accusative-feminine-singular|supposition} διορθούμενος{διορθόω|participle-present-middle-nominative-masculine-singular|correcting} ὡς οὐκ ἐγκαίρως{ἐγκαίρως|adverb|in due season, rightly} ἐπαληθεύουσαν,{ἐπαληθεύω|participle-present-active-accusative-feminine-singular|proving true} « Οὐκ εἶπεν αὐτῷ, φησὶν, ὁ Ἰησοῦς, ὅτι οὐκ ἀποθνήσκει{ἀποθνῄσκω|verb-present-active-indicative-third-person-singular|dies [printed without the iota subscript]}· »",
+   "english": "But correcting the supposition of the many as not proving true in due season, he says: <q class=\"scripture\" data-reference=\"John 21:23\">Jesus said not unto him, He shall not die</q>;",
+   "reasoning": "The subject of φησίν is the evangelist. ὡς ... ἐπαληθεύουσαν gives the ground of the correction. The quotation is verbatim from John 21:23, with φησίν inserted; the King James wording is used, without the inserted verb. Confidence probable: οὐκ ἐγκαίρως may mean 'not fittingly', 'wrongly', with Lang ('importunam minusque veram'), rather than 'not in due season'.",
+   "notes": [
+    [
+     "scripture",
+     "John 21:23 (οὐκ εἶπεν αὐτῷ ὁ Ἰησοῦς ὅτι οὐκ ἀποθνήσκει)."
+    ]
+   ]
+  },
+  {
+   "number": "026",
+   "patrologia_graeca": "145:741A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "καὶ γὰρ θανεῖται{θνῄσκω|verb-future-middle-indicative-third-person-singular|will die [the ι printed as two dots]} μὲν ἐπίσης{ἐπίσης|adverb|like, equally [with the dative]} τῇ Θεομήτορι·{Θεομήτωρ|noun-dative-feminine-singular|Mother of God} αὐτίκα{αὐτίκα|adverb|at once} δὲ ζήσεταί{ζάω|verb-future-middle-indicative-third-person-singular|will live [the acute before the enclitic]} τε καὶ ἀναστήσεται{ἀνίστημι|verb-future-middle-indicative-third-person-singular|will rise} ἐν ἀφθάρτῳ{ἄφθαρτος|adjective-dative-neuter-singular|incorruptible [two-termination; with σώματι]} οἱονεὶ{οἱονεί|adverb|as it were} σώματι, τὴν δευτέραν{δεύτερος|adjective-accusative-feminine-singular|second} τοῦ διδασκάλου ἐκδεχόμενος{ἐκδέχομαι|participle-present-middle-nominative-masculine-singular|awaiting} παρουσίαν.{παρουσία|noun-accusative-feminine-singular|coming}",
+   "english": "for he will die indeed, like the Mother of God; but at once he will live and rise again in a body incorruptible, as it were, awaiting the second coming of the teacher.",
+   "reasoning": "The author's explanation of John 21:23: μέν ... δέ set John's death against his immediate rising. ἐπίσης takes the dative τῇ Θεομήτορι, 'like her'. οἱονεί qualifies ἀφθάρτῳ ... σώματι. Confidence probable: ἐπίσης τῇ Θεομήτορι may mean 'at the same time as the Mother of God', not 'in the same way'; Lang has 'eo, quo Dei Genitrix, modo'.",
+   "notes": [
+    [
+     "historical",
+     "The tradition that John died and was at once raised or taken up, as the Mother of God was at her Dormition, is the author's; his account of John's end in the later books was not compared in this draft."
+    ],
+    [
+     "textual",
+     "Plate n375 prints θανεῖται with the final ι as two dots, which the first OCR read as a colon (n375 flags, word 10); the draft takes θανεῖται. οἱονεὶ is taken from both OCRs for the draft's οἷονεὶ (word 23)."
+    ]
+   ]
+  }
+ ]
+}

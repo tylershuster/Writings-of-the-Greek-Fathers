@@ -4,7 +4,7 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-41 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+40 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -20,7 +20,6 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 | ἀνέσπερος | 002 |
 | πολιτεύω | 003 |
 | προφαίνω | 003 |
-| κύκλος | 003 |
 | ἑβδοματικός | 003 |
 | δουλικός | 003 |
 | ἀποκατάστασις | 003 |
@@ -68,6 +67,7 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 | γράμμα | γράμμα | 003 |
 | σκιᾷ | σκιά | 003 |
 | ἐδίδου | δίδωμι | 003 |
+| κύκλου | κύκλος | 003 |
 | καθισταμένου | καθίστημι | 003 |
 | δηλούντων | δηλόω | 003 |
 | τελουμένων | τελέω | 003 |
@@ -106,7 +106,6 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 | πέμπει | πέμπω | 010 |
 | ἄλλο | ἄλλος | 012 |
 | εἰδεῖεν | οἶδα | 012 |
-| βάθος | βάθος | 012 |
 
 ## Constructions met
 - οὐχ ὅτιπερ ... ἀλλ᾽ ὅτι καί, giving two grounds for one finding: τὴν πεντηκοστὴν εὑρίσκω (001-002), the complement of εὑρίσκω left unexpressed.

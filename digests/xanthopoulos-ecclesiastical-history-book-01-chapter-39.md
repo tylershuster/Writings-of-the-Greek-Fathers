@@ -4,7 +4,7 @@ Covers sentences 000-010, 190 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-15 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+13 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -17,16 +17,14 @@ Covers sentences 000-010, 190 Greek words. This part is written by `tools/update
 | πρόδρομος | 003 |
 | ποιητής | 005 |
 | ἔνδειξις | 008 |
-| σταυρός | 008 |
 | ἐπιτιμάω | 008 |
-| θαυμάσιος | 009 |
 | εἰσέτι | 009 |
 | ἐπιλείπω | 009 |
 | φῦλον | 009 |
 
 ## New forms
 
-28 forms of lemmas met in an earlier chapter are met here for the first time.
+29 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -53,9 +51,10 @@ Covers sentences 000-010, 190 Greek words. This part is written by `tools/update
 | δεχομένων | δέχομαι | 005 |
 | Ἑλληνισμοῦ | ἑλληνισμός | 006 |
 | ἐπηγάγετο | ἐπάγω | 006 |
+| σταυρῷ | σταυρός | 008 |
 | ἐπαύσαντο | παύω | 008 |
-| Ἐφάνη | φαίνω | 009 |
 | ζῶν | ζάω | 009 |
+| θαυμάαια | θαυμάσιος | 009 |
 | εἰρηκότων | λέγω | 009 |
 | ὠνομασμένων | ὀνομάζω | 009 |
 
