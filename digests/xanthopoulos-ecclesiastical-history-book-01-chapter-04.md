@@ -134,7 +134,7 @@ Covers sentences 000-027, 928 Greek words. This part is written by `tools/update
 
 ## New forms
 
-141 forms of lemmas met in an earlier chapter are met here for the first time.
+139 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -192,7 +192,6 @@ Covers sentences 000-027, 928 Greek words. This part is written by `tools/update
 | ἐγὼ | ἐγώ | 012 |
 | γεγέννηκά | γεννάω | 012 |
 | σε | ἐγώ | 012 |
-| ἱερωσύνη | ἱερωσύνη | 013 |
 | τετιμημένους | τιμάω | 013 |
 | κατεκόσμει | κοσμέω | 013 |
 | Χριστοὺς | Χριστός | 014 |
@@ -226,6 +225,7 @@ Covers sentences 000-027, 928 Greek words. This part is written by `tools/update
 | ἐνεργεῖν | ἐνεργέω | 021 |
 | ἀληθείας | ἀλήθεια | 021 |
 | σεμνά | σεμνός | 021 |
+| του | τις | 021 |
 | λαβὼν | λαμβάνω | 021 |
 | γένος | γένος | 021 |
 | τισι | τις | 021 |
@@ -250,7 +250,7 @@ Covers sentences 000-027, 928 Greek words. This part is written by `tools/update
 | τέ | τέ | 021 |
 | διηρμένον | διαιρέω | 021 |
 | καταλιπὼν | καταλείπω | 021 |
-| λοιποί | λοιπός | 021 |
+| λοιποὶ | λοιπός | 021 |
 | ἐμέ | ἐγώ | 022 |
 | οὗ | ὅς | 022 |
 | σου | σύ | 023 |
@@ -272,11 +272,9 @@ Covers sentences 000-027, 928 Greek words. This part is written by `tools/update
 | γῇ | γῆ | 027 |
 | πεπιστευκόσι | πιστεύω | 027 |
 | τιμᾶσθαί | τιμάω | 027 |
-| τιμᾷν | τιμάω | 027 |
 | διαθέσει | διάθεσις | 027 |
 | ψυχῆς | ψυχή | 027 |
-| ῥήστου | ῥήτωρ | 027 |
-| ἐκεῖναί | ἐκεῖνος | 027 |
+| ἐκεῖναι | εἰμί | 027 |
 | ψυχὴν | ψυχή | 027 |
 | αἱρεῖσθαι | αἱρέομαι | 027 |
 

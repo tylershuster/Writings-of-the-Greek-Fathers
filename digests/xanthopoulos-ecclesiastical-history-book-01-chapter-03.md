@@ -4,7 +4,7 @@ Covers sentences 000-024, 714 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-164 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+165 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -140,6 +140,7 @@ Covers sentences 000-024, 714 Greek words. This part is written by `tools/update
 | θεογνωσία | 017 |
 | καταβολεύς | 017 |
 | ἐγχωρέω | 018 |
+| ἀπαλλάσσω | 018 |
 | ἀρά | 018 |
 | ἐπανέρχομαι | 018 |
 | Ῥωμαῖος | 019 |
@@ -175,7 +176,7 @@ Covers sentences 000-024, 714 Greek words. This part is written by `tools/update
 
 ## New forms
 
-110 forms of lemmas met in an earlier chapter are met here for the first time.
+109 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -195,7 +196,7 @@ Covers sentences 000-024, 714 Greek words. This part is written by `tools/update
 | προοιμίων | προοίμιον | 003 |
 | μακαρίαν | μακάριος | 003 |
 | ἄνθρωπος | ἄνθρωπος | 003 |
-| ἀρχηγός | ἀρχηγός | 003 |
+| ἀρχηγὸς | ἀρχηγός | 003 |
 | πολὺ | πολύς | 004 |
 | γενόμενοι | γίγνομαι | 004 |
 | ἑνός | εἷς | 004 |
@@ -222,8 +223,8 @@ Covers sentences 000-024, 714 Greek words. This part is written by `tools/update
 | ψυχῶν | ψυχή | 008 |
 | δεινῶς | δεινός | 008 |
 | τοσοῦτος | τοσοῦτος | 009 |
-| δεινή | δεινός | 009 |
-| ψυχάς | ψυχή | 009 |
+| δεινὴ | δεινός | 009 |
+| ψυχὰς | ψυχή | 009 |
 | οἰκείας | οἰκεῖος | 009 |
 | μυστικαῖς | μυστικός | 009 |
 | ἐπιφανείαις | ἐπιφάνεια | 009 |
@@ -251,11 +252,10 @@ Covers sentences 000-024, 714 Greek words. This part is written by `tools/update
 | πρώτων | πρῶτος | 017 |
 | ἀρετῆς | ἀρετή | 017 |
 | μηδ᾽ | μηδέ | 018 |
-| ἀπαλλαγῆναι | ἀπαλλάσσω | 018 |
 | ἐκείνην | ἐκεῖνος | 018 |
 | ἀρχομένης | ἄρχομαι | 019 |
 | φύσιν | φύσις | 019 |
-| ἀναλαβών | ἀναλαμβάνω | 019 |
+| ἀναλαβὼν | ἀναλαμβάνω | 019 |
 | μηδὲν | μηδείς | 019 |
 | ἔδρασέ | δράω | 019 |
 | ἔπαθεν | πάσχω | 019 |
@@ -269,7 +269,7 @@ Covers sentences 000-024, 714 Greek words. This part is written by `tools/update
 | οὐτοῦ | αὐτός | 021 |
 | θειότατος | θεῖος | 021 |
 | πνεύματι | πνεῦμα | 021 |
-| κατιδών | ὁράω | 021 |
+| κατιδὼν | ὁράω | 021 |
 | οὕτωσί | οὕτως | 021 |
 | θρόνοι | θρόνος | 021 |
 | ἐτέθησαν | τίθημι | 021 |

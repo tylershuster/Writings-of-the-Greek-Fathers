@@ -4,7 +4,7 @@ Covers sentences 000-018, 709 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-89 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+88 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -81,7 +81,6 @@ Covers sentences 000-018, 709 Greek words. This part is written by `tools/update
 | προαγγέλλω | 016 |
 | ἐνευλογέομαι | 016 |
 | πρότερος | 017 |
-| πατρῷος | 017 |
 | θρησκεία | 017 |
 | ἀπολιμπάνω | 017 |
 | πρύτανις | 017 |
@@ -100,7 +99,7 @@ Covers sentences 000-018, 709 Greek words. This part is written by `tools/update
 
 ## New forms
 
-94 forms of lemmas met in an earlier chapter are met here for the first time.
+96 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -139,6 +138,7 @@ Covers sentences 000-018, 709 Greek words. This part is written by `tools/update
 | ἀνογράφονται | ἀναγράφω | 007 |
 | κοσμικοῦ | κοσμικός | 007 |
 | Εἷς | εἷς | 008 |
+| οἳ | ὅς | 008 |
 | πρῶτον | πρῶτος | 009 |
 | ἀναδράμοι | ἀνατρέχω | 009 |
 | ἔργῳ | ἔργον | 009 |
@@ -184,6 +184,7 @@ Covers sentences 000-018, 709 Greek words. This part is written by `tools/update
 | ἀναδέδεικται | ἀναδείκνυμι | 016 |
 | ἐκεῖνος | ἐκεῖνος | 017 |
 | ὀφθέντι | ὁράω | 017 |
+| πατρῷαν | πατρῷος | 017 |
 | ἕνα | εἷς | 017 |
 | ὁμολογήσας | ὁμολογέω | 017 |
 | ἔργοις | ἔργον | 017 |

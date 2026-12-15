@@ -1005,3 +1005,66 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
   turn 35 full annotations in the committed chapters 1–5 and 13 into 'annotated,
   but its form is in known-word-forms.tsv' warnings; they are accepted as in the
   baseline, the committed chapters not reopened for them.
+
+## 2026-12-14 — chapters 1–6 and 13: the committed Greek read again against the plates
+
+- Every committed word was aligned with the archive OCR, the other printing and the
+  page drafts; the 1,358 words where they disagree or a rule or the parser objects
+  were each seen in a full-resolution crop of the column. 130 words are corrected
+  and 10 stray colons removed. No sentence was above `checked`, so the chapters are
+  rebuilt from their drafts.
+- Breathing and accent misread: ἐνὸν, ἐᾶσαι, ἐξέτι, ἐνόν, οὕτω, αὖθις (5),
+  ἀοίδιμον, Ζωσίμου, ὅ γε, ὦφθαι, ἀρᾶς, ἠρεμήσειν, ἠγάγετο, ὑστάτῳ, ἕτεροι,
+  Ἀντίγονος, Αὔγουστος, ἦρξεν, ὁπηνίκα, προϊὼν, ἀστράσι, Πομπήϊον, εὐσεβέστατον,
+  δυσσεβῆ, διαῤῥήδην, Σολομῶν, ἐκεῖναι, πρινὴ (2), μετὰ, ὃς (3, chapter 1 sentence 088, chapter 6
+  sentences 025 and 082, where the merged breathing and grave was read as an acute).
+- The grave Migne prints before a comma or other stop had been normalised to an
+  acute in these words (ἀρχηγὸς, δεινὴ, ψυχὰς, ἀναλαβὼν, κατιδὼν, λαοὶ, φυλαὶ,
+  ἀπολιπὼν, Θεὸν, τελευτὴν, ὢν, λοιποὶ, παραδιδοὺς, ἐμπνευσθεὶς, ἀριθμὸν (2), μητρὶ, ἱερὸν, ἀπολυθεὶς, ἀνειπὼν, ἐπαγαγὼν, χρανθεὶς, Μαρκιανὸν,
+  ἀρχηγοὶ); the grave is restored. The acute before an enclitic is restored in τήν τε
+  (3), ἄν τις, παρά του, μή τινι, Ἐπεί τοι.
+- Iota subscript dropped where the plate has it and the syntax needs it: ῥᾴστου (3),
+  ἀνῄει, ἀνῄρηται, Πατρῷον, διεστραμμένῃ, ἱερωσύνῃ, ἀρχιερωσύνῃ, πιεζομένῃ, τέχνῃ,
+  περιβαλομένῳ, and the infinitives in -ᾷν (ἐντρυφᾷν, ἀφορᾷν, τιμᾷν, παριστᾷν);
+  added where the plate has none: ἐλαχίστη, ἢ and ἣ for ᾗ (chapter 1 sentences 042
+  and 049), ὃ for ὁ (chapter 5 sentences 004 and 010).
+- The cursive kappa read as chi: Βακχίδης, Βακχίδην, πελέκει, ἀκίβδηλον, προσδοκία.
+- Other misreadings, each replaced by what the plate prints: διενηνέχθαι, Κυριστῶν,
+  σαφηνείας, διηνυκὼς, παρανάλωμα, περιέξει, ὀφηγήσεται, ἐκκλησίας, μεμαρτύρηνται
+  (2), τετίμηνται, ἥττηνται, προὖπτον, ἐκριπισθέντες, ἀδελφοῦ, δυσσεβήματι, ἁλοὺς,
+  θυγατριδῆν, ἀποσείσωνται, ἐσύστερον (chapter 6 sentence 092), Δαβὶδ (3), λέγονται
+  (chapter 2 sentence 016), σζʹ.
+- Corrected to the misprint the plate actually carries, each with a textual note:
+  καινότρρα, δίδωσιψ, μαρτυρηθοὶς, οἵμασι, ἔμπλεω, ὀφηγήσεται (for ὑφηγήσεται).
+- The colons after ῥυθμίσαι, βιάσομαι, οἶμαι, ὠφελῆσαι, Ἐξέσται, εἶναι,
+  διεξέρχεσθαι, ἅπασι, παρέχεται and περιέξει are the broken iota of this typeface,
+  read once as ι and again as a colon. At chapter 2 sentence 016 the same glyph is
+  the only iota of λέγονται, which had been transcribed λέγοντα:.
+- Claims withdrawn. The 2026-12-13 entry and commit bc300ce say a crop confirmed a
+  two-accented πάσχειν; the plate prints πάσχειν. The plate prints χρανθεὶς with a
+  grave, not an acute. The numeral at chapter 6 sentence 015 is σζʹ, 207, so 210
+  years with πρὸς τρισίν, not 263. The 2026-12-11 entry on ῥάστου is withdrawn:
+  the plate prints ῥᾴστου, and ἐκ τοῦ ῥᾴστου is 'very easily'; the gloss
+  'framework, warp' goes from chapter 1 sentence 046 and chapter 4 sentences 020
+  and 027. The textual notes calling the grave of οἳ (chapter 5 sentence 008) and
+  the rough breathing of οἵ τε (chapter 2 sentence 016) Migne's errors are
+  withdrawn; both are regular.
+- Kept as printed after the crop, the notes standing: μεμεῖσθαι, φρανῆσαι,
+  διανρέχουσαν, Βασίλῦιος, πραγματεύασθαι, ὑπερφοῦς, κατασραφέντων, δενόμενος,
+  εὐσύνοπτου, ὁριώμενον, αὐτρῖς, συρβολικῶς, εεῖον, ἡγούμενοτ, τοσαύνη, παράσχών,
+  εἰκόνιστο, ἄθρόον, ἐκκλήξει, εἰπαῖν, ἀνογράφονται, κατωθεν, ὁμολοδίᾳ, κπθεστάναι,
+  πολιτεῖα, διέμεινάν, ἐκτεῖνος, αἴσχιτα, διαδεγμένος, πλειστάκαις, ἐσύτερον
+  (chapter 6 sentence 089), πχὸς, πλείστθν, ἦτ, Ἀντήνιον, Ἀραδίας, Κυρίας,
+  ἐκδειόμενον, οὐτοῦ, Γῆ, κεινὸς, ναῦτα, and the repeated words at chapter 1
+  sentence 070.
+- Notes that recorded resolved OCR doubts, or called a now-corrected word a
+  misprint, are removed; glosses no longer carry textual claims. The English is
+  revised where the reading changed it: chapter 1 sentences 019, 025, 042, 046,
+  049, 052, 063; chapter 2 sentence 016; chapter 4 sentences 020, 027; chapter 5
+  sentences 004, 008, 009, 010; chapter 6 sentences 015, 040, 062, 076 (confidence
+  to probable, Philippion the subject), 078, 082, 083, 095, 097.
+- names.tsv: Κύρρος becomes Κυρρηστής, the lemma of Κυριστῶν; Βαχχίδης becomes
+  Βακχίδης; the Ἀννίπατρος row goes, the printed form annotated under Ἀντίπατρος.
+- Not changed: the eight known-lemmas.tsv rows of 2026-12-13 with count 0 stand
+  against the threshold of 50.
+- Checker: 0 problems, 56 warnings, from 90.
