@@ -1,0 +1,160 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 39,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.39",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 39",
+ "description": "Patrologia Graeca 145, columns 748A-748B. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, page n378). This chapter is complete: it holds the chapter heading and all eleven sentences, 000-010. The chapter runs to roughly 190 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:748A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὅτι καὶ ὁ Ἰώσηπος{Ἰώσηπος|noun-nominative-masculine-singular|Josephus [the historian; subject of μέμνηται; Lang: Josephus]} μέμνηται{μιμνῄσκω|verb-perfect-middle-indicative-third-person-singular|makes mention [perfect middle with present sense, with the genitive; Lang: mentionem fecerit]} τοῦ Σωτῆροι{Σωτήρ|noun-genitive-masculine-singular|Saviour [genitive with μέμνηται; printed Σωτῆροι; Lang: Servatoris]} ἡμῶν Ἰησοῦ Χριστοῦ ἐν τῇ ιηʹ{ιηʹ|numeral|eighteenth [the letter numeral, ι 10 and η 8; dative with συγγραφῇ; Lang: decimo octavo]} αὐτοῦ συγγραφῇ·{συγγραφή|noun-dative-feminine-singular|book, history [a book of the Antiquities; Lang: libro Historiarum]} καὶ οἷα περὶ αὐτοῦ αὐταῖς λέξεσιν{λέξις|noun-dative-feminine-plural|words [αὐταῖς λέξεσιν: in the very words; Lang: quibus de eo verbis]} ἱστορεῖ.{ἱστορέω|verb-present-active-indicative-third-person-singular|relates [Lang: sit usus]}",
+   "english": "That Josephus also makes mention of our Saviour Jesus Christ in the eighteenth book of his history; and what he relates about him, in his very words.",
+   "reasoning": "Chapter title in two members, each a clause dependent on an understood heading: Ὅτι ... μέμνηται and the indirect question οἷα ... ἱστορεῖ. μέμνηται, perfect middle of μιμνῄσκω with present sense, takes the genitive τοῦ Σωτῆροι. αὐταῖς λέξεσιν, 'in the very words', αὐτός in the attributive sense without the article.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints Σωτῆροι, with iota for the final sigma, clearly at full resolution (n378, flag 7, and the plate at archive.org); the other printing reads Σωτῆρσ, and the attested form is Σωτῆρος. A Migne misprint, kept as printed and lemmatised as Σωτήρ."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:748A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ὅσα μὲν τῇ θείᾳ{θεῖος|adjective-dative-feminine-singular|divine [with βίβλῳ]} τῶν ἱερῶν{ἱερός|adjective-genitive-neuter-plural|sacred [with Εὐαγγελίων; Lang: sacrorum]} Εὐαγγελίων βίβλῳ{βίβλος|noun-dative-feminine-singular|book [dative of place; Lang: in librum]} περὶ Χριστοῦ ἀναγέγραπται.{ἀναγράφω|verb-perfect-passive-indicative-third-person-singular|have been recorded [neuter plural subject ὅσα with a singular verb; Lang: relata sunt]} ὡς σοντεμόντα{συντέμνω|participle-aorist-active-accusative-masculine-singular|cutting short [indefinite subject of εἰπεῖν; printed σοντεμόντα; Lang: quam brevissime]} ἦν εἰπεῖν,{λέγω|infinitive-aorist-active|to tell [with ἦν: it was possible to tell; aorist from the stem εἰπ-]} τοῦτον ἔσχε{ἔχω|verb-aorist-active-indicative-third-person-singular|had, went [aorist; τοῦτον ἔσχε τὸν τρόπον: went in this manner; Lang: ad hunc sese habent modum]} τὸν τρόπον.{τρόπος|noun-accusative-masculine-singular|manner [object of ἔσχε]}",
+   "english": "What has been recorded about Christ in the divine book of the sacred Gospels, so far as it was possible to tell it in brief, has gone in this manner.",
+   "reasoning": "Ὅσα ... ἀναγέγραπται is the subject of ἔσχε, a neuter plural with singular verbs. ὡς ... ἦν εἰπεῖν limits the statement: ἦν is 'it was possible', as ἔστι with the infinitive, and συντεμόντα is the accusative of an indefinite subject, 'one cutting short'. μέν is answered by δ᾽ in 002: the Gospel narrative of the book is closed, Josephus is to be added. Confidence probable: τοῦτον ἔσχε τὸν τρόπον may look back over the narrative already given, as taken here, or be a present summary, 'is in this manner', as Lang's 'ad hunc sese habent modum'.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints a full stop after ἀναγέγραπται, the iota as two dots, before ὡς in lower case; the stop divides the relative clause from its main verb ἔσχε, and the translation reads through it. It prints σοντεμόντα with omicron for upsilon, clearly at full resolution (n378, flag 35); the other printing has the attested συντεμόντα. Both are kept as printed."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:748A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀκόλουθον{ἀκόλουθος|adjective-nominative-neuter-singular|fitting, consequent [predicate, ἐστί understood, with the infinitive ἐπιθεῖναι; Lang: Reliquum esse]} δ᾽ οἶμαι,{οἴομαι|verb-present-middle-indicative-first-person-singular|I think [parenthetic; contracted form; Lang: puto]} καὶ τὸν φιλαλήθη{φιλαλήθης|adjective-accusative-masculine-singular|truth-loving [with ἱστορικόν; Lang: veritatis amantem]} παρ᾽ Ἑβραίοις{Ἑβραῖος|noun-dative-masculine-plural|Hebrews [παρά with the dative: among the Hebrews; Lang: apud Hebraeos]} ἱστορικὸν{ἱστορικός|adjective-accusative-masculine-singular|historian [substantive; in apposition to Ἰώσηπον; Lang: historicum]} Ἰώσηπον{Ἰώσηπος|noun-accusative-masculine-singular|Josephus [object of προθέμενον]} εἰς μέσον προθέμενον,{προτίθημι|participle-aorist-middle-accusative-masculine-singular|having set forth [εἰς μέσον προθέμενον: bringing into the open; agreeing with the understood subject of ἐπιθεῖναι; Lang: in medium producere]} οἷα περὶ τοῦ Σωτῆρος{Σωτήρ|noun-genitive-masculine-singular|Saviour [genitive after περί; Lang: Servatore]} ἡμῶν Ἰησοῦ Χριστοῦ διέξεισιν{διέξειμι|verb-present-active-indicative-third-person-singular|goes through, relates [compound of εἶμι; Lang: scripta reliquerit]} ἐν τῷ ιηʹ{ιηʹ|numeral|eighteenth [dative with τῷ, a word for 'book' understood; Lang: decimo octavo]} τῆς Ἀρχαιολογίας,{ἀρχαιολογία|noun-genitive-feminine-singular|Antiquities [title of Josephus's Jewish Antiquities; Lang: Antiquitatum]} ὥσπερ{ὥσπερ|adverb|as it were [with τινὰ κορωνίδα]} τινὰ κορωνίδα,{κορωνίς|noun-accusative-feminine-singular|crowning flourish, finishing stroke [predicate with the clause οἷα ... διέξεισιν; Lang: coronidem]} τῇ πρώτῃ μοι τῶν ἱστοριῶν{ἱστορία|noun-genitive-feminine-plural|histories [partitive genitive with πρώτῃ]} ἐπιθεῖναι·{ἐπιτίθημι|infinitive-aorist-active|to set upon [subject of Ἀκόλουθον; with the dative τῇ πρώτῃ; Lang: apponere]}",
+   "english": "And it is fitting, I think, having brought into the open the truth-loving historian among the Hebrews, Josephus, to set upon the first of my histories, as a kind of crowning flourish, what he relates about our Saviour Jesus Christ in the eighteenth book of the Antiquities;",
+   "reasoning": "First member of a period divided at the raised point; the main clause is Ἀκόλουθον (ἐστί) with the infinitive ἐπιθεῖναι as subject, and οἶμαι parenthetic. The understood subject of ἐπιθεῖναι is the author, with whom προθέμενον agrees; its object is the clause οἷα ... διέξεισιν, with ὥσπερ τινὰ κορωνίδα in apposition and τῇ πρώτῃ μοι τῶν ἱστοριῶν the dative after ἐπι-. The participle is temporal, 'having brought forward', and comes before the infinitive in time.",
+   "notes": [
+    [
+     "lexical",
+     "κορωνίς is the curved stroke that marked the end of a book, hence a finishing touch or crown. The passage of Josephus ends Book 1 as such a stroke, before the portrait of chapter 40 and the reckoning of the book's span."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:748A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "περὶ γὰρ τοῦ Προδρόμου{πρόδρομος|noun-genitive-masculine-singular|Forerunner [title of John the Baptist; Lang: praecursore]} Ἰωάννου διεξελθὼν,{διεξέρχομαι|participle-aorist-active-nominative-masculine-singular|having gone through [subject Josephus; temporal]} ὅσα μικρὸν{μικρός|adjective-accusative-neuter-singular|a little [adverbial with ἄνωθεν: a little above]} ἄνωθεν{ἄνωθεν|adverb|above, earlier [in this book]} διελάβομεν,{διαλαμβάνω|verb-aorist-active-indicative-first-person-plural|we set out [Lang: recensuimus]} εἶτα{εἶτα|adverb|then [after the participle διεξελθών]} καὶ περὶ τοῦ Χριστοῦ αὐταῖς λέξεσιν{λέξις|noun-dative-feminine-plural|words [αὐταῖς λέξεσιν: in the very words]} οὕτω φησί·",
+   "english": "for having gone through the matters of the Forerunner John, which we set out a little above, he then says also about the Christ, in his very words, thus:",
+   "reasoning": "Second member of the period begun at 002, giving with γάρ why the passage follows. διεξελθών is temporal, its object the relative ὅσα, whose antecedent is understood ('what concerns the Forerunner John'). εἶτα takes up the participle: 'having gone through ..., then'. φησί, historic present, introduces the quotation that runs from 004 to 009.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Jewish Antiquities 18.63-64, the passage known as the Testimonium Flavianum, which Xanthopoulos takes through Eusebios, Ecclesiastical History 1.11.7-8, as he took the passage on John (Antiquities 18.116-119) through Eusebios 1.11.4-6. The passage on John was given earlier in this book, which is what ὅσα μικρὸν ἄνωθεν διελάβομεν refers to."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:748B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "« Γίνεται δὲ κατὰ τοῦτον τὸν χρόνον Ἰησοῦς, ἀνὴρ σοφὸς,{σοφός|adjective-nominative-masculine-singular|wise [with ἀνήρ; Lang: sapiens]} εἴ γε ἄνδρα λέγειν αὐτὸν χρή.{χρή|verb-present-active-indicative-third-person-singular|one must, it is right [impersonal with the infinitive λέγειν; Lang: fas est]}",
+   "english": "'Now there comes about at this time Jesus, a wise man, if indeed one must call him a man.",
+   "reasoning": "Γίνεται is a historic present, 'there arises'; Ἰησοῦς its subject, with ἀνὴρ σοφός in apposition. εἴ γε, 'if indeed', qualifies ἀνήρ; ἄνδρα is the predicate accusative with λέγειν αὐτόν, and χρή takes the infinitive.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Jewish Antiquities 18.63, through Eusebios, Ecclesiastical History 1.11.7. The order ἀνὴρ σοφός, against σοφὸς ἀνήρ in the received text of Josephus, was not checked against an edition in this draft."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:748B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἦν γὰρ παραδόξων{παράδοξος|adjective-genitive-neuter-plural|wonderful, beyond expectation [with ἔργων; Lang: opinionem fidemque omnem excedentium]} ἔργων ποιητὴς,{ποιητής|noun-nominative-masculine-singular|doer, maker [predicate with Ἦν; Lang: effector]} διδάσκαλος ἀνθρώπων τῶν ἡδονῇ{ἡδονή|noun-dative-feminine-singular|pleasure [dative of manner: with pleasure; Lang: libenter]} τἀληθῆ{ἀληθής|adjective-accusative-neuter-plural|the truth [crasis of τὰ ἀληθῆ; object of δεχομένων; Lang: veritatem]} δεχομένων.{δέχομαι|participle-present-middle-genitive-masculine-plural|receiving [attributive with ἀνθρώπων, under the article τῶν; Lang: complecterentur]}",
+   "english": "For he was a doer of wonderful works, a teacher of men who receive the truth with pleasure.",
+   "reasoning": "Two predicates with Ἦν, ποιητής and διδάσκαλος, without a conjunction. τῶν ... δεχομένων is attributive to ἀνθρώπων, with ἡδονῇ a dative of manner and τἀληθῆ, by crasis, its object.",
+   "notes": []
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:748B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ πολλοὺς μὲν τῶν Ἰουδαίων, πολλοὺς δὲ καὶ ἀπὸ τοῦ Ἑλληνισμοῦ{ἑλληνισμός|noun-genitive-masculine-singular|the Greeks, Hellenism [the pagan Greek world; Lang: ex Graecorum superstitione]} ἐπηγάγετο.{ἐπάγω|verb-aorist-middle-indicative-third-person-singular|drew to himself [middle; Lang: in disciplinam suam ascivit]}",
+   "english": "And many of the Jews, and many also from the Greek world, he drew to himself.",
+   "reasoning": "πολλοὺς μὲν ... πολλοὺς δέ are the objects of ἐπηγάγετο, the first with a partitive genitive, the second with ἀπό. The middle is 'drew to himself'.",
+   "notes": [
+    [
+     "source",
+     "Eusebios and the received text of Josephus are generally printed with τοῦ Ἑλληνικοῦ here; Xanthopoulos has τοῦ Ἑλληνισμοῦ. The difference was not checked against an edition in this draft."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:748B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ Χριστὸς οὗτος ἦν.",
+   "english": "This man was the Christ.",
+   "reasoning": "Ὁ Χριστός, with the article, is the predicate, οὗτος the subject; the article marks the title.",
+   "notes": []
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:748B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ αὐτὸν, ἐνδείξει{ἔνδειξις|noun-dative-feminine-singular|indictment, information laid [dative of cause; Lang: delatione]} τῶν πρώτων ἀνδρῶν παρ᾽ ἡμῖν, σταυρῷ{σταυρός|noun-dative-masculine-singular|cross [dative with ἐπιτετιμηκότος: to the cross]} ἐπιτετιμηκότος{ἐπιτιμάω|participle-perfect-active-genitive-masculine-singular|having sentenced [genitive absolute with Πιλάτου; σταυρῷ ἐπιτιμᾶν: to sentence to the cross; Lang: crucis supplicio affecisset]} Πιλάτου, οὐκ ἐπαύσαντο{παύω|verb-aorist-middle-indicative-third-person-plural|ceased [middle; Lang: supersederunt]} οἱ τὸ πρῶτον αὐτὸν ἀγαπήσαντες.{ἀγαπάω|participle-aorist-active-nominative-masculine-plural|having loved [substantive with οἱ, subject of ἐπαύσαντο; Lang: qui ante eum erant complexi]}",
+   "english": "And when Pilate, at the indictment of the first men among us, had sentenced him to the cross, those who had loved him at the first did not cease.",
+   "reasoning": "The genitive absolute σταυρῷ ἐπιτετιμηκότος Πιλάτου, with ἐνδείξει τῶν πρώτων ἀνδρῶν παρ᾽ ἡμῖν as its cause, is temporal. The first αὐτόν stands before it as the object of ἐπιτετιμηκότος; the second is the object of ἀγαπήσαντες. ἐπαύσαντο is used without a complement: they did not cease (from loving him). τὸ πρῶτον is adverbial.",
+   "notes": []
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:748B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐφάνη{φαίνω|verb-aorist-passive-indicative-third-person-singular|appeared [aorist passive with intransitive sense; Lang: Apparuit]} γὰρ αὐτοῖς, τρίτην ἔχων{ἔχω|participle-present-active-nominative-masculine-singular|having [τρίτην ἔχων ἡμέραν: on the third day, literally having a third day]} ἡμέραν πάλιν ζῶν,{ζάω|participle-present-active-nominative-masculine-singular|living [predicate with Ἐφάνη: alive again; Lang: superstes ac redivivus]} τῶν θείων{θεῖος|adjective-genitive-masculine-plural|divine [with προφητῶν]} προφητῶν ταῦτά τε καὶ ἄλλα περὶ αὐτοῦ θαυμάαια{θαυμάσιος|adjective-accusative-neuter-plural|wonderful things [with ταῦτά τε καὶ ἄλλα; printed θαυμάαια; Lang: admiranda]} εἰρηκότων,{λέγω|participle-perfect-active-genitive-masculine-plural|having spoken [genitive absolute with προφητῶν; perfect from the stem ἐρ-; Lang: vaticinati fuerant]} Εἰσέτι{εἰσέτι|adverb|still [εἰσέτι τε νῦν: and still now]} τε νῦν τῶν Χριστιανῶν{Χριστιανός|noun-genitive-masculine-plural|Christians [genitive with φῦλον; Lang: Christianorum]} ἀπὸ τοῦδε{ὅδε|pronoun-genitive-masculine-singular|this one [ἀπὸ τοῦδε: after him]} ὠνομασμένων{ὀνομάζω|participle-perfect-passive-genitive-masculine-plural|named [attributive with Χριστιανῶν]} οὐκ ἐπέλιπε{ἐπιλείπω|verb-aorist-active-indicative-third-person-singular|failed, died out [Lang: defecit]} τὸ φῦλον.{φῦλον|noun-nominative-neuter-singular|tribe, race [subject of ἐπέλιπε; Lang: gens]} »",
+   "english": "For he appeared to them on the third day alive again, the divine prophets having spoken these and other wonderful things about him; and still now the tribe of the Christians, named after him, has not failed.'",
+   "reasoning": "γάρ explains 008. τρίτην ἔχων ἡμέραν is the idiom 'on the third day'; πάλιν ζῶν is predicate with Ἐφάνη. The genitive absolute τῶν θείων προφητῶν ... εἰρηκότων gives the ground. After the comma a new clause begins with a capital, joined by τε: εἰσέτι τε νῦν ... οὐκ ἐπέλιπε τὸ φῦλον, with τῶν Χριστιανῶν ... ὠνομασμένων the genitive of the tribe, its participle agreeing with Χριστιανῶν. The aorist ἐπέλιπε is rendered 'has not failed' with 'still now'.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints θαυμάαια, alpha for the sigma, clearly at full resolution, and the archive OCR reads the same; the attested form is θαυμάσια. A Migne misprint, kept as printed and lemmatised as θαυμάσιος."
+    ],
+    [
+     "source",
+     "Josephus, Jewish Antiquities 18.64, through Eusebios, Ecclesiastical History 1.11.8. The received text of Josephus has ἄλλα μυρία, 'ten thousand other', where Xanthopoulos has ἄλλα, and the participle ὠνομασμένον, agreeing with φῦλον, where he has ὠνομασμένων, agreeing with Χριστιανῶν. Neither difference was checked against an edition in this draft."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:748B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ταῦτα καὶ ὁ Ἰώσηπος.{Ἰώσηπος|noun-nominative-masculine-singular|Josephus [subject; the verb of saying understood; Lang: Haec Josephus]}",
+   "english": "These things <span class=\"supplied\">says</span> Josephus also.",
+   "reasoning": "A closing formula without a verb, a verb of saying understood; καί, 'also', sets Josephus beside the Gospels of 001.",
+   "notes": []
+  }
+ ]
+}

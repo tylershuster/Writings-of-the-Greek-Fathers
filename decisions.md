@@ -1112,3 +1112,11 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Accepted warnings: θεανδρικός and πανάσπιλος (000, 010) are real Byzantine words that neither Morpheus nor the reference texts attest (πανάσπιλος is in LSJ); ͵εφλθʹ is a numeral and has no accent.
 - Known forms added for lemmas above the threshold: ἰησοῦ, εἶχε, ἤδη, κεφαλῆς, ὀφθαλμούς, ὅσον, μητρί, σαρκός, κόσμου, χείρ, τριῶν, μηδέ, ἑπτά, τρίτον. θεανδρικός is entered in glossary.tsv; the row for Τιβέριος now names both emperors.
 - The source note at 001 does not settle the source of the portrait. Comparing it with the letter to Theophilos and with Epiphanios the Monk is left for revision.
+
+## 2026-12-14 — n378 (chapter 39, sentences 000–010)
+
+- The heading ΚΕΦΑΛ. ΛΘʹ is at the head of 748A on n378. The n378 draft starts at the argument line below it, so nothing is missing; chapter 38 ends on n377. The chapter fills 748A–B, and chapter 40 opens at 748C.
+- Misprints kept as printed, each with a textual note: Σωτῆροι (000), σοντεμόντα (001) and θαυμάαια (009, the draft having had the attested θαυμάσια). The full stop the plate prints after ἀναγέγραπται (001) is kept, and the translation reads through it.
+- Names: Ἰώσηπος gets a second row for the historian, Josephus, beside Joseph the brother of Herod; the table keys on the Greek form, so the two rows share it. Πιλᾶτος is entered.
+- The source notes give Xanthopoulos's departures from the received Testimonium (ἀνὴρ σοφός, τοῦ Ἑλληνισμοῦ, ἄλλα without μυρία, ὠνομασμένων) from memory. They are marked as not yet checked against Eusebios or Josephus.
+- Known forms added: οἷα, αὐταῖς, εὐαγγελίων, πρώτων, πρώτῃ, πρῶτον, ἀνήρ, ἄνδρα, οὗτος, ταῦτά, λέγειν, φησί, πιλάτου, μέσον, ἰωάννου, διδάσκαλος, γίνεται, ἡμέραν, εἴ.
