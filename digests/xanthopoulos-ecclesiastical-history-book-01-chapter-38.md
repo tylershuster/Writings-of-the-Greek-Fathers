@@ -51,7 +51,7 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 
 ## New forms
 
-50 forms of lemmas met in an earlier chapter are met here for the first time.
+47 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -74,7 +74,6 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 | περίοδον | περίοδος | 003 |
 | ἐπικήρου | ἐπίκηρος | 003 |
 | ἐπιστήσεται | ἐφίστημι | 003 |
-| ἐκείνη | ἐκεῖνος | 003 |
 | ἡμέρα | ἡμέρα | 003 |
 | ἀρχαῖον | ἀρχαῖος | 003 |
 | ἀναλαβεῖν | ἀναλαμβάνω | 003 |
@@ -84,7 +83,6 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 | νυκτὸς | νύξ | 004 |
 | παραγίνεται | παραγίνομαι | 005 |
 | ἑβδόμη | ἕβδομος | 006 |
-| ἑαυτὴν | ἑαυτοῦ | 006 |
 | πεντηκοστῆς | πεντηκοστός | 006 |
 | τρίτη | τρίτος | 007 |
 | διεπραγματεύσατο | διαπραγματεύομαι | 008 |
@@ -98,7 +96,6 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 | ἑκάστην | ἕκαστος | 009 |
 | προσλήμματι | πρόσλημμα | 009 |
 | γεγενημένῳ | γίνομαι | 009 |
-| ἀφωσίου | ἀφοσιόω | 009 |
 | καταλλαγῆς | καταλλαγή | 009 |
 | ἡμετέρου | ἡμέτερος | 009 |
 | οἰκοδομήσαντι | οἰκοδομέω | 009 |

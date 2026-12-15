@@ -4,7 +4,7 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-43 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+42 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -17,7 +17,6 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 | διεξάγω | 002 |
 | κἄν | 002 |
 | ἀκατάληπτος | 002 |
-| δεσπότης | 003 |
 | διαπραγματεύομαι | 003 |
 | τριπλοῦς | 003 |
 | πατρίς | 003 |
@@ -54,7 +53,7 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 
 ## New forms
 
-53 forms of lemmas met in an earlier chapter are met here for the first time.
+55 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -78,6 +77,7 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 | πεπρᾶχθαι | πράσσω | 002 |
 | ὑπερβαίνῃ | ὑπερβαίνω | 002 |
 | τολμῶντι | τολμάω | 003 |
+| Δεσπότην | δεσπότης | 003 |
 | τάξεως | τάξις | 003 |
 | ζωῆς | ζωή | 003 |
 | οὗπερ | ὅσπερ | 003 |
@@ -96,6 +96,7 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 | φίλον | φίλος | 004 |
 | ἐνεργουμένην | ἐνεργέω | 004 |
 | καταλελύσθαι | καταλύω | 004 |
+| Δεσπότου | δεσπότης | 004 |
 | ἡμέραις | ἡμέρα | 004 |
 | κοσμικῆς | κοσμικός | 005 |
 | τύπος | τύπος | 005 |

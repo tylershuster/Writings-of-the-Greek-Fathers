@@ -4,7 +4,7 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-140 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+131 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -14,10 +14,8 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | ἀπάτη | 000 |
 | γονεύς | 001 |
 | οἴκαδε | 001 |
-| Ναζαρέτ | 001 |
 | μʹ | 002 |
 | Βηθλεεμίτης | 002 |
-| ἀφοσιόω | 002 |
 | ἀπογραφή | 002 |
 | ἀμφότερος | 002 |
 | πορισμός | 002 |
@@ -25,7 +23,6 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | ἑκατέρωθεν | 002 |
 | παροίχομαι | 003 |
 | ἄσπορος | 003 |
-| κυοφορία | 003 |
 | Βηθλεέμ | 003 |
 | Θεομήτωρ | 003 |
 | οἴκοι | 003 |
@@ -60,7 +57,6 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | καταφανής | 008 |
 | σχολάζω | 008 |
 | ἐπιτέλλω | 009 |
-| ἄπορος | 010 |
 | θέα | 010 |
 | ἐκδαπανάω | 010 |
 | Βαλαάμ | 010 |
@@ -80,7 +76,6 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | ἀφανής | 013 |
 | ἀπορέω | 014 |
 | διαπυνθάνομαι | 014 |
-| προσκύνησις | 014 |
 | μεστός | 014 |
 | θόρυβος | 014 |
 | ἀγωνία | 015 |
@@ -93,7 +88,6 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | σημαίνω | 017 |
 | Μιχαίας | 018 |
 | κἀκεῖθεν | 018 |
-| λαθραῖος | 019 |
 | ὁμιλία | 019 |
 | ἐξακριβόω | 019 |
 | ὑπερφαίνω | 019 |
@@ -114,9 +108,7 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | σφόδρα | 022 |
 | ἥδομαι | 022 |
 | ἡγεσία | 022 |
-| ἄρρητος | 022 |
 | ἔμπλεως | 022 |
-| ἡδονή | 022 |
 | ἀρχικός | 023 |
 | στηρίζω | 023 |
 | ἀκίνητος | 023 |
@@ -145,13 +137,12 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | ἐπαναστρέφω | 028 |
 | ἦθος | 028 |
 | διακόπτω | 028 |
-| μανθάνω | 028 |
 | ἀνήνυτος | 028 |
 | ἐπιχειρέω | 028 |
 
 ## New forms
 
-93 forms of lemmas met in an earlier chapter are met here for the first time.
+98 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -161,11 +152,13 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | Μάγων | μάγος | 000 |
 | ἀναλαβόμενοι | ἀναλαμβάνω | 001 |
 | ἐπανῄεσαν | ἐπάνειμι | 001 |
+| ἀφοσιωσαμένους | ἀφοσιόω | 002 |
 | ἀναδραμεῖν | ἀνατρέχω | 002 |
 | προσοῦσαν | πρόσειμι | 002 |
 | διατρίβοντες | διατρίβω | 002 |
 | ὥς | ὡς | 002 |
 | ἐνιαυτῶν | ἐνιαυτός | 003 |
+| κυοφορίαν | κυοφορία | 003 |
 | διατριβούσης | διατρίβω | 003 |
 | ἀκριβέστερον | ἀκριβής | 003 |
 | Σοφοὶ | σοφός | 004 |
@@ -202,6 +195,7 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | ἕω | ἕως | 014 |
 | φασὶν | φημί | 014 |
 | ἥκομεν | ἥκω | 014 |
+| ἀφοσιώσασθαι | ἀφοσιόω | 014 |
 | πᾶσά | πᾶς | 014 |
 | Ἐδεδίει | δείδω | 015 |
 | ἀκριβείᾳ | ἀκρίβεια | 016 |
@@ -214,11 +208,13 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | παρήγετο | παράγω | 018 |
 | διδούς | δίδωμι | 018 |
 | ἡγησόμενον | ἡγέομαι | 018 |
+| λαθραίαις | λαθραῖος | 019 |
 | κεινὸς | καινός | 019 |
 | Μάγοις | μάγος | 020 |
 | εὑρόντας | εὑρίσκω | 020 |
 | σφᾶς | σφεῖς | 020 |
 | ἰοῦσιν | εἶμι | 022 |
+| ἀῤῥήτου | ἄρρητος | 022 |
 | φθάσας | φθάνω | 023 |
 | ἔστη | ἵστημι | 023 |
 | ἔμενεν | μένω | 023 |
@@ -241,13 +237,13 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | μνηστευόμενοι | μνηστεύω | 027 |
 | Κατ’ | κατά | 028 |
 | ὁδηγοῦντος | ὁδηγέω | 028 |
-| ἀγγέλου | ἄγγελος | 028 |
 | χρήσαντος | χράω | 028 |
 | διδάσκαλοι | διδάσκαλος | 028 |
 | ἐκπεμφθῶσι | ἐκπέμπω | 028 |
 | χώρᾳ | χώρα | 028 |
 | τυράννου | τύραννος | 028 |
 | μανία | μανία | 028 |
+| μάθοι | μανθάνω | 028 |
 
 ## Constructions met
 

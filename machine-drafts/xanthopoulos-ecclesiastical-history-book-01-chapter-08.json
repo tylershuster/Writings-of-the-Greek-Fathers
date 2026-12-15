@@ -1,0 +1,234 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 8,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.8",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 8",
+ "description": "Patrologia Graeca 145, columns 653B-656B. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n331-n332). This chapter is complete: it holds the chapter heading and all seventeen sentences, 000-016. The chapter runs to roughly 407 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:653B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ τοῦ εὐαγγελισμοῦ{εὐαγγελισμός|noun-genitive-masculine-singular|of the good news [genitive with περὶ; the Annunciation]} τῆς ὑπεραγίας{ὑπεράγιος|adjective-genitive-feminine-singular|most holy [agreeing with Θεοτόκου]} Θεοτόκου{Θεοτόκος|noun-genitive-feminine-singular|of the God-bearing [the bearer of God; genitive with περὶ]}· καὶ περὶ τῆς ἁγίας Ἐλισάβετ{Ἐλισάβετ|noun-genitive-feminine-singular|of Elizabeth [genitive with περὶ τῆς ἁγίας; indeclinable name]}, καὶ τῆς κυοφορίας{κυοφορία|noun-genitive-feminine-singular|of her pregnancy [genitive with περὶ]} αὐτῆς{αὐτός|pronoun-genitive-feminine-singular|of her [Mary's pregnancy]}· καὶ περὶ τῆς ταραχῆς{ταραχή|noun-genitive-feminine-singular|of the disturbance [genitive with περὶ; Joseph's trouble]} τοῦ μνήστορος{μνήστωρ|noun-genitive-masculine-singular|of the betrothed [genitive; μνήστωρ Ἰωσήφ in apposition]} Ἰωσὴφ{Ἰωσήφ|noun-genitive-masculine-singular|of Joseph [genitive in apposition to μνήστορος]} διὰ τὴν ὑπερφυᾶ{ὑπερφυής|adjective-accusative-feminine-singular|marvellous [agreeing with σύλληψιν]} τοῦ Ἰησοῦ σύλληψιν{σύλληψις|noun-accusative-feminine-singular|conception [accusative with διά]}.",
+   "english": "Concerning the Annunciation of the all-holy Theotokos; and concerning holy Elizabeth and her pregnancy; and concerning the disturbance of the betrothed Joseph because of the marvellous conception of Jesus.",
+   "reasoning": "Chapter summary. περὶ with the genitives εὐαγγελισμοῦ, Ἐλισάβετ, κυοφορίας and ταραχῆς; τοῦ μνήστορος Ἰωσὴφ genitive, Ἰωσὴφ in apposition to μνήστορος; ταραχῆς ... διὰ τὴν ὑπερφυᾶ τοῦ Ἰησοῦ σύλληψιν: the trouble comes because of the conception; σύλληψιν the head-word, τοῦ Ἰησοῦ its genitive, ὑπερφυᾶ agreeing with it in the accusative.",
+   "notes": []
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:653B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ δὴ ἐν Ναζαρὲτ{Ναζαρέτ|noun-accusative-feminine-singular|at Nazareth [indeclinable; accusative with ἐν]} σύνοικος{σύνοικος|adjective-nominative-feminine-singular|joint-dwelling [agreeing with the Virgin; with the genitive τῷ Ἰωσήφ]} γενομένη{γίγνομαι|participle-aorist-middle-nominative-feminine-singular|having become [aorist middle participle; with σύνοικος]} τῷ Ἰωσὴφ{Ἰωσήφ|noun-dative-masculine-singular|to Joseph [dative with σύνοικος]}, παρὰ τοῦ ἀρχαγγέλου{ἀρχάγγελος|noun-genitive-masculine-singular|of the archangel [genitive with παρά; the agent]} εὐαγγελίζεται{εὐαγγελίζομαι|verb-present-middle-indicative-third-person-singular|she receives the gospel [present middle; she is evangelized by the archangel]} Γαβριὴλ{Γαβριήλ|noun-genitive-masculine-singular|of Gabriel [genitive in apposition to ἀρχαγγέλου; indeclinable name]}, Χαῖρε{χαίρω|verb-present-active-imperative-second-person-singular|hail! [present imperative; the angelic greeting]}, λέγοντος{λέγω|participle-present-active-genitive-masculine-singular|saying [genitive with ἀρχαγγέλου Γαβριήλ; the greeting quoted]}, κεχαριτωμένη{χαριτόω|participle-perfect-passive-nominative-feminine-singular|full of grace [perfect passive participle; the address to Mary, Luke 1:28]}, ὁ Κύριος μετὰ σοῦ{σύ|pronoun-genitive-masculine-singular|of you, thy [genitive with μετά; ὁ Κύριος μετὰ σοῦ, Luke 1:28]}·",
+   "english": "Now having become a joint-dweller with Joseph at Nazareth, she receives the gospel from the archangel Gabriel, who says: Hail, full of grace, the Lord is with you.",
+   "reasoning": "σύνοικος γενομένη τῷ Ἰωσήφ, aorist middle participle with the genitive; εὐαγγελίζεται present middle, divine passiv-ish, with the genitive agent παρά τοῦ ἀρχαγγέλου; Γαβριήλ genitive in apposition; the greeting accusative-independent: Χαῖρε ... λέγοντος, κεχαριτωμένη, ὁ Κύριος μετὰ σοῦ.",
+   "notes": []
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:653B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ἅμα{ἅμα|adverb|at the same time [adverb; ἅμα τῷ λόγῳ, at the same word]} τῷ λόγῳ, ἀμεταβάτως{ἀμεταβάτως|adverb|immutablely [Lang: intransibiliter]} κάτεισιν{κάτειμι|verb-present-active-indicative-third-person-singular|he descends [present; the pre-eternal Word at that same word]} ὁ προαιώνιος{προαιώνιος|adjective-nominative-masculine-singular|pre-eternal [agreeing with Λόγος]} τοῦ Θεοῦ Λόγος, καὶ τὴν ἡμετέραν{ἡμέτερος|adjective-accusative-feminine-singular|our [agreeing with φύσιν]} φύσιν{φύσις|noun-accusative-feminine-singular|nature [τὴν ἡμετέραν φύσιν ὑποδύεται; Lang: naturam ... nostram subit]} ἀῤῥήτως{ἄρρητος|adverb|inexpressibly [adverb from ἄρρητος; Lang: inenarrabili]} καὶ ὑπερφυῶς{ὑπερφυῶς|adverb|exceedingly, above nature [Lang: natura superante modo]} ὑποδύεται{ὑποδύομαι|verb-present-middle-indicative-third-person-singular|he draws on under [present middle; the Word assumes our nature; Lang: subit]}, κραθεὶς{κεράννυμι|participle-aorist-passive-nominative-masculine-singular|having been tempered [aorist passive participle; agreeing with Λόγος; with the dative τῷ φράματι]} καὶ μιγεὶς{μίγνυμι|participle-aorist-middle-nominative-masculine-singular|having been mingled [aorist participle; agreeing with Λόγος]} ἀνεννοήτως{ἀνεννοήτως|adverb|without thought, without conception [supra mentis intelligentiaeque nostrae captum; Lang: supra ... captum]} τῷ ἀνθρωπίνῳ{ἀνθρώπινος|adjective-dative-neuter-singular|human [agreeing with φράματι]} φὑράματι{φύραμα|noun-dative-neuter-singular|dough, mass [dative with κραθείς and μιγείς; the human nature; Lang: massa]}.",
+   "english": "And at that same word the pre-eternal Word of God descends immutably, and takes our nature inexpressibly and above nature, tempered and mingled without thought with the human mass.",
+   "reasoning": "ἅμα τῷ λόγῳ, dative of time; κάτεισιν present for vividness; τὴν ἡμετέραν φύσιν ἀῤῥήτως κα ὑπερφυῶς ὑποδύεται; κραθεὶς καὶ μιγεὶς, aorist participles agreeing with Λόγος, with the dative τῷ ἀνθρωπίνῳ φράματι and the adverb ἀνεννοήτως.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints φὑράματι with the dasia but without the oxia (φ + U+1F51 + ράματι); the text keeps the form as printed. Lang has massa et fermento humano mistum atque temperatum."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:653B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀλλ᾽ ὁ μὲν ἄγγελος{ἄγγελος|noun-nominative-masculine-singular|angel [subject of ἀπηλλάττετο]} τὸν ἀσπασμὸν{ἀσπασμός|noun-accusative-masculine-singular|salutation [object of δοὺς]} δοὺς{δίδωμι|participle-aorist-active-nominative-masculine-singular|having given [aorist participle; giving the salutation]} αὐτῇ{αὐτός|pronoun-dative-feminine-singular|to her [dative; of the person, Mary or Elizabeth as context requires; with ἐν at sentence 016, in her]}, ἀπηλλάττετο{ἀπαλλάττω|verb-imperfect-middle-indicative-third-person-singular|he departed [imperfect middle; Lang: discessit]}·",
+   "english": "But the angel, having given the salutation, departed from her.",
+   "reasoning": "ὁ μὲν ἄγγελος ... ἀπηλλάττετο, imperfect middle with the aorist participle δοὺς; the salutation given, the angel withdraws.",
+   "notes": []
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:653B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐκείνη δὲ σπουδῇ{σπουδή|noun-dative-feminine-singular|with haste [dative of manner; σπουδῇ τῇ ὀρεινῇ]} τῇ ὀρεινῇ{ὀρεινός|adjective-dative-feminine-singular|mountainous [agreeing with σπουδῇ; the mountain country of Judea]} πρόσεισιν{πρόσειμι|verb-present-active-indicative-third-person-singular|she hastens [present; ὀρεινῇ dative of the mountain country]}, ὁμοῦ{ὁμοῦ|adverb|at once, together [ὁμοῦ μὲν ... ἅμα δέ]} μὲν καὶ τὸν κατ᾽ αὐτὴν διὰ τοῦ ἀγγέλου παράδοξον{παράδοξος|adjective-accusative-masculine-singular|wondrous, beyond opinion [agreeing with τοκετόν; Lang: partum preter opinionem]} τοκετὸν{τοκετός|noun-accusative-masculine-singular|birth [object of διαγνοῦσα; παράδοξον τοκετόν = a birth beyond opinion]} διαγνοῦσα{διαγιγνώσκω|participle-present-active-nominative-feminine-singular|discerning [present participle; agreeing with ἐκείνη]}·",
+   "english": "She herself hastened to the mountain country, at once discerning the birth beyond opinion announced to her by the angel;",
+   "reasoning": "ἐκείνη δὲ σπουδῇ τῇ ὀρεινῇ πρόσεισιν, dative of manner with the adjective; ὁμοῦ μὲν ... τοκετὸν διαγνοῦσα, present participle; the birth beyond opinion announced by the angel.",
+   "notes": []
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:653C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἅμα{ἅμα|adverb|at the same time [adverb; ἅμα τῷ λόγῳ, at the same word]} δὲ καὶ μαθεῖν{μανθάνω|infinitive-aorist-active|to learn [aorist infinitive; with σπεύδουσα]} σπεύδουσα{σπεύδω|participle-present-active-nominative-feminine-singular|hastening [present participle; agreeing with ἐκείνη]} τὸ κατ᾽ αὐτὴν γεγονὸς{γίγνομαι|participle-perfect-active-accusative-neuter-singular|the thing that has happened [perfect active participle from γέγονα; object of μαθεῖν; τὸ κατ᾽ αὐτήν γεγονός]} προσήκουσάν{προσήκω|participle-present-active-accusative-feminine-singular|becoming, fitting [present participle; agreeing with Ἐλισάβετ; with the dative τῷ γένει]} τε τῷ γένει{γένος|noun-dative-neuter-singular|to the kin [dative with προσήκουσα; Lang: cognatam]} οὖσαν{εἰμί|participle-present-active-accusative-feminine-singular|being [present participle; agreeing with Ἐλισάβετ]} τὴν Ἐλισάβετ{Ἐλισάβετ|noun-accusative-feminine-singular|of Elizabeth [accusative; object of ἀσπάσασθαι; indeclinable name]} ἀσπάσασθαι{ἀσπάζομαι|infinitive-aorist-middle|to greet [aorist middle infinitive; complementary to σπεύδουσα; object τὴν Ἐλισάβετ]}, ἔξω{ἔξω|preposition|beyond [with the genitive χρόνου; ἔξω χρόνου = beyond the usual time]} χρόνου καὶ αὐτὴν τὸν Ἰωάννην{Ἰωάννης|noun-accusative-masculine-singular|John [object of κυοφοροῦσαν; the Baptist]} εἰς ἕκτον{ἕκτος|adjective-accusative-masculine-singular|sixth [agreeing with μῆνα; εἰς ἕκτον μῆνα = into the sixth month]} μῆνα{μήν|noun-accusative-masculine-singular|month [accusative with εἰς; εἰς ἕκτον μῆνα = into the sixth month]} ἤδη κυοφοροῦσαν{κυοφορέω|participle-present-active-accusative-feminine-singular|carrying [present participle; agreeing with Ἐλισάβετ]}· ἄλλως τε δὲ καὶ τῷ πολλῷ χρόνῳ οἰομένη{οἴομαι|participle-present-middle-nominative-feminine-singular|thinking [present middle participle; the subject Mary]} ἔχειν τι καινότερον{νέος|adjective-accusative-neuter-singular|newer [comparative of νέος; neuter object of ἔχειν τι καινότερον]} ἐκείνην ἐπὶ τῷ καινῷ{καινός|adjective-dative-neuter-singular|new [neuter dative with τῷ; ἐπὶ τῷ καινῷ τῆς συλλήψεως = concerning the new thing of the conception]} τῆς συλλήψεως{σύλληψις|noun-genitive-feminine-singular|of conception [genitive depending on τῷ καινῷ]} ἀπαγγέλλειν{ἀπαγγέλλω|infinitive-present-active|to announce [present infinitive; complementary to ἔχειν; the plate marks two accents, see the note]} Πρόσεισι{πρόσειμι|verb-present-active-indicative-third-person-singular|she draws near [present; summary of her movement toward Elizabeth]} τοιγαροῦν{τοιγάρ|adverb|therefore [adverb]} καὶ ἀσπάζεται{ἀσπάζομαι|verb-present-middle-indicative-third-person-singular|she greets [present middle; with Πρόσεισι]}.",
+   "english": "at the same time hastening to learn what had happened to her and to greet Elizabeth — she was of the same kin by birth and, beyond the usual time, already carrying John into the sixth month — and moreover, because of the long interval, thinking she had something newer to announce to that woman concerning the newness of her own conception; therefore she draws near and greets her.",
+   "reasoning": "ἅμα δὲ καὶ μαθεῖν σπεύδουσα τὸ γεγονὸς, aorist infinitive object; προσήκουσάν τε τῷ γένει οὖσαν τὴν Ἐλισάβετ ἀσπάσασθαι, present participles with the accusative Ἐλισάβετ as object of the infinitive; ἄλλως τε δὲ ... οἰομένη ἔχειν τι καινότερον ... ἀπαγγέλλειν, complementary infinitives; Πρόσεισι τοιγαροῦν καὶ ἀσπάζεται, the two verbs without punctuation between, one sentence.",
+   "notes": [
+    [
+     "textual",
+     "The plate marks ἀπαγγέλλειν with two accents (acute on the medial epsilon and on the closing epsilon); the text keeps the single-accent form known to the corpus."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:653C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ δὲ παῖς{παῖς|noun-nominative-masculine-singular|child [the unborn John; subject of ἐσκίρτα]} αὐτῇ{αὐτός|pronoun-dative-feminine-singular|to her [dative; of the person, Mary or Elizabeth as context requires; with ἐν at sentence 016, in her]} ἕκτον{ἕκτος|adjective-accusative-masculine-singular|sixth [agreeing with μῆνα; εἰς ἕκτον μῆνα = into the sixth month]} ἤδη μῆνα{μήν|noun-accusative-masculine-singular|month [accusative with εἰς; εἰς ἕκτον μῆνα = into the sixth month]} πληρῶν{πληρόω|participle-present-active-nominative-masculine-singular|fulfilling [present participle; agreeing with ὁ παῖς]} ἡδύ{ἁδύς|adjective-accusative-neuter-singular|sweet [neuter with τι; adverbial; Lang: suaviter subsilit]} τι ἐσκίρτα{σκιρτάω|verb-aorist-active-indicative-third-person-singular|he leapt [aorist; the unborn John; Lang: subsilit et exsultat]}· καὶ ὁ ἐγγάστριος{ἐγγάστριος|adjective-nominative-masculine-singular|in the womb [agreeing with δοῦλος; ὁ ἐγγάστριος δοῦλος = the unborn servant, John]} δοῦλος{δοῦλος|noun-nominative-masculine-singular|servant [subject; the unborn John; Lang: iamulus in utero conclusus Domini]} τῷ ἐν γαστρὶ{γαστήρ|noun-dative-feminine-singular|womb [dative with ἐν; τῷ ἐν γαστρὶ Δεσπότῃ = to the Lord in the womb]} Δεσπότῃ{δεσπότης|noun-dative-masculine-singular|to the Master [dative; the Lord Christ in the womb]} τὴν προσκύνησιν{προσκύνησις|noun-accusative-feminine-singular|adoration, obeisance [object of ἀφωσίου; Lang: debitum adorationis honorem]} ἀφωσίου{ἀφοσιόω|verb-imperfect-active-indicative-third-person-singular|he renders as due [imperfect; Lang: sanctius dedicat]}, καὶ τὸ στόμα{στόμα|noun-accusative-neuter-singular|mouth [object of δανειζόμενος; τὸ στόμα τῇ μητρί δανειζόμενος = borrowing a mouth from the mother; Lang: ore materno quasi mutuo sumpto]} τῇ μητρὶ δανειζόμενος{δανείζομαι|participle-present-middle-nominative-masculine-singular|borrowing [present middle participle; agreeing with (ὁ) ἐγγάστριος δοῦλος]}, ὑπερφυῶς{ὑπερφυῶς|adverb|exceedingly, above nature [Lang: natura superante modo]} προεφήτευς{προφητεύω|verb-aorist-active-indicative-third-person-singular|he prophesied [aorist; the text prints -εις, the corpus knows προεφήτευσε, see the note]}, μητέρα τε τοῦ Κυρίου ταύτην καλῶν{καλέω|participle-present-active-nominative-masculine-singular|calling [present participle; agreeing with (ὁ) ἐγγάστριος δοῦλος]}, καὶ ἐν γυναιξὶν{γυνή|noun-dative-feminine-plural|among women [dative plural with ἐν; ἐν γυναιξὶν εὐλογημένην, Luke 1:28]} εὐλογημένην{εὐλογέω|participle-perfect-middle-accusative-feminine-singular|blessed [perfect participle; agreeing with ταύτην (Mary); Luke 1:28]}, καὶ καρπὸν{καρπός|noun-accusative-masculine-singular|fruit [in apposition after καλῶν; καρπὸν κοιλίας = fruit of the womb]} κοιλίας{κοιλία|noun-genitive-feminine-singular|of the womb [genitive with καρπόν]} τὸ ἐν ταύτῃ{οὗτος|pronoun-dative-feminine-singular|in her [dative; Mary, in whom the fruit is carried]} κυοφορούμενον{κυοφορέω|participle-present-middle-accusative-neuter-singular|being carried [present participle; in apposition to καρπόν]}, μηδὲν δηλαδὴ{δηλαδή|adverb|that is to say [adverb; the plate prints the varia; μηδὲν δηλαδή = nothing at all, Lang: nihil collatum]} συμβαλλομένης{συμβάλλω|participle-present-middle-genitive-feminine-singular|co-operating [present middle participle; genitive absolute with τῆς ἀνδρώας γονῆς; contributing nothing of male seed]} τῆς ἀνδρώας{ἀνδρῶος|adjective-genitive-feminine-singular|of male [agreeing with γονῆς; τῆς ἀνδρώας γονῆς = of male seed; the rare lemma; Lang: nihil virilis seminis collatum]} γονῆς{γονή|noun-genitive-feminine-singular|of seed [genitive with συμβαλλομένης; τῆς ἀνδρώας γονῆς = of male seed]}.",
+   "english": "The child, completing the sixth month in her, leapt a sweet leap; and the unborn servant, to the Lord in the womb, rendered the due adoration, and borrowing a mouth from the mother, prophesied above nature, calling this one mother of the Lord and blessed among women, and the fruit of the womb, the one carried in her, with no male seed co-operating at all.",
+   "reasoning": "Ὁ δὲ παῖς ... πληρῶν ἡδύ τι ἐσκίρτα, aorist; ὁ ἐγγάστριος δοῦλος ... τὴν προσκύνησιν ἀφωσίου, καὶ τὸ στόμα τῇ μητρὶ δανειζόμενος ὑπερφυῶς προεφήτευς, participles agreeing with δοῦλος; the triple accusatives ταύτην, εὐλογημένην, καρπὸν ... κυοφορούμενον after καλῶν; μηδὲν δηλαδὴ συμβαλλομένης τῆς ἀνδρώας γονῆς, genitive absolute.",
+   "notes": [
+    [
+     "textual",
+     "The text prints προεφήτευς with the -εις ending; the corpus elsewhere knows προεφήτευσε. The form is kept as printed."
+    ],
+    [
+     "textual",
+     "εὐλογημένην is not in the reference lexicon; the annotation follows the perfect middle participle of εὐλογέω, Luke 1:28."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:653C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐντεῦθεν{ἐντεῦθεν|adverb|thence, from this [adverb]} κἀκείνη{ἐκεῖνος|pronoun-nominative-feminine-singular|and she, that woman [καί plus ἐκείνη; the referent ambiguous, see the note]} τοῖς κατὰ σκοπὸν{σκοπός|noun-accusative-masculine-singular|aim, purpose [accusative with κατά; τοῖς κατὰ σκοπόν ἐντυχοῦσα = meeting with what was fitting]} ἐντυχοῦσα{τυγχάνω|participle-present-active-nominative-feminine-singular|encountering, meeting [present participle; the subject; with the dative τοῖς]}, θείῳ{θεός|adjective-dative-neuter-singular|divine [dative with καθυπηρετοῦσα; Lang: divino ... Spiritui]} τε καθυπηρετοῦσα{καθυπηρετέω|participle-present-active-nominative-feminine-singular|serving under [present participle; with the dative Πνεύματι; Lang: divino subserviens Spiritui]} Πνεύματι τύφου{τύφος|noun-genitive-masculine-singular|pride [genitive; τύπου ὡς πορρότατω κενοῦ, pride removed as far as possible from empty vanity; Lang: inani gloria et arrogantia quam longissime semota]} ὡς ποῤῥωτάτω{πόῤῥω|adverb|as far as possible [superlative adverb; with ὡς; Lang: quam longissime]} κενοῦ{κενός|adjective-genitive-neuter-singular|of emptiness, vanity [genitive with ὡς ποῤῥωτάτω; Lang: inani gloria]}, ἑαυτήν τε μακαρίζει{μακαρίζω|verb-present-active-indicative-third-person-singular|she pronounces blessed [present; ἑαυτόν τε μακαρίζει, she calls herself blessed]}, καὶ τὸ ἐσόμενον{εἰμί|participle-future-middle-accusative-neuter-singular|the thing that is to come [accusative object of διαγγέλλει]} ἀριδηλότατα{ἀρίδηλος|adverb|most clearly [superlative adverb; with διαγγέλλει; Lang: apertissime; the plate misprints it, see the note]} διαγγέλλει{διαγγέλλω|verb-present-active-indicative-third-person-singular|she proclaims [present; object τὸ ἐσόμενον]}.",
+   "english": "Thence she also, meeting with what was fitting and serving with the divine Spirit, with pride put as far as possible from empty vanity, pronounces herself blessed and announces what is to come most clearly.",
+   "reasoning": "Ἐντεῦθεν κἀκείνη ... ἐντυχοῦσα, καθυπηρετοῦσα, present participles; τύφου ὡς ποῤῥωτάτω κενοῦ, genitives of separation per Lang; ἑαυτόν τε μακαρίζει καὶ τὸ ἐσόμενον ἀριδηλότατα διαγγέλλει, the reflexive leaves the referent open.",
+   "notes": [
+    [
+     "grammar",
+     "κἀκείνη is ambiguous: the subject of μακαρίζει and διαγγέλλει may be Mary or Elizabeth; the translation follows the Greek reflexive ἑαυτόν, she pronounces herself blessed, and Lang's Inde porro et ipsa, leaving the referent open."
+    ],
+    [
+     "textual",
+     "The plate misprints ἀριδηλότατα as ἀριδτλότατα; the text keeps the attested ἀριδηλότατα."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:653C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπεὶ{ἐπεί|conjunction|since [conjunction]} δ᾽ ἔθιμον{ἔθιμος|adjective-nominative-neuter-singular|customary [neuter predicate with ἦν and the infinitives]} ἦν τὰς παρθένους{παρθένος|noun-accusative-feminine-plural|virgins [accusative, subject of the infinitive ὑποχωρεῖν]} ὑποχωρεῖν{ὑποχωρέω|infinitive-present-active|to withdraw [present infinitive; subject παρθένους; with ἦν θιμον]}, τῆς δ᾽ ἐν γαστρὶ{γαστήρ|noun-dative-feminine-singular|womb [dative with ἐν; τῷ ἐν γαστρὶ Δεσπότῃ = to the Lord in the womb]} ἐχούσης{ἔχω|participle-present-active-genitive-feminine-singular|having in [present participle; genitive absolute with τῆς; τῆς ἐν γαστρὶ ἐχούσης = of her who conceives]} τίκτειν{τίκτω|infinitive-present-active|to bring forth [present infinitive; with ἐπειγομένης]} ἤδη ἐπειγομένης{ἐπείγω|participle-present-middle-genitive-feminine-singular|hastening [present middle participle; genitive absolute with τῆς]}, τρίτον μῆνα{μήν|noun-accusative-masculine-singular|month [accusative with εἰς; εἰς ἕκτον μῆνα = into the sixth month]} ταύτῃ{οὗτος|pronoun-dative-feminine-singular|in her [dative; Mary, in whom the fruit is carried]} διαγαγοῦσα{διάγω|participle-aorist-active-nominative-feminine-singular|having spent [aorist active participle; the subject Mary]}, καὶ τῷ τῆς ἐκπλήξεως{ἔκπληξις|noun-genitive-feminine-singular|of astonishment [genitive with ἀπόρῳ]} ἀπόρῳ{ἄπορος|adjective-dative-neuter-singular|at a loss [τῷ ἀπόρῳ ... λύσιν; the difficulty of her astonishment]} λύσιν{λύσις|noun-accusative-feminine-singular|way out, solution [object of λαβοῦσα; τῷ ἀπόρῳ λύσιν = a way out of the difficulty]} τινὰ ἴσως{ἴσως|adverb|perhaps [adverb]} λαβοῦσα{λαμβάνω|participle-aorist-active-nominative-feminine-singular|having found [aorist participle; the subject Mary]}, εἰς τὸν οἶκον{οἶκος|noun-accusative-masculine-singular|house [with εἰς and ἀνέστρεφεν; οἶκον ταύτης ambiguous, Lang reads domum suam]} ταύτης ἀνέστρεφεν{ἀναστρέφω|verb-aorist-active-indicative-third-person-singular|she returned [aorist; εἰς τὸν οἶκον ταύτης]}.",
+   "english": "For since it was customary for virgins to withdraw when a woman with child was already hastening to give birth, she, having spent the third month with her and perhaps found some way out of the difficulty of her astonishment, returned to the house of this woman.",
+   "reasoning": "Ἐπεὶ ... ἔθιμον ἦν τὰς παρθένους ὑποχωρεῖν, impersonal construction with the accusative infinitive clause; τῆς δ᾽ ἐν γαστρὶ ἐχούσης τίκτειν ἤδη ἐπειγομένης, genitive absolute; τρίτον μῆνα ταύτῃ διαγαγοῦσα, aorist participle; εἰς τὸν οἶκον ταύτης ἀνέστρεφεν, aorist.",
+   "notes": [
+    [
+     "latin",
+     "οἶκον ταύτης is ambiguous: Lang reads domum suam revertitur, his own house, while the Greek says the house of this woman, Elizabeth; the translation keeps the Greek."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:656A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὡς δὲ καὶ αὐτῇ{αὐτός|pronoun-dative-feminine-singular|to her [dative; of the person, Mary or Elizabeth as context requires; with ἐν at sentence 016, in her]} εἰς ἄγκον{ἄγκων|noun-accusative-masculine-singular|full term [εἰς ἄγκον = to fullness; the plate prints the accented alpha, see the note]} ἡ γαστὴρ{γαστήρ|noun-nominative-feminine-singular|belly [subject of ἐπῆρτο]} ἐπῆρτο{ἐπαίρω|verb-imperfect-middle-indicative-third-person-singular|it had swelled [imperfect middle; ἡ γαστὴρ εἰς ἄγκον ἐπῆρτο = her belly too had grown to full term; Lang: venter tumescere]}, οὐκ εὐπρεπῇ{εὐπρεπής|adjective-dative-feminine-singular|becoming [dative; οὐκ εὐπρεπῇ διενοεῖτο πράττειν = he thought it not becoming to act]} διενοεῖτο{διανοέομαι|verb-imperfect-middle-indicative-third-person-singular|he thought [imperfect middle; with the infinitive πράττειν]} πράττειν{πράττω|infinitive-present-active|to do [present infinitive; object of διενοεῖτο]} ὁ Ἰωσὴφ{Ἰωσήφ|noun-nominative-masculine-singular|Joseph [nominative; subject of διενοεῖτο]}, ἀγνοῶν{ἀγνοέω|participle-present-active-nominative-masculine-singular|not knowing [present participle; agreeing with Ἰωσήφ]} τὸ μυστήριον{μυστήριον|noun-accusative-neuter-singular|mystery [object of ἀγνοῶν]}· ἀμέλει{ἀμέλει|adverb|therefore, no wonder [adverb]} τοι{τοι|particle|indeed [particle]} καὶ λαθραίαν{λαθραῖος|adjective-accusative-feminine-singular|secret [agreeing with ἀπόλυσιν; Lang: occultam]} τὴν ἀπόλυσιν{ἀπόλυσις|noun-accusative-feminine-singular|dismissal, divorce [object of ᾠκονόμει; λαθραίαν ἀπόλυσιν = a secret dismissal]} αὐτῇ{αὐτός|pronoun-dative-feminine-singular|to her [dative; of the person, Mary or Elizabeth as context requires; with ἐν at sentence 016, in her]} ᾠκονόμει{οἰκονομέω|verb-imperfect-active-indicative-third-person-singular|he managed [imperfect; with the dative αὐτῇ]}, δίκαιος{δίκαιος|adjective-nominative-masculine-singular|righteous [agreeing with (ὁ) Ἰωσήφ; δίκαιος, φησὶν, ὧν = being a righteous man, he says; Lang: quod vir justus esset]}, φησὶν{φημί|verb-present-active-indicative-third-person-singular|he says [present; the quotation of Matthew 1:20]}, ὧν, καὶ οὐδαμῶς{οὐδαμῶς|adverb|not at all [with ἐθέλων]} ἐκπομπεῦσαι{ἐκπομπεύω|infinitive-aorist-active|to make a public show of [aorist infinitive; with ἐθέλων; object τὸ γεγονός]} ἐθέλων{ἐθέλω|participle-present-active-nominative-masculine-singular|unwilling [present participle; agreeing with Ἰωσήφ; with the infinitive]} τὸ γεγονός{γίγνομαι|participle-perfect-active-accusative-neuter-singular|the thing that has happened [perfect active participle from γέγονα; object of μαθεῖν; τὸ κατ᾽ αὐτήν γεγονός]}.",
+   "english": "But when her belly too had swelled to full term, Joseph, not knowing the mystery, thought it not becoming to act; and so he managed a secret dismissal for her, being, he says, a righteous man, and unwilling in any way to make a public show of the fact.",
+   "reasoning": "Ὡς δὲ ... ἡ γαστὴρ ἐπῆρτο, imperfect middle; οὐκ εὐπρεπῇ διενοεῖτο πράττειν ὁ Ἰωσήφ, dative of reference with the infinitive; ἀγνοῶν τὸ μυστήριον, present participle; ἀμέλει τοι καὶ λαθραίαν τὴν ἀπόλυσιν αὐτῇ ᾠκονόμει, imperfect with the dative; δίκαιος, φησὶν, ὧν, participle with the parenthetic φησὶν; ἐθέλων ... ἐκπομπεῦσαι, present participle with the aorist infinitive.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints ἄγκον with the accented alpha; ἄγκον is attested once in the corpus beside ὄγκον. The form is kept as printed."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:656A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀλλ᾽ εὐθὺς{εὐθύς|adverb|straightway, at once [adverb; εὐθὺς τῷ διανοήματι = at once to the thought]} τῷ διανοήματι{διανόημα|noun-dative-neuter-singular|thought [dative with ἐπιστάς; τῷ διανοήματι = to his thinking, as to a person]} ἐπιστὰς{ἐφίστημι|participle-aorist-active-nominative-masculine-singular|having stood by [aorist participle; agreeing with ἄγγελος; with the dative]} ὁ εὐαγγελισάμενος{εὐαγγελίζομαι|participle-aorist-middle-nominative-masculine-singular|having brought the good news [aorist middle participle; agreeing with ἄγγελος]} ἄγγελος{ἄγγελος|noun-nominative-masculine-singular|angel [subject of ἀπηλλάττετο]}, λύει{λύω|verb-present-active-indicative-third-person-singular|he solves [present; object τὸ ἄπορον]} τὸ ἄπορον{ἄπορος|adjective-accusative-neuter-singular|the difficulty [neuter object of λύει; τῷ πρεσβύτῃ dative of the person]} τῷ πρεσβύτη{πρεσβύτης|noun-dative-masculine-singular|to the old man [dative with λύει; Joseph]}· ἐχρῆν{χρή|verb-imperfect-active-indicative-third-person-singular|it was fitting [imperfect, impersonal; with the infinitive προστριβῆναι]} καὶ γὰρ τῷ διαφανεῖ{διαφανής|adjective-dative-neuter-singular|manifest, distinguished [agreeing with δοχείῳ; Lang: clariesimo ... receptaculo]} δοχείῳ{δοχεῖον|noun-dative-neuter-singular|vessel [dative; τῷ διαφανεῖ δοχείῳ τῆς χάριτος = the manifest vessel of grace]} τῆς χάριτος μηδέν τι μώμου{μῶμος|noun-genitive-masculine-singular|of blame [genitive of separation with προστριβῆναι]} καὶ ὕβρεως{ὕβρις|noun-genitive-feminine-singular|of insult [genitive with μώμου]} προστριβῆναι{προστρίβω|infinitive-aorist-passive|to be touched [aorist passive infinitive; with ἐχρῆν; μηδέν τι ... προστριβῆναι = to suffer nothing of blame to touch it]}, καὶ τῶν τοῦ ἡλίου{ἥλιος|noun-genitive-masculine-singular|of the sun [genitive with ἀκτίνων]} ἀκτίνων{ἀκτίς|noun-genitive-feminine-plural|of rays [genitive with the comparative διαυγεστέρῳ; τῶν τοῦ ἡλίου ἀκτίνων ὄντι διαυγεστέρῳ]} ὄντι{εἰμί|participle-present-active-dative-neuter-singular|being [agreeing with δοχείῳ; τῶν ἀκτίνων ὄντι διαυγεστέρῳ = being brighter than the rays]} διαυγεστέρῳ{διαυγής|adjective-dative-neuter-singular|brighter [comparative of διαυγής; agreeing with δοχείῳ; with the genitive ἀκτίνων]}.",
+   "english": "But the angel who had brought the good news, standing by him at once as he thought these things, looses the difficulty for the old man. For it was fitting that the manifest vessel of grace should be touched by nothing of blame or insult, being, it is true, brighter than the very rays of the sun.",
+   "reasoning": "Ἀλλ᾽ εὐθὺς τῷ διανοήματι ἐπιστὰς ὁ ἄγγελος, aorist participle with the dative of the person; λύει ... τὸ ἄπορον τῷ πρεσβύτῃ, present with the dative of the person; ἐχρῆν ... προστριβῆναι, impersonal imperfect with the aorist passive infinitive; ὄντι διαυγεστέρῳ, participle with the comparative genitive.",
+   "notes": []
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:656A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀμέλει{ἀμέλει|adverb|therefore, no wonder [adverb; second occurrence in the chapter]} τοι{τοι|particle|indeed [particle]} καὶ υἱὸν{υἱός|noun-accusative-masculine-singular|son [object of καλεῖ; υἱὸν Δαυΐδ = son of David]} Δαυΐδ{Δαυΐδ|noun-genitive-masculine-singular|of David [genitive with υἱόν; υἱὸν Δαυΐδ = son of David]} ἐκεῖνον καλεῖ{καλέω|verb-present-active-indicative-third-person-singular|he calls [present; subject ὁ ἄγγελος]}, αἰνιττόμενος{αἰνίττομαι|participle-present-middle-nominative-masculine-singular|hinting [present middle participle; agreeing with (ὁ) ἄγγελος]}, ὅθεν{ὅθεν|adverb|whence [adverb]} πριελθεῖν{πρόειμι|infinitive-aorist-active|to come forth [aorist infinitive; with ἔμελλε; the plate prints πριελθεῖν, see the note; Lang: unde exoptatus exspectatusque ille proditurus esset]} ὁ προσδοκώμενος{προσδοκάω|participle-present-passive-nominative-masculine-singular|expected [present passive participle; subject of πριελθεῖν; ὁ προσδοκώμενος = the expected one]} ἔμελλε{μέλλω|verb-imperfect-active-indicative-third-person-singular|he was about [imperfect with the infinitive]}·",
+   "english": "No wonder, then, that he calls him that son of David, hinting whence the expected one was about to come forth.",
+   "reasoning": "Ἀμέλει τοι καὶ υἱὸν Δαυΐδ ἐκεῖνον καλεῖ, αἰνιττόμενος, ὅθεν πριελθεῖν ὁ προσδοκώμενος ἔμελλε, imperfect μέλλω with the aorist infinitive; the enigmatic son-of-David call.",
+   "notes": [
+    [
+     "textual",
+     "The plate clearly prints πριελθεῖν with the iota; the corpus knows προελθεῖν. The reading is kept as printed; Lang: unde exoptatus exspectatusque ille proditurus esset."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:656A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ αὖθις{αὐθις|adverb|again [adverb]} γυναῖκα{γυνή|noun-accusative-feminine-singular|wife [object of ὀνομάζει; Lang: uxorem sive sponsam]} αὐτὴν εἴτουν{εἴτε|conjunction|or rather [εἴτουν = εἴτε οὖν; the chapter-06 precedent]} μνηστὴν{μνηστήρ|noun-accusative-feminine-singular|betrothed [object of ὀνομάζει; εἴτουν μνηστὴν = or rather his betrothed]} αὐτὴν ὀνομάζει{ὀνομάζω|verb-present-active-indicative-third-person-singular|he calls [present; object γυναῖκα, μνηστήν]}·",
+   "english": "And again he calls her a wife, or rather a betrothed:",
+   "reasoning": "καὶ αὖθις γυναῖκα αὐτὴν εἴτουν μνηστὴν αὐτὴν ὀνομάζει, the two accusatives with the corrective εἴτουν; the quotation begins.",
+   "notes": [
+    [
+     "lexical",
+     "εἴτουν = εἴτε οὖν, or rather; the annotation follows the chapter-06 precedent, lemma εἴτε, conjunction."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:656B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Μή τίς σε, λέγων{λέγω|participle-present-active-nominative-masculine-singular|saying [present participle; the angel speaking]}, λογισμὸς{λογισμός|noun-nominative-masculine-singular|thought [subject of ταραττέτω]} ταραττέτω{ταράττω|verb-present-active-imperative-third-person-singular|let it trouble [present imperative; with μή; let no thought trouble you]}, δεδοικὼς{δείδω|participle-perfect-active-nominative-masculine-singular|fearing [perfect participle; Joseph implied in the address]} μὴ προσκρούσῃς{προσκρούω|verb-aorist-active-subjunctive-second-person-singular|you should strike against [aorist subjunctive; with μή in the clause of fear; μὴ προσκρούσῃς Θεῷ = lest you strike against God]} Θεῷ, μοιχαλίδα{μοιχαλίς|noun-accusative-feminine-singular|adulteress [accusative; object of ἔχων; so-called adulteress]} δῆθεν{δῆθεν|adverb|so-called, seemingly [adverb]} σύνοικον{σύνοικος|adjective-accusative-feminine-singular|dwelling with [agreeing with μοιχαλίδα; object complement of ἔχων]} ἔχων{ἔχω|participle-present-active-nominative-masculine-singular|having [present participle; same subject as δεδοικὼς; Lang: habena]}.",
+   "english": "Let no thought, he says, trouble you, lest fearing you strike against God, [supposing] you have a so-called adulteress living with you as wife.",
+   "reasoning": "Μή τίς σε, λέγων, λογισμὸς ταραττέτω, present imperative with μή and the indefinite τίς; δεδοικὼς μὴ προσκρούσῃς Θεῷ, perfect participle with the aorist subjunctive in the clause of fear; μοιχαλίδα δῆθεν σύνοικον ἔχων, double accusative.",
+   "notes": []
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:656B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τοσοῦτον{τοσοῦτος|pronoun-accusative-neuter-singular|so much [adverbial accusative with ἀπήλλακται]} γὰρ τοῦ ἄγους{ἄγος|noun-genitive-neuter-singular|of the guilt [genitive with ἀπήλλακται; τοῦ ἄγους = from the guilt; Lang: a piaculo et macula omni abest]} ἀπήλλακται{ἀπαλλάττω|verb-perfect-middle-indicative-third-person-singular|she has been freed [perfect; with the genitive ἄγους]}, ὥστε{ὥστε|conjunction|so that [result; with the comparative clause]} καὶ κρείττων{κρείσσων|adjective-nominative-feminine-singular|better, above [comparative of κρείσσων; with the genitive φύσεως; predicate of ἡ κυοφορία]} φύσεως{φύσις|noun-genitive-feminine-singular|than nature [genitive with κρείττων]} ἡ κυοφορία{κυοφορία|noun-nominative-feminine-singular|pregnancy [subject; ἡ κυοφορία = the pregnancy (of Mary)]}.",
+   "english": "For so far has she been freed from the guilt, that even the pregnancy is above nature.",
+   "reasoning": "Τοσοῦτον γὰρ τοῦ ἄγους ἀπήλλακται, perfect with the genitive of separation; ὥστε καὶ κρείττων φύσεως ἡ κυοφορία, comparative with the genitive.",
+   "notes": []
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:656B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Μὴ τοίνυν{τοίνυν|conjunction|therefore, then [conjunction]} φοβοῦ{φοβέομαι|verb-present-middle-imperative-second-person-singular|fear [present middle imperative; with the infinitive παραλαβεῖν]} αὖθις{αὐθις|adverb|again [adverb]} παραλαβεῖν{παραλαμβάνω|infinitive-aorist-active|to take back [aorist infinitive; object of φοβοῦ; object αὐτήν]} αὐτὴν, ὅσον τὸ κατὰ σὲ ἀπολελυμένην{ἀπολύω|participle-perfect-passive-accusative-feminine-singular|having been dismissed [perfect passive participle; agreeing with αὐτήν]} καὶ θύραζε{θύραζε|adverb|outside [adverb; with οὖσαν; θύραζε οὖσαν = lying outside]} οὖσαν{εἰμί|participle-present-active-accusative-feminine-singular|being [present participle; agreeing with Ἐλισάβετ]}· σκιρτᾷν{σκιρτάω|infinitive-present-active|to leap [present infinitive; subject of προσηκον; it becomes more becoming to leap]} δὲ μᾶλλον{μᾶλλον|adverb|rather, more [adverb with προσηκον]} προσηκον{προσήκω|verb-imperfect-active-indicative-third-person-singular|it became, it becomes [the plate prints it without accent; impersonal with the infinitive σκιρτᾷν; Lang: Quin gaudio exsilire te magis decet]}, καὶ ὑπερφυοῦς{ὑπερφυής|adjective-genitive-feminine-singular|above nature [agreeing with ἡδονῆς; ὑπερφυοῦς τῆς ἡδονῆς = of a pleasure above nature]} τῆς ἡδονῆς{ἡδονή|noun-genitive-feminine-singular|of pleasure [genitive with ἀναπίμπλασθαι; ὑπερφυοῦς τῆς ἡδονῆς]} ἀναπίμπλασθαι{ἀναπίμπλημι|infinitive-present-middle|to be filled full [present middle infinitive; with προσηκον; τῆς ἡδονῆς ἀναπίμπλασθαι = to be filled with pleasure]}.",
+   "english": "Fear therefore no more to take her back, so far as concerns you, since she is dismissed and lies outside; rather it becomes you rather to leap for joy and to be filled with a pleasure above nature.",
+   "reasoning": "Μὴ τοίνυν φοβοῦ αὖθις παραλαβεῖν αὐτήν, present middle imperative with the aorist infinitive; ὅσον τὸ κατὰ σὲ ἀπολελυμένην καὶ θύραζε οὖσαν, perfect passive participle with the adverb; σκιρτᾷν δὲ μᾶλλον προσηκον καὶ ... ἀναπίμπλασθαι, the infinitives as subject of the impersonal verb.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints προσηκον without accent; the form is kept as printed, with the annotation to προσήκω; Lang: Quin gaudio exsilire te magis decet."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:656B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὸ γὰρ ἐν αὐτῇ{αὐτός|pronoun-dative-feminine-singular|to her [dative; of the person, Mary or Elizabeth as context requires; with ἐν at sentence 016, in her]} γεννηθὲν{γεννάω|participle-aorist-passive-nominative-neuter-singular|having been born [aorist passive participle; neuter subject of ἐστιν]} ἐκ Πνεύματός{πνεῦμα|noun-genitive-neuter-singular|of the Spirit [genitive with ἐκ; ἐκ Πνεύματός ἐστιν ἀγίου = is of the Holy Spirit]} ἐστιν ἀγίου{ἅγιος|adjective-genitive-neuter-singular|holy [agreeing with Πνεύματός; genitive]}, φησίν{φημί|verb-present-active-indicative-third-person-singular|he says [present; the quotation of Matthew 1:20]}.",
+   "english": "For that which is born in her, he says, is of the Holy Spirit.",
+   "reasoning": "Τὸ γὰρ ἐν αὐτῇ γεννηθὲν ἐκ Πνεύματός ἐστιν ἀγίου, φησίν, aorist passive participle as the neuter subject; the quotation of Matthew 1:20.",
+   "notes": []
+  }
+ ]
+}
