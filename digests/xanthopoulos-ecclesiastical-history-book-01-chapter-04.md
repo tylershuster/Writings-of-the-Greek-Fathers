@@ -4,7 +4,7 @@ Covers sentences 000-027, 928 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-123 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+122 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -34,7 +34,6 @@ Covers sentences 000-027, 928 Greek words. This part is written by `tools/update
 | προδιαγράφω | 004 |
 | ἔξοχος | 004 |
 | χρῆμα | 004 |
-| ἡγούμαι | 004 |
 | θεος | 005 |
 | ἐμπνέω | 005 |
 | Ναυῆ | 005 |
@@ -45,7 +44,6 @@ Covers sentences 000-027, 928 Greek words. This part is written by `tools/update
 | τελευτή | 005 |
 | πας | 005 |
 | ἐκδείκνυμι | 005 |
-| σώτηρ | 006 |
 | συμπέρασμα | 007 |
 | συμβολικός | 007 |
 | λατρεία | 007 |
@@ -87,7 +85,7 @@ Covers sentences 000-027, 928 Greek words. This part is written by `tools/update
 | ὀνομασία | 019 |
 | ἐπιπολὺ | 019 |
 | περιαιρέω | 020 |
-| σεβάσμα | 020 |
+| σέβασμα | 020 |
 | προΐημι | 020 |
 | σεισμός | 021 |
 | τοσαύτη | 021 |
@@ -96,6 +94,7 @@ Covers sentences 000-027, 928 Greek words. This part is written by `tools/update
 | τίμιος | 021 |
 | τάχα | 021 |
 | κατάγω | 021 |
+| σφέτερος | 021 |
 | σκιά | 021 |
 | πρίν | 021 |
 | οὐράνιος | 021 |
@@ -134,7 +133,7 @@ Covers sentences 000-027, 928 Greek words. This part is written by `tools/update
 
 ## New forms
 
-139 forms of lemmas met in an earlier chapter are met here for the first time.
+141 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -167,6 +166,7 @@ Covers sentences 000-027, 928 Greek words. This part is written by `tools/update
 | ὄνομα | ὄνομα | 004 |
 | ἐκεῖνο | ἐκεῖνος | 004 |
 | εεῖον | θεῖος | 004 |
+| ἡγούμενοτ | ἡγέομαι | 004 |
 | Ἰησοῦ | Ἰησοῦς | 005 |
 | τοῦτ᾽ | οὗτος | 005 |
 | ἐντελέστερον | ἐντελής | 005 |
@@ -251,7 +251,7 @@ Covers sentences 000-027, 928 Greek words. This part is written by `tools/update
 | διηρμένον | διαιρέω | 021 |
 | καταλιπὼν | καταλείπω | 021 |
 | λοιποὶ | λοιπός | 021 |
-| ἐμέ | ἐγώ | 022 |
+| ἐμὲ | ἐγώ | 022 |
 | οὗ | ὅς | 022 |
 | σου | σύ | 023 |
 | ᾧ | ὅς | 024 |
@@ -262,6 +262,7 @@ Covers sentences 000-027, 928 Greek words. This part is written by `tools/update
 | σειρᾷ | σειρά | 026 |
 | ἀναγέγραπται | ἀναγράφω | 026 |
 | εἰληφότων | λαμβάνω | 026 |
+| Σωτὴρ | σωτήρ | 026 |
 | ἀνηγόρευται | ἀναγορεύω | 026 |
 | φυλῆς | φυλή | 027 |
 | γενόμενον | γίνομαι | 027 |

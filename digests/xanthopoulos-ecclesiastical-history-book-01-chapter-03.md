@@ -4,7 +4,7 @@ Covers sentences 000-024, 714 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-165 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+163 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -12,7 +12,6 @@ Covers sentences 000-024, 714 Greek words. This part is written by `tools/update
 | ἐνανθρωπέω | 000 |
 | ἀΐδιος | 000 |
 | θαυμάζω | 001 |
-| χρά | 001 |
 | γνωρίζω | 001 |
 | τελειότης | 002 |
 | πάνσοφος | 002 |
@@ -30,7 +29,7 @@ Covers sentences 000-024, 714 Greek words. This part is written by `tools/update
 | πλήν | 004 |
 | ἄγριος | 004 |
 | θηριώδης | 004 |
-| ἐπί,ἀνά-ἀρέομαι | 004 |
+| ἐπαναιρέω | 004 |
 | οἶστρος | 004 |
 | ὄρεξις | 004 |
 | ἐκφέρω | 004 |
@@ -38,8 +37,7 @@ Covers sentences 000-024, 714 Greek words. This part is written by `tools/update
 | τέχνη | 005 |
 | ἐπιστήμη | 005 |
 | μέτειμι | 005 |
-| δέομαι | 006 |
-| δίκαιωμα | 006 |
+| δικαίωμα | 006 |
 | φιλοσοφία | 007 |
 | νομάς | 008 |
 | ἐρημία | 008 |
@@ -61,7 +59,7 @@ Covers sentences 000-024, 714 Greek words. This part is written by `tools/update
 | ἐπιτειχίζω | 008 |
 | προσαράσσω | 008 |
 | ἄμαχος | 008 |
-| αὔθαδής | 008 |
+| αὐθάδης | 008 |
 | ἄκαρπος | 008 |
 | χέω | 008 |
 | ὑπερβολή | 008 |
@@ -201,8 +199,8 @@ Covers sentences 000-024, 714 Greek words. This part is written by `tools/update
 | γενόμενοι | γίγνομαι | 004 |
 | ἑνός | εἷς | 004 |
 | πόλεις | πόλις | 005 |
+| ἔδει | δέομαι | 006 |
 | νόμων | νόμος | 006 |
-| θείων | θεῖος | 006 |
 | Ἀρετή | ἀρετή | 007 |
 | αὐτρῖς | αὐτός | 007 |
 | μέχρις | μέχρι | 007 |

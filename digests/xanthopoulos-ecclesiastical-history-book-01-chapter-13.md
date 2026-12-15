@@ -4,7 +4,7 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-148 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+145 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -112,7 +112,6 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | ἔξειμι | 021 |
 | περιτυγχάνω | 022 |
 | ποδηγέω | 022 |
-| εἶμι | 022 |
 | κρύπτω | 022 |
 | σφόδρα | 022 |
 | ἥδομαι | 022 |
@@ -146,12 +145,10 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | οἰκείωσις | 027 |
 | θηράω | 027 |
 | μνηστεύω | 027 |
-| χράω | 028 |
 | βάσκανος | 028 |
 | παρατρέχω | 028 |
 | ἐπαναστρέφω | 028 |
 | ἦθος | 028 |
-| τύραννος | 028 |
 | διακόπτω | 028 |
 | μανθάνω | 028 |
 | ἀνήνυτος | 028 |
@@ -159,7 +156,7 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 
 ## New forms
 
-91 forms of lemmas met in an earlier chapter are met here for the first time.
+95 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -229,12 +226,14 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | τικτόμενον | τίκτω | 020 |
 | εὑρόντας | εὑρίσκω | 020 |
 | σφᾶς | σφεῖς | 020 |
+| ἰοῦσιν | εἶμι | 022 |
 | φθάσας | φθάνω | 023 |
 | ἔστη | ἵστημι | 023 |
 | μήτηρ | μήτηρ | 023 |
 | ἔμενεν | μένω | 023 |
 | ζητούμενον | ζητέω | 023 |
 | οἰηθέντες | οἴομαι | 023 |
+| ἰέναι | εἶμι | 023 |
 | ἔστησαν | ἵστημι | 023 |
 | γεγόνασι | γίνομαι | 024 |
 | θεώμενοι | θεάομαι | 024 |
@@ -250,9 +249,11 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | Κατ’ | κατά | 028 |
 | ὁδηγοῦντος | ὁδηγέω | 028 |
 | ἀγγέλου | ἄγγελος | 028 |
+| χρήσαντος | χράω | 028 |
 | διδάσκαλοι | διδάσκαλος | 028 |
 | ἐκπεμφθῶσι | ἐκπέμπω | 028 |
 | χώρᾳ | χώρα | 028 |
+| τυράννου | τύραννος | 028 |
 | μανία | μανία | 028 |
 
 ## Constructions met

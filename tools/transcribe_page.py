@@ -40,9 +40,10 @@ computer, so read every page first, stop llama-server, then correct them.
 The correcting model sometimes overrules both OCRs and is wrong: where the two
 agree on a word against its draft, the tool takes their word. The second OCR is of
 another printing; where it has an attested form close to a draft's form that is
-neither parsed nor attested, the scan most often shows a misprint or broken type
-of the archive.org printing, and the flag gives the other printing's form for the
-textual note (decisions.md, 2026-12-12). It then lists in
+neither parsed nor attested, the flag gives the other printing's form, to be taken
+unless the line image clearly shows the draft's form: in the drafts of chapters
+1-6 and 13 the draft was wrong more often than the plate (decisions.md,
+2026-12-14). It then lists in
 nPAGE-flags.tsv each word of the draft where either OCR reads otherwise, a rule
 of accentuation or breathing breaks (accentuation.py), or a form is neither
 parsed by Morpheus nor attested in the reference texts (morphology.py, which
@@ -138,19 +139,23 @@ TWO_OCRS = (
     "different engines; they err in different places. "
 )
 OCR_ERRORS = (
-    "Expect errors: κ read as χ or as Latin x, β read as δ, Latin letters inside Greek words, lost or wrong "
-    "accents and breathings, words out of order, and stray Latin, footnote and margin text. "
+    "Expect errors: κ read as χ or as Latin x, β read as δ, a broken ι read as a colon, Latin letters inside "
+    "Greek words, lost iota subscripts, lost or wrong accents and breathings, a grave read as an acute, words "
+    "out of order, and stray Latin, footnote and margin text. "
 )
 TYPEFACE = (
     "The typeface uses a cursive kappa (ϰ), which is κ, and a curled beta (ϐ), which is β; "
-    "transcribe them as κ and β. "
+    "transcribe them as κ and β. Its ι is thin and often broken into two dots like a colon: the Greek "
+    "column has no colons, so such a mark is ι. A breathing and an accent on one vowel often print as a "
+    "single mark; look for both. "
 )
 TASK = "Using the image as the only authority, output the corrected text of all the Greek in the image, in reading order. "
 TRANSCRIBE = "Transcribe all the Greek in the image, in reading order. "
 RULES = (
     "Rules: transcribe exactly what is printed, with every accent, breathing, iota subscript and "
-    "punctuation mark, in precomposed Unicode Greek. Do not correct, modernise, normalise or complete "
-    "anything. Join a word hyphenated across a line break into one word. Leave out the marginal letters "
+    "punctuation mark, in precomposed Unicode Greek. A final syllable carries a grave before a comma as "
+    "well as before another word, and infinitives in -ᾶν are printed -ᾷν; keep them so. Do not correct, "
+    "modernise, normalise or complete anything. Join a word hyphenated across a line break into one word. Leave out the marginal letters "
     "A B C D, column numbers, running heads, footnote reference numbers, footnotes and all Latin. "
     "Output only the Greek text as plain text, one printed paragraph per paragraph, with no commentary "
     "and no Markdown."
@@ -525,8 +530,8 @@ def compare_page(arguments, page, directory, vote=False):
                 words[number] = first + words[number][len(word):]
                 bare[number] = first
         # The second OCR is of another printing (sources.md). Where it has an attested form and the draft a form
-        # neither parsed nor attested, the scan most often shows a misprint or broken type of its own printing:
-        # the draft keeps what the scan shows, and the other printing's form is listed for the textual note.
+        # neither parsed nor attested, the draft is wrong more often than the plate (decisions.md, 2026-12-14):
+        # the other printing's form is listed, to be taken unless the line image clearly shows the draft's.
         # As below, the first word, a word before a hyphen and an elided word are not judged by their form.
         elif (second and second[number] and second[number] != word and not word[:1].isupper() and number > 0
               and text[matches[number].end():matches[number].end() + 1] not in accentuation.HYPHENS
@@ -561,8 +566,9 @@ def compare_page(arguments, page, directory, vote=False):
         if number in replaced:
             reasons.insert(0, f"taken from both OCRs; the correcting model read {replaced[number]}")
         elif number in attested:
-            reasons.insert(0, f"the other printing has the attested form {attested[number]}; check the scan and, "
-                              "if it shows the draft's form, cite that form in the textual note")
+            reasons.insert(0, f"the other printing has the attested form {attested[number]}; take it unless the "
+                              "line image clearly shows the draft's form, and only then keep the draft's form "
+                              "with a textual note")
         elif len(readings) == 2 and readings[0] and readings[0] == readings[1] != bare[number]:
             reasons.insert(0, "both OCRs read otherwise")
         elif any(reading != bare[number] for reading in readings):

@@ -117,6 +117,10 @@ def problems(text, page=True):
             elif (mark == ACUTE and numbers[position] == final and before_word and not before_enclitic and not elided
                   and len(accents) == 1 and plain not in {"τισ", "τι"} and DIAERESIS not in clusters[position][1]):
                 report("acute on the last syllable before another word")
+            # Migne prints the grave before a comma too (decisions.md, 2026-12-14).
+            elif (mark == ACUTE and numbers[position] == final and following == "," and not elided
+                  and len(accents) == 1 and plain not in {"τισ", "τι"} and DIAERESIS not in clusters[position][1]):
+                report("acute on the last syllable before a comma")
         # A breathing past the first syllable is wrong except on a doubled rho; on the first syllable
         # after a consonant it is the coronis of a crasis, as in κἂν.
         if any(marks & BREATHINGS and number > 0 and base != "ρ"

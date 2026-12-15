@@ -9,6 +9,9 @@ Also warn of an article, pronoun, preposition, conjunction or particle annotated
 form is in known-word-forms.tsv under the same lemma: such a word is not hard for a reader of the New
 Testament and is left unannotated (CONVENTIONS.md section 9).
 
+Also warn of a colon in the Greek, which in this typeface is most often a broken iota; and of a lemma in
+lower case that is neither parsed nor attested, which is most often misspelt.
+
 Also warn of each Greek word that breaks a rule of accentuation or breathing (tools/accentuation.py),
 or, where the downloads in references/ exist, whose form is neither parsed nor attested
 (tools/morphology.py), unless a textual note of its sentence names it or its lemma is in names.tsv. Such a
@@ -125,6 +128,7 @@ def check_chapter(chapter_path):
     elif statuses:
         problems.append(f"status.tsv has no stage for {chapter_identifier}")
     seen_identifiers = set()
+    unparsed_lemmas = set()
     for section_attributes, section_body in sections:
         identifier_match = re.search(r'id="([^"]+)"', section_attributes)
         identifier = identifier_match.group(1) if identifier_match else "(no identifier)"
@@ -158,6 +162,8 @@ def check_chapter(chapter_path):
             text = unicodedata.normalize("NFC", html.unescape(re.sub(r"<[^>]+>", "", greek)))
             names = {html.unescape(form) for lemma, form in re.findall(r'data-lemma="([^"]*)"[^>]*>([^<]*)<', greek)
                      if lemma in NAMES}
+            if ":" in text:
+                warnings.append(f"{identifier}: a colon in the Greek; in this typeface it is most often a broken iota")
             broken = set()
             for offset, word, problem in accentuation.problems(text, page=False):
                 if word not in textual_notes:
@@ -177,6 +183,11 @@ def check_chapter(chapter_path):
             lemma = html.unescape(lemma_match.group(1)) if lemma_match else None
             if lemma and lemma[:1].isupper() and lemma not in NAMES and lemma not in GLOSSARY_TERMS:
                 problems.append(f"{identifier}: capitalised lemma {lemma} is in neither names.tsv nor glossary.tsv")
+            elif (lemma and lemma[:1].islower() and " " not in lemma and "ʹ" not in lemma
+                  and lemma not in unparsed_lemmas
+                  and morphology.unknown(lemma)):
+                unparsed_lemmas.add(lemma)
+                warnings.append(f"{identifier}: lemma {lemma} is neither parsed nor attested")
             if is_known:
                 if not lemma or lemma not in KNOWN_LEMMAS:
                     problems.append(f"{identifier}: known word {form} lacks a lemma from known-lemmas.tsv")

@@ -4,7 +4,7 @@ Covers sentences 000-024, 675 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-113 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+111 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -20,7 +20,7 @@ Covers sentences 000-024, 675 Greek words. This part is written by `tools/update
 | διερευνάω | 001 |
 | λόγιον | 001 |
 | μυρίος | 001 |
-| διαῤῥηδής | 001 |
+| διαρρήδην | 001 |
 | ὁμοῦ | 001 |
 | κρηπίς | 001 |
 | ἡμέτερος | 001 |
@@ -57,20 +57,19 @@ Covers sentences 000-024, 675 Greek words. This part is written by `tools/update
 | ἅτε | 006 |
 | ὑπέρτερος | 006 |
 | ἀποχράω | 007 |
-| θείος | 007 |
 | παράγω | 007 |
 | χωρίς | 008 |
 | ἀεί | 009 |
 | γνωστός | 009 |
 | ἀληθής | 009 |
 | ἀνεννοήτως | 009 |
-| ἀκατάληπτως | 009 |
+| ἀκαταλήπτως | 009 |
 | σύναμα | 010 |
 | πανάγιος | 010 |
 | γεννητῶς | 010 |
 | ἐκπορευτῶς | 010 |
 | τέλειος | 010 |
-| ταυτοδύναμον | 010 |
+| ταυτοδύναμος | 010 |
 | οὐσία | 010 |
 | δημιουργέω | 011 |
 | ὁριώμενον | 011 |
@@ -99,7 +98,6 @@ Covers sentences 000-024, 675 Greek words. This part is written by `tools/update
 | ἀπονέμω | 017 |
 | ἀμείβω | 018 |
 | πατρικός | 018 |
-| ὡσανεί | 018 |
 | ἐντελής | 018 |
 | ἀρέσκω | 019 |
 | δίχα | 019 |
@@ -153,7 +151,7 @@ Covers sentences 000-024, 675 Greek words. This part is written by `tools/update
 | περίγειόν | περίγειος | 003 |
 | λέγειν | λέγω | 003 |
 | ἥκιστά | ἥκιστα | 003 |
-| ὤν | εἰμί | 004 |
+| ὢν | εἰμί | 004 |
 | πλέον | πολύς | 004 |
 | ἔργον | ἔργον | 004 |
 | ὧν | ὅς | 004 |
@@ -161,7 +159,6 @@ Covers sentences 000-024, 675 Greek words. This part is written by `tools/update
 | παράσχοι | παρέχω | 004 |
 | οὐδ᾽ | οὐδέ | 005 |
 | γενέσθαι | γίγνομαι | 005 |
-| παρεῖναι | πάρειμι | 005 |
 | διηγεῖσθαι | διηγέομαι | 005 |
 | ἔννοιαν | ἔννοια | 005 |
 | δρώμενα | δράω | 005 |
@@ -170,6 +167,7 @@ Covers sentences 000-024, 675 Greek words. This part is written by `tools/update
 | τοιαῦτα | τοιοῦτος | 006 |
 | νοῦ | νοῦς | 006 |
 | διανοίας | διάνοια | 006 |
+| θείων | θεῖος | 007 |
 | Γραφῶν | γραφή | 007 |
 | ἀρχῇ | ἀρχή | 007 |
 | Θεὸς | θεός | 007 |

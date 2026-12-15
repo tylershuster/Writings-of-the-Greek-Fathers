@@ -4,7 +4,7 @@ Covers sentences 000-018, 709 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-88 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+87 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -35,7 +35,7 @@ Covers sentences 000-018, 709 Greek words. This part is written by `tools/update
 | ἀνώλεθρος | 003 |
 | εἰκονίζω | 003 |
 | προοράω | 004 |
-| ἐκκλήξις | 004 |
+| ἔκπληξις | 004 |
 | ἐκγίγνομαι | 004 |
 | εἰσοράω | 004 |
 | ὠδίνω | 004 |
@@ -50,11 +50,10 @@ Covers sentences 000-018, 709 Greek words. This part is written by `tools/update
 | Ἐνώς | 007 |
 | Νῶε | 007 |
 | ἀπόγονος | 007 |
-| πρόπατωρ | 008 |
+| προπάτωρ | 008 |
 | μεγαλαυχέω | 008 |
-| προσῆκω | 008 |
 | εἴγε | 009 |
-| κατωθεν | 009 |
+| κάτωθεν | 009 |
 | ἀπάρχομαι | 009 |
 | σωφροσύνη | 010 |
 | ἐμπρέπω | 010 |
@@ -68,7 +67,7 @@ Covers sentences 000-018, 709 Greek words. This part is written by `tools/update
 | διαστολή | 011 |
 | Ἰσαάκ | 012 |
 | Ἰακώβ | 012 |
-| διά-ὁμιλέω | 012 |
+| διομιλέω | 012 |
 | ἀμυδρῶς | 012 |
 | ἅπτω | 012 |
 | φάσκω | 012 |
@@ -99,7 +98,7 @@ Covers sentences 000-018, 709 Greek words. This part is written by `tools/update
 
 ## New forms
 
-96 forms of lemmas met in an earlier chapter are met here for the first time.
+97 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -138,6 +137,7 @@ Covers sentences 000-018, 709 Greek words. This part is written by `tools/update
 | ἀνογράφονται | ἀναγράφω | 007 |
 | κοσμικοῦ | κοσμικός | 007 |
 | Εἷς | εἷς | 008 |
+| προσήκοντες | προσήκω | 008 |
 | οἳ | ὅς | 008 |
 | πρῶτον | πρῶτος | 009 |
 | ἀναδράμοι | ἀνατρέχω | 009 |
