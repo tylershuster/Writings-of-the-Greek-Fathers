@@ -1,0 +1,201 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 38,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.38",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 38",
+ "description": "Patrologia Graeca 145, columns 745A-745D. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, page n377). This chapter is complete: it holds the chapter heading and all thirteen sentences, 000-012. The chapter runs to roughly 343 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:745A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ποίῳ{ποῖος|pronoun-dative-masculine-singular|what, of what kind [interrogative, with λόγῳ; Lang: Quali]} λόγῳ πεντηκοστῇ{πεντηκοστός|numeral|fiftieth [dative of time with ἡμέρᾳ]} μὲν μετὰ Ἀνάστασιν,{ἀνάστασις|noun-accusative-feminine-singular|Resurrection [accusative after μετά; Lang: Resurrectionem]} δεκάτῃ{δέκατος|numeral|tenth [dative of time with ἡμέρᾳ]} δὲ μετὰ τὴν Ἀνάληψιν{ἀνάληψις|noun-accusative-feminine-singular|Ascension, taking up [accusative after μετά; Lang: Ascensionem]} ἡμέρᾳ ὁ Παράκλητος{παράκλητος|noun-nominative-masculine-singular|Paraclete, Comforter [subject of ἐπιδημεῖ; Lang: Paracletus]} τὸ θεῖον{θεῖος|adjective-nominative-neuter-singular|divine [with Πνεῦμα]} Πνεῦμα οὐσιωδῶς{οὐσιωδῶς|adverb|in essence, in his very being [Lang: substantialiter]} τοῖς ἀποστόλοις ἐπιδημεῖ.{ἐπιδημέω|verb-present-active-indicative-third-person-singular|comes to sojourn [with the dative τοῖς ἀποστόλοις; historic present; Lang: venerit]}",
+   "english": "For what reason, on the fiftieth day after the Resurrection, but the tenth after the Ascension, the Paraclete, the divine Spirit, comes to sojourn in essence among the apostles.",
+   "reasoning": "Chapter title, an indirect question introduced by Ποίῳ λόγῳ. The two ordinals πεντηκοστῇ μέν and δεκάτῃ δέ share ἡμέρᾳ, a dative of time; τὸ θεῖον Πνεῦμα is in apposition to ὁ Παράκλητος. ἐπιδημεῖ is present, as the titles of this book commonly are.",
+   "notes": [
+    [
+     "lexical",
+     "ἐπιδημία and ἐπιδημέω are rendered 'sojourn' and 'come to sojourn' throughout the chapter, and are entered in glossary.tsv. The words are used of a coming to dwell among a people: of the Spirit here and at 004 and 007, of the Word's life on earth at 001. οὐσιωδῶς, 'in essence' (Lang 'substantialiter'), sets the Spirit's coming in person at Pentecost against the earlier gift of his grace."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:745A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Τὴν γε μὴν πεντηκοστὴν{πεντηκοστή|noun-accusative-feminine-singular|Pentecost, the fiftieth day [object of εὑρίσκω; Lang: quinquagesimam diem]} εὑρίσκω,{εὑρίσκω|verb-present-active-indicative-first-person-singular|I find [Lang: reperio]} οὐχ ὅτιπερ{ὅτιπερ|conjunction|because [ὅτι with the intensive -περ; Lang: quod]} ἱερὰ{ἱερός|adjective-nominative-feminine-singular|sacred [predicate, the subject Pentecost understood]} καὶ ἐξ ἱερᾶς{ἱερός|adjective-genitive-feminine-singular|sacred [with ῥίζης]} ῥίζης{ῥίζα|noun-genitive-feminine-singular|root [genitive after ἐξ; Lang: e radice]} ἔχει τὴν γένεσιν,{γένεσις|noun-accusative-feminine-singular|origin, birth [object of ἔχει; Lang: ortum]} ἐκείνης τῆς ἡμέρας, ἐν τῷ πρὸς αὐτὴν ἀνακυκλεῖσθαι{ἀνακυκλέω|infinitive-present-middle-passive|to revolve, return in a cycle [articular infinitive after ἐν τῷ; subject ταύτην]} ταύτην γεννώσης,{γεννάω|participle-present-active-genitive-feminine-singular|begetting, bringing forth [agreeing with ἐκείνης τῆς ἡμέρας; object ταύτην]} ᾗ ἀπὸ πάντων ἀνεπαύσατο{ἀναπαύω|verb-aorist-middle-indicative-third-person-singular|rested [middle; Lang: conquievit]} ὁ Δημιουργὸς{δημιουργός|noun-nominative-masculine-singular|Creator, Craftsman [subject of ἀνεπαύσατο; Lang: Creator]} ὁποτέρων{ὁπότερος|pronoun-genitive-neuter-plural|whichever of the two [with τῶν ἔργων; Lang: quacunque]} βούλει{βούλομαι|verb-present-middle-indicative-second-person-singular|you wish [parenthetic, with ὁποτέρων; contracted second person]} τῶν ἔργων, τῶν τῆς ἐπιδημίας,{ἐπιδημία|noun-genitive-feminine-singular|sojourn [the Word's life on earth; Lang: in peregrinatione sua]} ἢ τῆς δημιουργίας·{δημιουργία|noun-genitive-feminine-singular|creation [Lang: in mundi constitutione]}",
+   "english": "Pentecost, indeed, I find so, not because it is sacred and has its origin from a sacred root, that day begetting it by its revolving round to itself, on which the Creator rested from all his works, whichever of the two you wish, those of the sojourn or those of the creation;",
+   "reasoning": "First member of a period divided at the raised points into 001, 002 and 003. εὑρίσκω has the object τὴν πεντηκοστήν and no expressed complement: what he finds Pentecost to be is the subject of the chapter, the fitness of the day, and the two ὅτι clauses (οὐχ ὅτιπερ here, ἀλλ᾽ ὅτι at 002) give the grounds. ἐκείνης τῆς ἡμέρας ... γεννώσης is in apposition to ἐξ ἱερᾶς ῥίζης: the root is the sabbath, which brings forth Pentecost ἐν τῷ πρὸς αὐτὴν ἀνακυκλεῖσθαι ταύτην, by seven sevens. ᾗ is the relative dative of time. ὁποτέρων βούλει, 'whichever you will', leaves open whether the rest is the sabbath of creation or the rest of the Word in the tomb after the works of his sojourn. Confidence probable: οὐχ ὅτιπερ ... ἀλλ᾽ ὅτι καί may be 'not only because ... but because also', as Lang takes it (non solum ... verum etiam), and the English 'not because ... but' may be too strong; the καί of 002 favours Lang.",
+   "notes": [
+    [
+     "scripture",
+     "ᾗ ἀπὸ πάντων ἀνεπαύσατο recalls Genesis 2:2 (κατέπαυσεν τῇ ἡμέρᾳ τῇ ἑβδόμῃ ἀπὸ πάντων τῶν ἔργων αὐτοῦ); the wording is the author's and is translated literally."
+    ],
+    [
+     "source",
+     "The reckoning of Pentecost from seven multiplied by itself, and its tie to the jubilee's release (003), is close to Gregory of Nazianzus, Oration 41 (On Pentecost) 2. The two were not compared word for word in this draft."
+    ],
+    [
+     "textual",
+     "The draft had ἢ for the relative ᾗ; the plate shows the circumflex and the iota subscript, and the syntax needs the relative."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:745A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἀλλ᾽ ὅτι καὶ τύπον{τύπος|noun-accusative-masculine-singular|type, figure [object of ἐπλήρου; Lang: typum et imaginem]} ἐπλήρου{πληρόω|verb-imperfect-active-indicative-third-person-singular|fulfilled [subject Pentecost; Lang: implevit]} τῆς ἀφεσίμου{ἀφέσιμος|adjective-genitive-feminine-singular|of release [two-termination; with ἡμέρας; Lang: remissionis]} καὶ ἀνεσπέρου{ἀνέσπερος|adjective-genitive-feminine-singular|without evening [two-termination; with ἡμέρας; Lang: omnisque vesperae expertis]} ἡμέρας·",
+   "english": "but because also it fulfilled the type of the day of release that has no evening;",
+   "reasoning": "Second member of the period begun at 001: ἀλλ᾽ ὅτι answers οὐχ ὅτιπερ. τύπον ἐπλήρου, 'filled out the type'; the day of release without evening is the eternal day of the age to come, the eighth day that has no sunset.",
+   "notes": [
+    [
+     "lexical",
+     "ἀφέσιμος, 'of release', is the word of the sabbatical and jubilee years (ἄφεσις, Leviticus 25:10); ἀνέσπερος, 'without evening', is the patristic term for the day of the age to come."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:745A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "διὰ τοῦτο καὶ παρ᾽ οἷς τὸ παλαιὸν{παλαιός|adjective-nominative-neuter-singular|old [with γράμμα; Lang: veterem]} ἐπολιτεύετο{πολιτεύω|verb-imperfect-middle-passive-indicative-third-person-singular|was the rule of life, was lived by [passive; Lang: vivebant]} γράμμα,{γράμμα|noun-nominative-neuter-singular|letter [subject of ἐπολιτεύετο; the Law; Lang: litteram]} ὥσπερ{ὥσπερ|adverb|as it were [with ἐν σκιᾷ]} ἐν σκιᾷ{σκιά|noun-dative-feminine-singular|shadow [ἐν σκιᾷ: in shadow; Lang: per umbram]} προφαινομένη,{προφαίνω|participle-present-middle-passive-nominative-feminine-singular|shown beforehand [agreeing with the understood subject, Pentecost; Lang: exhibita]} ἐδίδου{δίδωμι|verb-imperfect-active-indicative-third-person-singular|gave [subject Pentecost; Lang: concedebat]} πάντων ἐλευθερίαν,{ἐλευθερία|noun-accusative-feminine-singular|freedom [object of ἐδίδου; πάντων genitive; Lang: libertatem rerum omnium]} ἐπὶ τοῦτο ἀριθμοῦ{ἀριθμός|noun-genitive-masculine-singular|number [partitive genitive with ἐπὶ τοῦτο: to this point of number]} τοῦ τῶν ἐνιαυτῶν{ἐνιαυτός|noun-genitive-masculine-plural|years [genitive with κύκλου]} κύκλου{κύκλος|noun-genitive-masculine-singular|cycle [genitive absolute with καθισταμένου]} καθισταμένου,{καθίστημι|participle-present-middle-passive-genitive-masculine-singular|coming to stand [genitive absolute; Lang: consistente]} δηλούντων,{δηλόω|participle-present-active-genitive-neuter-plural|showing [genitive absolute with τῶν τελουμένων; Lang: indicantibus]} οἶμαι,{οἴομαι|verb-present-middle-indicative-first-person-singular|I think [parenthetic]} τῶν τελουμένων,{τελέω|participle-present-middle-passive-genitive-neuter-plural|the rites performed [substantive with τῶν; Lang: rebus quae tum agebantur]} ὡς μετὰ τὴν ἑβδοματικὴν{ἑβδοματικός|adjective-accusative-feminine-singular|of sevens, weekly [with περίοδον]} ταύτην περίοδον{περίοδος|noun-accusative-feminine-singular|circuit, period [accusative after μετά; Lang: circuitum]} τῆς ἐπικήρου{ἐπίκηρος|adjective-genitive-feminine-singular|perishable, subject to death [two-termination; with ζωῆς; Lang: fatis obnoxiae]} καὶ δουλικῆς{δουλικός|adjective-genitive-feminine-singular|servile [with ζωῆς; Lang: servituti obnoxiae]} ἡμῶν ζωῆς ἐπιστήσεται{ἐφίστημι|verb-future-middle-indicative-third-person-singular|will come upon, will arrive [Lang: adventuram esse]} ἐκείνη ἡμέρα, καθ᾽ ἣν τὴν εἰς τὸ ἀρχαῖον{ἀρχαῖος|adjective-accusative-neuter-singular|the ancient state [substantive with τό; Lang: in antiquum statum]} ἀποκατάστασιν{ἀποκατάστασις|noun-accusative-feminine-singular|restoration [object of ἀναλαβεῖν; Lang: recipi]} ἀναλαβεῖν{ἀναλαμβάνω|infinitive-aorist-active|to take up, to recover [with δεήσει]} δεήσει,{δεῖ|verb-future-active-indicative-third-person-singular|it will be necessary [impersonal, with the infinitive; Lang: oporteret]} καὶ τὴν ἄνωθεν{ἄνωθεν|adverb|from above, of old [attributive with ἐλευθερίαν; Lang: caelestem]} καὶ πρώην{πρώην|adverb|former [attributive with ἐλευθερίαν; Lang: pristinam]} ἐλευθερίαν.{ἐλευθερία|noun-accusative-feminine-singular|freedom [second object of ἀναλαβεῖν]}",
+   "english": "Therefore also among those by whom the old letter was lived, it was shown beforehand as in a shadow, and gave freedom of all things, when the cycle of the years came to stand at this number, the rites, I think, showing that after this period of sevens of our perishable and servile life that day will come upon us, on which it will be needful to take up the restoration to the ancient state, and the freedom that was from above and before.",
+   "reasoning": "Last member of the period begun at 001; διὰ τοῦτο draws the consequence. The understood subject of ἐδίδου and of προφαινομένη is Pentecost: the fiftieth year, the jubilee, was its shadow under the Law. παρ᾽ οἷς τὸ παλαιὸν ἐπολιτεύετο γράμμα, 'among whom the old letter was the rule of life', is the Jews. Two genitive absolutes follow: ἐπὶ τοῦτο ἀριθμοῦ ... καθισταμένου, when the cycle reached fifty years, and δηλούντων ... τῶν τελουμένων, the rites showing, with the ὡς clause as their content. καθ᾽ ἣν ... δεήσει is a relative clause of time on ἐκείνη ἡμέρα, with two objects of ἀναλαβεῖν, τὴν ἀποκατάστασιν and τὴν ἐλευθερίαν. Confidence probable: τὴν ἄνωθεν may mean 'from above', heavenly, with Lang's 'caelestem', or 'from of old', with πρώην; the English 'from above and before' keeps both.",
+   "notes": [
+    [
+     "scripture",
+     "The jubilee, the fiftieth year of release and freedom, is Leviticus 25:10-13; the old letter, Romans 7:6 and 2 Corinthians 3:6; the shadow, Hebrews 10:1. These are allusions and the Greek is translated literally."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:745B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπεὶ{ἐπεί|conjunction|since [causal; Lang: Cum]} οὖν καὶ νῦν ἡ τοῦ Πνεύματος ἐπιδημία{ἐπιδημία|noun-nominative-feminine-singular|sojourn [subject of ἦλθε; Lang: adventus]} νέαν{νέος|adjective-accusative-feminine-singular|new [with κατάστασιν; Lang: novum]} ἡμῖν ἦλθε{ἔρχομαι|verb-aorist-active-indicative-third-person-singular|came [irregular aorist]} βίου{βίος|noun-genitive-masculine-singular|life [genitive with κατάστασιν; Lang: vitae]} κατάστασιν{κατάστασις|noun-accusative-feminine-singular|settled state, condition [object of διαθήσουσα; Lang: modum]} διαθήσουσα,{διατίθημι|participle-future-active-nominative-feminine-singular|to dispose, to establish [future participle of purpose with ἦλθε; Lang: praescriberet]} καὶ πρὸς ἐκείνην τὴν ἡμέραν ἀπὸ τοῦ σκότους{σκότος|noun-genitive-neuter-singular|darkness [genitive after ἀπό]} τῆς ἐν τῷ παρόντι{πάρειμι|participle-present-active-dative-masculine-singular|present [attributive with βίῳ]} βίῳ{βίος|noun-dative-masculine-singular|life [dative after ἐν]} νυκτὸς διεγείρουσα·{διεγείρω|participle-present-active-nominative-feminine-singular|rousing [agreeing with ἐπιδημία; Lang: excitaret]}",
+   "english": "Since, then, now also the sojourn of the Spirit came to establish for us a new condition of life, and rousing us towards that day from the darkness of the night of the present life,",
+   "reasoning": "First member of a period whose main clause is 005. Ἐπεί is causal. ἡ τοῦ Πνεύματος ἐπιδημία is the subject of ἦλθε, with two participles: διαθήσουσα, a future participle of purpose ('came to establish'), and διεγείρουσα, present, its object (ἡμᾶς) understood from ἡμῖν. ἀπὸ τοῦ σκότους τῆς ... νυκτός: the darkness belongs to the night, and the night to the present life.",
+   "notes": []
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:745B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "διὰ τοῦτο ἐν ταύτῃ{οὗτος|pronoun-dative-feminine-singular|this [with ἡμέρᾳ; ταύτῃ ... τῇ ἡμέρᾳ: on this day]} παραγίνεται{παραγίνομαι|verb-present-middle-indicative-third-person-singular|comes, arrives [subject the Spirit; Lang: advenit]} τῇ ἡμέρᾳ.",
+   "english": "therefore it comes on this day.",
+   "reasoning": "Main clause of the period begun at 004, answering Ἐπεί with διὰ τοῦτο. ἐν ταύτῃ ... τῇ ἡμέρᾳ encloses the verb; the day is Pentecost, the fiftieth.",
+   "notes": []
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:745B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὸ δέ γε μετὰ τὴν ἄνοδον{ἄνοδος|noun-accusative-feminine-singular|ascent [accusative after μετά; Lang: Ascensionem]} εἶναι δεκάτην,{δέκατος|numeral|tenth [accusative, predicate with εἶναι]} ὅτι ὥσπερ{} ἡ ἑβδόμη{ἕβδομος|numeral|the seventh [substantive, the seventh day; subject of προήνεγκεν]} ἐφ᾽ ἑαυτὴν κυκλουμένη,{κυκλόω|participle-present-middle-passive-nominative-feminine-singular|being turned round [ἐφ᾽ ἑαυτήν: upon itself, multiplied by itself; Lang: in seipsam per circuitum reversa]} τὴν τῆς ἀφέσεως{ἄφεσις|noun-genitive-feminine-singular|release [genitive with ἡμέραν; Lang: remissionis]} πεντηκοστῆς{πεντηκοστός|numeral|fiftieth [genitive, with ἡμέραν]} ἡμέραν προήνεγκεν·{προφέρω|verb-aorist-active-indicative-third-person-singular|brought forth [irregular aorist; Lang: profert]}",
+   "english": "And that it is the tenth after the ascent, is because, just as the seventh, turned round upon itself, brought forth the fiftieth day of release,",
+   "reasoning": "Τὸ ... εἶναι δεκάτην is an articular infinitive, the subject of an understood ἐστί, with ὅτι giving the reason; the subject of εἶναι is Pentecost. ὥσπερ ... οὕτως (007) set two multiplications side by side: seven times seven gives the forty-ninth day, after which comes the fiftieth; three times three gives the ninth, after which comes the tenth. The first member of the comparison ends at the raised point.",
+   "notes": []
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:745B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οὕτως αὖθις{αὖθις|adverb|again, in turn} καὶ ἡ τρίτη ἐφ᾽ ἑαυτὴν ἀνακυκλουμένη,{ἀνακυκλέω|participle-present-middle-passive-nominative-feminine-singular|being turned round [ἐφ᾽ ἑαυτήν: upon itself; Lang: in seipsam revoluta]} ταύτην ἡμῖν τὴν ἱερὰν{ἱερός|adjective-accusative-feminine-singular|sacred [with ἡμέραν]} ἡμέραν ἀνέτειλεν{ἀνατέλλω|verb-aorist-active-indicative-third-person-singular|made to rise, brought up like the sun [transitive; Lang: creat]} τῆς οὐσιώδους{οὐσιώδης|adjective-genitive-feminine-singular|in essence [with ἐπιδημίας; Lang: substantialis]} ἐπιδημίας{ἐπιδημία|noun-genitive-feminine-singular|sojourn [genitive with ἡμέραν]} τοῦ Πνεύματος.",
+   "english": "so in turn the third also, turned round upon itself, made to rise for us this sacred day of the sojourn in essence of the Spirit.",
+   "reasoning": "Second member of the comparison begun at 006, οὕτως answering ὥσπερ. ἡ τρίτη is the subject, ἀνακυκλουμένη as κυκλουμένη at 006; ἀνέτειλεν is transitive, 'made to dawn', with ταύτην ... τὴν ἱερὰν ἡμέραν as object and τῆς οὐσιώδους ἐπιδημίας τοῦ Πνεύματος the genitive of what the day belongs to.",
+   "notes": []
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:745B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ἦν δ᾽ ἀκόλουθον{ἀκόλουθος|adjective-nominative-neuter-singular|consequent, fitting [predicate with Ἦν; subject τοῦτο]} ἄρα{ἄρα|particle|then, it seems [inferential]} καὶ τοῦτο, οὐ μόνον διὰ τὴν τῆς θεαρχίας{θεαρχία|noun-genitive-feminine-singular|Godhead, divine source [the term of Ps.-Dionysios; Lang: divinam rerum omnium principia]} τριττὺν,{τριττύς|noun-accusative-feminine-singular|triad, number three [accusative after διά; Lang: Trinitatem]} ἀλλ᾽ ὅτι καὶ τὸ μέγα τοῦτο ἔργον τῆς τοῦ κόσμου ἐγέρσεως{ἔγερσις|noun-genitive-feminine-singular|raising [genitive with ἔργον; Lang: resuscitationis]} τριταῖος{τριταῖος|adjective-nominative-masculine-singular|on the third day [predicate with ὁ Λόγος]} ὁ Λόγος διεπραγματεύσατο{διαπραγματεύομαι|verb-aorist-middle-indicative-third-person-singular|accomplished [deponent; Lang: peregit]} λόγοις μυστικωτέροις,{μυστικός|adjective-dative-masculine-plural|more mystical [comparative; with λόγοις; Lang: arcana admodum ratione]} ὡς μικρὸν{μικρός|adjective-accusative-neuter-singular|a little [adverbial with ἄνωθεν]} ἄνωθεν{ἄνωθεν|adverb|above, earlier [in this book]} διελάβομεν.{διαλαμβάνω|verb-aorist-active-indicative-first-person-plural|we set out [Lang: memoravimus]}",
+   "english": "And this too was, it seems, consequent, not only because of the threefoldness of the Godhead, but because also the Word accomplished on the third day this great work of the raising of the world, for reasons more mystical, as we set out a little above.",
+   "reasoning": "Ἦν ... ἀκόλουθον, imperfect, 'was consequent', with τοῦτο, the reckoning by three of 007, as subject. οὐ μόνον διά with the accusative and ἀλλ᾽ ὅτι καί give two grounds. τριταῖος is a predicate adjective of time, 'on the third day'. λόγοις μυστικωτέροις, 'for more mystical reasons', a dative of cause, with a play on ὁ Λόγος. Confidence probable: λόγοις μυστικωτέροις may instead be 'by more mystical words', of the manner of the telling; ὡς μικρὸν ἄνωθεν διελάβομεν refers back to the previous chapter, where the three days are argued.",
+   "notes": [
+    [
+     "lexical",
+     "θεαρχία, 'Godhead', literally 'divine source', is a term of Ps.-Dionysios; τριττύς, 'triad', is the number three. The English 'threefoldness of the Godhead' keeps the abstract noun."
+    ],
+    [
+     "latin",
+     "Lang's Latin, as printed, renders τριταῖος ὁ Λόγος as 'quod tertium in Trinitate est Verbum', which does not translate τριταῖος, 'on the third day'; the English follows the Greek."
+    ],
+    [
+     "textual",
+     "The draft had διέλάβομεν with two accents; the second OCR has the attested διελάβομεν (n377 flags, word 242), and the form with two accents is not a word, so the attested form is taken."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:745C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Εἴρηται{λέγω|verb-perfect-middle-passive-indicative-third-person-singular|it has been said [impersonal, with the ὡς clause; from the stem ἐρ-; Lang: Dictum est]} μέντοι{μέντοι|particle|however, moreover} τισὶ,{τις|pronoun-dative-masculine-plural|by some [dative of agent with the perfect passive; Lang: a nonnullis]} ὡς δεκάτῃ{δέκατος|numeral|tenth [dative of time, ἡμέρᾳ understood]} μετὰ τὴν ἄνοδον{ἄνοδος|noun-accusative-feminine-singular|ascent [accusative after μετά]} τὸ Πνεῦμα, ὁ ἄλλος Παράκλητος,{παράκλητος|noun-nominative-masculine-singular|Paraclete [in apposition to Πνεῦμα]} ὅτιπερ{ὅτιπερ|conjunction|because} ἀνιόντι{ἄνειμι|participle-present-active-dative-masculine-singular|going up [agreeing with τῷ Θεῷ Λόγῳ; Lang: revertente]} μετὰ τοῦ τεθεωμένου{θεόω|participle-perfect-passive-genitive-neuter-singular|deified [with προσλήμματος; Lang: deificata]} προσλήμματος{πρόσλημμα|noun-genitive-neuter-singular|what was assumed, the assumed humanity [genitive after μετά; Lang: humanitatis accessione]} τῷ Θεῷ Λόγῳ, ἑκάστη{ἕκαστος|adjective-nominative-feminine-singular|each [with τάξις]} τάξις{τάξις|noun-nominative-feminine-singular|rank, order [subject of ἀφωσίου; Lang: ordo]} τῆς ἐννεαρίθμου{ἐννεάριθμος|adjective-genitive-feminine-singular|ninefold [two-termination; with τελεταρχίας; Lang: novenaria]} τῶν ἀγγέλων τελεταρχίας,{τελεταρχία|noun-genitive-feminine-singular|hierarchy, order of those who lead the rites [the term of Ps.-Dionysios; Lang: principum angelorum classe]} προσιοῦσα{πρόσειμι|participle-present-active-nominative-feminine-singular|approaching [compound of εἶμι; agreeing with τάξις; Lang: accedens]} καθ᾽ ἑκάστην,{ἕκαστος|adjective-accusative-feminine-singular|each [καθ᾽ ἑκάστην: day by day, ἡμέραν understood; Lang: seorsum]} ὡς ὁμοθέῳ{ὁμόθεος|adjective-dative-masculine-singular|of one godhead [two-termination; predicate with γεγενημένῳ]} τῷ προσλήμματι{πρόσλημμα|noun-dative-neuter-singular|the assumed humanity [dative with ὁμοθέῳ, or with σύναμα]} γεγενημένῳ,{γίνομαι|participle-perfect-middle-passive-dative-masculine-singular|having become [agreeing with τῷ Θεῷ Λόγῳ ... ἀνιόντι]} σύναμα{σύναμα|adverb|together with [with the dative τῷ θείῳ Λόγῳ]} τῷ θείῳ{θεῖος|adjective-dative-masculine-singular|divine [with Λόγῳ]} Λόγῳ τὴν προσκύνησιν{προσκύνησις|noun-accusative-feminine-singular|worship [object of ἀφωσίου; glossary: worship; Lang: adorationem]} ἀφωσίου,{ἀφοσιόω|verb-imperfect-active-indicative-third-person-singular|paid as due, rendered [Lang: sacrarit atque praestiterit]} τὰ τῆς καταλλαγῆς{καταλλαγή|noun-genitive-feminine-singular|reconciliation [genitive with τά]} τοῦ ἡμετέρου{ἡμέτερος|adjective-genitive-neuter-singular|our [with γένους]} γένους{γένος|noun-genitive-neuter-singular|race [genitive with καταλλαγῆς]} πανσόφως{πανσόφως|adverb|all-wisely [with οἰκοδομήσαντι; Lang: sapientissime]} οἰκοδομήσαντι·{οἰκοδομέω|participle-aorist-active-dative-masculine-singular|having built up, having ordered [agreeing with τῷ θείῳ Λόγῳ; object τὰ τῆς καταλλαγῆς]}",
+   "english": "It has been said, however, by some, that on the tenth day after the ascent the Spirit, the other Paraclete, <span class=\"supplied\">came</span>, because to God the Word, going up with the deified assumed humanity, each rank of the ninefold hierarchy of the angels, approaching day by day, as to one become of one godhead with the assumed humanity, paid together with the divine Word the worship due, to him who had all-wisely built up the work of reconciliation of our race;",
+   "reasoning": "First member of a period divided at the raised point into 009 and 010. Εἴρηται τισί, perfect passive with the dative of agent, introduces the ὡς clause, whose subject τὸ Πνεῦμα has no verb: the verb comes in 010, πέμπει, the construction changing. ὅτιπερ gives the reason: the nine ranks of angels each came on one of nine days to worship. The datives ἀνιόντι, γεγενημένῳ and οἰκοδομήσαντι all agree with τῷ Θεῷ Λόγῳ. σύναμα τῷ θείῳ Λόγῳ is difficult: the worship is paid to the Word and, with him, to the humanity he assumed, so the phrase seems to mean 'to the humanity together with the divine Word'. Confidence probable: the English keeps 'together with the divine Word' ambiguous, with Lang ('accessioni ei deificatae una cum divino Verbo'); the alternative is that the angels worship together with the Word, which makes little sense.",
+   "notes": [
+    [
+     "textual",
+     "The draft had ἑκάστῃ, a dative; the plate shows ἑκάστη with no subscript, as the other printing reads, and the nominative agrees with τάξις."
+    ],
+    [
+     "lexical",
+     "πρόσλημμα, 'what was assumed', is the human nature the Word took on; τεθεωμένου, 'deified', and ὁμόθεος, 'of one godhead', say that it was united with his divinity. ἐννεάριθμος τελεταρχία, the 'ninefold hierarchy', is the nine ranks of angels in Ps.-Dionysios, Celestial Hierarchy 6-9."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:745C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τὸ μετὰ ταῦτα πέμπει{πέμπω|verb-present-active-indicative-third-person-singular|sends [historic present; subject the Word; Lang: missum esse]} τὸν θεῖον{θεῖος|adjective-accusative-masculine-singular|divine [with Παράκλητον]} Παράκλητον{παράκλητος|noun-accusative-masculine-singular|Paraclete [object of πέμπει]} ὡς ὑπόσχεσις.{ὑπόσχεσις|noun-nominative-feminine-singular|promise [ὡς ὑπόσχεσις: as the promise was; Lang: juxta promissionem]}",
+   "english": "and after these things he sends the divine Paraclete, as <span class=\"supplied\">was</span> the promise.",
+   "reasoning": "Second member of the period begun at 009; the subject of πέμπει is the Word of 009, and καί joins the reported account to its end. τὸ μετὰ ταῦτα is adverbial, 'thereafter'. ὡς ὑπόσχεσις, a nominative with ἦν understood, 'as the promise was', the phrase the author used of the Spirit at the end of chapter 37.",
+   "notes": [
+    [
+     "scripture",
+     "The promise of the other Paraclete is John 14:16 and 16:7; the phrase alludes and does not quote."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:745C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὕτω μὲν οὖν ἐπῆλθεν{ἐπέρχομαι|verb-aorist-active-indicative-third-person-singular|it occurred [impersonal with the dative and the infinitive; Lang: in mentem venit]} ἡμῖν περὶ τούτων εἰπεῖν·{λέγω|infinitive-aorist-active|to speak [subject of ἐπῆλθεν]} οὐδὲν γὰρ εἰκῇ{εἰκῇ|adverb|at random, without purpose [Lang: temere]} οὐδὲ ἀθεώρητον{ἀθεώρητος|adjective-accusative-neuter-singular|without design, unconsidered [two-termination; with οὐδέν]} ὁ Λόγος ἐπλήρου.{πληρόω|verb-imperfect-active-indicative-third-person-singular|fulfilled, accomplished [imperfect of the course of his work]}",
+   "english": "Thus, then, it occurred to us to speak of these things; for the Word accomplished nothing at random nor without design.",
+   "reasoning": "Two members at a raised point, kept together. ἐπῆλθεν ἡμῖν ... εἰπεῖν, 'it came to us to say', with the infinitive as subject. γάρ gives the ground. οὐδὲν ... εἰκῇ οὐδὲ ἀθεώρητον: οὐδέν is the object of ἐπλήρου, εἰκῇ an adverb and ἀθεώρητον an adjective agreeing with οὐδέν.",
+   "notes": [
+    [
+     "textual",
+     "Both OCRs read εἰκῆ without the iota subscript (n377 flags, word 315); the plate does not clearly show otherwise, so the draft takes the attested εἰκῇ."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:745D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εἰ δέ τι καὶ ἄλλο μυστηριῶδές{μυστηριώδης|adjective-nominative-neuter-singular|mystical, of the mysteries [predicate with ἐστιν; the acute before the enclitic]} ἐστιν, ἐπάξιον{ἐπάξιος|adjective-nominative-neuter-singular|worthy [with the genitive; in apposition to the ἄλλο of the protasis]} τῆς Ἰησοῦ Χριστοῦ φιλότητος,{φιλότης|noun-genitive-feminine-singular|love, loving-kindness [genitive with ἐπάξιον]} εἰδεῖεν{οἶδα|verb-perfect-active-optative-third-person-plural|they would know [potential optative with ἄν]} ἂν οἱ εἰς βάθος{βάθος|noun-accusative-neuter-singular|depth [εἰς βάθος: into the depth]} θεωροῖς{θεωρός|adjective-dative-masculine-plural|contemplative, beholding [with ὀφθαλμοῖς]} ὀφθαλμοῖς τοῖς ἀποῤῥήτοις{ἀπόρρητος|adjective-dative-neuter-plural|secrets, things not to be spoken [substantive with τοῖς; dative with ἐγκύπτοντες]} τῶν θεωδῶς{θεωδῶς|adverb|divinely, in a godlike way [with τελουμένων]} τελουμένων{τελέω|participle-present-middle-passive-genitive-neuter-plural|things accomplished [substantive with τῶν]} ἐγκύπτοντες.{ἐγκύπτω|participle-present-active-nominative-masculine-plural|stooping to look into [substantive with οἱ, subject of εἰδεῖεν; with the dative]}",
+   "english": "But if there is also some other mystical thing, worthy of the loving-kindness of Jesus Christ, those would know it who stoop to look into the depth, with contemplative eyes, into the secrets of the things divinely accomplished.",
+   "reasoning": "A mixed conditional: εἰ with the present indicative ἐστιν, and the potential optative εἰδεῖεν ἄν in the apodosis. ἐπάξιον ... φιλότητος stands in apposition to ἄλλο μυστηριῶδες. οἱ ... ἐγκύπτοντες, the subject, encloses εἰς βάθος and the instrumental θεωροῖς ὀφθαλμοῖς; ἐγκύπτω takes the dative τοῖς ἀποῤῥήτοις.",
+   "notes": []
+  }
+ ]
+}

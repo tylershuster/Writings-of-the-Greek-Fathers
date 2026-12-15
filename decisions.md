@@ -1120,3 +1120,13 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Names: Ἰώσηπος gets a second row for the historian, Josephus, beside Joseph the brother of Herod; the table keys on the Greek form, so the two rows share it. Πιλᾶτος is entered.
 - The source notes give Xanthopoulos's departures from the received Testimonium (ἀνὴρ σοφός, τοῦ Ἑλληνισμοῦ, ἄλλα without μυρία, ὠνομασμένων) from memory. They are marked as not yet checked against Eusebios or Josephus.
 - Known forms added: οἷα, αὐταῖς, εὐαγγελίων, πρώτων, πρώτῃ, πρῶτον, ἀνήρ, ἄνδρα, οὗτος, ταῦτά, λέγειν, φησί, πιλάτου, μέσον, ἰωάννου, διδάσκαλος, γίνεται, ἡμέραν, εἴ.
+
+## 2026-12-14 — n377 (chapter 38, sentences 000–012)
+
+- The whole chapter is in column 745 on n377, from the heading ΚΕΦΑΛ. ΛΗʹ at 745A to 745D. Margin letters: B at «καθισταμένου, δηλούντων», C at «οὐ μόνον διὰ τὴν τῆς θεαρχίας», D at «Εἰ δέ τι καὶ ἄλλο». Sentence 008 begins in B and runs into C; sentence 009 begins at C with Εἴρηται.
+- Plate readings that correct the draft: ἡμέρᾳ in the heading, the relative ᾗ (001; the draft had ἢ), ἑκάστη τάξις in the nominative (009; the draft had ἑκάστῃ). The grave before the comma in τριττὺν (008) is kept as printed.
+- Attested forms taken where the plate does not clearly show otherwise: διελάβομεν (008; the draft had two accents) and εἰκῇ (011; both OCRs lack the subscript). Both carry textual notes.
+- Lang's Latin renders τριταῖος ὁ Λόγος (008) as «quod tertium in Trinitate est Verbum», which does not translate τριταῖος; a latin note records it and the English follows the Greek.
+- ἐπιδημία enters the glossary as "sojourn", the verb ἐπιδημέω as "come to sojourn"; οὐσιωδῶς and οὐσιώδης are "in essence".
+- The source note on Gregory of Nazianzus, Oration 41, is from memory and marked as not compared word for word.
+- Known forms added: ἡμέρᾳ, ἡμέρας, ἡμέρα, ἔχει, ἐκείνης, ἐκείνη, ἄλλος, ἄλλο, ἀποστόλοις, πνεῦμα, πνεύματος, ἐστιν, οὐδέν, ζωῆς, ἔργον, ἑαυτήν, νυκτός, ὀφθαλμοῖς, τρίτη.

@@ -4,14 +4,13 @@ Covers sentences 000-010, 190 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-16 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+15 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | μιμνῄσκω | 000 |
 | ιηʹ | 000 |
 | λέξις | 000 |
-| ἀκόλουθος | 002 |
 | φιλαλήθης | 002 |
 | ἀρχαιολογία | 002 |
 | κορωνίς | 002 |
@@ -27,7 +26,7 @@ Covers sentences 000-010, 190 Greek words. This part is written by `tools/update
 
 ## New forms
 
-30 forms of lemmas met in an earlier chapter are met here for the first time.
+28 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -46,7 +45,6 @@ Covers sentences 000-010, 190 Greek words. This part is written by `tools/update
 | ἱστοριῶν | ἱστορία | 002 |
 | ἐπιθεῖναι | ἐπιτίθημι | 002 |
 | διεξελθὼν | διεξέρχομαι | 003 |
-| διελάβομεν | διαλαμβάνω | 003 |
 | ἄνδρα | ἀνήρ | 004 |
 | παραδόξων | παράδοξος | 005 |
 | διδάσκαλος | διδάσκαλος | 005 |
@@ -57,7 +55,6 @@ Covers sentences 000-010, 190 Greek words. This part is written by `tools/update
 | ἐπηγάγετο | ἐπάγω | 006 |
 | ἐπαύσαντο | παύω | 008 |
 | Ἐφάνη | φαίνω | 009 |
-| ἡμέραν | ἡμέρα | 009 |
 | ζῶν | ζάω | 009 |
 | εἰρηκότων | λέγω | 009 |
 | ὠνομασμένων | ὀνομάζω | 009 |
