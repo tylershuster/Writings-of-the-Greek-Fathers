@@ -1,0 +1,147 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 37,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.37",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 37",
+ "description": "Patrologia Graeca 145, columns 744A-744D. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, page n376). This chapter is complete: it holds the chapter heading and all eight sentences, 000-007. The chapter runs to roughly 335 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:744A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τίνι λόγῳ τριήμερος{τριήμερος|adjective-nominative-feminine-singular|of three days, on the third day [two-termination; predicate with ἀνάστασις; Lang: triduana]} μὲν ἡ τοῦ Κυρίου ἀνάστασις·{ἀνάστασις|noun-nominative-feminine-singular|resurrection [subject; Lang: resurrectio]} μετὰ δὲ μʹ{μʹ|numeral|forty, the fortieth [with ἡμέραν; Lang: quadragesimo]} ἡμέραν ἡ εἰς οὐρανοὺς αὐτῷ ἄνοδος{ἄνοδος|noun-nominative-feminine-singular|ascent [subject of ἐγεγόνει; Lang: ascenderit]} ἐγεγόνει.{γίνομαι|verb-pluperfect-active-indicative-third-person-singular|had come about, took place [second perfect stem]}",
+   "english": "For what reason the resurrection of the Lord was on the third day, but his ascent into the heavens came about after the fortieth day.",
+   "reasoning": "Chapter title, an indirect question introduced by Τίνι λόγῳ, in two members at the raised point, μέν ... δέ. τριήμερος is predicate to ἡ ... ἀνάστασις with ἦν understood. αὐτῷ is a dative of possession or interest, 'his ascent'. μʹ ἡμέραν is read as the fortieth day, as μετὰ τεσσαρακοστὴν ἡμέραν at 001.",
+   "notes": [
+    [
+     "textual",
+     "The title type prints τριήμερος and λόγῳ without a visible accent or iota subscript (n376 flags, words 25 and 26; the second OCR reads τριομερος). The type of the title is faint, and the draft takes the expected forms."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:744A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ἀλλ᾽ ἴσως{ἴσως|adverb|perhaps} ἄν τις τῶν σφόδρα{σφόδρα|adverb|very much, exceedingly [with φιλοπονεῖν]} φιλοπονεῖν{φιλοπονέω|infinitive-present-active|to love toil, to labour diligently [with ἠρημένων; Lang: discendi studio nullum refugiunt laborem]} ἠρημένων,{αἱρέω|participle-perfect-middle-passive-genitive-masculine-plural|having chosen [middle; substantive with τῶν; partitive with τις]} καὶ τοιούτοι,{τοιοῦτος|pronoun-dative-neuter-plural|such things [printed τοιούτοι with a comma; read as τοιούτοις; Lang: ejusmodi rebus]} δὴ κατεξητασμένων,{κατεξετάζω|participle-perfect-middle-passive-genitive-masculine-plural|having searched closely [with τῶν, second participle; Lang: inquirendis delectantur]} ἔροιτο,{εἴρομαι|verb-aorist-middle-optative-third-person-singular|might ask [potential optative with ἄν]} τίνος χάριν τριήμερος{τριήμερος|adjective-nominative-feminine-singular|on the third day [predicate with ἀνάστασις]} μὲν ἡ τοῦ Κυρίου ἀνάστασις,{ἀνάστασις|noun-nominative-feminine-singular|resurrection [subject]} ἡ δ᾽ εἰς οὐρανὸν αὐτοῦ ἄνοδος{ἄνοδος|noun-nominative-feminine-singular|ascent [subject of διεγεγόνει]} μετὰ τεσσαρακοστὴν{τεσσαρακοστός|numeral|fortieth [with ἡμέραν]} ἡμέραν διεγεγόνει·{διαγίνομαι|verb-pluperfect-active-indicative-third-person-singular|had come about [Lang: peracta sit]} δεκάτῃ{δέκατος|numeral|tenth [dative of time, ἡμέρᾳ understood]} δὲ τὸ ἐξ ἐκείνου καὶ πεντηκοστῇ{πεντηκοστός|numeral|fiftieth [dative of time]} δ᾽ ἀπὸ τῆς ἱερᾶς{ἱερός|adjective-genitive-feminine-singular|sacred [with ἀναστάσεως]} ἀναστάσεως{ἀνάστασις|noun-genitive-feminine-singular|resurrection [genitive after ἀπό]} τὸ θεῖον{θεῖος|adjective-nominative-neuter-singular|divine [with Πνεῦμα]} Πνεῦμα τοῖς ἀποστόλοις ἐπιδημεῖ,{ἐπιδημέω|verb-present-active-indicative-third-person-singular|comes to sojourn [with the dative; the indirect question changes to the present]} πεμπόμενον{πέμπω|participle-present-middle-passive-nominative-neuter-singular|being sent [agreeing with Πνεῦμα; Lang: missus]} ὡς ὑπόσχεσις·{ὑπόσχεσις|noun-nominative-feminine-singular|promise [ὡς ὑπόσχεσις: as the promise was; Lang: ut promissus fuerat]}",
+   "english": "But perhaps one of those who have chosen to labour very diligently, and who have indeed searched closely into such matters, might ask for what reason the resurrection of the Lord was on the third day, while his ascent into heaven came about after the fortieth day; and on the tenth day from that, and the fiftieth from the holy resurrection, the divine Spirit comes to sojourn among the apostles, sent as <span class=\"supplied\">was</span> the promise;",
+   "reasoning": "A potential optative, ἄν ... ἔροιτο, governing an indirect question in three members: τίνος χάριν with ἦν understood for the resurrection, the pluperfect διεγεγόνει for the ascent, the present ἐπιδημεῖ for the Spirit. τῶν ... ἠρημένων and κατεξητασμένων are two substantive participles under one article. δεκάτῃ δὲ τὸ ἐξ ἐκείνου, 'on the tenth from that', with τό adverbial. Confidence probable: with the dative τοιούτοις, κατεξητασμένων may be passive, 'who have been well tried in such matters'; the English takes it as middle, with Lang.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints τοιούτοι with a comma after it (n376 flags, word 51); the second OCR, of another printing, has τοιούτοις, which Lang renders ('ejusmodi rebus'). The printed form is kept and translated as τοιούτοις."
+    ],
+    [
+     "scripture",
+     "The forty days are Acts 1:3; the promise of the Spirit, Acts 1:4-5 and John 14:16."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:744B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "οἴομαι{οἴομαι|verb-present-middle-indicative-first-person-singular|I think [Lang: Arbitror]} γὰρ μηδὲν εἰκῇ,{εἰκῇ|adverb|at random} μηδ᾽ ἀθεώρητον,{ἀθεώρητος|adjective-nominative-neuter-singular|without design [two-termination; with μηδέν]} καὶ ὡς ἔτυχε{τυγχάνω|verb-aorist-active-indicative-third-person-singular|it chanced [ὡς ἔτυχε: as it chanced, at haphazard]} τῷ Σωτῆρι{Σωτήρ|noun-dative-masculine-singular|Saviour [in apposition to Λόγῳ]} πεπρᾶχθαι{πράσσω|infinitive-perfect-middle-passive|to have been done [subject μηδέν; with the dative of agent τῷ Σωτῆρι ... Λόγῳ]} Λόγῳ, σὺν λόγῳ πάντα καὶ ἁρμονίᾳ,{ἁρμονία|noun-dative-feminine-singular|harmony, fitting order [after σύν; Lang: ordine]} οἷα εἰκὸς,{ἔοικα|participle-perfect-active-nominative-neuter-singular|fitting, likely [οἷα εἰκός: as is fitting; Lang: ut par est]} διεξάγοντι,{διεξάγω|participle-present-active-dative-masculine-singular|carrying through [agreeing with τῷ ... Λόγῳ; object πάντα]} κἂν{κἄν|conjunction|even if [καί with ἐάν, with the subjunctive]} καὶ τὸν ἀνθρώπινον{ἀνθρώπινος|adjective-accusative-masculine-singular|human [with νοῦν]} νοῦν{νοῦς|noun-accusative-masculine-singular|mind [object of ὑπερβαίνῃ]} ὑπερβαίνῃ{ὑπερβαίνω|verb-present-active-subjunctive-third-person-singular|passes beyond [subject what the Word does, understood]} τῷ ἀκαταλήπτῳ{ἀκατάληπτος|adjective-dative-neuter-singular|incomprehensibility [substantive with τῷ; dative of cause]} τῆς γνώσεως.{γνῶσις|noun-genitive-feminine-singular|knowledge [genitive with τῷ ἀκαταλήπτῳ]}",
+   "english": "For i think that nothing was done by the Saviour Word at random, nor without design, nor as it chanced, since he carries all things through with reason and harmony, as is fitting, even if it passes beyond the human mind by the incomprehensibility of the knowledge.",
+   "reasoning": "οἴομαι governs the accusative and infinitive μηδὲν ... πεπρᾶχθαι, with the dative of agent τῷ Σωτῆρι ... Λόγῳ, the noun enclosing the verb. The three negatives εἰκῇ, ἀθεώρητον and ὡς ἔτυχε are coordinated; καί after a negative is rendered 'nor'. διεξάγοντι agrees with Λόγῳ and gives the ground; σὺν λόγῳ plays on Λόγῳ. Confidence probable: the subject of ὑπερβαίνῃ is left unexpressed, and may be the reason for the numbers or the Word's work as a whole; the English keeps 'it'.",
+   "notes": [
+    [
+     "textual",
+     "The draft had ἀρμονίᾳ with the smooth breathing, a form neither parsed nor attested (n376 flags, word 111); the plate's breathing is not clear at full resolution, and the draft takes ἁρμονίᾳ. Both OCRs read εἰκῆ without the iota subscript (word 97); the draft takes the attested εἰκῇ."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:744B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Δοκεῖ οὖν μοι τολμῶντι{τολμάω|participle-present-active-dative-masculine-singular|venturing [agreeing with μοι; with the dative τοῖς ὑπὲρ ἔννοιαν; Lang: audenti]} τοῖς ὑπὲρ ἔννοιαν{ἔννοια|noun-accusative-feminine-singular|thought, conception [after ὑπέρ]} τὸν ἀπάντων{ἅπας|adjective-genitive-masculine-plural|all [with Δεσπότην]} Δεσπότην{δεσπότης|noun-accusative-masculine-singular|Lord, Master [subject of the infinitive]} μετὰ τρίτην ἡμέραν τὴν ἀνάστασιν{ἀνάστασις|noun-accusative-feminine-singular|resurrection [object of the infinitive]} διαπραγματεύσασθαι,{διαπραγματεύομαι|infinitive-aorist-middle|to have accomplished [with Δοκεῖ]} ὅτιπερ{ὅτιπερ|conjunction|because} τριπλῆς{τριπλοῦς|adjective-genitive-feminine-singular|threefold [contracted; with τάξεως]} οὔσης{εἰμί|participle-present-active-genitive-feminine-singular|being [genitive absolute]} τάξεως{τάξις|noun-genitive-feminine-singular|order, rank [predicate in the genitive absolute; Lang: ordines]} τῆς τῶν ἀνθρώπων ζωῆς, ἀφ᾽ οὗπερ{ὅσπερ|pronoun-genitive-neuter-singular|which very time [ἀφ᾽ οὗπερ: from the time when]} τῆς πατρίδος{πατρίς|noun-genitive-feminine-singular|fatherland [genitive of separation]} ἠλάθημεν,{ἐλαύνω|verb-aorist-passive-indicative-first-person-plural|we were driven out} καὶ τῶν μὲν πρὸ{πρό|preposition|before} νόμου, τῶν δ᾽ ὑπὸ νόμον, τῶν δὲ μετ᾽ ἐκείνους, οἳ καὶ τῆς ἐν χάριτι ζωῆς μετειλήχασι,{μεταλαμβάνω|verb-perfect-active-indicative-third-person-plural|have come to share [with the genitive]} τὸν ὑπὲρ τῆς πάντων σωτηρίας{σωτηρία|noun-genitive-feminine-singular|salvation [genitive after ὑπέρ]} θανεῖν{ἀποθνῄσκω|infinitive-aorist-active|to die [second aorist, the simplex θνῄσκω; with ἑλόμενον]} ἑλόμενον,{αἱρέω|participle-aorist-middle-accusative-masculine-singular|having chosen [substantive with τόν; subject of ἐγκαινίσαι]} τριήμερον{τριήμερος|adjective-accusative-feminine-singular|on the third day [predicate with τὴν ἀνάστασιν]} ἐγκαινίσαι{ἐγκαινίζω|infinitive-aorist-active|to inaugurate, to make new [with ἐχρῆν]} ἐχρῆν{χρή|verb-imperfect-active-indicative-third-person-singular|it was needful} τῷ κόσμῳ καὶ τὴν ἀνάστασιν{ἀνάστασις|noun-accusative-feminine-singular|resurrection [object of ἐγκαινίσαι]}, ἑκάστῃ{ἕκαστος|adjective-dative-feminine-singular|each [with μοίρᾳ]} μοίρᾳ{μοῖρα|noun-dative-feminine-singular|portion, part [dative with ἐπισφραγίζοντα]} τοῦ γένους{γένος|noun-genitive-neuter-singular|race [genitive with μοίρᾳ]} τὴν ἐλευθερίαν{ἐλευθερία|noun-accusative-feminine-singular|freedom [object of ἐπισφραγίζοντα]} ἐπισφραγίζοντα{ἐπισφραγίζω|participle-present-active-accusative-masculine-singular|setting the seal on [agreeing with τὸν ... ἑλόμενον; Lang: signo impresso]} τῆς φθορᾶς,{φθορά|noun-genitive-feminine-singular|corruption [genitive of separation with ἐλευθερίαν]} ἀναλόγῳ{ἀνάλογος|adjective-dative-neuter-singular|proportionate [two-termination; with μέρει]} μέρει{μέρος|noun-dative-neuter-singular|part [dative of means]} τῆς πρὸς τὸν ᾅδην{ᾅδης|noun-accusative-masculine-singular|Hades [after πρός]} αὐτοῦ καταβάσεως,{κατάβασις|noun-genitive-feminine-singular|descent [genitive with μέρει]} μᾶλλον{μᾶλλον|adverb|rather [μᾶλλον δέ: or rather]} δὲ τῆς πρὸς τὸν τάφον{τάφος|noun-accusative-masculine-singular|tomb [after πρός]} σωματικῶς{σωματικῶς|adverb|bodily} παραμονῆς{παραμονή|noun-genitive-feminine-singular|remaining [genitive with μέρει]} αὐτοῦ καὶ νεκρώσεως.{νέκρωσις|noun-genitive-feminine-singular|death, being dead [genitive with μέρει; Lang: mortificationis]}",
+   "english": "It seems to me, then, venturing on things beyond thought, that the Lord of all accomplished the resurrection after the third day for this reason: because, the life of men being of a threefold order since we were driven out of our fatherland, those before the Law, those under the Law, and those after them, who have also come to share in the life in grace, it was needful that he who chose to die for the salvation of all should inaugurate for the world a resurrection also on the third day, setting the seal on each portion of the race of its freedom from corruption, by a part proportionate to his descent to Hades, or rather to his bodily remaining in the tomb and his death.",
+   "reasoning": "Δοκεῖ ... μοι governs τὸν ... Δεσπότην ... διαπραγματεύσασθαι. The ὅτιπερ clause has a genitive absolute, τριπλῆς οὔσης τάξεως τῆς ... ζωῆς, explained by the partitive τῶν μὲν ... τῶν δ᾽ ... τῶν δέ, and its main verb is ἐχρῆν with the accusative and infinitive τὸν ... ἑλόμενον ... ἐγκαινίσαι. τριήμερον is predicate to τὴν ἀνάστασιν. ἀναλόγῳ μέρει: each of the three days answers to one of the three orders. Confidence probable: τῆς ἐλευθερίαν ... τῆς φθορᾶς may be 'freedom from corruption', as taken here, or the genitive may depend on ἐπισφραγίζοντα; and μετὰ τρίτην ἡμέραν is rendered literally, though the author means the third day.",
+   "notes": [
+    [
+     "scripture",
+     "The expulsion from the fatherland is Genesis 3:23-24; the three ages before the Law, under the Law and under grace follow Romans 5:13-14 and 6:14; the freedom from the bondage of corruption, Romans 8:21. These are allusions."
+    ],
+    [
+     "textual",
+     "The draft had οἵ with the acute and ἐλόμενον with the smooth breathing (n376 flags, words 167 and 180). The plate does not clearly show either at full resolution; the draft takes the relative οἳ and the attested ἑλόμενον."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:744C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Εἰ δέ τῳ{τις|pronoun-dative-masculine-singular|to anyone [enclitic, the old form τῳ]} φίλον{φίλος|adjective-nominative-neuter-singular|pleasing [predicate, ἐστί understood; Lang: placeat]} καὶ τὴν οἷον τοῦ γένους{γένος|noun-genitive-neuter-singular|race [genitive with ἀναστοιχείωσιν]} ἀναστοιχείωσιν{ἀναστοιχείωσις|noun-accusative-feminine-singular|re-composition from the elements [object of ἄγειν; Lang: in principia elementaque sua resolutionem]} καὶ ἀνάστασιν{ἀνάστασις|noun-accusative-feminine-singular|resurrection [second object of ἄγειν]} εἰς αἰτίαν{αἰτία|noun-accusative-feminine-singular|cause [εἰς αἰτίαν ἄγειν: to adduce as the cause]} ἄγειν τῆς δεσποτικῆς{δεσποτικός|adjective-genitive-feminine-singular|of the Lord [with ἀναστάσεως; Lang: Dominicae]} ἀναστάσεως,{ἀνάστασις|noun-genitive-feminine-singular|resurrection [genitive with αἰτίαν]} καὶ διὰ τὸ ταύτην ἐνεργουμένην{ἐνεργέω|participle-present-middle-passive-accusative-feminine-singular|being wrought [agreeing with ταύτην]} ὑπὸ τῆς τελεσιουργοῦ{τελεσιουργός|adjective-genitive-feminine-singular|perfecting, that brings to completion [two-termination; with Τριάδος; Lang: perfectrice]} τῶν ὅλων{ὅλος|adjective-genitive-neuter-plural|all things [substantive with τῶν]} Τριάδος{τριάς|noun-genitive-feminine-singular|Trinity [genitive after ὑπό]} τρισὶ καταλελύσθαι{καταλύω|infinitive-perfect-middle-passive|to have been destroyed [articular infinitive with διὰ τό; subject τὸν θάνατον]} τὸν θάνατον ὑπὸ τοῦ Δεσπότου{δεσπότης|noun-genitive-masculine-singular|Lord [genitive of agent after ὑπό]} τῶν ὅλων{ὅλος|adjective-genitive-neuter-plural|all things [substantive with τῶν]} ἡμέραις, οὐδὲ τὰ παρ᾽ ἡμῶν εἰς τὸ συμφωνεῖν{συμφωνέω|infinitive-present-active|to agree [articular infinitive after εἰς]} ἀντικείσεται·{ἀντίκειμαι|verb-future-middle-indicative-third-person-singular|will stand opposed [Lang: non dissentiet]}",
+   "english": "And if it pleases anyone to adduce as the cause of the Lord's resurrection the re-composition, as it were, of the race from its elements, and its resurrection, and <span class=\"supplied\">to hold</span> that, because this was wrought by the Trinity that perfects all things, death was destroyed by the Lord of all in three days, neither will what is said by us stand opposed to agreeing with it;",
+   "reasoning": "A real conditional: Εἰ with φίλον (ἐστί understood) and the future ἀντικείσεται. φίλον governs two infinitives, ἄγειν and, with an infinitive to be supplied as Lang supplies 'affirmare', the reason given by διὰ τό with the accusative and infinitive ταύτην ἐνεργουμένην, then καταλελύσθαι τὸν θάνατον, the perfect infinitive within the articular construction. τρισὶ ... ἡμέραις is a dative of time spanning the clause. οὐδὲ τὰ παρ᾽ ἡμῶν ... ἀντικείσεται is a litotes: the author's view agrees. Confidence probable: the construction of διὰ τό is loose, and the second infinitive may instead be governed directly by φίλον, 'and to say death was destroyed in three days because ...'; the sense is the same.",
+   "notes": [
+    [
+     "lexical",
+     "ἀναστοιχείωσις, 're-composition from the elements', and the στοιχείωσις of 005 belong to the patristic language of the resurrection as a re-forming of the body from its elements, used for instance by Gregory of Nyssa; the passages were not compared in this draft."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:744C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ὁ γὰρ Λάζαρος{Λάζαρος|noun-nominative-masculine-singular|Lazarus [subject of ἐπανάγεται]} τῆς κοσμικῆς{κοσμικός|adjective-genitive-feminine-singular|cosmic, of the world [with στοιχειώσεως]} στοιχειώσεως{στοιχείωσις|noun-genitive-feminine-singular|composition from the elements [genitive with τύπος]} καὶ παλιγγενεσίας{παλιγγενεσία|noun-genitive-feminine-singular|regeneration [genitive with τύπος]} ὢν{εἰμί|participle-present-active-nominative-masculine-singular|being [agreeing with Λάζαρος]} τύπος,{τύπος|noun-nominative-masculine-singular|type [predicate with ὤν]} εἰς τὴν ἐπίκηρον{ἐπίκηρος|adjective-accusative-feminine-singular|perishable [two-termination; with τάξιν; Lang: morti obnoxium]} αὖθις{αὖθις|adverb|again} ἐπανάγεται{ἐπανάγω|verb-present-middle-passive-indicative-third-person-singular|is brought back [passive; historic present; Lang: restituitur]} τάξιν,{τάξις|noun-accusative-feminine-singular|order [after εἰς]} ἣν ἐν στοιχειώδεσιν{στοιχειώδης|adjective-dative-feminine-plural|elemental [with ἀρχαῖς]} ἰσαρίθμοις{ἰσάριθμος|adjective-dative-feminine-plural|equal in number [two-termination; with ἀρχαῖς; Lang: eodem numero]} ἀρχαῖς αὐτὸς διετάξατο.{διατάσσω|verb-aorist-middle-indicative-third-person-singular|had arranged, ordered}",
+   "english": "For Lazarus, being a type of the composition of the world from its elements and of its regeneration, is brought back again into the perishable order, which he himself had arranged in elemental principles equal in number.",
+   "reasoning": "γάρ gives the ground of 004's agreement. Λάζαρος ... ὢν τύπος is the subject, with the two genitives of what he is a type of; ἐπανάγεται is a historic present passive. The relative ἥν takes up τάξιν; αὐτός is Christ, as Lang supplies ('ipse Christus'), though the Greek leaves him unnamed. ἰσαρίθμοις: the elements are equal in number to the days of Lazarus in the tomb. Confidence probable: the comparison is implied, not stated; the four days and the four elements are the likely reading, and Lang's Latin, which adds a 'corruptionis' and a 'resolutionis', seems to have read a fuller text.",
+   "notes": [
+    [
+     "scripture",
+     "Lazarus four days in the tomb, John 11:17 and 11:39; the regeneration, Matthew 19:28 (ἐν τῇ παλιγγενεσίᾳ)."
+    ],
+    [
+     "latin",
+     "Lang renders the genitives as 'mundanae corruptionis elementarisque resolutionis ac regenerationis typus', with more terms than the Greek printed beside it; the English follows the Greek."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:744C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Μετὰ δὲ μʹ{μʹ|numeral|forty [with ἡμέρας]} ἡμέρας τὴν πρὸς οὐρανὸν ἄνεισι{ἄνειμι|verb-present-active-indicative-third-person-singular|goes up [compound of εἶμι; with the cognate τὴν ... ἄνοδον understood; Lang: revertitur]} καὶ θρόνον τὸν πατρικὸν,{πατρικός|adjective-accusative-masculine-singular|of the Father [with θρόνον; Lang: paternumque]} ἐπεί{ἐπεί|conjunction|since [acute before the enclitic]} τοί{τοι|particle|indeed [accented before the enclitic γε]} γε καὶ ὁ νόμος τύπος{τύπος|noun-nominative-masculine-singular|type [predicate with ὤν]} ὢν{εἰμί|participle-present-active-nominative-masculine-singular|being [agreeing with ὁ νόμος]} τῶν μελλόντων{μέλλω|participle-present-active-genitive-neuter-plural|things to come [substantive with τῶν]} τοῖς ἐκ φθορᾶς{φθορά|noun-genitive-feminine-singular|corruption [genitive after ἐκ]} τικτομένοις,{τίκτω|participle-present-middle-passive-dative-masculine-plural|those born [substantive with τοῖς; dative with ἐχαρίζετο]} διὰ τοῦ ἀριθμοῦ{ἀριθμός|noun-genitive-masculine-singular|number [genitive after διά]} τούτου, ὥσπερ{ὥσπερ|adverb|as if} ἱεροῦ{ἱερός|adjective-genitive-masculine-singular|sacred [with εἰσαγωγέως]} εἰσαγωγέως,{εἰσαγωγεύς|noun-genitive-masculine-singular|usher, one who leads in [in apposition to ἀριθμοῦ]} τὴν πρὸς τὸ ἅγιον ἐχαρίζετο{χαρίζομαι|verb-imperfect-middle-indicative-third-person-singular|granted [deponent; Lang: permittit]} εἴσοδον.{εἴσοδος|noun-accusative-feminine-singular|entrance [object of ἐχαρίζετο; Lang: ingressum]}",
+   "english": "And after forty days he goes up <span class=\"supplied\">the ascent</span> to heaven and to the Father's throne, since indeed the Law too, being a type of the things to come, granted to those born of corruption, through this number as through a sacred usher, the entrance to the holy place.",
+   "reasoning": "τὴν πρὸς οὐρανὸν is a cognate accusative with ἄνοδον understood from the title, and θρόνον τὸν πατρικόν is a second object of πρός. ἐπεί gives the reason; ὁ νόμος τύπος ὢν τῶν μελλόντων is its subject, ἐχαρίζετο its verb, τοῖς ... τικτομένοις the dative of those to whom entrance was granted, and τὴν ... εἴσοδον, enclosing πρὸς τὸ ἅγιον, the object.",
+   "notes": [
+    [
+     "scripture",
+     "The Law of the forty days of purification after the birth of a male child, before which the mother may not come into the sanctuary, is Leviticus 12:2-4; the presentation in the Temple at its end, Luke 2:22. The Law as a shadow of the things to come is Hebrews 10:1."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:744D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Διά τοι{τοι|particle|indeed} τοῦτο, καὶ νῦν πρωτότοκος{πρωτότοκος|adjective-nominative-masculine-singular|firstborn [two-termination; predicate with γενόμενος]} ἐκ νεκρῶν γενόμενος{γίνομαι|participle-aorist-middle-nominative-masculine-singular|having become [agreeing with ὁ Χριστός]} ὁ Χριστὸς, καὶ τὴν ἀφθαρσίαν{ἀφθαρσία|noun-accusative-feminine-singular|incorruption [object of καινίσας]} καινίσας{καινίζω|participle-aorist-active-nominative-masculine-singular|having renewed} τῷ πλάσματι,{πλάσμα|noun-dative-neuter-singular|what was moulded, the creature [dative of advantage]} πρὸς τὸ ὑπερουράνιον{ὑπερουράνιος|adjective-accusative-neuter-singular|above the heavens [two-termination; with ἅγιον]} καὶ ἀχειροποίητον{ἀχειροποίητος|adjective-accusative-neuter-singular|not made with hands [two-termination; with ἅγιον]} καὶ πάντων ἱερῶν{ἱερός|adjective-genitive-neuter-plural|holy things [substantive; genitive of comparison]} ἱερώτερον{ἱερός|adjective-accusative-neuter-singular|holier [comparative; with ἅγιον]} αὐτοῦ ἅγιον τῶν ἁγίων φαιδρῶς{φαιδρῶς|adverb|splendidly, joyfully [Lang: splendide ac magnifice]} εἰσελαύνων,{εἰσελαύνω|participle-present-active-nominative-masculine-singular|driving in, entering [agreeing with ὁ Χριστός; Lang: contendens]} ἀναλαμβάνεται.{ἀναλαμβάνω|verb-present-middle-passive-indicative-third-person-singular|is taken up [passive; Lang: recipitur]}",
+   "english": "For this very reason, now also Christ, having become firstborn from the dead and having renewed incorruption for what he had moulded, is taken up, entering splendidly into his own Holy of Holies, which is above the heavens, not made with hands, and holier than all holy things.",
+   "reasoning": "Διά τοι τοῦτο draws the conclusion of 006: the Law's forty days are fulfilled in Christ. ὁ Χριστός is the subject of ἀναλαμβάνεται, with three participles, γενόμενος and καινίσας aorist and εἰσελαύνων present. πρὸς τὸ ... ἅγιον τῶν ἁγίων is enclosed by three attributes, ὑπερουράνιον, ἀχειροποίητον and the comparative ἱερώτερον with the genitive of comparison πάντων ἱερῶν; αὐτοῦ is possessive.",
+   "notes": [
+    [
+     "scripture",
+     "Firstborn from the dead, Colossians 1:18 (πρωτότοκος ἐκ τῶν νεκρῶν) and Revelation 1:5; the holy place not made with hands into which Christ entered, Hebrews 9:11-12 and 9:24."
+    ],
+    [
+     "latin",
+     "Lang's footnote at 'primogenitus ex mortuis factus Christus' quotes Irenaeus, Against Heresies, book 4, on the firstborn of the dead as the beginning of life; it was not checked against an edition."
+    ]
+   ]
+  }
+ ]
+}

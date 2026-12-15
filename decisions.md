@@ -1130,3 +1130,13 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - ἐπιδημία enters the glossary as "sojourn", the verb ἐπιδημέω as "come to sojourn"; οὐσιωδῶς and οὐσιώδης are "in essence".
 - The source note on Gregory of Nazianzus, Oration 41, is from memory and marked as not compared word for word.
 - Known forms added: ἡμέρᾳ, ἡμέρας, ἡμέρα, ἔχει, ἐκείνης, ἐκείνη, ἄλλος, ἄλλο, ἀποστόλοις, πνεῦμα, πνεύματος, ἐστιν, οὐδέν, ζωῆς, ἔργον, ἑαυτήν, νυκτός, ὀφθαλμοῖς, τρίτη.
+
+## 2026-12-14 — n376 (chapter 37, sentences 000–007)
+
+- The heading ΚΕΦΑΛ. ΛΖʹ stands at 744A on n376, below the last lines of chapter 36; the chapter closes at 744D and chapter 38 opens at 745A on n377. Margin letters: B at «τοῖς ἀποστόλοις ἐπιδημεῖ», C at «μέρει τῆς πρὸς τὸν ᾅδην», D at «τὸ ἅγιον ἐχαρίζετο εἴσοδον. Διά τοι τοῦτο», read from the IIIF image since the column crop cuts the margin.
+- τοιούτοι with a comma (001) is kept as the plate clearly prints it, with a textual note; the second OCR's τοιούτοις and Lang's Latin give the sense translated.
+- Taken where the plate is not clear: ἁρμονίᾳ (002; draft ἀρμονίᾳ), οἳ (003; draft οἵ), ἑλόμενον (003; draft ἐλόμενον), εἰκῇ (002), and τριήμερος and λόγῳ in the title. Migne's grave before a comma is kept in εἰκὸς (002) and Χριστὸς (007); the acute before an enclitic in ἐπεί τοί γε and Διά τοι.
+- The letter numeral μʹ replaces the draft's μ᾽ (006).
+- Lang's Latin for 005 has more terms than the Greek; a latin note records it. His footnote at 007 quotes Irenaeus and was not checked against an edition. The OCR dropped most of the Latin of 006-007, which was read from the IIIF image.
+- Names: Λάζαρος is entered.
+- Known forms added: οὐρανούς, οὐρανόν, τίνος, νόμου, νόμον, νόμος, χάριτι, κόσμῳ, θάνατον, νεκρῶν, δοκεῖ, θρόνον, ἀρχαῖς, ἄγειν, ἅγιον, ἡμέραις, τρισί, οἷον, ἀφ᾽, μηδ᾽.
