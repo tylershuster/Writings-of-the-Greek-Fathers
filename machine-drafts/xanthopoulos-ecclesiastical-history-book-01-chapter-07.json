@@ -1,0 +1,174 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 7,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.7",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 7",
+ "description": "Patrologia Graeca 145, columns 652A-653A. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n330-n331). This chapter is complete: it holds the chapter heading and all thirteen sentences, 000-012. The chapter runs to roughly 392 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:652A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ τῶν ἁγίων Ἰωακεὶμ{Ἰωακείμ|noun-genitive-masculine-singular|of Joachim [genitive with τῶν ἁγίων]} καὶ Ἄννης{Ἄννα|noun-genitive-feminine-singular|of Anna [genitive with τῶν ἁγίων]}· καὶ περὶ τῆς γεννήσεως{γέννησις|noun-genitive-feminine-singular|of birth [genitive with τῆς]} καὶ ἀνατροφῆς{ἀνατροφή|noun-genitive-feminine-singular|of upbringing [genitive parallel with γεννήσεως]} τῆς ὑπεραγίας{ὑπεράγιος|adjective-genitive-feminine-singular|most holy [agreeing with Θεοτόκου]} Θεοτόκου{Θεοτόκος|noun-genitive-feminine-singular|of the God-bearing [genitive; the bearer of God]} ἐν τῷ ναῷ{ναός|noun-dative-masculine-singular|in the temple [dative with ἐν]}. καὶ ὡς ἐμνηστεύθη{μνηστεύω|verb-aorist-passive-indicative-third-person-singular|she was betrothed [aorist passive; ὡς clause]} τῷ Ἰωσήφ{Ἰωσήφ|noun-dative-masculine-singular|to Joseph [dative with ἐμνηστεύθη]}.",
+   "english": "Concerning the holy Joachim and Anna; and concerning the birth and upbringing of the all-holy Theotokos in the temple. And how she was betrothed to Joseph.",
+   "reasoning": "Title of the chapter. Περὶ with the genitives Ἰωακείμ and Ἄννης, appositional to τῶν ἁγίων; περὶ with the genitives γεννήσεως and ἀνατροφῆς depending on ἁγίων? no, on Θεοτόκου: concerning the birth and upbringing of the Theotokos; ἐμνηστεύθη aorist passive, subject the Virgin, dative τῷ Ἰωσήφ.",
+   "notes": []
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:652A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ἐπεὶ{ἐπεί|conjunction|since [with the imperfect; sentence opener]} γὰρ ἔμελλε{μέλλω|verb-imperfect-active-indicative-third-person-singular|it was about [imperfect; with the infinitive]} τελεῖσθαι{τελέω|infinitive-present-passive|to be accomplished [present passive infinitive; subject τὸ μυστήριον]} τὸ μέγα καὶ ὑπὲρ φύσιν{φύσις|noun-accusative-feminine-singular|nature [ὑπὲρ φύσιν: above nature]} μυστήριον{μυστήριον|noun-nominative-neuter-singular|mystery [subject of ἔμελλε τελεῖσθαι]}, χρεών{χρεών|adverb|it is necessary [impersonal; with the infinitive]} που{πού|adverb|indeed [softening; χρεών που πάντως]} πάντως{πάντως|adverb|at all [with χρεών]} προηυτρεπίσθαι{εὐτρεπίζω|infinitive-perfect-middle|to be fully prepared [compound with πρό-; perfect middle infinitive; subject σκαῦος]} σκαῦος{σκεῦος|noun-accusative-neuter-singular|vessel [accusative subject of the infinitive; the plate prints σκαῦος; the other printing has σκεῦος; kept as printed]} τὸ χωρῆσον{χωρέω|adjective-accusative-neuter-singular|the containing [the printed form; a defective verbal adjective of χωρέω; appositional to σκαῦος]} δὴ τὸν ἀχώρῆσον{ἀχωρέω|adjective-accusative-masculine-singular|the uncontainable [the plate prints ἀχώρῆσον, a defective form for ἀχώρητον; him who cannot be contained]}. Εὐρέθη{εὑρίσκω|verb-aorist-passive-indicative-third-person-singular|she was found [aorist passive; subject ἡ παρθένος]} τοίνυν{τοίνυν|particle|and so [connecting particle]} ἡ μακαρία{μακάριος|adjective-nominative-feminine-singular|blessed [with ἡ παρθένος]} παρθένος{παρθένος|noun-nominative-feminine-singular|virgin [subject of Εὐρέθη]} Μαρία{Μαρία|noun-nominative-feminine-singular|Mary [appositive; the Semitic form Μαριάμ in 005]}, ὄξιόν{ὄξιος|adjective-nominative-neuter-singular|worthy [neuter with ὄξιόν τι; predicate with κατοικητήριον]} τι καὶ θεοπρεπὲς{θεοπρεπής|adjective-nominative-neuter-singular|befitting God [parallel with ὄξιον]} τοῦ Λόγου κατοικητήριον{κατοικητήριον|noun-nominative-neuter-singular|dwelling-place [in apposition with Μαρία]}, καὶ πρὸ{πρό|preposition|before [πρὸ γενέσεως: before birth]} γενέσεως{γένεσις|noun-genitive-feminine-singular|birth [πρὸ γενέσεως: before birth]} μὲν ἀνατεθειμένη{ἀνατίθημι|participle-perfect-middle-nominative-feminine-singular|having been set apart [perfect middle participle; subject ἡ παρθένος]} Θεῷ, ἐκ μελῶν{μέλος|noun-genitive-neuter-plural|of the limbs [ἐκ μελῶν γηραλέων: from aged limbs]} δὲ γηραλέων{γηραιός|adjective-genitive-neuter-plural|aged [agreeing with μελῶν]} καὶ πόῤῥω{πρόσω|adverb|far [πόῤω τῶν κραμάτων: far from the mixtures]} τῶν τῆς φύσεως{φύσις|noun-genitive-feminine-singular|of nature [genitive with κραμάτων]} κραμάτων{κρᾶμα|noun-genitive-neuter-plural|of the mixtures [genitive; the elements of the body]} οἷά τις καρπὸς{καρπός|noun-nominative-masculine-singular|fruit [οἷά τις καρπός: as it were a fruit]} θεόσδοτος{θεόσδοτος|adjective-nominative-masculine-singular|sent from God [with καρπός]} προηγημένη{προηγέομαι|participle-perfect-middle-nominative-feminine-singular|going before [perfect middle participle; subject ἡ παρθένος]}.",
+   "english": "For since the great mystery above nature was about to be accomplished, a vessel must needs be prepared beforehand to contain him who cannot be contained. And so the blessed virgin Mary was found, a dwelling of the Word worthy and befitting God, set apart for God before birth, and from aged limbs and far removed from the mixtures of nature, as it were a fruit sent down from God, going before.",
+   "reasoning": "ἔμελλε with the present passive infinitive τελεῖσθαι; χρεών impersonal with the perfect middle infinitive προηυτρεπίσθαι and the accusative σκαῦος; τὸ χωρῆσον ... τὸν ἀχώρῆσον is loose: the printed forms are defective verbal adjectives of χωρέω and ἀχωρέω, and Lang understands vas quod eum qui incomprehensibilis est comprehenderet; Εὐρέθη aorist passive, subject ἡ παρθένος; ὄξιόν τι καὶ θεοπρεπὲς, predicate neuters with κατοικητήριον; ἀνατεθειμένη and προηγημένη, perfect middle participles, subject the Virgin; πόῤῥω with the genitive τῶν κραμάτων.",
+   "notes": [
+    [
+     "textual",
+     "σκαῦος is the printing of the plate (n330); the other printing has the attested form σκεῦος. The form is kept as printed."
+    ],
+    [
+     "textual",
+     "ἀχώρῆσον is the printing of the plate (n330), with two accents, a defective form for the attested ἀχώρητον. The form is kept as printed."
+    ],
+    [
+     "source",
+     "The footnote (2) on the plate: 'Mariam Virginem matrem ante Christum Jesum filium ejus natum anno decimo genitam esse. Chronici scriptores memorant.' The chronicle writers record that the blessed Virgin was born ten years before Christ Jesus her son."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:652A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰωὰκεὶμ{Ἰωακείμ|noun-nominative-masculine-singular|Joachim [nominative subject; the plate prints Ἰωὰκεὶμ, a defective form for Ἰωακείμ; kept as printed]} καὶ Ἄννα{Ἄννα|noun-nominative-feminine-singular|Anna [nominative subject]} ἦσαν τοῖς γεννήτορσι{γεννήτωρ|noun-dative-masculine-plural|to the parents [dative of possession; τοῖς γεννήτορσι: to their parents]} τὰ ὀνόματα{ὄνομα|noun-nominative-neuter-plural|names [subject of ἦσαν]}, ἐπίσημοι{ἐπίσημος|adjective-nominative-masculine-plural|noted [predicate with ἦσαν]} μὲν καὶ ἄμφω{ἄμφω|adverb|both [indeclinable; with the two names]} ἐν τῇ κατὰ νόμον ἀκριβεῖ{ἀκριβής|adjective-dative-feminine-singular|exact [agreeing with πολιτείᾳ]} πολιτείᾳ{πολιτεία|noun-dative-feminine-singular|way of life [dative; ἐν τῇ ἀκριβεῖ πολιτείᾳ: in the exact way of life]}, οὐ μὴν δ᾽ ἀλλὰ καὶ ἐν τοῖς πρώτοις{πρῶτος|adjective-dative-masculine-plural|first [with τοῖς πρώτοις καὶ καλλίστοις: among the first and most beautiful]} καὶ καλλίστοις{καλός|adjective-dative-masculine-plural|most beautiful [superlative; with τοῖς]} καὶ τῶν εὖ{εὖ|adverb|well [with γεγονότων: well-born]} γεγονότων συναριθμούμενοι{συναριθμέω|participle-present-middle-nominative-masculine-plural|being numbered [present middle participle; with the names; among the well-born]}.",
+   "english": "Joachim and Anna were the names of the parents, noted both of them in the exact way of life according to the law, and not only that, but also numbered among the first and most beautiful of the well-born.",
+   "reasoning": "ἦσαν with the dative of possession τοῖς γεννήτορσι and the subject τὰ ὀνόματα; ἐπίσημοι predicate; συναριθμούμενοι present middle participle with τῶν εὖ γεγονότων, partitive genitive; κατὰ νόμον, according to the law.",
+   "notes": [
+    [
+     "textual",
+     "Ἰωὰκεὶμ is the printing of the plate (n330), with two accents and a grave before the last syllable, a defective form for Ἰωακείμ; no attested form lies behind it. The form is kept as printed."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:652B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Κατεγήρων{καταγηράσκω|verb-imperfect-active-indicative-third-person-plural|they were grown old [imperfect; 3rd plural, subject Joachim and Anna]} δὲ τὸν βίον{βίος|noun-accusative-masculine-singular|life [accusative of respect; τὸν βίον καταγηράρων: grown old in life]} γονῆς{γονή|noun-genitive-feminine-singular|of offspring [genitive with ἄμοιροι]} ἄμοιροι{ἄμοιρος|adjective-nominative-masculine-plural|childless [predicate; γονῆς ἄμοιροι: without part in offspring]}.",
+   "english": "Now they were grown old in life, without part in offspring.",
+   "reasoning": "Κατεγήρων imperfect, 3rd plural (subject Joachim and Anna; Lang has a plural); τὸν βίον accusative of respect; γονῆς ἄμοιροι predicate, genitive with ἄμοιρος.",
+   "notes": []
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:652B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Πρὸς γὰρ παίδων{παῖς|noun-genitive-masculine-plural|of children [genitive with γονάς]} γονὰς{γονή|noun-accusative-feminine-plural|offspring [accusative after πρός; πρὸς παίδων γονάς: toward the offspring of children]} λιθώδη{λιθώδης|adjective-accusative-feminine-singular|stony [agreeing with μήτραν]} τὴν μήτραν{μήτρα|noun-accusative-feminine-singular|womb [accusative; predicate in sense with προὐβέβλητο]} ἡ Ἄννα{Ἄννα|noun-nominative-feminine-singular|Anna [subject]} προὐβέβλητο{βάλλω|verb-pluperfect-middle-indicative-third-person-singular|it had been cast before [pluperfect middle of βάλλω with the prefix πρό-; the womb had been set before her as stony]}· καὶ ἐπεὶ{ἐπεί|conjunction|since [with the imperfect]} ὡς ἄγονος{ἄγονος|adjective-nominative-feminine-singular|barren [predicate with ἡ Ἄννα]} οὐ τῶν ἴσων{ἴσος|adjective-genitive-feminine-plural|equal [genitive with μετεῖχεν and agreeing with τιμῶν]} μετεῖχεν{μετέχω|verb-imperfect-active-indicative-third-person-singular|she partook [imperfect; with the genitive]} ἐκ νόμου ταῖς μητράσι{μήτηρ|noun-dative-feminine-plural|to the mothers [dative of comparison]} τιμῶν{τιμή|noun-genitive-feminine-plural|honors [genitive object of μετεῖχεν; not the participle of τιμάω]}, κατὰ τὴν τοῦ Σαμουὴλ{Σαμουήλ|noun-genitive-masculine-singular|of Samuel [genitive; ἡ τοῦ Σαμουὴλ μήτηρ, Hannah]} μητέρα καὶ αὕτη ἱκέτις{ἱκέτις|noun-nominative-feminine-singular|suppliant [predicate with ἐγένετο]} ἐγένετο{γίγνομαι|verb-aorist-middle-indicative-third-person-singular|she became [aorist middle]} τοῦ Θεοῦ τῷ νεῷ{ναός|noun-dative-masculine-singular|in the temple [dative with παρεδρεύουσα]} παρεδρεύουσα{παρεδρεύω|participle-present-active-nominative-feminine-singular|attending [present participle; subject αὕτη]} μὴ πόῤῥω{πρόσω|adverb|far [πόῤῥω εἶναι: not to be far]} εἶναι τῶν τοῦ νόμου εὐλογιῶν{εὐλογία|noun-genitive-feminine-plural|blessings [genitive after πόῤῥω; the blessings of the law]}· γενέσθαι{γίγνομαι|infinitive-aorist-middle|to become [aorist middle infinitive; in apposition to the sense of the prayer]} δὲ μήτηρ, καὶ τὸ τικτόμενον{τίκτω|participle-present-middle-accusative-masculine-singular|the one about to be born [present middle participle; substantive neuter]} ἀφιερῶσαι{ἀφιερόω|infinitive-aorist-active|to consecrate [aorist infinitive; parallel with γενέσθαι]} αὐτῷ.",
+   "english": "For Anna's womb had been set before her as stony toward the offspring of children; and since, as being barren, she did not partake of the equal honors from the law that the other mothers had, after the manner of Samuel's mother she too became a suppliant before God, attending upon the temple, that she might not be far from the blessings of the law; and to become a mother, and to consecrate to Him the child that should be born.",
+   "reasoning": "προὐβέβλητο pluperfect middle, with λιθώδη τὴν μήτραν predicate; οὐ τῶν ἴσων μετεῖχεν τιμῶν: μετέχω with the genitive, τῶν ἴσων agreeing with τιμῶν (honors, not the participle of τιμάω), ταῖς μητράσι dative of comparison; κατὰ τὴν τοῦ Σαμουὴλ μητέρα, after the manner of Hannah; παρεδρεύουσα present participle; μὴ πόῤῥω εἶναι, purpose with the infinitive; γενέσθαι and ἀφιερῶσαι, two infinitives in apposition to the content of the prayer.",
+   "notes": [
+    [
+     "source",
+     "The parallel of Hannah, mother of Samuel (1 Samuel 1); the plate's footnote (1) gives Josephus for the death of Herod's kindred, not for this; the comparison is with Hannah alone."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:652B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Καὶ δὴ νεύματι{νεῦμα|noun-dative-neuter-singular|signal [dative of means; νεύματι θείῳ: by a divine signal]} θείῳ{θεος|adjective-dative-neuter-singular|divine [agreeing with νεύματι]} δυναμιωθεῖσα{δυναμῶ|participle-aorist-passive-nominative-feminine-singular|having been strengthened [aorist passive participle; subject Ἄννα; the plate prints δυναμιωθεῖσα; the other printing has δυναμωθεῖσα; kept as printed]} πρὸς τὴν χάριν ᾗ ᾔτησεν{αἰτέω|verb-aorist-active-indicative-third-person-singular|she had asked [aorist; ᾗ ᾔτησεν: for the grace she had asked]}, ἐπεὶ{ἐπεί|conjunction|since [with the aorist]} τὸ παδίον{παῖς|noun-nominative-neuter-singular|the child [subject of προέθορεν; the diminutive for παιδίον]} τῶν μητρικῶν{μητρικός|adjective-genitive-masculine-plural|of the mother [agreeing with θαλάμων]} θαλάμων{θάλαμος|noun-genitive-masculine-plural|chambers [genitive]} προέθορεν{θρῴσκω|verb-aorist-active-indicative-third-person-singular|it leapt forth [aorist; compound with πρό-; bare lemma]}, εὐθὺς μὲν αὐτὴν Μαριὰμ{Μαρία|noun-accusative-feminine-singular|Mary [accusative; the Semitic form; she named her Mary]} κατωνόμασε{ὀνομάζω|verb-aorist-active-indicative-third-person-singular|she named [aorist; compound with κατά-; bare lemma]}, τὸ θεόσδοτον{θεόσδοτος|adjective-accusative-neuter-singular|sent from God [substantive neuter; in apposition to the name]} αἰνιττομένη{αἰνίσσομαι|participle-present-middle-nominative-feminine-singular|hinting at [present middle participle; subject Ἄννα]} τῆς χάριτος· ὡς δὲ πόῤῥω{πρόσω|adverb|far [πόῤρως γάλακτος: far from milk]} γάλακτος{γάλα|noun-genitive-neuter-singular|milk [genitive with πόῤω]} ἦν, καὶ ἥκιστά{ἥκιστος|adverb|least [adverbial superlative]} γε θηλῇ{θηλή|noun-dative-feminine-singular|to the breast [dative with προσανέχειν]} προσανέχειν{ἀνέχω|infinitive-present-active|to come near [compound with πρός-; bare lemma; present infinitive]} ἠβούλετο{βούλομαι|verb-imperfect-middle-indicative-third-person-singular|she wished [imperfect middle]}, πληροῖ{πληρόω|verb-present-active-indicative-third-person-singular|she fulfils [present; 3rd singular]} μὲν ἡ γειναμένη{τίκτω|participle-aorist-middle-nominative-feminine-singular|the mother [aorist middle participle; ἡ γειναμένη, Anna; the form for the expected τεκομένη]} τὴν ἐπαγγελίαν{ἐπαγγελία|noun-accusative-feminine-singular|promise [object of πληροῖ]}· καὶ πρὸς τὸν νεὼν{ναός|noun-accusative-masculine-singular|to the temple [accusative after πρός; the form νεὼν for νεών]} ἀνιοῦσα{ἄνειμι|participle-present-active-nominative-feminine-singular|going up [present participle; subject Ἄννα]}, ταύτην ἀφιέρου{ἀφιερόω|verb-imperfect-active-indicative-third-person-singular|she offered [imperfect; object ταύτην = Mary]} Θεῷ κατὰ τὴν ὑπόσχεσιν{ὑπόσχεσις|noun-accusative-feminine-singular|pledge [accusative after κατά; according to the pledge]}, τρίτον ἤδη τῆς ἡλικίας{ἡλικία|noun-genitive-feminine-singular|of age [genitive; τῆς ἡλικίας ἔτος: the year of age]} ἔτος{ἔτος|noun-accusative-neuter-singular|year [accusative of duration; τρίτον ἔτος: the third year]} ἀνύουσαν{ἀνύω|participle-present-active-accusative-feminine-singular|having finished [present participle; agreeing with ταύτην]}.",
+   "english": "And then, being strengthened by a divine signal for the grace she had asked, since the child had leapt forth from the mother's chambers, Anna named her Mary at once, hinting at the grace sent from God; and when she was far from milk, and least of all she wished to come near the breast, the mother fulfilled the promise; and going up to the temple, she offered this child to God according to the pledge, when she had finished the third year of her age.",
+   "reasoning": "δυναμιωθεῖσα aorist passive participle, subject Ἄννα (the whole sentence keeps Anna as subject: δυναμιωθεῖσα, κατωνόμασε, ἀνιοῦσα, ἀφιέρου all refer to her; ἀνύουσαν is Mary, accusative; γειναμένη is Anna the mother); ᾗ ᾔτησεν relative clause; πόῤῥω with the genitive; ἥκιστά adverb with the imperfect ἠβούλετο; πληροῖ present, 3rd singular; ἀνύουσαν present participle accusative, agreeing with ταύτην.",
+   "notes": [
+    [
+     "textual",
+     "δυναμιωθεῖσα is the printing of the plate (n330); the other printing has the attested form δυναμωθεῖσα. The form is kept as printed."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:652B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οἱ δὲ ἱερεῖς{ἱερεύς|noun-nominative-masculine-plural|the priests [subject]} τέως{τέως|adverb|hitherto [adverb]} μὲν προσίεντο{προσίημι|verb-imperfect-middle-indicative-third-person-plural|they were receiving [imperfect middle; with the accusative]} τὸ ἀνάθημα{ἀνάθημα|noun-accusative-neuter-singular|the offering devoted [object of προσίεντο]}· καὶ ἐν τοῖς ἁγίοις{ἅγιος|adjective-dative-neuter-plural|in the holy (places) [dative; ἐν τοῖς ἁγίοις: in the holy places, the sanctuary]} ἀνατρέφειν{ἀνατρέφω|infinitive-present-active|to bring up [present infinitive; in sense]} τὴν παῖδα{παῖς|noun-accusative-feminine-singular|the child [object in sense; the girl]} δεῖν{δεῖ|verb-present-active-indicative-third-person-singular|it is necessary [impersonal; the plate prints δεῖν; impersonal δεῖ with the infinitive ἀνατρέφειν]} ἔκρινον{κρίνω|verb-imperfect-active-indicative-third-person-plural|they judged [imperfect; 3rd plural]}, καθ᾽ ὁμοιότητα{ὁμοιότης|noun-accusative-feminine-singular|likeness [accusative; καθ᾽ ὁμοιότητα: after the likeness]} τοῦ παλαιοῦ{παλαιός|adjective-genitive-masculine-singular|old [of the old Samuel]} Σαμουήλ{Σαμουήλ|noun-genitive-masculine-singular|of Samuel [genitive]}.",
+   "english": "The priests for their part were receiving the offering devoted; and in the holy places they judged that the child must be brought up, after the likeness of the old Samuel.",
+   "reasoning": "προσίεντο imperfect middle with the accusative; ἔκρινον imperfect, 3rd plural, with the impersonal construction; ἐν τοῖς ἁγίοις, in the sanctuary (Lang, in sacrario); καθ᾽ ὁμοιότητα with the genitive.",
+   "notes": []
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:652C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἦν οὖν τῷ νεῷ{ναός|noun-dative-masculine-singular|to the temple [dative]} θεῖόν{θεος|adjective-nominative-neuter-singular|divine [neuter with τι; predicate with ἦν]} τι χρῆμα{χρῆμα|noun-nominative-neuter-singular|thing [subject of ἦν]} καὶ ἄσυλον{ἄσυλος|adjective-nominative-neuter-singular|inviolable [agreeing with χρῆμα]} τοῖς ἀδύτοις{ἄδυτος|adjective-dative-neuter-plural|to the inaccessible (places) [dative with ἐνδιαιτώμενον; τὰ ἄδυτα: the innermost shrine]} ἐνδιαιτώμενον{ἐνδιαιτάομαι|participle-present-middle-accusative-neuter-singular|dwelling [present middle participle; agreeing with χρῆμα]}.",
+   "english": "Now there was to the temple a thing divine and inviolable, dwelling in the inaccessible places.",
+   "reasoning": "ἦν with the predicate θεῖόν τι καὶ ἄσυλον; τῷ νεῷ dative of reference; τοῖς ἀδύτοις dative with the deponent ἐνδιαιτάομαι; ἐνδιαιτώμενον present middle participle agreeing with χρῆμα.",
+   "notes": []
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:652C",
+   "status": "checked",
+   "confidence": "doubtful",
+   "greek": "Ἐπεὶ{ἐπεί|conjunction|when [with the imperfect]} δ᾽ ηὔξητο{αὐξάνω|verb-imperfect-middle-indicative-third-person-singular|she was growing [imperfect middle; the form identical with the pluperfect]}, συνιόντες{σύνειμι|participle-present-active-nominative-masculine-plural|coming together [present participle; subject οἱ ἱερεῖς]} οἱ ἱερεῖς{ἱερεύς|noun-nominative-masculine-plural|the priests [subject]} ἐν βουλαῖς{βουλή|noun-dative-feminine-plural|counsels [dative; ἐν βουλαῖς ἦσαν: they were in counsel]} ἦσαν, τί ποιήσαντες{ποιέω|participle-aorist-active-nominative-masculine-plural|having done [aorist active participle]} εἰς τὸ ἱερὸν{ἱερός|adjective-accusative-neuter-singular|holy [substantive neuter; εἰς τὸ ἱερόν: into the sanctuary]} ἐκεῖνο σῶμα{σῶμα|noun-accusative-neuter-singular|body [accusative; the girl's body]} μὴ ἂν δόξωσιν{δοκέω|verb-aorist-active-subjunctive-third-person-plural|they might be thought [aorist subjunctive with μὴ ἄν]} ἀμαρτεῖν{ἁμαρτάνω|infinitive-aorist-active|to sin [aorist infinitive; after δόξωσιν]}·",
+   "english": "When she was growing, the priests coming together were in counsel, what, having done, they might not be thought to sin in respect of that body in that sanctuary;",
+   "reasoning": "ηὔξητο imperfect middle, 'she was growing'; συνιόντες present participle; the syntax of τί ποιήσαντες ... μὴ ἂν δόξωσιν ἀμαρτεῖν is loose: the priests deliberate what they should do, that they might not be thought to sin in respect of the girl's body brought into the sanctuary; μὴ ἄν with the aorist subjunctive δόξωσιν and the aorist infinitive ἀμαρτεῖν.",
+   "notes": [
+    [
+     "textual",
+     "ἀμαρτεῖν is the printing of the plate (n330); no attested form lies behind it. The form is kept as printed."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:652C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ἱεροσυλεῖν{ἱεροσυλέω|infinitive-present-active|to commit sacrilege [present infinitive; subject in sense]} γὰρ ἄντικρυς{ἄντικρυς|adverb|plainly [adverb]} ἐνομίζετο{νομίζω|verb-imperfect-middle-indicative-third-person-singular|it was thought [imperfect middle]}, εἴ γε καὶ ταύτην ἀνδρὶ{ἀνήρ|noun-dative-masculine-singular|to a man [dative with παραδοῖεν]} παραδοῖεν{παραδίδωμι|verb-aorist-active-subjunctive-third-person-plural|they should hand over [aorist subjunctive with εἴ γε]}, καὶ νόμῳ γάμου{γάμος|noun-genitive-masculine-singular|of marriage [genitive with νόμῳ; by the law of marriage]} καταδουλώσωσι{καταδουλόω|verb-aorist-active-subjunctive-third-person-plural|they should enslave [aorist subjunctive, parallel with παραδοῖεν]}, καθάπαξ{καθάπαξ|adverb|once for all [adverb]} ἀφιερωθεῖσαν{ἀφιερόω|participle-aorist-passive-accusative-feminine-singular|having been consecrated [aorist passive participle; object ταύτην]} Θεῷ.",
+   "english": "for to commit sacrilege was thought plainly, if indeed they should also hand over this one to a man, and enslave her by the law of marriage, she who had been consecrated to God once for all.",
+   "reasoning": "ἱεροσυλεῖν present infinitive, subject in sense, with ἐνομίζετο imperfect middle; εἴ γε with the aorist subjunctives παραδοῖεν and καταδουλώσωσι; ἀφιερωθεῖσαν aorist passive participle, object ταύτην; the word καταδουλώσωσι is printed across the page break, κατα- on n330 and δουλώσωσι on n331, and is written here as one token.",
+   "notes": []
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:653A",
+   "status": "checked",
+   "confidence": "doubtful",
+   "greek": "Αὖθις{αὖθις|adverb|again, then [adverb]} δὲ γυναῖκα{γυνή|noun-accusative-feminine-singular|a woman [accusative; predicate with ἔχουσαν]} ὥραν{ὥρα|noun-accusative-feminine-singular|look, season [accusative; ὥραν φύσεως: the look of nature]} ἤδη φύσεως{φύσις|noun-genitive-feminine-singular|of nature [genitive]} ἔχουσαν{ἔχω|participle-present-active-accusative-feminine-singular|having [present participle; the girl, understood]}, ἐντὸς{ἐντός|preposition|within [with the genitive]} τῶν ἱερῶν{ἱερός|adjective-genitive-neuter-plural|of the holy (palaces) [agreeing with ἀνακτόρων]} ἀνακτόρων{ἀνάκτορον|noun-genitive-neuter-plural|of the palaces [genitive; τὰ ἱερὰ ἀνάκτορα: the sacred palaces, the inner courts of the temple]} περιπολεῖν{περιπολέω|infinitive-present-active|to walk about [present infinitive; subject in sense]}, οὔτ᾽{οὔτε|conjunction|not [οὔτε with the following clause; the sense, they thought it not]} ἐφειμένον{ἐφίημι|participle-perfect-middle-accusative-masculine-singular|permitting [the form is loose; taken as a perfect middle participle; the sense per Lang, they thought it not permitted by the law]} τῷ νόμῳ δεῖν{δεῖ|verb-present-active-indicative-third-person-singular|it is necessary [impersonal]} ᾤοντο{οἴομαι|verb-imperfect-middle-indicative-third-person-plural|they thought [imperfect middle deponent]}·",
+   "english": "Again, having now the look of a woman, to walk about within the sacred palaces they thought neither permitted by the law;",
+   "reasoning": "γυναῖκα ὥραν ἤδη φύσεως ἔχουσαν, accusative and participle, the girl having now the look of a woman; ἐντός with the genitive; the clause οὔτ᾽ ἐφειμένον τῷ νόμῳ δεῖν ντο is loose: Lang, nec permissum lege putabant, 'they thought it not permitted by the law'; ἐφειμένον taken as a perfect middle participle; δεῖν impersonal; ᾤοντο imperfect middle deponent.",
+   "notes": []
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:653A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "καὶ ἅμα{ἅμα|adverb|at the same time [adverb]} τῷ πράγματι{πρᾶγμα|noun-dative-neuter-singular|matter [dative; τῷ πράγματι: in this matter]} τὸ σεμνὸν{σεμνός|adjective-nominative-neuter-singular|the reverend [substantive neuter; τὸ σεμνόν: what is reverend, decency]} οὐ προσῆν{πρόσειμι|verb-imperfect-active-indicative-third-person-singular|it did not belong [imperfect; οὐ προσῆν: it did not befit]}.",
+   "english": "and at the same time, in this matter, what is reverend did not befit.",
+   "reasoning": "τῷ πράγματι dative; τὸ σεμνὸν substantive neuter, subject of προσῆν; οὐ προσῆν, it did not befit; Lang, nec ren-/salis honestam et decoram esse videbant, with the printed word ren-salis a misprint, the sense one of what is reverend and seemly.",
+   "notes": []
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:653A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Πολλὰ{πολύς|adjective-accusative-neuter-plural|much [adverbial accusative with διασκοπουμένοις]} τοιγαροῦν{τοιγάρ|adverb|therefore [adverb]} καὶ πολλάκις{πολλάκις|adverb|often [adverb]} περὶ τούτου διασκοπουμένοις{διασκοπέω|participle-present-middle-dative-masculine-plural|being deliberated [present middle participle; dative absolute, the priests understood]}, γίνεταί{γίγνομαι|verb-present-middle-indicative-third-person-singular|comes [present middle deponent]} τις θεόθεν{θεόθεν|adverb|from God [adverb]} ἐπισκοπὴ{ἐπισκοπή|noun-nominative-feminine-singular|providential care [subject of γίνεταί]}, ἐνί{ἐν|preposition|to [with the dative; ἐνί τινι: to one of them]} τινι τῶν περὶ τὸ ἱερὸν{ἱερός|adjective-accusative-neuter-singular|holy [substantive neuter; τὸ ἱερόν: the temple]} μνηστείας{μνηστεία|noun-genitive-feminine-singular|of betrothal [genitive]} ὀνόματι{ὄνομα|noun-dative-neuter-singular|in the name [dative; ὀνόματι δοῦναι: to give in the name of]} δοῦναι{δίδωμι|infinitive-aorist-active|to give [aorist infinitive; epexegetical of ἐπισκοπή]} τὴν παῖδα{παῖς|noun-accusative-feminine-singular|the girl [object of δοῦναι]}· ἐκεῖνον δ᾽ εἶναι τοιοῦτον{τοιοῦτος|pronoun-accusative-masculine-singular|such [predicate with εἶναι]}, οἷον πρὸς φυλακὴν{φυλακή|noun-accusative-feminine-singular|keeping [accusative; πρὸς φυλακήν: for the keeping of]} τῆς παρθενίας{παρθενία|noun-genitive-feminine-singular|of virginity [genitive]} δεξιῶς{δεξιῶς|adverb|fitly [adverb]} ἔχειν{ἔχω|infinitive-present-active|to handle [present infinitive]}. Οὐκ ἄλλος τοίνυν{τοίνυν|particle|therefore [connecting particle]} τοῦ Ἰωσὴφ{Ἰωσήφ|noun-genitive-masculine-singular|of Joseph [genitive]} ἐδόκει{δοκέω|verb-imperfect-active-indicative-third-person-singular|it seemed [imperfect]} ἁρμόδιος{ἁρμόδιος|adjective-nominative-masculine-singular|fitting [predicate]} πρὸς τῆς μνηστείας{μνηστεία|noun-genitive-feminine-singular|of betrothal [genitive]} μόνης{μόνος|adjective-genitive-feminine-singular|alone [with τῆς μνηστείας; the union of betrothal alone]} συνάφειαν{συνάφεια|noun-accusative-feminine-singular|union [object; πρὸς συνάφειαν: for union]}, προσήκων{προσήκω|participle-present-active-nominative-masculine-singular|belonging [present participle; in sense with ἁρμόδιος]} τε κατὰ γένος{γένος|noun-accusative-neuter-singular|race [accusative after κατά; κατὰ γένος: according to race]} αὐτῇ{αὐτός|pronoun-dative-feminine-singular|to her [dative]}· τῆς γὰρ αὐτῆς{αὐτός|pronoun-genitive-feminine-singular|same [with τῆς φυλῆς: of the same tribe]} φυλῆς{φυλή|noun-genitive-feminine-singular|tribe [genitive]} ἦν, καὶ ἄλλως γήρᾳ{γῆρας|noun-dative-neuter-singular|old age [dative; γήρᾳ καὶ σεμνῇ πολιτείᾳ: by age and venerable life]} καὶ σεμνῇ{σεμνός|adjective-dative-feminine-singular|venerable [agreeing with πολιτείᾳ]} πολιτείᾳ{πολιτεία|noun-dative-feminine-singular|way of life [dative]} ἐκ πολλοῦ τὸ ἀξιόπιστον{ἀξιόπιστος|adjective-accusative-neuter-singular|trustworthy [substantive neuter; τὸ ἀξιόπιστον: the character worthy of trust]} εἰληφώς{λαμβάνω|participle-perfect-active-nominative-masculine-singular|having received [perfect active participle; Joseph understood]}.",
+   "english": "Much then and often having been deliberated about this, there comes a providential care from God, that to one of those about the temple the girl should be given in the name of betrothal; and that he should be such as to keep her virginity fitly. No other therefore than Joseph seemed fitting for the union of the betrothal alone, and belonging to her by race; for he was of the same tribe, and besides, by age and by a venerable way of life, he had long taken the character of trustworthiness.",
+   "reasoning": "διασκοπουμένοις dative absolute, the priests understood; γίνεταί τις ἐπισκοπή, a providential care comes; ἐνί τινι dative of the person; δοῦναι epexegetical aorist infinitive; ἁρμόδιος predicate with the genitive τοῦ Ἰωσήφ (the person with ἐδόκει); μόνης taken with the union, 'the union of betrothal alone'; προσήκων and εἰληφώς participles, Joseph understood; τὸ ἀξιόπιστον positive, 'the character worthy of trust'.",
+   "notes": []
+  }
+ ]
+}

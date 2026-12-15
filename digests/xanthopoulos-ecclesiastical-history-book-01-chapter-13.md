@@ -4,7 +4,7 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-145 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+140 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -19,7 +19,6 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | Βηθλεεμίτης | 002 |
 | ἀφοσιόω | 002 |
 | ἀπογραφή | 002 |
-| τέως | 002 |
 | ἀμφότερος | 002 |
 | πορισμός | 002 |
 | εἰκάζω | 002 |
@@ -61,7 +60,6 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | καταφανής | 008 |
 | σχολάζω | 008 |
 | ἐπιτέλλω | 009 |
-| ἅμα | 009 |
 | ἄπορος | 010 |
 | θέα | 010 |
 | ἐκδαπανάω | 010 |
@@ -123,7 +121,6 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | στηρίζω | 023 |
 | ἀκίνητος | 023 |
 | ἐνταῦθα | 023 |
-| πρόσω | 023 |
 | εἴσω | 024 |
 | κατασπάζομαι | 024 |
 | καλύβη | 024 |
@@ -133,7 +130,6 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | διάλλομαι | 025 |
 | συνίημι | 025 |
 | δεξίωσις | 025 |
-| προσίημι | 025 |
 | δηλόω | 025 |
 | χρυσός | 026 |
 | λίβανος | 026 |
@@ -144,7 +140,6 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | διανυκτερεύω | 027 |
 | οἰκείωσις | 027 |
 | θηράω | 027 |
-| μνηστεύω | 027 |
 | βάσκανος | 028 |
 | παρατρέχω | 028 |
 | ἐπαναστρέφω | 028 |
@@ -156,7 +151,7 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 
 ## New forms
 
-95 forms of lemmas met in an earlier chapter are met here for the first time.
+93 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -172,7 +167,6 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | ὥς | ὡς | 002 |
 | ἐνιαυτῶν | ἐνιαυτός | 003 |
 | διατριβούσης | διατρίβω | 003 |
-| γεννήσεως | γέννησις | 003 |
 | ἀκριβέστερον | ἀκριβής | 003 |
 | Σοφοὶ | σοφός | 004 |
 | κράτει | κράτος | 004 |
@@ -183,7 +177,6 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | γένεσιν | γένεσις | 007 |
 | φασι | φημί | 007 |
 | σύστασιν | σύστασις | 007 |
-| τοιοῦτον | τοιοῦτος | 008 |
 | ξένον | ξένος | 008 |
 | ταῦτ’ | οὗτος | 009 |
 | ἀλλ’ | ἀλλά | 009 |
@@ -223,16 +216,15 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | ἡγησόμενον | ἡγέομαι | 018 |
 | κεινὸς | καινός | 019 |
 | Μάγοις | μάγος | 020 |
-| τικτόμενον | τίκτω | 020 |
 | εὑρόντας | εὑρίσκω | 020 |
 | σφᾶς | σφεῖς | 020 |
 | ἰοῦσιν | εἶμι | 022 |
 | φθάσας | φθάνω | 023 |
 | ἔστη | ἵστημι | 023 |
-| μήτηρ | μήτηρ | 023 |
 | ἔμενεν | μένω | 023 |
 | ζητούμενον | ζητέω | 023 |
 | οἰηθέντες | οἴομαι | 023 |
+| πρόσω | πρόσω | 023 |
 | ἰέναι | εἶμι | 023 |
 | ἔστησαν | ἵστημι | 023 |
 | γεγόνασι | γίνομαι | 024 |
@@ -241,11 +233,12 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | τἆλλα | ἄλλος | 024 |
 | οὐδεμίαν | οὐδείς | 024 |
 | ἀπολιπόντας | ἀπολείπω | 024 |
-| ἡλικίας | ἡλικία | 025 |
+| προσίετο | προσίημι | 025 |
 | δῶρα | δῶρον | 025 |
 | ἐβούλετο | βούλομαι | 026 |
 | τετιμηκότες | τιμάω | 027 |
 | ἔκριναν | κρίνω | 027 |
+| μνηστευόμενοι | μνηστεύω | 027 |
 | Κατ’ | κατά | 028 |
 | ὁδηγοῦντος | ὁδηγέω | 028 |
 | ἀγγέλου | ἄγγελος | 028 |

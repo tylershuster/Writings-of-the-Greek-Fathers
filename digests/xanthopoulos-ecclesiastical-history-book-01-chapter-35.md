@@ -4,7 +4,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-93 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+91 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -71,7 +71,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | πρόβατον | 016 |
 | ὑπερίστημι | 018 |
 | σταυρός | 018 |
-| αἰνίσσομαι | 019 |
 | γηράω | 019 |
 | ζώννυμι | 019 |
 | ἐκτείνω | 019 |
@@ -89,7 +88,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | παρουσία | 021 |
 | ὁρίζω | 022 |
 | ἀκολούθως | 022 |
-| εὐτρεπίζω | 022 |
 | μέλω | 023 |
 | κἀντεῦθεν | 024 |
 | φήμη | 024 |
@@ -104,7 +102,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 ## New forms
 
-79 forms of lemmas met in an earlier chapter are met here for the first time.
+81 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -161,6 +159,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | βούλοιτο | βούλομαι | 017 |
 | τιθέναι | τίθημι | 017 |
 | δοξάσαι | δοξάζω | 018 |
+| ᾐνίξατο | αἰνίσσομαι | 019 |
 | ἐθέλειν | ἐθέλω | 019 |
 | χεῖρας | χείρ | 019 |
 | ἄγεσθαι | ἄγω | 019 |
@@ -180,6 +179,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | δευτέρᾳ | δεύτερος | 021 |
 | σέ | σύ | 021 |
 | ἐμοὶ | ἐγώ | 022 |
+| εὐτρεπίζου | εὐτρεπίζω | 022 |
 | κατιδεῖν | καθοράω | 024 |
 | εἶπεν | λέγω | 025 |
 | Θεομήτορι | Θεομήτωρ | 026 |
