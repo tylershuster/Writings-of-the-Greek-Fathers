@@ -578,6 +578,12 @@ def compare_page(arguments, page, directory, vote=False):
             for (name, source_words), reading in zip(sources, readings):
                 row[name] = reading or ""
             rows.append(row)
+    # A character from another script, often one that looks like ἢ or ἣ, is not a Greek word and so has
+    # no row above; the flags are the only list a later stage reads.
+    strays = unexpected_characters(text)
+    for line, character in strays:
+        rows.append({"word": character, "problem": f"unexpected character U+{ord(character):04X} on line {line}; "
+                                                   "write the Greek the image shows"})
     flags_path = directory / f"n{page}-flags.tsv"
     with flags_path.open("w", encoding="utf-8", newline="") as flags:
         writer = csv.DictWriter(flags, ["number", "word", "reading", "second_ocr", "problem", "image"],
@@ -590,7 +596,7 @@ def compare_page(arguments, page, directory, vote=False):
     unchecked = "" if sources else "; with no OCR to compare, every word needs checking"
     print(f"n{page}: {taken}{len(rows)} of {len(words)} words to check against the image, {unattested} of them "
           f"neither parsed nor attested, listed in {flags_path}{unchecked}", flush=True)
-    return 0
+    return len(strays)
 
 
 def correct_page(arguments, page, directory):
