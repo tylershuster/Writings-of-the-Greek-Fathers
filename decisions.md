@@ -1103,3 +1103,12 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - The chapter 7–12 page drafts (n330–n338) were read against the plates: about 60
   words corrected, and the stray `ᢂ` and `ᣞ` the correcting model wrote for ἢ and
   ἣ replaced. `tools/transcribe_page.py` now lists such characters in the flags.
+
+## 2026-12-14 — n378–n379 (chapter 40, sentences 000–014)
+
+- Book 1 is taken from both ends: chapter 7 onward in the main checkout, chapter 40 backward on the branch `ecclesiastical-history-book-01-chapter-40`. Each session adds its own rows to the shared tables.
+- The n379 draft is cut at the right edge of the column, and the chapter's last Greek line runs past it: the plate prints κόσμου μὲν ἔτος ͵εφλθʹ, ἀπὸ δὲ τῆς θείας τοῦ Κυρίου γεννήσεως τρίτον πρὸς τοῖς τριάκοντα, and the draft stopped at τοῦ. The words were read at archive.org's IIIF service and stand in the chapter. A page whose last line is set wider than the column will lose words the same way, so the end of each column draft should be checked against the archive OCR.
+- Readings corrected from the plates: σπιθαμῶν (002, the draft σπιθμῶν, the plate σπιθα-|μῶν), ἡλικίαν (002, the draft a smooth breathing), ͵εφλθʹ and λʹ (012, 014, the draft ρφλθ᾽ and λ᾽). Attested forms taken where the plate does not clearly show otherwise: οὖλον (002) and ἥμερον (009). ἐπίῤῥιν (004) is kept as printed, with a textual note.
+- Accepted warnings: θεανδρικός and πανάσπιλος (000, 010) are real Byzantine words that neither Morpheus nor the reference texts attest (πανάσπιλος is in LSJ); ͵εφλθʹ is a numeral and has no accent.
+- Known forms added for lemmas above the threshold: ἰησοῦ, εἶχε, ἤδη, κεφαλῆς, ὀφθαλμούς, ὅσον, μητρί, σαρκός, κόσμου, χείρ, τριῶν, μηδέ, ἑπτά, τρίτον. θεανδρικός is entered in glossary.tsv; the row for Τιβέριος now names both emperors.
+- The source note at 001 does not settle the source of the portrait. Comparing it with the letter to Theophilos and with Epiphanios the Monk is left for revision.

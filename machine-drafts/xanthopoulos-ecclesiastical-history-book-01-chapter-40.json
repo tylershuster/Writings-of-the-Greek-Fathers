@@ -1,0 +1,239 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 40,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.40",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 40",
+ "description": "Patrologia Graeca 145, columns 748C-749B. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n378-n379). This chapter is complete: it holds the chapter heading and all fifteen sentences, 000-014. The chapter runs to roughly 261 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:748C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ τῆς τοῦ Σωτῆρος{Σωτήρ|noun-genitive-masculine-singular|Saviour [genitive with μορφῆς and διαπλάσεως; Lang: Servatoris]} ἡμῶν Ἰησοῦ Χριστοῦ θεανδρικῆς{θεανδρικός|adjective-genitive-feminine-singular|divine-human [with μορφῆς; Lang: divina humanaque]} μορφῆς{μορφή|noun-genitive-feminine-singular|form [genitive after περί; Lang: oris figura]} τε καὶ διαπλάσεως.{διάπλασις|noun-genitive-feminine-singular|shaping, build [genitive after περί; Lang: corporis forma]}",
+   "english": "Concerning the divine-human form and shaping of our Saviour Jesus Christ.",
+   "reasoning": "Chapter title, a περί phrase with no verb. The genitives μορφῆς and διαπλάσεως are joined by τε καί and both governed by περί; θεανδρικῆς stands first and may qualify both; τοῦ Σωτῆρος ἡμῶν Ἰησοῦ Χριστοῦ is enclosed between the article τῆς and its nouns. Lang divides the adjective between the two nouns (divina humanaque oris corporisque figura et forma); the English keeps one adjective for both.",
+   "notes": [
+    [
+     "lexical",
+     "θεανδρικός, 'divine-human', is the term of Ps.-Dionysios the Areopagite (Letter 4, the 'new theandric energy' of Christ). Here it describes the bodily form of the incarnate Word: the portrait that follows is of a body that is the Word's own. Entered in glossary.tsv."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:748C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἡ μέντοι{μέντοι|particle|now, however [resumptive, opening the description; Lang: Porro]} διάπλασις{διάπλασις|noun-nominative-feminine-singular|shaping, build [subject of ἦν; Lang: forma]} τῆς μορφῆς{μορφή|noun-genitive-feminine-singular|form [genitive with διάπλασις; Lang: effigiei]} τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ, ὡς ἐξ ἀρχαίων{ἀρχαῖος|adjective-genitive-masculine-plural|the ancients [substantive after ἐξ; Lang: a veteribus]} παρειλήφαμεν,{παραλαμβάνω|verb-perfect-active-indicative-first-person-plural|we have received [of what is handed down; Lang: accepimus]} τοιάδε{τοιόσδε|adjective-nominative-feminine-singular|of this kind [predicate with ἦν, agreeing with διάπλασις; Lang: talis]} τις, ὡς ἐν τύπῳ{τύπος|noun-dative-masculine-singular|outline [ἐν τύπῳ: in outline; Lang: crassius]} περιλαβεῖν,{περιλαμβάνω|infinitive-aorist-active|to take in, to sum up [ὡς with the infinitive, limiting the statement; Lang: verbis comprehendere]} ἦν.",
+   "english": "Now the shaping of the form of our Lord Jesus Christ, as we have received from the ancients, was something of this kind, to take it in outline.",
+   "reasoning": "Main clause Ἡ διάπλασις ... τοιάδε τις ... ἦν, the verb held to the end. ὡς ἐξ ἀρχαίων παρειλήφαμεν is a comparative clause naming the source only as 'the ancients'. ὡς ἐν τύπῳ περιλαβεῖν is the limiting infinitive ('so to speak in outline'), excusing the brevity of the sketch. τοιάδε τις: the enclitic τις softens the demonstrative, 'something like this'.",
+   "notes": [
+    [
+     "source",
+     "Xanthopoulos names no source beyond 'the ancients'. The portrait belongs to the Byzantine written descriptions of Christ; the nearest parallels known to the drafter are the portrait in the synodal letter to the emperor Theophilos ascribed to John of Damascus (PG 95) and Epiphanios the Monk's portrait of the Virgin, several of whose terms (σιτόχροος, ξανθός, εὐόφθαλμος, ἐπίρρινος) recur in this chapter. Neither was compared word for word in this draft; the comparison is left for revision."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:748C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ὡραῖος{ὡραῖος|adjective-nominative-masculine-singular|comely, beautiful [predicate with ἦν; Lang: Egregio vividoque]} μὲν ἦν τὴν ὄψιν{ὄψις|noun-accusative-feminine-singular|face, appearance [accusative of respect; Lang: vultu]} σφόδρα·{σφόδρα|adverb|exceedingly [with Ὡραῖος]} τὴν γε μὴν ἡλικίαν,{ἡλικία|noun-accusative-feminine-singular|stature [accusative of respect; Lang: Corporis statura]} εἴτουν{εἴτουν|conjunction|or, that is [εἴτ᾽ οὖν written as one word, introducing a gloss on ἡλικίαν]} ἀναδρομὴν{ἀναδρομή|noun-accusative-feminine-singular|upward growth, height [in apposition to ἡλικίαν]} τοῦ σώματος, ἑπτὰ σπιθαμῶν{σπιθαμή|noun-genitive-feminine-plural|spans [genitive of measure with ἦν; Lang: ad palmos]} ἦν τελείων,{τέλειος|adjective-genitive-feminine-plural|full [with σπιθαμῶν; Lang: prorsus]} ἐπίξανθον{ἐπίξανθος|adjective-accusative-feminine-singular|yellowish, tawny [two-termination; predicate with τρίχα; Lang: subflavam]} ἔχων{ἔχω|participle-present-active-nominative-masculine-singular|having [circumstantial participle, subject Christ; Lang: habuit]} τὴν τρίχα{θρίξ|noun-accusative-feminine-singular|hair [object of ἔχων; Lang: Caesariem]} καὶ οὐ πάνυ{πάνυ|adverb|very [οὐ πάνυ: not very]} δασεῖαν,{δασύς|adjective-accusative-feminine-singular|thick [with τρίχα; Lang: densam]} μᾶλλον μὲν οὖν καὶ πρὸς τὸ οὖλον{οὖλος|adjective-accusative-neuter-singular|curly [substantive with τό; πρὸς τὸ οὖλον: towards the curly; Lang: ad crispos]} μετρίως{μετρίως|adverb|moderately [with ἀποκλίνουσαν; Lang: leniter]} πως{πως|particle|somewhat [enclitic; Lang: quodammodo]} ἀποκλίνουσαν.{ἀποκλίνω|participle-present-active-accusative-feminine-singular|inclining [predicate with τρίχα, like ἐπίξανθον and δασεῖαν; Lang: declinantem]}",
+   "english": "He was exceedingly comely in face; and in stature, that is, the height of his body, he was of seven full spans, having hair yellowish and not very thick, but rather inclining somewhat, moderately, towards the curly.",
+   "reasoning": "Two members joined by μέν and γε μήν, one period. The first, Ὡραῖος μὲν ἦν τὴν ὄψιν σφόδρα, has ὄψιν as accusative of respect. In the second, τὴν ἡλικίαν is likewise an accusative of respect, glossed by εἴτουν ἀναδρομὴν τοῦ σώματος; ἑπτὰ σπιθαμῶν ... τελείων is a genitive of measure with ἦν. The participle ἔχων is circumstantial, adding the hair: τὴν τρίχα is its object and ἐπίξανθον, δασεῖαν and ἀποκλίνουσαν are predicates of the hair. μᾶλλον μὲν οὖν corrects the negative: not thick, 'but rather' inclining to curl. Confidence probable: πρὸς τὸ οὖλον may mean 'towards curling' or 'towards the woolly', of thickness; the English takes the curl, with Lang's ad crispos.",
+   "notes": [
+    [
+     "historical",
+     "The σπιθαμή is the span from thumb to little finger, reckoned at three palms (LSJ, citing Hero), roughly 22-23 cm; seven spans give a stature of about 1.6 m. Lang gives 'ad palmos prorsus septem'."
+    ],
+    [
+     "lexical",
+     "οὖλος here is οὖλος (B) of LSJ, 'woolly', said of crisp, close-curling hair (οὖλαι κόμαι, Odyssey 6.231). The draft took the attested smooth breathing over the transcription's rough, the plate not clearly showing the rough at full resolution (n378, flag 258)."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:748C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Μελαίνας{μέλας|adjective-accusative-feminine-plural|black [predicate with ὀφρῦς; Lang: nigra]} δέ γε τὰς ὀφρῦς{ὀφρῦς|noun-accusative-feminine-plural|eyebrows [object of εἶχε; Lang: supercilia]} εἶχε, καὶ οὐ πάνυ{} ἐπικαμπεῖς·{ἐπικαμπής|adjective-accusative-feminine-plural|curved, arched [with ὀφρῦς; Lang: inflexa]} τοὺς δὲ ὀφθαλμοὺς χαροπούς{χαροπός|adjective-accusative-masculine-plural|tawny, light-coloured [predicate with ὀφθαλμούς; the colour-sense is uncertain; Lang: fulvis]} τινας καὶ ἠρέμα{ἠρέμα|adverb|gently, slightly [with ἐπιξανθίζοντας]} ἐπιξανθίζοντας.{ἐπιξανθίζω|participle-present-active-accusative-masculine-plural|tinged with yellow [predicate with ὀφθαλμούς; Lang: subflavescentibus]}",
+   "english": "And he had eyebrows black, and not very arched; and eyes somewhat tawny and slightly tinged with yellow.",
+   "reasoning": "Two clauses with one verb, εἶχε, which the second clause takes over after the raised point. Μελαίνας and ἐπικαμπεῖς are predicates of τὰς ὀφρῦς; χαροπούς τινας and ἐπιξανθίζοντας are predicates of τοὺς ὀφθαλμούς. δέ γε marks the next feature. τινας softens χαροπούς, 'somewhat tawny'. Confidence probable: χαροπός is of uncertain sense, 'tawny' following Lang's fulvi; the alternatives are 'bright, glancing' or 'light grey-blue'.",
+   "notes": [
+    [
+     "lexical",
+     "χαροπός is called by LSJ an epithet of doubtful sense, perhaps 'fierce', of lions and dogs in Homer and Hesiod; of eyes it has been taken as 'bright' or as a light colour. The English follows Lang's 'fulvi', which agrees with ἐπιξανθίζοντας after it. ἐπιξανθίζω is in LSJ only as 'brown over by toasting'; here it is 'turn slightly yellow', after ἐπίξανθος."
+    ],
+    [
+     "latin",
+     "Migne's note on χαροπούς cites Genesis 49:12 (χαροποὶ οἱ ὀφθαλμοὶ αὐτοῦ ἀπὸ οἴνου, 'fulvi oculi ejus a vino'), says that Christ's eyes were χαροποί, 'fulvi, splendescentes, nigroris habentes aliquid', and notes that Theodore Gaza rendered the word 'fulvos' where Aristotle gives the lion such eyes. Lang adds to this clause that a wonderful grace shone from the eyes (mirifica prominebat gratia), drawn from εὐόφθαλμος in the next sentence."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:748C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Εὐόφθαλμος{εὐόφθαλμος|adjective-nominative-masculine-singular|with beautiful eyes [predicate with ἦν]} δ᾽ ἦν καὶ ἐπίῤῥιν.{ἐπίρρις|adjective-nominative-masculine-singular?|long-nosed [predicate with ἦν; printed with the ending -ιν; Lang: nasus longior]}",
+   "english": "And he was fair-eyed, and long-nosed.",
+   "reasoning": "Two predicate adjectives with ἦν. Confidence probable: the printed ἐπίῤῥιν has the ending of a neuter where the masculine predicate is expected (see the grammar note); the sense 'long-nosed' is secure from ἐπίρρινος, the alternative being the neuter used as an adverbial accusative, 'with a long nose', with no change to the English.",
+   "notes": [
+    [
+     "textual",
+     "LSJ gives ἐπίρρινος, 'with a long nose', and refers ἐπίρρις to it, with an accusative plural ἐπίρρινας. A compound of ῥίς in -ις, -ινος has its neuter nominative in -ιν, so ἐπίῤῥιν reads as a neuter, where the masculine ἐπίρρις or ἐπίρρινος is expected; the plate shows ἐπίῤῥιν clearly (n378, flag 284). The parse is marked uncertain, and the form is kept as printed."
+    ],
+    [
+     "latin",
+     "Lang renders the sentence 'Acres ii erant, et nasus longior', taking εὐόφθαλμος as 'keen-eyed', a sense LSJ also gives (Xenophon, Symposium 5.5), and attaching it to the eyes of the sentence before. The English takes 'with beautiful eyes', LSJ's first sense, as the portrait is of comeliness."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:748C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὴν μέντοι{μέντοι|particle|moreover [continuing the description]} τρίχα{θρίξ|noun-accusative-feminine-singular|hair [object of εἶχε; Lang: Barbae capillus]} τοῦ πώγωνος{πώγων|noun-genitive-masculine-singular|beard [genitive with τρίχα]} ξανθήν{ξανθός|adjective-accusative-feminine-singular|fair, yellow [predicate with τρίχα; Lang: flavus]} τινα εἶχε, καὶ οὐκ εἰς πολὺ καθειμένην.{καθίημι|participle-perfect-passive-accusative-feminine-singular|let down, hanging [predicate with τρίχα; οὐκ εἰς πολύ: not to any length; Lang: nec admodum demissus]}",
+   "english": "The hair of his beard, moreover, he had somewhat fair, and not hanging down to any length.",
+   "reasoning": "Τὴν τρίχα τοῦ πώγωνος is the object of εἶχε, set first; ξανθήν τινα and καθειμένην are its predicates, as in the sentences before. καθειμένην is the perfect passive participle of καθίημι, 'let down'; οὐκ εἰς πολύ, 'not to a great extent'. μέντοι continues the description, as at 001.",
+   "notes": []
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:748C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Μακροτέραν{μακρός|adjective-accusative-feminine-singular|longer [comparative; predicate with τρίχα; Lang: prolixiores]} δὲ τὴν τρίχα{θρίξ|noun-accusative-feminine-singular|hair [object of περιέφερεν; Lang: capillos]} τῆς κεφαλῆς περιέφερεν.{περιφέρω|verb-imperfect-active-indicative-third-person-singular|wore, carried about [Lang: tulit]}",
+   "english": "And he wore the hair of his head rather long.",
+   "reasoning": "Μακροτέραν is a comparative adjective, a predicate of τὴν τρίχα, with no term of comparison: 'rather long', or longer than the beard of the sentence before. περιέφερεν, imperfect of habit, 'he wore'.",
+   "notes": []
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:748D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὐδέ ποτε{ποτέ|particle|ever [enclitic; οὐδέ ποτε: never]} γὰρ ξυρὸς{ξυρός|noun-nominative-masculine-singular|razor [subject of ἀνέβη; the masculine by-form of ξυρόν]} ἀνέβη{ἀναβαίνω|verb-aorist-active-indicative-third-person-singular|came up [irregular root aorist; ἀνέβη ἐπί: came upon]} ἐπὶ τὴν κεφαλὴν αὐτοῦ, οὐδὲ χεὶρ ἀνθρώπου, πλὴν{πλήν|preposition|except [with the genitive τῆς μητρός]} τῆς μητρὸς αὐτοῦ νηπιάζοντος.{νηπιάζω|participle-present-active-genitive-masculine-singular|being a babe [agreeing with αὐτοῦ; Lang: in tenera duntaxat aetate ejus]}",
+   "english": "For never did a razor come up upon his head, nor the hand of a man, except that of his mother while he was a babe.",
+   "reasoning": "γάρ gives the reason for the long hair of 006. ξυρός and χεὶρ ἀνθρώπου are the two subjects of ἀνέβη, the second added with οὐδέ. πλήν takes the genitive τῆς μητρός, the hand understood from χείρ. νηπιάζοντος agrees with the second αὐτοῦ: 'of his mother, he being a babe', a participle of time.",
+   "notes": [
+    [
+     "scripture",
+     "The words recall the Nazirite vow, under which no razor comes up upon the head: Judges 13:5, 16:17, and 1 Kingdoms (1 Samuel) 1:11, where the Greek has ἀναβαίνω ἐπὶ τὴν κεφαλήν. Xanthopoulos does not quote; the Greek is translated literally."
+    ],
+    [
+     "lexical",
+     "ξυρός, ὁ, is a by-form of ξυρόν, τό, 'razor' (LSJ, citing Archippos and Alkiphron)."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:748D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἠρέμα{ἠρέμα|adverb|gently, slightly [with ἐπικλινής]} ἐπικλινὴς{ἐπικλινής|adjective-nominative-masculine-singular|bending, inclined [predicate, ἦν understood; Lang: sensim declive]} τὸν αὐχένα,{αὐχήν|noun-accusative-masculine-singular|neck [accusative of respect; Lang: Collum]} ὡς μηδὲ πάνυ{} ὄρθιον{ὄρθιος|adjective-accusative-feminine-singular|upright [two-termination; predicate with ἡλικίαν; Lang: arduo]} καὶ ἐντεταμένην{ἐντείνω|participle-perfect-passive-accusative-feminine-singular|stretched taut, held stiff [predicate with ἡλικίαν; Lang: extento nimium]} ἔχειν τὴν ἡλικίαν{} τοῦ σώματος.",
+   "english": "Gently bending at the neck, so as not to hold the stature of his body altogether upright and stiff.",
+   "reasoning": "No finite verb: ἐπικλινής is a predicate with ἦν understood from the sentences before, and τὸν αὐχένα is an accusative of respect. ὡς with the infinitive ἔχειν states the result, negated by μηδέ; ὄρθιον and ἐντεταμένην are predicates of τὴν ἡλικίαν, ὄρθιος being of two terminations. ἡλικία has the sense of 002, 'stature'.",
+   "notes": []
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:749A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Σιτόχροος{σιτόχροος|adjective-nominative-masculine-singular|wheat-coloured [of the complexion; predicate with ἐτύγχανεν; Lang: tritici referens colorem]} δὲ, καὶ οὐ στρογγύλην{στρογγύλος|adjective-accusative-feminine-singular|round [predicate with ὄψιν; Lang: non rotundam]} ἔχων{ἔχω|participle-present-active-nominative-masculine-singular|having [supplementary participle with ἐτύγχανεν]} τὴν ὄψιν{ὄψις|noun-accusative-feminine-singular|face [object of ἔχων; Lang: faciem]} ἐτύγχανεν,{τυγχάνω|verb-imperfect-active-indicative-third-person-singular|was, happened to be [with the predicate Σιτόχροος and the participle ἔχων]} ἀλλ᾽ ὥσπερ{ὥσπερ|adverb|just as [ὥσπερ τῆς μητρὸς αὐτοῦ: like his mother's; Lang: qualis matris ejus erat]} τῆς μητρὸς αὐτοῦ μικρὸν{μικρός|adjective-accusative-neuter-singular|a little [adverbial accusative with ὑποκαταβαίνουσαν; Lang: paulum]} ὑποκαταβαίνουσαν,{ὑποκαταβαίνω|participle-present-active-accusative-feminine-singular|tapering down [predicate with ὄψιν; Lang: deorsum versum vergentem]} ὀλίγον{ὀλίγος|adjective-accusative-neuter-singular|slightly [adverbial accusative with ἐπιφοινισσομένην]} δ᾽ ἐπιφοινισσομένην,{ἐπιφοινίσσω|participle-present-middle-accusative-feminine-singular|reddish, ruddy [predicate with ὄψιν; Lang: modice rubicundam]} ὅσον ὑποφαίνειν{ὑποφαίνω|infinitive-present-active|to let appear, show a little [ὅσον with the infinitive: so far as to show; Lang: prae se ferentem]} τὸ σεμνόν{σεμνός|adjective-accusative-neuter-singular|gravity [substantive with τό; object of ὑποφαίνειν; Lang: gravitatem]} τε καὶ συνετὸν{συνετός|adjective-accusative-neuter-singular|understanding [substantive with τό; Lang: prudentiam]} τοῦ ἤθους{ἦθος|noun-genitive-neuter-singular|character [genitive with τὸ σεμνὸν ... ἥμερον]} καὶ ἥμερον,{ἥμερος|adjective-accusative-neuter-singular|gentleness [substantive, under the article τό; Lang: cum lenitate]} καὶ τὸ καθάπαξ{καθάπαξ|adverb|altogether [attributive between the article and ἀόργητον]} ἀόργητον.{ἀόργητος|adjective-accusative-neuter-singular|freedom from anger [substantive with τό; Lang: iracundiae expertem]}",
+   "english": "And he was wheat-coloured, and had a face not round, but, like his mother's, tapering a little downward and slightly ruddy, so far as to let appear the gravity and understanding and gentleness of his character, and his freedom from anger altogether.",
+   "reasoning": "ἐτύγχανεν carries the predicate Σιτόχροος and the participle ἔχων: 'he was wheat-coloured and had'. τὴν ὄψιν has four predicates: οὐ στρογγύλην, and after ἀλλ᾽ the participles ὑποκαταβαίνουσαν and ἐπιφοινισσομένην, each qualified by an adverbial accusative (μικρόν, ὀλίγον). ὥσπερ τῆς μητρὸς αὐτοῦ is elliptical, 'as his mother's (face was)'. ὅσον with the infinitive gives the degree. The objects of ὑποφαίνειν are τὸ σεμνόν τε καὶ συνετὸν ... καὶ ἥμερον, three neuter adjectives under one article with the genitive τοῦ ἤθους between them, and τὸ καθάπαξ ἀόργητον. Confidence probable: ὑποκαταβαίνουσαν may describe a face narrowing towards the chin, as taken here, or one somewhat long; Lang's 'paulum deorsum versum vergentem' allows either.",
+   "notes": [
+    [
+     "latin",
+     "Lang has 'non rotundam aut acutam', adding 'or pointed', which is not in the Greek. Migne's note on σιτόχροος takes it of the colour of ripening wheat, 'qui cum modica fuscedine rubescit'."
+    ],
+    [
+     "lexical",
+     "ἦθος in the singular is 'character'; the glossary's 'haunts' is for the plural only."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:749A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Κατὰ πάντα δὲ ἦν ἐμφερὴς{ἐμφερής|adjective-nominative-masculine-singular|resembling, like [with the dative μητρί; Lang: Persimilis]} τῇ θείᾳ{θεῖος|adjective-dative-feminine-singular|divine [with μητρί; Lang: divinae]} καὶ πανασπίλῳ{πανάσπιλος|adjective-dative-feminine-singular|all-spotless [two-termination; with μητρί; Lang: immaculatae]} ἐκείνου μητρί.",
+   "english": "And in all things he was like his divine and all-spotless mother.",
+   "reasoning": "ἐμφερής takes the dative, τῇ θείᾳ καὶ πανασπίλῳ ἐκείνου μητρί. ἐκείνου, 'of that one', refers to Christ, the subject; English has 'his'. Κατὰ πάντα, 'in all things', sums up the resemblance noted at 009.",
+   "notes": []
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:749A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ταῦτα μὲν ἐν τούτοις.",
+   "english": "So much, then, on these things.",
+   "reasoning": "A formula closing a topic, with no verb: literally 'these things in these'. μέν is answered by δέ in 012, which turns to the span of the book.",
+   "notes": []
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:749A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Περιέχει{περιέχω|verb-present-active-indicative-third-person-singular|contains, comprises [Lang: Complectitur]} δὲ ἡ παροῦσά{πάρειμι|participle-present-active-nominative-feminine-singular|present [attributive with πρώτη; the acute before the enclitic μοι]} μοι πρώτη{πρῶτος|adjective-nominative-feminine-singular|first [subject, with τῶν ἱστοριῶν; Lang: primus hic historiarum liber]} τῶν ἱστοριῶν{ἱστορία|noun-genitive-feminine-plural|histories, books of the history [partitive genitive with πρώτη]} χρόνον ἐτῶν{ἔτος|noun-genitive-neuter-plural|years [genitive with χρόνον]} τριῶν πρὸς λʹ,{λʹ|numeral|thirty [the letter numeral; πρὸς λʹ: added to thirty; Lang: triginta tres]} ἀρξαμένη{ἄρχω|participle-aorist-middle-nominative-feminine-singular|having begun [middle, 'begin'; agreeing with πρώτη; Lang: initio sumpto]} μὲν ἀπὸ τοῦ τεσσαρακοστοῦ{τεσσαρακοστός|numeral|fortieth [genitive, with δευτέρου ἔτους]} δευτέρου{δεύτερος|numeral|second [genitive; τεσσαρακοστοῦ δευτέρου: forty-second]} ἔτους{ἔτος|noun-genitive-neuter-singular|year [genitive after ἀπό]} τῆς μοναρχίας{μοναρχία|noun-genitive-feminine-singular|sole rule, monarchy [Lang: imperii]} Αὐγούστου{Αὔγουστος|noun-genitive-masculine-singular|Augustus [genitive with μοναρχίας]} Καίσαρος,{Καῖσαρ|noun-genitive-masculine-singular|Caesar [in apposition to Αὐγούστου]} ἤδη λήγοντος,{λήγω|participle-present-active-genitive-masculine-singular|drawing to an end [agreeing with Αὐγούστου Καίσαρος; Lang: jam senescentis]} ὅτε καὶ ὁ Κύριος ἡμῶν Ἰησοῦς Χριστὸς μετὰ σαρκὸς ἐκ τῆς ἁγίας προῆλθε{προέρχομαι|verb-aorist-active-indicative-third-person-singular|came forth [irregular aorist; Lang: processit]} Παρθένου·{παρθένος|noun-genitive-feminine-singular|Virgin [genitive after ἐκ; Lang: Virgine]}",
+   "english": "And the present first of my histories contains a time of three-and-thirty years, beginning from the forty-second year of the monarchy of Augustus Caesar, who was already drawing to his end, when also our Lord Jesus Christ came forth with flesh from the holy Virgin;",
+   "reasoning": "First member of a period divided at the raised points into 012, 013 and 014; the main verb is Περιέχει, here. The subject is ἡ παροῦσά μοι πρώτη τῶν ἱστοριῶν, 'the present first of my histories', μοι a dative of possession. χρόνον ἐτῶν τριῶν πρὸς λʹ is the object, 'three years added to thirty'. ἀρξαμένη μέν agrees with the subject and is answered by καταλήξασα δέ in 013. ἤδη λήγοντος agrees with Αὐγούστου Καίσαρος. ὅτε καί introduces the birth. Confidence probable: λήγοντος may agree with the man, as taken here, or describe his reign, which Lang makes explicit ('Augusti Caesaris jam senescentis imperii anno'); the sense is the same.",
+   "notes": [
+    [
+     "source",
+     "The date of the birth in the forty-second year of Augustus is Eusebios, Ecclesiastical History 1.5.2."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:749A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καταλήξασα{καταλήγω|participle-aorist-active-nominative-feminine-singular|having ended [agreeing with πρώτη in 012; Lang: fine ... desinente]} δὲ ἄχρι{ἄχρι|preposition|as far as [with the genitive ἔτους]} καὶ τοῦ ἐννεακαιδεκάτου{ἐννεακαιδέκατος|numeral|nineteenth [genitive, with ἔτους; Lang: decimum nonum]} ἔτους{ἔτος|noun-genitive-neuter-singular|year [genitive after ἄχρι]} Τιβερίου{Τιβέριος|noun-genitive-masculine-singular|Tiberius [genitive with ἔτους]} Καίσαρος{Καῖσαρ|noun-genitive-masculine-singular|Caesar [in apposition to Τιβερίου]} ἤδη καταρχομένου·{κατάρχω|participle-present-middle-genitive-masculine-singular|holding rule [agreeing with Τιβερίου Καίσαρος; Lang: imperantis]}",
+   "english": "and ending at the nineteenth year of Tiberius Caesar, who was then already ruling;",
+   "reasoning": "Second member of the period begun at 012: καταλήξασα δέ answers ἀρξαμένη μέν and agrees with the same subject. ἄχρι καί takes the genitive, 'even as far as'. καταρχομένου agrees with Τιβερίου Καίσαρος and balances λήγοντος of 012: one reign ending, the other in force. κατάρχω is 'make a beginning' in LSJ, but 'beginning' cannot stand of a nineteenth year; the English follows Lang's 'imperantis'.",
+   "notes": [
+    [
+     "historical",
+     "Tiberius succeeded Augustus on 19 August AD 14; his nineteenth year ran from August 32 to August 33. Xanthopoulos ends the book with the Passion."
+    ],
+    [
+     "latin",
+     "Migne's note sets beside the nineteenth year the reckoning of Lactantius (Divine Institutes 4) and Tertullian (Against the Jews), who place the crucifixion in the fifteenth year of Tiberius, in the consulship of the two Gemini."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:749B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὁπηνίκα{ὁπηνίκα|conjunction|at which time, when [relative, of time]} κόσμου μὲν ἔτος{ἔτος|noun-nominative-neuter-singular|year [subject of ἐπεραίνετο]} ͵εφλθʹ,{͵εφλθʹ|numeral|5539 [the letter numeral: ͵ε 5000, φ 500, λ 30, θ 9; in apposition to ἔτος; Lang: quinquies millesimus quingentesimus tricesimus nonus]} ἀπὸ δὲ τῆς θείας{θεῖος|adjective-genitive-feminine-singular|divine [with γεννήσεως]} τοῦ Κυρίου γεννήσεως{γέννησις|noun-genitive-feminine-singular|birth [genitive after ἀπό]} τρίτον πρὸς τοῖς τριάκοντα{τριάκοντα|numeral|thirty [dative after πρός, indeclinable]} ἐπεραίνετο.{περαίνω|verb-imperfect-middle-passive-indicative-third-person-singular|was being completed [subject ἔτος]}",
+   "english": "at which time the year of the world 5539, and from the divine birth of the Lord the third upon the thirty, was being completed.",
+   "reasoning": "Last member of the period begun at 012, a relative clause of time on the year just named. ἔτος is the subject of ἐπεραίνετο, with two specifications set against each other by μέν and δέ: κόσμου ... ͵εφλθʹ, and ἀπὸ ... γεννήσεως τρίτον πρὸς τοῖς τριάκοντα, where τρίτον agrees with ἔτος. The imperfect, 'was running to its end', matches καταλήξασα in 013.",
+   "notes": [
+    [
+     "historical",
+     "5539 less 33 places the birth in the year of the world 5506, the reckoning from Creation the author uses here."
+    ],
+    [
+     "latin",
+     "Lang's version agrees with the printed numbers. Migne's notes say that the editor had subtracted a thousand years from the year of the world throughout the first edition, to bring it nearer the reckoning of the Bible, and has restored them in this one as the Greek manuscript gives them, citing Lactantius and Augustine for a world about six thousand years old; and that later chronologers put this year at 3995, Theodor Bibliander at 4011."
+    ]
+   ]
+  }
+ ]
+}
