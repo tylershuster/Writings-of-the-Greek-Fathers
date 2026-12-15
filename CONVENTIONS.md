@@ -35,9 +35,17 @@ names in the survey of existing translations (section 13).
 - A word is recorded as printed so, against the expected form, only when its
   image at full resolution shows it.
 - The second OCR is of another printing. Where it has an attested form and the
-  draft an unattested one, the flag gives the other printing's form. The draft
-  keeps what the scan shows, and the word's `textual` note cites the other
-  printing's form.
+  draft an unattested one, the flag gives the other printing's form, and the
+  draft takes it unless the word's image at full resolution clearly shows the
+  draft's form. Only then does the draft keep its form, with a `textual` note
+  citing the other printing's form.
+- A note that says the plate shows a form names the flag or image it was read
+  from. A reader that cannot make out accents, breathings and iota subscripts at
+  full resolution does not keep an unattested form on its own reading.
+- Migne's own practice is printed as it is, not noted as error: a grave on a
+  final syllable before a comma as before a word, infinitives in -ᾷν, the acute
+  of a word before an enclitic, the relative ὅς, ἥ, ὅ with its grave. The
+  typeface's ι often prints as two dots; the Greek column has no colons.
 - Migne's Latin column and editorial footnotes are consulted, not transcribed and
   not translated. Where either affects a translation decision, a `latin` or
   `textual` note says so.
@@ -95,6 +103,9 @@ names in the survey of existing translations (section 13).
 - Every Greek word is a `span.word`. A known word (section 9) gets class `known`
   and `data-lemma` only. All other words carry `data-lemma`, `data-parse`,
   `data-gloss`.
+- `data-lemma` is the dictionary headword, never the printed form; a misprint is
+  lemmatised as the word it stands for. `data-gloss` gives the sense; doubts about
+  the reading go in a `textual` note, not the gloss.
 - Punctuation sits outside the spans.
 - The stylesheet sets three columns: the page scans, the Greek, and the English,
   sentence beside sentence, and marks the pair under the pointer or holding
@@ -236,6 +247,9 @@ translation.
 - A word is known, and carries no parse or gloss, when its lemma occurs 50 or
   more times in the Greek New Testament. There are 309 such lemmas, listed with
   their counts in `known-lemmas.tsv`.
+- Four particles common in Byzantine prose and rarer in the New Testament, δή,
+  γε, μήν and οἷος, are listed with the count 0 and are known words all the same.
+  No other lemma is added below the threshold.
 - A known word still carries its lemma: `<span class="word known" data-lemma="...">`.
   Every Greek word in the project is therefore lemmatized.
 - `known-word-forms.tsv` maps each unannotated form to its lemma. It is the
@@ -262,7 +276,7 @@ translation.
 | `phase-0-findings.md` | What the setup work established |
 | `machine-drafts/SURNAME-WORK-book-BB-chapter-CC.json` | The data a chapter was first built from; a record, not the canonical text |
 | `tools/build_chapter.py` | Builds a chapter file from its machine draft; will not overwrite a person's revisions |
-| `tools/check_chapters.py` | Checks every chapter file against these conventions, `names.tsv`, `known-word-forms.tsv` and the stage in `status.tsv`, and warns of Greek words that break a rule of accentuation or breathing or whose form is neither parsed nor attested |
+| `tools/check_chapters.py` | Checks every chapter file against these conventions, `names.tsv`, `known-word-forms.tsv` and the stage in `status.tsv`, and warns of Greek words that break a rule of accentuation or breathing or whose form is neither parsed nor attested, of a colon in the Greek, and of a lemma neither parsed nor attested |
 | `tools/update_chapter_tables.py` | Writes the new lemmas and new forms of each digest and the Greek word count of each chapter in `status.tsv` |
 | `tools/accentuation.py` | Finds Greek words that break a rule of accentuation or breathing, for the checker and the transcription tool |
 | `tools/morphology.py` | Finds Greek forms that the Morpheus parser cannot analyse and the reference texts do not attest, for the checker and the transcription tool |

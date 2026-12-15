@@ -1068,3 +1068,25 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Not changed: the eight known-lemmas.tsv rows of 2026-12-13 with count 0 stand
   against the threshold of 50.
 - Checker: 0 problems, 56 warnings, from 90.
+
+## 2026-12-14: rules from the review of chapters 1–6 and 13
+
+- The review of the committed Greek (entry above) found the drafts wrong far more
+  often than the plate: of 126 corrected words, the page draft had the wrong form
+  in 121, and the other printing had the right one in 81. Section 2 now has the
+  draft take the other printing's attested form unless the full-resolution image
+  clearly shows the draft's, and a note that says the plate shows a form names the
+  flag or image it was read from. The rule of 2026-12-12 that the draft keeps what
+  the scan shows, and that the flag text echoed, is replaced.
+- Section 2 now names the printing practices that had been taken for errors: the
+  grave before a comma, the -ᾷν infinitive, the acute before an enclitic, the
+  relative with its grave, and the broken ι printed as two dots.
+- Section 4: a lemma is the dictionary headword and a gloss gives the sense only.
+  72 misspelt or printed-form lemmas were found by the checker's new warning and
+  corrected (tools commit of this date).
+- Section 9: δή, γε, μήν and οἷος stay in known-lemmas.tsv with the count 0 as
+  named exceptions, spelled γε and μήν as in MorphGNT; ὕστερον, πρότερον,
+  σφετέρος and ἡρεμέω, which no unannotated form needed, are removed. The 53
+  annotations of known particles the 2026-12-13 rows had left as warnings, and
+  25 repeat markers that pointed at them, are removed.
+- Checker: 0 problems, 40 warnings.

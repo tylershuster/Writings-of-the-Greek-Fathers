@@ -4,7 +4,7 @@ Covers sentences 000-098, 2653 Greek words. This part is written by `tools/updat
 
 ## New lemmas
 
-462 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+463 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -94,6 +94,7 @@ Covers sentences 000-098, 2653 Greek words. This part is written by `tools/updat
 | θυγάτηρ | 016 |
 | Κλεοπάτρα | 016 |
 | δυναστεία | 016 |
+| ὕστερον | 016 |
 | Ῥωμαϊκός | 016 |
 | μεταπίπτω | 016 |
 | Ἀρσακίδας | 016 |
@@ -473,7 +474,7 @@ Covers sentences 000-098, 2653 Greek words. This part is written by `tools/updat
 
 ## New forms
 
-323 forms of lemmas met in an earlier chapter are met here for the first time.
+322 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -507,7 +508,6 @@ Covers sentences 000-098, 2653 Greek words. This part is written by `tools/updat
 | ἐχρημάτιζεν | χρηματίζω | 004 |
 | διάδοχος | διάδοχος | 005 |
 | ἐλάμβανε | λαμβάνω | 005 |
-| γε | γέ | 006 |
 | ἐκληροῦτο | κληρόω | 006 |
 | ἀδελφός | ἀδελφός | 007 |
 | ὠνομάσθησαν | καλέω | 008 |
