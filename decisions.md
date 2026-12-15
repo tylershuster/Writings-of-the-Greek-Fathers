@@ -1090,3 +1090,16 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
   annotations of known particles the 2026-12-13 rows had left as warnings, and
   25 repeat markers that pointed at them, are removed.
 - Checker: 0 problems, 40 warnings.
+
+## 2026-12-14: the session hand-off moves into the conventions
+
+- Sessions had been started with a pasted hand-off of seven rules that lived
+  outside the repository, and its first rule (keep what the scan shows) was
+  replaced the same day. The rules it held that this file did not are added:
+  section 2, every row of `nPAGE-flags.tsv` is settled, a character from another
+  script included; section 4, no sentence is `probable` by default; section 10,
+  the order of the build tools, and what a chapter's decisions entry leaves out.
+  A session is now started with one line that points here.
+- The chapter 7–12 page drafts (n330–n338) were read against the plates: about 60
+  words corrected, and the stray `ᢂ` and `ᣞ` the correcting model wrote for ἢ and
+  ἣ replaced. `tools/transcribe_page.py` now lists such characters in the flags.

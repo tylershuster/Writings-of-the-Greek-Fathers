@@ -31,7 +31,8 @@ names in the survey of existing translations (section 13).
   and a second OCR of another scan, listed in `sources.md`, against the page
   image. The draft is then read against the image like any other transcription,
   starting with the words the tool lists in `nPAGE-flags.tsv`, each seen in its
-  image at full resolution.
+  image at full resolution. Every row is settled, including a character from
+  another script, which stands for the Greek the image shows.
 - A word is recorded as printed so, against the expected form, only when its
   image at full resolution shows it.
 - The second OCR is of another printing. Where it has an attested form and the
@@ -157,6 +158,7 @@ names in the survey of existing translations (section 13).
 - `secure`: grammar and sense are clear.
 - `probable`: one reading is preferred; the alternative is stated in the reasoning.
 - `doubtful`: the sense is uncertain; gets a blind second pass and human attention.
+- Each sentence is marked as it stands; none is `probable` by default.
 
 ### Parse tags (`data-parse`)
 
@@ -297,7 +299,7 @@ translation.
 | `names.tsv` | Greek form, English form, identification, first occurrence |
 | `known-lemmas.tsv` | Lemmas occurring 50 or more times in the New Testament, with counts |
 | `known-word-forms.tsv` | Each unannotated form and its lemma |
-| `decisions.md` | Dated log of contested readings, rule changes, and corrected errors |
+| `decisions.md` | Dated log of contested readings, rule changes, and corrected errors; a chapter's entry does not repeat the references, checker counts or syntax already in its reasoning and digest |
 | `digests/SURNAME-WORK-book-BB-chapter-CC.md` | Per chapter: new lemmas and new forms, written by `tools/update_chapter_tables.py`, and constructions, written by hand |
 | `grammar/` | Short treatments of constructions, written when first frequent |
 | `existing-translations/volumes.json` | The survey of existing English translations, one record per volume |
@@ -307,6 +309,10 @@ translation.
 | `tools/searxng/` | Local search engine for research done with a local language model |
 | `.mcp.json` | Connects language-model sessions to that search engine |
 | `AGENTS.md`, `CLAUDE.md` | Point language-model sessions to this file |
+
+After a chapter's machine draft changes, run `tools/build_chapter.py`, then
+`tools/update_chapter_tables.py`, then `tools/build_contents_page.py`, then
+`tools/check_chapters.py`.
 
 ## 11. Licence
 
