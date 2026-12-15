@@ -4,13 +4,11 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-46 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+41 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | ποῖος | 000 |
-| παράκλητος | 000 |
-| οὐσιωδῶς | 000 |
 | πεντηκοστή | 001 |
 | ἀνακυκλέω | 001 |
 | ἀναπαύω | 001 |
@@ -38,10 +36,7 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 | ἀκόλουθος | 008 |
 | θεαρχία | 008 |
 | τριττύς | 008 |
-| ἔγερσις | 008 |
 | τριταῖος | 008 |
-| θεόω | 009 |
-| πρόσλημμα | 009 |
 | ἐννεάριθμος | 009 |
 | τελεταρχία | 009 |
 | ὁμόθεος | 009 |
@@ -57,10 +52,11 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 
 ## New forms
 
-52 forms of lemmas met in an earlier chapter are met here for the first time.
+51 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
+| Παράκλητος | παράκλητος | 000 |
 | εὑρίσκω | εὑρίσκω | 001 |
 | ῥίζης | ῥίζα | 001 |
 | ἔχει | ἔχω | 001 |
@@ -86,10 +82,7 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 | ἦλθε | ἔρχομαι | 004 |
 | διαθήσουσα | διατίθημι | 004 |
 | νυκτὸς | νύξ | 004 |
-| ταύτῃ | οὗτος | 005 |
 | παραγίνεται | παραγίνομαι | 005 |
-| ἄνοδον | ἄνοδος | 006 |
-| δεκάτην | δέκατος | 006 |
 | ἑβδόμη | ἕβδομος | 006 |
 | ἑαυτὴν | ἑαυτοῦ | 006 |
 | πεντηκοστῆς | πεντηκοστός | 006 |
@@ -99,12 +92,13 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 | διελάβομεν | διαλαμβάνω | 008 |
 | ἄλλος | ἄλλος | 009 |
 | ἀνιόντι | ἄνειμι | 009 |
+| τεθεωμένου | θεόω | 009 |
 | ἑκάστη | ἕκαστος | 009 |
 | τάξις | τάξις | 009 |
 | προσιοῦσα | πρόσειμι | 009 |
 | ἑκάστην | ἕκαστος | 009 |
+| προσλήμματι | πρόσλημμα | 009 |
 | γεγενημένῳ | γίνομαι | 009 |
-| θείῳ | θεῖος | 009 |
 | ἀφωσίου | ἀφοσιόω | 009 |
 | καταλλαγῆς | καταλλαγή | 009 |
 | ἡμετέρου | ἡμέτερος | 009 |

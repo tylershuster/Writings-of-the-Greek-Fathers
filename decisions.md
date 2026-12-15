@@ -1140,3 +1140,13 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Lang's Latin for 005 has more terms than the Greek; a latin note records it. His footnote at 007 quotes Irenaeus and was not checked against an edition. The OCR dropped most of the Latin of 006-007, which was read from the IIIF image.
 - Names: Λάζαρος is entered.
 - Known forms added: οὐρανούς, οὐρανόν, τίνος, νόμου, νόμον, νόμος, χάριτι, κόσμῳ, θάνατον, νεκρῶν, δοκεῖ, θρόνον, ἀρχαῖς, ἄγειν, ἅγιον, ἡμέραις, τρισί, οἷον, ἀφ᾽, μηδ᾽.
+
+## 2026-12-14 — n375–n376 (chapter 36, sentences 000–013)
+
+- The heading ΚΕΦΑΛ. ΛϚ stands in column 741 on n375, below the close of chapter 35; the chapter runs to the first lines of 744A on n376. Margin letters on n375, from the OCR's positions and the fragments at the edge of the column crop: A at the first line, B at «Γαλιλαίας ὄρει τούτοις ὀπτάνεται», C at «λήμματος θεωθέντος», D at «μαδὸν τῇ προσευχῇ». The IIIF server returned 404 for every n375 region in this session.
+- Taken from the OCRs where the draft's form was neither parsed nor attested: προὐτρέπετο, Πατρὸς, ὑπισχνεῖται, ἐπάγει; and ἁπάσας, ἐπανῄεσαν, ὑπερῴῳ where the plate is not clear. εἴς τε keeps the acute of a proclitic before an enclitic; δηλαδὴ, μεταδοὺς, διατριβὴ and Πατρὸς keep Migne's grave before a comma.
+- Kept as the plate clearly prints them, with textual notes: σύν with the acute and Ἰήσοῦ with two accents in the quotation of Acts 1:14 (012), μυοῦν for μυεῖν (003), and the full stop after θεῖον at the head of 744A (013). A mark after ἐκδεχόμενοι (010) is not clear and is not transcribed.
+- The quotation of Acts 1:14 takes the King James wording, with the author's opening Καί rendered inside it; the author's ἕως οὗ clause after it is its own sentence (013).
+- Lang's footnotes at 002 and 007 (Philippians 2:7; Rufinus) are recorded in latin notes; the Rufinus quotation was not checked against an edition.
+- Names: Ματθαῖος, Βηθανία, Λουκᾶς and Μαρία are entered. The Mount of Olives is lemmatised under lowercase ἐλαία.
+- Known forms added: ἔθνη, πάσας, υἱοῦ, ἁγίου, ἐντολάς, αἰῶνος, ὄρος, καλῷ, ἀγγέλους, ἀδελφοῖς, γυναιξί, οὗ, δεξιῶν, ἐξουσίας, διδασκάλου.

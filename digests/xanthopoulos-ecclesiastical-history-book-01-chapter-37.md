@@ -4,23 +4,19 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-48 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+44 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
-| τριήμερος | 000 |
-| ἄνοδος | 000 |
 | φιλοπονέω | 001 |
 | κατεξετάζω | 001 |
 | εἴρομαι | 001 |
 | διαγίνομαι | 001 |
-| πεντηκοστός | 001 |
 | εἰκῇ | 002 |
 | ἀθεώρητος | 002 |
 | ἁρμονία | 002 |
 | διεξάγω | 002 |
 | κἄν | 002 |
-| ἀνθρώπινος | 002 |
 | ἀκατάληπτος | 002 |
 | δεσπότης | 003 |
 | διαπραγματεύομαι | 003 |
@@ -59,13 +55,13 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 
 ## New forms
 
-55 forms of lemmas met in an earlier chapter are met here for the first time.
+53 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
+| τριήμερος | τριήμερος | 000 |
 | ἀνάστασις | ἀνάστασις | 000 |
-| ἡμέραν | ἡμέρα | 000 |
-| οὐρανοὺς | οὐρανός | 000 |
+| ἄνοδος | ἄνοδος | 000 |
 | ἐγεγόνει | γίνομαι | 000 |
 | ἠρημένων | αἱρέω | 001 |
 | τοιούτοι | τοιοῦτος | 001 |
@@ -82,7 +78,6 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 | Σωτῆρι | Σωτήρ | 002 |
 | πεπρᾶχθαι | πράσσω | 002 |
 | ὑπερβαίνῃ | ὑπερβαίνω | 002 |
-| Δοκεῖ | δοκέω | 003 |
 | τολμῶντι | τολμάω | 003 |
 | τάξεως | τάξις | 003 |
 | ζωῆς | ζωή | 003 |
@@ -91,7 +86,7 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 | νόμον | νόμος | 003 |
 | χάριτι | χάρις | 003 |
 | ἑλόμενον | αἱρέω | 003 |
-| ἐχρῆν | χρή | 003 |
+| τριήμερον | τριήμερος | 003 |
 | κόσμῳ | κόσμος | 003 |
 | ἑκάστῃ | ἕκαστος | 003 |
 | μοίρᾳ | μοῖρα | 003 |
@@ -106,7 +101,6 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 | κοσμικῆς | κοσμικός | 005 |
 | τύπος | τύπος | 005 |
 | διετάξατο | διατάσσω | 005 |
-| ἡμέρας | ἡμέρα | 006 |
 | ἄνεισι | ἄνειμι | 006 |
 | θρόνον | θρόνος | 006 |
 | πατρικὸν | πατρικός | 006 |

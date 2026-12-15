@@ -1,0 +1,236 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 36,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.36",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 36",
+ "description": "Patrologia Graeca 145, columns 741A-744A. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n375-n376). This chapter is complete: it holds the chapter heading and all fourteen sentences, 000-013. The chapter runs to roughly 287 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:741A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὡς{ὡς|adverb|how [introducing the indirect statement of the title; Lang: Ut]} τελευταῖον{τελευταῖος|adjective-accusative-neuter-singular|last [adverbial; Lang: postremo]} εἰς τὴν Γαλιλαίαν{Γαλιλαία|noun-accusative-feminine-singular|Galilee [after εἰς, of place where]} ὤφθη,{ὁράω|verb-aorist-passive-indicative-third-person-singular|was seen, appeared [suppletive aorist passive]} καὶ ἐν τῷ ὄρει{ὄρος|noun-dative-neuter-singular|mountain [after ἐν]} τῶν Ἐλαιῶν{ἐλαία|noun-genitive-feminine-plural|Olives [τὸ ὄρος τῶν Ἐλαιῶν: the Mount of Olives]} γενόμενος,{γίνομαι|participle-aorist-middle-nominative-masculine-singular|having come to be [with ἐν: having come to]} ἀνελήφθη{ἀναλαμβάνω|verb-aorist-passive-indicative-third-person-singular|was taken up} εἰς οὐρανοὺς, καὶ ἐκάθισεν{καθίζω|verb-aorist-active-indicative-third-person-singular|sat down} ἐκ δεξιῶν{δεξιός|adjective-genitive-neuter-plural|the right hand [ἐκ δεξιῶν: on the right]} τοῦ Θεοῦ.",
+   "english": "How he was seen last in Galilee, and having come to the Mount of Olives, was taken up into the heavens, and sat on the right hand of God.",
+   "reasoning": "Chapter title in three members: ὤφθη, then the participle γενόμενος with the second verb ἀνελήφθη, then ἐκάθισεν. εἰς τὴν Γαλιλαίαν is εἰς of place where, as often in later Greek; τελευταῖον is adverbial.",
+   "notes": [
+    [
+     "scripture",
+     "ἀνελήφθη ... καὶ ἐκάθισεν ἐκ δεξιῶν τοῦ Θεοῦ follows Mark 16:19 (ἀνελήφθη εἰς τὸν οὐρανὸν καὶ ἐκάθισεν ἐκ δεξιῶν τοῦ θεοῦ), with the plural οὐρανούς; translated literally."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:741A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἔπειτα,{ἔπειτα|adverb|then} κατὰ τὸν ὑψηλὸν{ὑψηλός|adjective-accusative-masculine-singular|lofty, sublime [with Ματθαῖον; Lang: excelsum]} Ματθαῖον,{Ματθαῖος|noun-accusative-masculine-singular|Matthew [after κατά: according to]} ἐν τῷ τῆς Γαλιλαίας{Γαλιλαία|noun-genitive-feminine-singular|Galilee [genitive with ὄρει]} ὄρει{ὄρος|noun-dative-neuter-singular|mountain [after ἐν]} τούτοις ὀπτάνεται·{ὀπτάνομαι|verb-present-middle-passive-indicative-third-person-singular|is seen [historic present; with the dative τούτοις]}",
+   "english": "Then, according to the sublime Matthew, he is seen by them on the mountain of Galilee;",
+   "reasoning": "The first member of a narrative run of short clauses joined at raised points by τε and καί (001-003). ὀπτάνεται, the late present of ὁράω's stem, takes the dative τούτοις, the apostles, as at Acts 1:3 (ὀπτανόμενος αὐτοῖς). ὑψηλόν is the customary epithet of the evangelist.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 28:16-17, the mountain in Galilee."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:741B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τό τε τῆς ἐξουσίας κράτος{κράτος|noun-accusative-neuter-singular|might [subject of δεδόσθαι]} οὐρανοῦ{οὐρανός|noun-genitive-masculine-singular|heaven [objective genitive with ἐξουσίας]} καὶ γῆς δεδόσθαι{δίδωμι|infinitive-perfect-middle-passive|to have been given [with ἐβεβαιοῦτο]} πρὸς τοῦ Πατρὸς, κατὰ τὸ ἀνθρώπινον{ἀνθρώπινος|adjective-accusative-neuter-singular|the human nature [substantive with τό; Lang: juxta humanitatem]} δηλαδὴ,{δηλαδή|adverb|that is, clearly} τούτοις ἐβεβαιοῦτο·{βεβαιόω|verb-imperfect-middle-indicative-third-person-singular|assured, confirmed [middle; Lang: confirmat]}",
+   "english": "and he assured them that the might of authority over heaven and earth had been given by the Father, according to his human nature, that is;",
+   "reasoning": "ἐβεβαιοῦτο, middle, governs the accusative and infinitive τό ... κράτος ... δεδόσθαι. πρὸς τοῦ Πατρός is πρός with the genitive of the agent. κατὰ τὸ ἀνθρώπινον δηλαδή limits the gift to Christ as man, the Son having the authority by nature.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 28:18 (ἐδόθη μοι πᾶσα ἐξουσία ἐν οὐρανῷ καὶ ἐπὶ γῆς), in the author's words."
+    ],
+    [
+     "latin",
+     "Lang's footnote at 'juxta humanitatem scilicet' adds 'et exinanitionis formam', 'and the form of the self-emptying', after Philippians 2:7; the Greek has no such words."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:741B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "εἴς τε τὰ ἔθνη φοιτᾷν{φοιτάω|infinitive-present-active|to go, to resort [Migne's -ᾷν; with προὐτρέπετο]} προὐτρέπετο·{προτρέπω|verb-imperfect-middle-indicative-third-person-singular|urged [middle; the augment contracted with πρό]} μυοῦν{μυέω|infinitive-present-active|to initiate [printed μυοῦν; Lang: arcanis sacris initiaturos]} τε καὶ βαπτίζειν{βαπτίζω|infinitive-present-active|to baptise} εἰς ὄνομα Πατρὸς καὶ Υἱοῦ καὶ ἁγίου Πνεύματος τοὺς πιστεύοντας,{πιστεύω|participle-present-active-accusative-masculine-plural|those who believe [substantive with τούς; object of μυοῦν and βαπτίζειν]} τὰς ἐντολάς τε φυλάττειν{φυλάσσω|infinitive-present-active|to keep [Attic -ττ-]} ἁπάσας,{ἅπας|adjective-accusative-feminine-plural|all [with ἐντολάς]} καὶ μετ᾽ αὐτῶν διατρίβειν{διατρίβω|infinitive-present-active|to remain, to abide [Lang: se quoque futurum cum eis ... pollicetur]} πάσας τὰς ἡμέρας ἕως τῆς τοῦ νῦν αἰῶνος συντελείας.{συντέλεια|noun-genitive-feminine-singular|consummation, end [after ἕως]}",
+   "english": "and he urged them to go to the nations, and to initiate and to baptise into the name of the Father and of the Son and of the Holy Spirit those who believe, and to keep all the commandments, and <span class=\"supplied\">he promised</span> to remain with them all the days until the consummation of the present age.",
+   "reasoning": "εἴς τε τὰ ἔθνη φοιτᾷν depends on προὐτρέπετο; the infinitives after the raised point, μυοῦν τε καὶ βαπτίζειν and φυλάττειν, continue the same construction. The last, μετ᾽ αὐτῶν διατρίβειν, answers Christ's promise in Matthew 28:20, and Lang takes him as its subject ('se quoque futurum cum eis ... pollicetur'); the English supplies 'he promised'. Confidence probable: the Greek may instead keep the apostles as subject throughout, 'and to remain with them', the believers, 'all the days'.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 28:19-20 (πορευθέντες μαθητεύσατε πάντα τὰ ἔθνη, βαπτίζοντες αὐτοὺς εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος ... ἕως τῆς συντελείας τοῦ αἰῶνος), paraphrased."
+    ],
+    [
+     "textual",
+     "The draft had προύτρέπετο, with two accents, and Πατὸρὸς (n375 flags, words 90 and 97); both OCRs read προὐτρέπετο and Πατρὸς, and the draft takes them. It also takes ἁπάσας, with the rough breathing of the first OCR, for the draft's ἀπάσας (word 109). μυοῦν is printed for the expected μυεῖν; both OCRs read it, and it is kept and lemmatised as μυέω."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:741B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Μετὰ δὲ τοῦτο διὰ τῆς Βηθανίας{Βηθανία|noun-genitive-feminine-singular|Bethany [after διά]} ἐξάγει{ἐξάγω|verb-present-active-indicative-third-person-singular|leads out [historic present]} μὲν αὐτοὺς ἐπὶ τὸ ὄρος τῶν Ἐλαιῶν·{ἐλαία|noun-genitive-feminine-plural|Olives [the Mount of Olives]}",
+   "english": "And after this he leads them out through Bethany to the Mount of Olives;",
+   "reasoning": "μέν is answered by the καί of 005, the two clauses joined at the raised point. ἐξάγει is a historic present, as are the verbs of 005-006.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 24:50 (ἐξήγαγεν δὲ αὐτοὺς ἔξω ἕως εἰς Βηθανίαν) and Acts 1:12, the Mount of Olives."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:741B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τὴν ἐπαγγελίαν{ἐπαγγελία|noun-accusative-feminine-singular|promise [object of ὑπισχνεῖται]} ὑπισχνεῖται{ὑπισχνέομαι|verb-present-middle-indicative-third-person-singular|promises [deponent]} τοῦ Πνεύματος, ἐν Ἱερουσαλὴμ{Ἱερουσαλήμ|noun-dative-feminine-singular|Jerusalem [indeclinable; the case is from ἐν]} δηλαδὴ{δηλαδή|adverb|that is} καθημένοις,{κάθημαι|participle-present-middle-dative-masculine-plural|sitting, remaining [agreeing with an understood αὐτοῖς]} ἕως οὗ τὴν ἄνωθεν{ἄνωθεν|adverb|from above [attributive with πανοπλίαν]} πανοπλίαν{πανοπλία|noun-accusative-feminine-singular|full armour, panoply [object of ἐνδύσωνται]} ἐνδύσωνται.{ἐνδύω|verb-aorist-middle-subjunctive-third-person-plural|put on [ἕως οὗ with the subjunctive]}",
+   "english": "and he promises the promise of the Spirit to them, remaining, that is, in Jerusalem, until they put on the panoply from above.",
+   "reasoning": "ὑπισχνεῖται has the object τὴν ἐπαγγελίαν τοῦ Πνεύματος; καθημένοις agrees with an indirect object αὐτοῖς left unexpressed. ἕως οὗ takes the aorist subjunctive ἐνδύσωνται of an expected end. The English keeps the figure 'promises the promise', which renders ὑπισχνεῖται τὴν ἐπαγγελίαν.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 24:49 (καθίσατε ἐν τῇ πόλει Ἰερουσαλὴμ ἕως οὗ ἐνδύσησθε δύναμιν ἐξ ὕψους) and Acts 1:4; for δύναμιν ἐξ ὕψους the author has τὴν ἄνωθεν πανοπλίαν, the armour of Ephesians 6:11 and 6:13."
+    ],
+    [
+     "textual",
+     "The draft had ὑπισχεῖται, a form neither parsed nor attested (n375 flags, word 140); both OCRs read ὑπισχνεῖται, and the draft takes it."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:741B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τάς γε μὴν ἐξαισίας{ἐξαίσιος|adjective-accusative-feminine-plural|extraordinary [with ἐντολάς]} ὑπαγορεύσας{ὑπαγορεύω|participle-aorist-active-nominative-masculine-singular|having dictated, having set forth} τῆς ἀποστολῆς{ἀποστολή|noun-genitive-feminine-singular|apostleship, mission [genitive with ἐντολάς]} ἐντολὰς{ἐντολή|noun-accusative-feminine-plural|commands [object of ὑπαγορεύσας]} εὐλογίας{εὐλογία|noun-accusative-feminine-plural|blessings [object of μεταδούς]} τε, ὡς ἐχρῆν,{χρή|verb-imperfect-active-indicative-third-person-singular|it was fitting} αὐτοῖς μεταδοὺς,{μεταδίδωμι|participle-aorist-active-nominative-masculine-singular|having imparted} βλεπόντων{βλέπω|participle-present-active-genitive-masculine-plural|looking on [genitive absolute]} αὐτῶν, εἰς οὐρανοὺς ἀναφέρεται,{ἀναφέρω|verb-present-middle-passive-indicative-third-person-singular|is carried up [passive; historic present]} φωτοειδοῦς{φωτοειδής|adjective-genitive-feminine-singular|full of light [with νεφέλης]} νεφέλης{νεφέλη|noun-genitive-feminine-singular|cloud [genitive absolute]} περισχούσης{περιέχω|participle-aorist-active-genitive-feminine-singular|surrounding [genitive absolute; second aorist]} αὐτόν·",
+   "english": "Having set forth the extraordinary commands of the apostleship, and having imparted blessings to them, as was fitting, while they looked on he is carried up into the heavens, a cloud full of light surrounding him;",
+   "reasoning": "Two aorist participles, ὑπαγορεύσας and μεταδούς, joined by τε, then two genitives absolute, βλεπόντων αὐτῶν and φωτοειδοῦς νεφέλης περισχούσης αὐτόν, round the present ἀναφέρεται. Τάς γε μήν opens a new stage of the narrative.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 24:50-51 (ἐπάρας τὰς χεῖρας αὐτοῦ εὐλόγησεν αὐτούς ... καὶ ἀνεφέρετο εἰς τὸν οὐρανόν) and Acts 1:9 (βλεπόντων αὐτῶν ἐπήρθη, καὶ νεφέλη ὑπέλαβεν αὐτόν); the cloud full of light recalls Matthew 17:5 (νεφέλη φωτεινή)."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:741B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ἀνελθὼν{ἀνέρχομαι|participle-aorist-active-nominative-masculine-singular|having gone up [second aorist]} μετὰ τοῦ προσλήμματος{πρόσλημμα|noun-genitive-neuter-singular|the assumed humanity [after μετά]} θεωθέντος,{θεόω|participle-aorist-passive-genitive-neuter-singular|deified [predicate with προσλήμματος]} ἐκάθισεν{καθίζω|verb-aorist-active-indicative-third-person-singular|sat down} ἐκ δεξιῶν{δεξιός|adjective-genitive-neuter-plural|the right hand} τοῦ Πατρός·",
+   "english": "and having gone up with the assumed humanity deified, he sat on the right hand of the Father;",
+   "reasoning": "θεωθέντος stands after its noun as a predicate: the humanity he took up with him had been deified. The aorist ἐκάθισεν closes the narrative of the ascension.",
+   "notes": [
+    [
+     "latin",
+     "Lang's footnote at 'in caelos sublatus est' quotes Rufinus: that he placed the body not among things earthly but among things heavenly, at the Father's right hand. It was not checked against an edition."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:741C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἵνα δὲ μὴ διὰ λύπης{λύπη|noun-genitive-feminine-singular|grief [διὰ λύπης: in grief]} αὐτοῖς τὸ πρᾶγμα{πρᾶγμα|noun-nominative-neuter-singular|matter, event [subject of γένηται]} γένηται·{γίνομαι|verb-aorist-middle-subjunctive-third-person-singular|might come to be [purpose with ἵνα]} ὀδύνην{ὀδύνη|noun-accusative-feminine-singular|pain [object of ἐμβαλεῖν]} γὰρ ἦν εἰκὸς{ἔοικα|participle-perfect-active-nominative-neuter-singular|likely [ἦν εἰκός: it was likely]} ἐμβαλεῖν{ἐμβάλλω|infinitive-aorist-active|to cast into [second aorist; with the dative αὐτοῖς]} αὐτοῖς ἄπειρον,{ἄπειρος|adjective-accusative-feminine-singular|boundless [two-termination; with ὀδύνην]} τὴν τοῦ διδασκάλου στέρησιν·{στέρησις|noun-accusative-feminine-singular|loss, deprivation [subject of ἐμβαλεῖν]} καὶ τούτου ἐμέλησε{μέλω|verb-aorist-active-indicative-third-person-singular|it was a care [impersonal, with the genitive of the thing and the dative of the person]} τῷ καλῷ ποιμένι·{ποιμήν|noun-dative-masculine-singular|shepherd}",
+   "english": "But so that the event might not be one of grief for them, since the loss of the teacher was likely to cast boundless pain into them, the good shepherd took care of this too;",
+   "reasoning": "The purpose clause Ἵνα δὲ μὴ ... γένηται stands first; ὀδύνην γάρ ... στέρησιν, set off by raised points, gives its reason, ἦν εἰκός with the accusative and infinitive, τὴν ... στέρησιν the subject and ὀδύνην ... ἄπειρον the object; the main clause is καὶ τούτου ἐμέλησε, impersonal with the genitive τούτου and the dative τῷ καλῷ ποιμένι.",
+   "notes": [
+    [
+     "scripture",
+     "The good shepherd, John 10:11 (ὁ ποιμὴν ὁ καλός)."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:741C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἀγγέλους γὰρ διττοὺς{διττός|adjective-accusative-masculine-plural|two [with ἀγγέλους]} ἐπιπέμπει,{ἐπιπέμπω|verb-present-active-indicative-third-person-singular|sends to them [historic present]} τήν τε πρὸς οὐρανοὺς ἄνοδον{ἄνοδος|noun-accusative-feminine-singular|ascent [object of ὑπεμφαίνοντας]} ὑπεμφαίνοντας,{ὑπεμφαίνω|participle-present-active-accusative-masculine-plural|making known, indicating [agreeing with ἀγγέλους]} καὶ θαυμαστῆς{θαυμαστός|adjective-genitive-feminine-singular|wonderful [with χαρμονῆς]} τινος καὶ ἀῤῥήτου{ἄρρητος|adjective-genitive-feminine-singular|unspeakable [two-termination; with χαρμονῆς]} ἐμπιπλῶντας{ἐμπίπλημι|participle-present-active-accusative-masculine-plural|filling [contract stem -πλά-; with the genitive]} τῆς χαρμονῆς,{χαρμονή|noun-genitive-feminine-singular|joy [genitive of fullness]} τῷ αὖθις{αὖθις|adverb|again [with ἥκειν]} ἐπαγγείλασθαι{ἐπαγγέλλομαι|infinitive-aorist-middle|to announce [articular infinitive, dative of means]} ἥκειν{ἥκω|infinitive-present-active|to come [with τοῦτον as subject]} οὕτω{οὕτω|adverb|thus, so} τοῦτον μετὰ περιφανοῦς{περιφανής|adjective-genitive-feminine-singular|conspicuous [with λαμπρότητος]} τῆς λαμπρότητος.{λαμπρότης|noun-genitive-feminine-singular|brightness, splendour [after μετά]}",
+   "english": "for he sends two angels to them, both indicating his ascent into the heavens, and filling them with a wonderful and unspeakable joy, by announcing that he would come again thus with conspicuous brightness.",
+   "reasoning": "γάρ explains 008. The two participles ὑπεμφαίνοντας and ἐμπιπλῶντας, joined by τε ... καί, agree with ἀγγέλους; τῷ ... ἐπαγγείλασθαι is the articular infinitive of means, with the accusative and infinitive ἥκειν ... τοῦτον, τοῦτον being Christ. The article stands inside the attributive phrase περιφανοῦς τῆς λαμπρότητος, a predicate position read as attributive.",
+   "notes": [
+    [
+     "scripture",
+     "The two men in white apparel and their message, Acts 1:10-11 (οὗτος ὁ Ἰησοῦς ... οὕτως ἐλεύσεται); the unspeakable joy, 1 Peter 1:8 (χαρᾷ ἀνεκλαλήτῳ). Allusions, translated literally."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:741C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ταύτῃ{οὗτος|pronoun-dative-feminine-singular|therefore [adverbial dative, with τοι: for this reason]} τοι{τοι|particle|indeed} καὶ προσκυνήσαντες,{προσκυνέω|participle-aorist-active-nominative-masculine-plural|having worshipped} ἄσμενοι{ἄσμενος|adjective-nominative-masculine-plural|glad [predicate: gladly]} πάλιν{πάλιν|adverb|again, back} οἴκαδε{οἴκαδε|adverb|homeward} ἐπανῄεσαν,{ἐπάνειμι|verb-imperfect-active-indicative-third-person-plural|returned [compound of εἶμι]} ἐν τῷ ὑπερῴῳ{ὑπερῷον|noun-dative-neuter-singular|upper room [after ἐν]} τὴν τοῦ Παρακλήτου{παράκλητος|noun-genitive-masculine-singular|Paraclete [genitive with παρουσίαν]} ἐκδεχόμενοι{ἐκδέχομαι|participle-present-middle-nominative-masculine-plural|awaiting} παρουσίαν.{παρουσία|noun-accusative-feminine-singular|coming [object of ἐκδεχόμενοι]}",
+   "english": "For this reason, having worshipped, they returned home again gladly, awaiting in the upper room the coming of the Paraclete.",
+   "reasoning": "Ταύτῃ τοι, adverbial, 'for this reason'. The subject, the apostles, is understood. ἄσμενοι is a predicate adjective with adverbial force. ἐκδεχόμενοι encloses τὴν τοῦ Παρακλήτου ... παρουσίαν.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 24:52 (προσκυνήσαντες αὐτὸν ὑπέστρεψαν εἰς Ἰερουσαλὴμ μετὰ χαρᾶς μεγάλης) and Acts 1:13, the upper room."
+    ],
+    [
+     "textual",
+     "The draft had ἐπανῆεσαν and ὑπερώῳ (n375 flags, words 248 and 251). The first OCR reads ἐπανήεσαν and ὑπερῴῳ, the second ἐπανῇεσαν and ὑπερώῳ; the draft takes ἐπανῄεσαν, the form of the imperfect of ἐπάνειμι, and ὑπερῴῳ, the form of the noun. A mark printed after ἐκδεχόμενοι, which the first OCR reads as a full stop, is not clear at full resolution and is not transcribed."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:741C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εὐχὴ{εὐχή|noun-nominative-feminine-singular|prayer [predicate]} δὲ ἦν αὐτοῖς ἡ διατριβὴ,{διατριβή|noun-nominative-feminine-singular|occupation, way of spending time [subject]} ὡς καὶ Λουκᾷ{Λουκᾶς|noun-dative-masculine-singular|Luke [dative with δοκεῖ]} τῷ θείῳ{θεῖος|adjective-dative-masculine-singular|divine [with Λουκᾷ]} δοκεῖ·",
+   "english": "And their occupation was prayer, as it seems to the divine Luke also;",
+   "reasoning": "Εὐχή is the predicate, standing first, and ἡ διατριβή the subject, as the article shows. ὡς καὶ ... δοκεῖ introduces the witness of 012.",
+   "notes": []
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:741C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "τὸν γὰρ κατάλογον{κατάλογος|noun-accusative-masculine-singular|list [object of ἀπαριθμησάμενος]} τῶν ἕνδεκα{ἕνδεκα|numeral|eleven [indeclinable]} ἀπαριθμησάμενος,{ἀπαριθμέω|participle-aorist-middle-nominative-masculine-singular|having enumerated} εἶτα{εἶτα|adverb|then} ἐπάγει·{ἐπάγω|verb-present-active-indicative-third-person-singular|adds} « Καὶ οὗτοι πάντες ἦσαν προσκαρτεροῦντες{προσκαρτερέω|participle-present-active-nominative-masculine-plural|continuing [periphrastic with ἦσαν]} ὁμοθυμαδὸν{ὁμοθυμαδόν|adverb|with one accord} τῇ προσευχῇ{προσευχή|noun-dative-feminine-singular|prayer [dative with προσκαρτεροῦντες]} καὶ τῇ δεήσει{δέησις|noun-dative-feminine-singular|supplication} σύν γυναιξὶ καὶ Μαρίᾳ{Μαρία|noun-dative-feminine-singular|Mary [after σύν]} τῇ μητρὶ τοῦ Ἰήσοῦ,{Ἰησοῦς|noun-genitive-masculine-singular|Jesus [printed with two accents]} καὶ σὺν τοῖς ἀδελφοῖς αὐτοῦ· »",
+   "english": "For having enumerated the list of the eleven, he then adds: <q class=\"scripture\" data-reference=\"Acts 1:14\">And these all continued with one accord in prayer and supplication, with the women, and Mary the mother of Jesus, and with his brethren;</q>",
+   "reasoning": "ἀπαριθμησάμενος, middle, has the list as object; εἶτα marks the next step. The quotation of Acts 1:14 is verbatim in the reading of the Byzantine text, with καὶ τῇ δεήσει and without the definite article before γυναιξί, and the King James Version is used. Confidence probable: the opening Καί is the author's link and not in the verse, and is rendered 'And' within the quotation; and the quotation's end is not marked in the print, the following ἕως οὗ (013) being the author's own.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 1:14. The Greek agrees with the received text (καὶ τῇ δεήσει, σὺν γυναιξί, Μαρίᾳ), with Καί prefixed and γυναιξί without the movable ν."
+    ],
+    [
+     "textual",
+     "The plate prints σύν with the acute before γυναιξί and Ἰήσοῦ with two accents (n375 flags, words 288 and 295), both clearly at full resolution; they are kept as printed."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:744A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἕως οὗ τὸν θεῖον.{θεῖος|adjective-accusative-masculine-singular|divine [with Παράκλητον; a full stop printed after it]} Παράκλητον{παράκλητος|noun-accusative-masculine-singular|Paraclete [object of ἐδέξαντο]} μετὰ δεκάτην{δέκατος|numeral|tenth [with ἡμέραν]} ἡμέραν τῆς ἀναλήψεως,{ἀνάληψις|noun-genitive-feminine-singular|Ascension, taking up [genitive with ἡμέραν]} πεντηκοστῇ{πεντηκοστός|numeral|fiftieth [dative of time]} δὲ ἀπὸ τῆς τριημέρου{τριήμερος|adjective-genitive-feminine-singular|of three days [two-termination; with ἐγέρσεως]} ἐγέρσεως,{ἔγερσις|noun-genitive-feminine-singular|raising, resurrection} οὐσιωδῶς{οὐσιωδῶς|adverb|in essence} κατιόντα{κάτειμι|participle-present-active-accusative-masculine-singular|coming down [compound of εἶμι; agreeing with Παράκλητον]} ἐδέξαντο.{δέχομαι|verb-aorist-middle-indicative-third-person-plural|they received}",
+   "english": "until they received the divine Paraclete coming down in essence after the tenth day from the Ascension, and on the fiftieth from the resurrection of the third day.",
+   "reasoning": "After the quotation the author resumes in his own voice: ἕως οὗ with the aorist indicative ἐδέξαντο, of an end reached, depends on the waiting of 010-012. κατιόντα agrees with Παράκλητον. μετὰ δεκάτην ἡμέραν τῆς ἀναλήψεως is read with the dative πεντηκοστῇ, both giving the day of Pentecost, as chapter 38 reckons it.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints a full stop after θεῖον, at the head of 744A (n376, first line of the column crop); it is kept as printed, and the translation reads through it."
+    ]
+   ]
+  }
+ ]
+}
