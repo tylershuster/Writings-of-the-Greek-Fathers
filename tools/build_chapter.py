@@ -164,8 +164,12 @@ def main():
         existing_text = open(chapter_path, encoding="utf-8").read()
         if any(f'data-status="{status}"' in existing_text for status in STATUSES_READ_BY_A_PERSON):
             raise SystemExit(f"{chapter_path} holds sentences revised by a person; not overwriting without --force")
+    # Build before opening the file: opening it for writing empties it, and a draft that fails to build
+    # would leave the chapter empty.
+    page = stamp(build_chapter(draft))
     os.makedirs(os.path.dirname(chapter_path), exist_ok=True)
-    open(chapter_path, "w", encoding="utf-8").write(stamp(build_chapter(draft)))
+    with open(chapter_path, "w", encoding="utf-8") as chapter:
+        chapter.write(page)
     print(f"{chapter_path} written, {len(draft['sentences'])} sentences")
 
 
