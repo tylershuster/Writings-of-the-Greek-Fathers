@@ -4,7 +4,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-89 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+88 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -27,7 +27,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | αἰγιαλός | 004 |
 | πλοῦς | 004 |
 | πῆχυς | 005 |
-| ἀφίστημι | 005 |
 | θερμός | 006 |
 | διαπλοΐζομαι | 006 |
 | ὀθόνιον | 006 |
@@ -120,6 +119,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | Πέτρον | Πέτρος | 004 |
 | εἶχεν | ἔχω | 004 |
 | διακοσίοις | διακόσιοι | 005 |
+| ἀφειστήκεισαν | ἀφίστημι | 005 |
 | πόθου | πόθος | 006 |
 | εὑρεθέντι | εὑρίσκω | 006 |
 | μηροὺς | μηρός | 006 |
@@ -174,7 +174,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ζωῇ | ζωή | 021 |
 | ἔρχομαι | ἔρχομαι | 021 |
 | ἐπεξιὼν | ἐπέξειμι | 021 |
-| δευτέρᾳ | δεύτερος | 021 |
 | ἐμοὶ | ἐγώ | 022 |
 | εὐτρεπίζου | εὐτρεπίζω | 022 |
 | κατιδεῖν | καθοράω | 024 |

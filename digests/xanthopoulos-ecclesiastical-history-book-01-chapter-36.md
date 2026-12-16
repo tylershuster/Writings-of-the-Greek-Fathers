@@ -4,7 +4,7 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-43 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+42 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -39,7 +39,6 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | ὑπερῷον | 010 |
 | παράκλητος | 010 |
 | εὐχή | 011 |
-| Λουκᾶς | 011 |
 | κατάλογος | 012 |
 | ἕνδεκα | 012 |
 | ἀπαριθμέω | 012 |
@@ -54,7 +53,7 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 
 ## New forms
 
-48 forms of lemmas met in an earlier chapter are met here for the first time.
+49 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -96,6 +95,7 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | περιφανοῦς | περιφανής | 009 |
 | ἐκδεχόμενοι | ἐκδέχομαι | 010 |
 | διατριβὴ | διατριβή | 011 |
+| Λουκᾷ | Λουκᾶς | 011 |
 | θείῳ | θεῖος | 011 |
 | ἐπάγει | ἐπάγω | 012 |
 | γυναιξὶ | γυνή | 012 |

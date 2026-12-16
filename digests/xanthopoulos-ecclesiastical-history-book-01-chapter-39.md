@@ -4,14 +4,13 @@ Covers sentences 000-010, 190 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-13 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+12 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | μιμνῄσκω | 000 |
 | ιηʹ | 000 |
 | λέξις | 000 |
-| φιλαλήθης | 002 |
 | ἀρχαιολογία | 002 |
 | κορωνίς | 002 |
 | πρόδρομος | 003 |
@@ -35,11 +34,11 @@ Covers sentences 000-010, 190 Greek words. This part is written by `tools/update
 | βίβλῳ | βίβλος | 001 |
 | σοντεμόντα | συντέμνω | 001 |
 | τρόπον | τρόπος | 001 |
+| φιλαλήθη | φιλαλήθης | 002 |
 | Ἑβραίοις | Ἑβραῖος | 002 |
 | ἱστορικὸν | ἱστορικός | 002 |
 | Ἰώσηπον | Ἰώσηπος | 002 |
 | διέξεισιν | διέξειμι | 002 |
-| ἱστοριῶν | ἱστορία | 002 |
 | ἐπιθεῖναι | ἐπιτίθημι | 002 |
 | διεξελθὼν | διεξέρχομαι | 003 |
 | ἄνδρα | ἀνήρ | 004 |
