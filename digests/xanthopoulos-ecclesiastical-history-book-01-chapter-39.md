@@ -24,14 +24,13 @@ Covers sentences 000-010, 190 Greek words. This part is written by `tools/update
 
 ## New forms
 
-29 forms of lemmas met in an earlier chapter are met here for the first time.
+28 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | Σωτῆροι | Σωτήρ | 000 |
 | συγγραφῇ | συγγραφή | 000 |
 | αὐταῖς | αὐτός | 000 |
-| ἱστορεῖ | ἱστορέω | 000 |
 | Εὐαγγελίων | εὐαγγέλιον | 001 |
 | βίβλῳ | βίβλος | 001 |
 | σοντεμόντα | συντέμνω | 001 |

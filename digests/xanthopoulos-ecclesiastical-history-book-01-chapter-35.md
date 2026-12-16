@@ -4,7 +4,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-91 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+89 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -15,7 +15,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ἰχθύς | 000 |
 | ἔνθα | 000 |
 | Ζεβεδαῖος | 001 |
-| διαπονέω | 001 |
 | ὀπτάνομαι | 001 |
 | ἀναλίσκω | 002 |
 | πονέω | 002 |
@@ -85,7 +84,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ἐξιχνιάζω | 021 |
 | ἐπισκώπτω | 021 |
 | ἐμμένω | 021 |
-| παρουσία | 021 |
 | ὁρίζω | 022 |
 | ἀκολούθως | 022 |
 | μέλω | 023 |
@@ -110,7 +108,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | Πέτρῳ | Πέτρος | 000 |
 | τροφῆς | τροφή | 000 |
 | μετέσχεν | μετέχω | 000 |
-| δυσὶ | δύο | 001 |
 | Νὺξ | νύξ | 002 |
 | ὅλη | ὅλος | 002 |
 | ἐπιστάντος | ἐφίστημι | 003 |
@@ -187,6 +184,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ἀναστήσεται | ἀνίστημι | 026 |
 | σώματι | σῶμα | 026 |
 | διδασκάλου | διδάσκαλος | 026 |
+| παρουσίαν | παρουσία | 026 |
 
 ## Constructions met
 - Genitives absolute for the Lord's actions round a passive main verb: τοῦ Ἰησοῦ ἐπιστάντος ... ἐγκελευομένου, πλῆθος ... εἵλκετο (003), with a result clause ὡς μηδ᾽ ... ἱκανῶς ἔχειν.

@@ -1,0 +1,364 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 9,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.9",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 9",
+ "description": "Patrologia Graeca 145, columns 656C-660B. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n332-n334). This chapter is complete: it holds the chapter heading and all twenty-nine sentences, 000-028. The chapter runs to roughly 758 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:656C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ τοῦ γένους{γένος|noun-genitive-neuter-singular|of the lineage [genitive with περὶ τοῦ]} Ἀντιπάτρου{Ἀντίπατρος|noun-genitive-masculine-singular|of Antipater [genitive; the father of Herod]} καὶ Ἡρώδου{Ἡρώδης|noun-genitive-masculine-singular|of Herod [genitive; Antipater and Herod]}· καὶ περὶ Ὑρκανοῦ{Ὑρκανός|noun-genitive-masculine-singular|of Hyrcanus [genitive with περὶ]} καὶ Ἀριστοβούλου{Ἀριστόβουλος|noun-genitive-masculine-singular|of Aristobulus [genitive with περὶ]} τῶν ἀρχιερέων{ἀρχιερεύς|noun-genitive-masculine-plural|of the high priests [genitive; τῶν ἀρχιερέων in apposition]}· καὶ ὡς ὑπὸ Καίσαρος{Καῖσαρ|noun-genitive-masculine-singular|of Caesar [genitive with ὑπό]} Αὐγούστου{Αὔγουστος|noun-genitive-masculine-singular|of Augustus [genitive in apposition to Καίσαρος]} βασιλεὺς Ἡρώδης{Ἡρώδης|noun-nominative-masculine-singular|Herod [nominative; subject of γενόμενος]} τῶν Ἰουδαίων γενόμενος, διὰ τὸ ἀλλόφυλον{ἀλλόφυλος|adjective-accusative-neuter-singular|foreign in race [neuter with τὸ; διὰ τὸ ἀλλόφυλον = because he was foreign]} τὰς ἀπὸ τοῦ Ἔσδρα{Ἔσδρας|noun-genitive-masculine-singular|of Esdras [genitive; τοῦ Ἔσδρα, Ezra]} ἀναγραφὰς{ἀναγραφή|noun-accusative-feminine-plural|the registers [accusative object of δίδωσι]} τῶν φυλῶν{φυλή|noun-genitive-feminine-plural|of the tribes [genitive with ἀναγραφάς]} πυρὶ{πῦρ|noun-dative-neuter-singular|with fire [dative of means; πυρὶ δίδωσι = gives to the fire]} δίδωσι{δίδωμι|verb-present-active-indicative-third-person-singular|he gives [present; the registers to the fire]} καὶ τὴν ἀρχιερωσύνην{ἀρχιερωσύνη|noun-accusative-feminine-singular|the high priesthood [accusative object of ἐτίθει]} ἐπὶ ᾧ{ὅς|pronoun-dative-masculine-singular|to whom [dative; ἐπὶ ᾧ τῷ βουλομένῳ]} τῷ βουλομένῳ{βούλομαι|participle-present-middle-dative-masculine-singular|to the one willing [present middle participle; with ᾧ τῷ]} ἐτίθει{τίθημι|verb-imperfect-active-indicative-third-person-singular|he set [imperfect; set the priesthood up to whoever wished]}.",
+   "english": "Concerning the lineage of Antipater and of Herod; and concerning the high priests Hyrcanus and Aristobulus; and how Herod, made king of the Jews by Caesar Augustus, because he was of foreign race, gives to the fire the registers of the tribes drawn up from Esdras, and sets the high priesthood up for whoever wishes.",
+   "reasoning": "Chapter summary. περὶ τοῦ γένους with the genitives Ἀντιπάτρου, Ἡρώδου, Ὑρκανοῦ, Ἀριστοβούλου; τῶν ἀρχιερέων genitive in apposition; ὡς ὑπὸ Καίσαρος Αὐγούστου βασιλεὺς Ἡρώδης γενόμενος, Ἡρώδης nominative with the aorist middle participle; διὰ τὸ ἀλλόφυλον causal; τὰς ἀναγραφὰς accusative object of πυρὶ δίδωσι, with πυρὶ dative of means; τὴν ἀρχιερωσύνην accusative of ἐτίθει with ἐπὶ ᾧ τῷ βουλομένῳ.",
+   "notes": []
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:656C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τοῦ λοιποῦ{λοιπός|noun-genitive-masculine-singular|of the rest [τοῦ λοιποῦ = for the rest]} δ᾽ ἔμοιγε{ἐγώ|pronoun-dative-masculine-singular|to me for my part [dative with ἀναγκαῖον; -γε adds emphasis]} ἀναγκαῖον{ἀναγκαῖος|adjective-nominative-neuter-singular|necessary [neuter predicate with δοκεῖ]} εἶναι δοκεῖ δεῖξαί{δείκνυμι|infinitive-aorist-active|to show [aorist infinitive; with εἰς πέρας τὴν προφητείαν]} τε εἰς πέρας{πέρας|noun-accusative-neuter-singular|to an end [εἰς πέρας = to its end; with ἐλθοῦσαν]} τὴν προφητείαν{προφητεία|noun-accusative-feminine-singular|the prophecy [accusative object of δεῖξαί]} ἐλθοῦσαν{ἔρχομαι|participle-aorist-active-accusative-feminine-singular|having come [aorist active participle with προφητείαν]}, ὡς ἡ ὑπόσχεσις{ὑπόσχεσις|noun-nominative-feminine-singular|the promise [nominative; the quotation that follows]}, Οὐκ ἐκλείψει{ἐκλείπω|verb-future-active-indicative-third-person-singular|it will fail [future; Genesis 49:10]} ἄρχων{ἄρχων|noun-nominative-masculine-singular|ruler [nominative; subject of ἐκλείψει]} ἐξ Ἰούδα{Ἰούδας|noun-genitive-masculine-singular|of Judah [genitive; ἐξ Ἰούδα]}, οὐδὲ ἡγούμενος{ἡγέομαι|participle-present-middle-nominative-masculine-singular|ruling [present middle participle; second member of the quotation]} ἐκ τῶν μηρῶν{μηρός|noun-genitive-masculine-plural|of the loins [genitive; ἐκ τῶν μηρῶν αὐτοῦ]} αὐτοῦ, ἕως ἔλθοι{ἔρχομαι|verb-aorist-active-optative-third-person-singular|he should come [aorist optative after ἕως; ἕως ἔλθοι = until he came]} ᾧ{ὅς|pronoun-dative-masculine-singular|to whom [dative; ἐπὶ ᾧ τῷ βουλομένῳ]} ἀπόκειται{ἀπόκειμαι|verb-present-middle-indicative-third-person-singular|it lies laid up [present middle; ᾧ ἀπόκειται = to whom it is laid up]}, καὶ αὐτὸν εἶναι προσδοκίαν{προσδοκία|noun-accusative-feminine-singular|expectation [accusative; αὐτὸν εἶναι προσδοκίαν ἐθνῶν]} ἐθνῶν, σαφῶς{σαφής|adverb|clearly [adverb from the adjective; with διατρανοῦσαν]} περὶ τοῦ Σωτῆρος{Σωτήρ|noun-genitive-masculine-singular|of the Saviour [genitive; τοῦ Σωτῆρος ἡμῶν]} ἡμῶν τοῦτο διατρανοῦσαν{διατρανόω|participle-present-active-accusative-feminine-singular|declaring clearly [present active participle; second participle with προφητείαν; Lang: liquidissime profert]}.",
+   "english": "For the rest it seems necessary to me to show the prophecy having come to its end, as the promise [says]: “The ruler shall not fail from Judah, nor a leader from his loins, until he come to whom it is laid up, and to be the expectation of nations” — this it declares clearly concerning our Saviour.",
+   "reasoning": "Τοῦ λοιποῦ genitive of reference with ἀναγκαῖον; ἔμοιγε dative with the impersonal; εἶναι δοκεῖ δεῖξαί, double infinitive; τὴν προφητείαν ... ἐλθοῦσαν, aorist active participle with the accusative; ὡς ἡ ὑπόσχεσις introduces the quotation of Genesis 49:10; ἕως ἔλθοι aorist optative; ᾧ ἀπόκειται dative of the person; αὐτὸν εἶναι προσδοκίαν ἐθνῶν accusative-and-infinitive; σαφῶς ... διατρανοῦσαν, present active participle agreeing with τὴν προφητείαν, governing περὶ τοῦ Σωτῆρος.",
+   "notes": []
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:656D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τηνικάδε{τηνικάδε|adverb|thereupon [adverbial as in chapter 6; the word is otherwise unattested here]} γὰρ ἐκεῖνος ἐπιφοιτᾷ{ἐπιφοιτάω|verb-present-active-indicative-third-person-singular|he visits [present; with the ὁπηνίκα clause]}, ὁπηνίκα{ὁπηνίκα|conjunction|when [interrogative adverb introducing the temporal clause]} οἱ τῶν Ἰουδαίων ἄρχοντες{ἄρχων|noun-nominative-masculine-plural|the rulers [nominative; subject of ἐκλελοίπασι]}, ὑπὸ χεῖρα{χείρ|noun-accusative-feminine-singular|the hand [accusative; ὑπὸ χεῖρα = under the hand of]} Ῥωμαίοις{Ῥωμαῖος|noun-dative-masculine-plural|to the Romans [dative after ὑπό; ὑπὸ χεῖρα Ῥωμαίοις]} γενόμενοι{γίνομαι|participle-aorist-middle-nominative-masculine-plural|having become [aorist middle participle]}, ἐκλελοίπασι{ἐκλείπω|verb-perfect-active-indicative-third-person-plural|they have forsaken [perfect active; the rulers have forsaken their own]}, τῷ Ῥωμαϊκῷ{Ῥωμαϊκός|adjective-dative-neuter-singular|Roman [dative with σκήπτρῳ]} σκήπτρῳ{σκῆπτρον|noun-dative-neuter-singular|the sceptre [dative of means; τῷ Ῥωμαϊκῷ σκήπτρῳ]} καθυποκλίναντες{ὑποκλίνω|participle-aorist-active-nominative-masculine-plural|having bowed down [aorist active participle; prefixed κατά-]}.",
+   "english": "Then indeed he draws near, whenever the rulers of the Jews, having become under the hand of the Romans, have forsaken [their own], having bowed down to the Roman sceptre.",
+   "reasoning": "Τηνικάδε adverb, the chapter-06 precedent; ἐπιφοιτᾷ present with the ὁπηνίκα clause; ὑπὸ χεῖρα Ῥωμαίοις, the dative where ὑπό asks the genitive; γενόμενοι aorist middle participle; ἐκλελοίπασι perfect active, object left unexpressed; τῷ Ῥωμαϊκῷ σκήπτρῳ dative of means with καθυποκλίναντες aorist active participle.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints Τηνικάδε with the kappa; a second OCR reads Τηνιχάδε. The form is kept as printed, the lemma τηνικάδε following the chapter-06 precedent."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:656D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ζεύγλη{Ζεύγλη|noun-dative-feminine-singular|to Zeugle [dative of the person to whom tribute was paid; the form is unread — the plate prints an eta, the second OCR reads Ζεύγλῃ; Lang drops the word]} γὰρ τῆς ἐκείνων ὑπαχθέντες{ὑπάγω|participle-aorist-passive-nominative-masculine-plural|having been brought under [aorist passive participle; with the genitive δουλείας]} δουλείας{δουλεία|noun-genitive-feminine-singular|of the slavery [genitive with ὑπαχθέντες]}, φόρους{φόρος|noun-accusative-masculine-plural|the tributes [accusative object of τελεῖν]} τελεῖν{τελέω|infinitive-present-active|to pay [present infinitive with ἠναγκάζοντο]} ἠναγκάζοντο{ἀναγκάζω|verb-imperfect-active-indicative-third-person-plural|they were compelled [imperfect; middle form with passive sense]}·",
+   "english": "For having been brought under the slavery of those people, they were compelled to pay the tributes to Zeugle;",
+   "reasoning": "Ζεύγλη dative of the person to whom the tribute went; ὑπαχθέντες ... δουλείας aorist passive participle with the genitive; φόρους accusative object of τελεῖν; ἠναγκάζοντο imperfect, middle form with passive sense.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints Ζεύγλη with the eta; the draft and both OCRs read Ζεύγλῃ, and Lang drops the word, rendering tributum illis sunt. The form is kept as printed, with the annotation to the dative of the tribute-receiver."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:656D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὁμοῦ{ὁμοῦ|adverb|at the same time [adverb; ὁμοῦ ... καί]} τε τῇ τοῦ Χριστοῦ παρουσίᾳ{παρουσία|noun-dative-feminine-singular|the coming [dative with ὁμοῦ; τῇ τοῦ Χριστοῦ παρουσίᾳ]} καὶ ἡ πρώτη{πρῶτος|adjective-nominative-feminine-singular|first [nominative with ἀπογραφή]} ἐκείνη ἀπογραφὴ{ἀπογραφή|noun-nominative-feminine-singular|the enrolment [nominative; subject of γίνεται]} γίνεται.",
+   "english": "At the same time, too, with the coming of Christ, that first enrolment is made.",
+   "reasoning": "ὁμοῦ ... καί; τῇ τοῦ Χριστοῦ παρουσίᾳ dative of time; ἡ πρώτη ἐκείνη ἀπογραφὴ nominative subject of γίνεται present passive.",
+   "notes": []
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:656D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐχρῆν{χρή|verb-imperfect-active-indicative-third-person-singular|it was necessary [imperfect impersonal; with the infinitive εἰσενεγκεῖν]} καὶ γὰρ τῇ πρὸς γῆν{γῆ|noun-accusative-feminine-singular|the earth [accusative with πρός; τὴν πρὸς γν καθόδῳ]} καθόδῳ{κάθοδος|noun-dative-feminine-singular|the descent [dative of circumstance; τῇ ... καθόδῳ]} τοῦ τῶν οὐρανῶν{οὐρανός|noun-genitive-masculine-plural|of the heavens [genitive; τῶν οὐρανῶν]} βασιλεύοντος{βασιλεύω|participle-present-active-genitive-masculine-singular|reigning [present active participle with τοῦ]} καὶ τοὺς ἐπὶ γῆς ἄρχοντας{ἄρχων|noun-accusative-masculine-plural|the rulers [accusative; subject of εἰσενεγκεῖν]} λειτουργίαν{λειτουργία|noun-accusative-feminine-singular|service [accusative object of εἰσενεγκεῖν]} εἰσενεγκεῖν{εἰσφέρω|infinitive-aorist-active|to bring in [aorist infinitive; subject of the ἔχρην clause]}.",
+   "english": "For it was necessary that even the rulers upon earth should bring in service at the descent to earth of him who reigns over the heavens.",
+   "reasoning": "Ἐχρῆν imperfect impersonal with the aorist infinitive εἰσενεγκεῖν; τοὺς ... ἄρχοντας accusative subject of the infinitive; τῇ πρὸς γῆν καθόδῳ dative of time; τοῦ βασιλεύοντος present active participle with the genitive.",
+   "notes": []
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:656D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὐδὲν δὲ οἶον{οἶος|adjective-nominative-neuter-singular|of such a kind [neuter with οὐδέν; οὐδὲν ον = nothing of the sort]} καὶ αὖθις{αὖθις|adverb|again [adverb]} ἐν ἐπιτόμῳ{ἐπιτομή|noun-dative-feminine-singular|in brief [dative of means; ἐν ἐπιτόμῳ = briefly]} τὴν ἱστορίαν{ἱστορία|noun-accusative-feminine-singular|the history [accusative object of διαδραμεῖν]} διαδραμεῖν{διατρέχω|infinitive-aorist-active|to run over [aorist infinitive; with the implied οὐδὲν κωλύει]} σαφηνείας{σαφήνεια|noun-genitive-feminine-singular|for clarity [genitive with χάριν]} χάριν τῶν προκειμένων{πρόκειμαι|participle-present-middle-genitive-neuter-plural|set before [present middle participle; τῶν προκειμένων = the things that precede]}.",
+   "english": "And nothing of the sort indeed hinders us to run over the history again in brief, for the clarity of the things that precede.",
+   "reasoning": "Οὐδὲν οἶον, the impersonal negative with the genitive relative and the infinitive; αὖθις adverb; ἐν ἐπιτόμῳ dative of manner; τὴν ἱστορίαν διαδραμεῖν aorist active infinitive; σαφηνείας χάριν genitive with the preposition; τῶν προκειμένων present middle participle genitive plural.",
+   "notes": []
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:656D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐκ γάρ τοι{τοι|particle|indeed [postpositive particle; Ἐκ γάρ τοι]} Μωσέως{Μωσῆς|noun-genitive-masculine-singular|of Moses [genitive; ἐκ Μωσέως]} καὶ πρὸ{πρό|preposition|before [with the genitive; πρὸ ἐκείνου]} ἐκείνου, ὡς μοι προείρηται{προερέω|verb-perfect-middle-passive-indicative-third-person-singular|it has been said before [perfect middle-passive; ὡς μοι προείρηται]}, ὑπὸ τοῖς οἰκείοις{οἰκεῖος|adjective-dative-masculine-plural|to their own [dative with ὑπό; τοῖς οἰκείοις ἄρχουσι]} τοῦ ἔθνους{ἔθνος|noun-genitive-neuter-singular|of the nation [genitive; τοῦ ἔθνους]} ἄρχουσι{ἄρχων|noun-dative-masculine-plural|to the rulers [dative with ὑπό]}, τοῖς ἐκ φυλῆς{φυλή|noun-genitive-feminine-singular|of the tribe [genitive; ἐκ φυλῆς Ἰούδα]} Ἰούδα{Ἰούδας|noun-genitive-masculine-singular|of Judah [genitive; ἐξ Ἰούδα]} κατάγουσι{κατάγω|verb-present-active-indicative-third-person-plural|they trace down [present; τὴν σειρὰν κατάγουσι]} τὴν σειρὰν{σειρά|noun-accusative-feminine-singular|the line [accusative object; τὴν σειρὰν = the succession]}, τὸ Ἰουδαίων ἔθνος πάλαι{πάλαι|adverb|long ago [adverb]} βασιλευόμενοι{βασιλεύω|participle-present-middle-passive-nominative-masculine-plural|being ruled [present middle-passive participle; Lang: gens Judaeorum olim regio more regebatur]} ἤγοντο, ἄχρις{ἄχρι|preposition|until [with the genitive; ἄχρις οὗ = until]} οὗ Αὔγουστος{Αὔγουστος|noun-nominative-masculine-singular|Augustus [nominative; subject of ἀνηγόρευτο here and of ἀνεῖπεν in 657D]} μόναρχος{μόναρχος|adjective-nominative-masculine-singular|sole ruler [nominative in apposition with Αὔγουστος]} ἀνηγόρευτο{ἀναγορεύω|verb-imperfect-passive-indicative-third-person-singular|he was proclaimed [imperfect passive]}·",
+   "english": "For from Moses indeed, and before that one, as has been said to me, they trace down the succession by their own rulers of the nation, the men from the tribe of Judah; for the nation of the Jews was ruled long ago in royal manner, they leading [it], until Augustus was proclaimed sole ruler;",
+   "reasoning": "Ἐκ γάρ τοι; ὡς μοι προείρηται perfect middle-passive; ὑπὸ τοῖς οἰκείοις ἄρχουσι, dative where ὑπό asks the genitive, kept as printed; τοῖς ἐκ φυλῆς Ἰούδα dative in apposition; κατάγουσι present with τὴν σειράν; τὸ ... ἔθνος ... βασιλευόμενοι ἤγοντο, imperfect middle with the present middle-passive participle; ἄχρις οὗ with ἀνηγόρευτο imperfect passive.",
+   "notes": [
+    [
+     "grammar",
+     "ὑπὸ τοῖς οἰκείοις ἄρχουσι: the dative where ὑπό asks the genitive; the plate prints τοῖς and the form is kept as printed."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:657A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐφ’{ἐπί|preposition|upon which [elided ἐπί; ἐφ᾽ οὗ = under whose rule, with the genitive]} οὗ πρῶτος{πρῶτος|adjective-nominative-masculine-singular|first [nominative with Ἡρώδης]} Ἡρώδης{Ἡρώδης|noun-nominative-masculine-singular|Herod [nominative; subject of γενόμενος]} ἀλλόφυλος{ἀλλόφυλος|adjective-nominative-masculine-singular|foreign in race [nominative in apposition with Ἡρώδης]} ὢν{εἰμί|participle-present-active-nominative-masculine-singular|being [present active participle; with ἀλλόφυλος and Ἰδουμαῖος]}, τὴν τῶν Ἰουδαίων πρὸς Ῥωμαίων{Ῥωμαῖος|noun-genitive-masculine-plural|of the Romans [genitive; τῶν Ῥωμαίων]} ἐπιτρέπεται{ἐπιτρέπω|verb-present-middle-indicative-third-person-singular|he is entrusted [present middle; with βασιλείαν and the genitive Ῥωμαίων]} βασιλείαν{βασιλεία|noun-accusative-feminine-singular|the kingship [accusative object of ἐπιτρέπεται]}, Ἰδουμαῖος{Ἰδουμαῖος|noun-nominative-masculine-singular|Idumaean [nominative in apposition with Ἡρώδης]} ὢν{εἰμί|participle-present-active-nominative-masculine-singular|being [present active participle; with ἀλλόφυλος and Ἰδουμαῖος]} τὸ γένος{γένος|noun-nominative-neuter-singular|race [nominative; τὸ γένος = as to race]}, ὡς Ἰωσήπῳ{Ἰωσήφ|noun-dative-masculine-singular|to Josephus [dative with δοκεῖ]} δοκεῖ, ἐκ πατρὸς, Ἀράβιος{Ἀράβιος|adjective-nominative-masculine-singular|Arab [nominative in apposition; Lang: materno autem, Arabs]} δὲ κατὰ τὴν μητέρα, Ἀντίπατρος{Ἀντίπατρος|noun-nominative-masculine-singular|Antipater [nominative; subject of ἄγεται]} γὰρ ὁ τούτου πατὴρ, ἐξ Ἀραβίας{Ἀραβία|noun-genitive-feminine-singular|of Arabia [genitive; ἐξ Ἀραβίας]} ἄγεται{ἄγω|verb-present-middle-indicative-third-person-singular|he takes [present middle; takes to wife]} γυναῖκα{γυνή|noun-accusative-feminine-singular|a wife [accusative object of ἄγεται]} Κύπριν{Κύπρις|noun-accusative-feminine-singular|Cypros [accusative; name in apposition with γυναῖκα]} ὄνομα, ἣ πατέρα{πατήρ|noun-accusative-masculine-singular|as father [accusative after ποιεῖ; she bears him four sons]} τεττάρων{τέσσαρες|numeral|four [genitive with παίδων; the doubled tau as printed]} παίδων{παῖς|noun-genitive-masculine-plural|of sons [genitive with τεττάρων]} ποιεῖ{ποιέω|verb-present-active-indicative-third-person-singular|she makes [present; subject ἣ]}· ὧν εἷς{εἷς|adjective-nominative-masculine-singular|one [nominative; ὧν εἷς οὗτος Ἡρώδης ἦν]} οὗτος Ἡρώδης{Ἡρώδης|noun-nominative-masculine-singular|Herod [nominative; subject of γενόμενος]} ἦν.",
+   "english": "Under whom Herod first, though foreign in race, receives the kingship of the Jews from the Romans; being Idumaean as to race, as Josephus thinks, by his father, but Arab as to his mother; for Antipater his father takes to wife from Arabia a woman named Cypros, who bears him four sons; of whom one was this Herod.",
+   "reasoning": "ἐφ᾽ οὗ relative to Αὔγουστος; ἐπιτρέπεται present middle with βασιλείαν and the genitive Ῥωμαίων; Ἰδουμαῖος ... ὢν τὸ γένος, participle with the accusative of respect; ὡς Ἰωσήπῳ δοκεῖ parenthetic dative; Ἀράβιος ... κατὰ τὴν μητέρα; ἄγεται present middle with γυναῖκα and the genitive Ἀραβίας; ἣ πατέρα τεττάρων παίδων ποιεῖ, the genitive with the numeral; ὧν εἷς partitive genitive.",
+   "notes": []
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:657A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὡς δ’ Ἀφρικανῷ{Ἀφρικανός|noun-dative-masculine-singular|to Africanus [dative with δόξαν]} δόξαν καὶ τούτῳ πλείστην{πλείστος|adjective-accusative-feminine-singular|the highest [superlative of πολύς; accusative with δόξαν; πλείστην δόξαν = the highest honour]} ἐκ τῆς συγγραφῆς{συγγραφή|noun-genitive-feminine-singular|of the writing [genitive; ἐκ τῆς συγγραφῆς]} περιβαλλομένῳ{περιβάλλω|participle-present-middle-dative-masculine-singular|having wrapped around [present middle participle with τούτῳ; Lang: qui et ipse magnam est in scribendis historiis laudem consecutus]}, « Ἀντίπατρος{Ἀντίπατρος|noun-nominative-masculine-singular|Antipater [nominative; subject of ἄγεται]}, φησὶν, ὁ Ἡρώδου{Ἡρώδης|noun-genitive-masculine-singular|of Herod [genitive; Antipater and Herod]} τινὸς{τις|pronoun-genitive-masculine-singular|a certain [genitive; with Ἀσκαλωνίτου and ἱερέως]} Ἀσκαλωνίτου{Ἀσκαλωνίτης|noun-genitive-masculine-singular|of an Ascalonite [genitive]}, δοῦλος{δοῦλος|noun-nominative-masculine-singular|a slave [nominative in apposition with Ἀντίπατρος]} ἱερέως{ἱερεύς|noun-genitive-masculine-singular|of a priest [genitive with δοῦλος]} τινὸς{τις|pronoun-genitive-masculine-singular|a certain [genitive; with Ἀσκαλωνίτου and ἱερέως]} τῶν περὶ τὸν νεὼν{ναός|noun-accusative-masculine-singular|the temple [accusative; τὸν νεών, Ionic form]} τοῦ Ἀπόλλωνος{Ἀπόλλων|noun-genitive-masculine-singular|of Apollo [genitive]} ὀισπονουμένων{λειτουργέω|participle-present-middle-genitive-masculine-plural|ministering [as printed; corrupt; of those who attend the temple rites, Lang: cui in templo Apollinis sacrorum cura demandata fuerat]}.",
+   "english": "But as from the writing the highest honour also gathers round this one for Africanus: “Antipater,” he says, “the son of Herod, of a certain Ascalonite, was a slave of a certain priest, one of those who minister about the temple of Apollo.",
+   "reasoning": "Ὡς clause; Ἀφρικανῷ dative with δόξαν πλείστην; ἐκ τῆς συγγραφῆς; περιβαλλομένῳ present middle participle; Ἀντίπατρος ... Ἡρώδου τινὸς Ἀσκαλωνίτου genitive chain; δοῦλος ἱερέως τινὸς, the servant of a priest; τῶν ... ὀισπονουμένων genitive plural participle, the corrupt form kept as printed.",
+   "notes": [
+    [
+     "textual",
+     "ὀισπονουμένων is corrupt as printed; the sense is of those who minister about the temple rites, Lang: cui in templo Apollinis sacrorum cura demandata fuerat. The form is kept as printed."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:657A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὗ τὸν παῖδα{παῖς|noun-accusative-masculine-singular|the child [accusative object of διαρπάσαντες]} Ἀντίπατρον{Ἀντίπατρος|noun-accusative-masculine-singular|Antipater [accusative in apposition with παῖδα]} ἔτι νήπιον{νήπιος|adjective-accusative-masculine-singular|an infant [accusative in apposition]} ὄντα{εἰμί|participle-present-active-accusative-masculine-singular|being [present active participle]}, Ἰδουμαῖοι{Ἰδουμαῖος|noun-nominative-masculine-plural|the Idumaens [nominative; subject of διαρπάσαντες]} λῃσταὶ{λῃστής|noun-nominative-masculine-plural|robbers [nominative in apposition]} διαρπάσαντες{διαρπάζω|participle-aorist-active-nominative-masculine-plural|having carried off [aorist active participle]}, παρ’ ἑαυτοῖς{ἑαυτοῦ|pronoun-dative-masculine-plural|with themselves [dative; παρ᾽ ἑαυτοῖς εἶχον]} εἶχον{ἔχω|verb-imperfect-active-indicative-third-person-plural|they kept [imperfect]}· ῥύεσθαι{ῥύομαι|infinitive-present-middle|to rescue [present middle infinitive; with ἄπορος]} γὰρ αὐτὸν ὁ πατὴρ ἄπορος{ἄπορος|adjective-nominative-masculine-singular|without resource [nominative predicate with ἦν]} ἦν χρήματα{χρήματα|noun-accusative-neuter-plural|money [accusative object of καταθέμενος]} καταθέμενος{κατατίθημι|participle-aorist-middle-nominative-masculine-singular|having laid down [aorist middle participle]}. »",
+   "english": "His child Antipater, being yet an infant, the Idumaean robbers having carried off kept with themselves; for the father was unable to redeem him, laying down [a sum of] money.”",
+   "reasoning": "Οὗ genitive of reference; Ἰδουμαῖοι λῃσταί ... τὸν παῖδα double accusative with διαρπάσαντες aorist active participle; ἔτι νήπιον ὄντα accusative participle; παρ᾽ ἑαυτοῖς εἶχον imperfect; ῥύεσθαι present middle infinitive with ἄπορος ἦν; χρήματα καταθέμενος aorist middle participle, dative of means.",
+   "notes": []
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:657B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ τοίνυν{τοίνυν|conjunction|then therefore [conjunction]} ὑπ’{ὑπό|preposition|by [with the genitive agent]} ἐκείνοις τραφεὶς{τρέφω|participle-aorist-passive-nominative-masculine-singular|having been brought up [aorist passive participle]}, ἔδοξεν{δοκέω|verb-aorist-passive-indicative-third-person-singular|he was thought [aorist passive; Lang: pro Idumeo habitus est]} Ἰδουμαῖος{Ἰδουμαῖος|noun-nominative-masculine-singular|Idumaean [nominative in apposition with Ἡρώδης]} εἶναι.",
+   "english": "And so having been brought up by them, he was thought to be an Idumaean.",
+   "reasoning": "ὑπ᾽ ἐκείνοις, the agent with the aorist passive participle τραφεὶς; ἔδοξεν ... εἶναι, the aorist in the passive-periphrastic sense, Lang pro Idumeo habitus est.",
+   "notes": []
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:657B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐσύστερον{ἐσύστερον|adverb|afterwards [adverb; Lang: Postea vero]} δὲ Ὑρκανῷ{Ὑρκανός|noun-dative-masculine-singular|to Hyrcanus [dative; φίλος γενόμενος Ὑρκανῷ]} τῷ Ἰουδαίας{Ἰουδαία|noun-genitive-feminine-singular|of Judaea [genitive; ὁ Ἰουδαίας ἀρχιερεύς]} ἀρχιερεῖ, ὃς Ἰουδαίων πρῶτος{πρῶτος|adjective-nominative-masculine-singular|first [nominative with Ἡρώδης]} διάδημα{διάδημα|noun-accusative-neuter-singular|the diadem [accusative object of περιέθετο]} περιέθετο{περιτίθημι|verb-aorist-middle-indicative-third-person-singular|he put on [aorist middle]}, φίλος{φίλος|adjective-nominative-masculine-singular|a friend [nominative predicate with γενόμενος]} γενόμετος{γίνομαι|participle-aorist-middle-nominative-masculine-singular|having become [as printed; = γενόμενος, aorist middle participle]}, καὶ ἐν ταῖς πρὸς τὸν ἀδελφὸν Ἀριστόβουλον{Ἀριστόβουλος|noun-accusative-masculine-singular|Aristobulus [accusative; πρὸς τὸν ἀδελφὸν Ἀριστόβουλον]} ἐκείνου διαφοραῖς{διαφορά|noun-dative-feminine-plural|the discords [dative; ἐν ταῖς διαφοραῖς]} χρήσιμος{χρήσιμος|adjective-nominative-masculine-singular|useful [nominative predicate with ἀναφανεὶς]} ἀναφανεὶς{ἀναφαίνω|participle-aorist-passive-nominative-masculine-singular|having proved [aorist passive participle; Lang: commodus compertus est]}, καὶ τὴν βασιλείαν{βασιλεία|noun-accusative-feminine-singular|the kingship [accusative object of ἐπιτρέπεται]} ἐλευθερώσας{ἐλευθερόω|participle-aorist-active-nominative-masculine-singular|having freed [aorist active participle]} αὐτῷ περικοπτομένην{περικόπτω|participle-present-middle-accusative-feminine-singular|being cut off [present middle participle with βασιλείαν; cut off from him by his brother]} ὑπὸ τοῦ ἀδελφοῦ{ἀδελφός|noun-genitive-masculine-singular|of the brother [genitive agent with ὑπό]}, ἔπειτα{ἔπειτα|adverb|then [adverb]} δὲ καὶ Ἀωμαίοις{Ῥωμαῖος|noun-dative-masculine-plural|to the Romans [as printed; = Ῥωμαίοις, dative]} ἐσ’{εἰς|preposition|to [elided εἰς; ἐσ᾽ ἅπασι = to all]} ἅπασι{ἅπας|adjective-dative-neuter-plural|in all things [dative plural; Lang: in rebus omnibus]} δεξιὸς{δεξιός|adjective-nominative-masculine-singular|ready, useful [nominative predicate with γεγονὼς; Lang: utilem et in se industrium]} γεγονὼς{γίνομαι|participle-perfect-active-nominative-masculine-singular|having become [perfect active participle]}, πρὸς Αἴγυπτόν{Αἴγυπτος|noun-accusative-feminine-singular|against Egypt [accusative with πρός]} τε καὶ Ἄραβας{Ἄραβ|noun-accusative-masculine-plural|against the Arabs [accusative with πρός]} διαπονουμένοις{διαπονέω|participle-present-middle-passive-dative-masculine-plural|being strained [present middle-passive participle with Ἀωμαίοις]}, ἐπείπερ{ἐπείπερ|conjunction|since [conjunction]} Ἀριστόβουλος{Ἀριστόβουλος|noun-nominative-masculine-singular|Aristobulus [nominative; subject of ἐπέμφθη; sent bound to Rome by Pompey]} μὲν ὑπὸ Πομπηΐου{Πομπήϊος|noun-genitive-masculine-singular|of Pompey [genitive agent with ὑπό]} δέσμιος{δέσμιος|adjective-nominative-masculine-singular|a prisoner [nominative predicate with ἐπέμφθη]} αἰσχρῶς{αἰσχρός|adverb|shamefully [adverb from the adjective]} ἐπὶ Ῥώμην{Ῥώμη|noun-accusative-feminine-singular|to Rome [accusative of motion with ἐπί]} ἐπέμφθη{πέμπω|verb-aorist-passive-indicative-third-person-singular|he was sent [aorist passive]}, καὶ τὸ Ἰουδαίων ἔθνος δεδούλωτο{δουλόω|verb-pluperfect-middle-passive-indicative-third-person-singular|had been enslaved [pluperfect middle-passive; reduplicated augment]}, ηὐτύχησεν{εὐτυχέω|verb-aorist-active-indicative-third-person-singular|he succeeded [aorist; with the infinitive γενέσθαι]} οὗτος ἐπιμελητὴς{ἐπιμελητής|noun-nominative-masculine-singular|overseer [nominative predicate with γενέσθαι]} τῆς Παλαιστίνης{Παλαιστίνη|noun-genitive-feminine-singular|of Palestine [genitive with ἐπιμελητής]} γενέσθαι{γίνομαι|infinitive-aorist-middle|to become [aorist middle infinitive; object of ηὐτύχησεν]}.",
+   "english": "Afterwards he came to be a friend of Hyrcanus, high priest of Judaea, who was the first of the Jews to put on the diadem; and having proved useful in the strifes of that man against his brother Aristobulus, and having freed for him the kingship, cut off by the brother, then also having proved ready to the Romans in all things, when they were strained against Egypt and the Arabs — since Aristobulus indeed had been shamefully sent bound to Rome by Pompey, and the nation of the Jews was enslaved — this man succeeded in becoming overseer of Palestine.",
+   "reasoning": "Ἐσύστερον adverb; Ὑρκανῷ τῷ Ἰουδαίας ἀρχιερεῖ dative with apposition and genitive; ὃς ... διάδημα περιέθετο aorist middle; φίλος γενόμετος, the printed form for γενόμενος, aorist middle participle; διαφοραῖς dative; χρήσιμος ἀναφανεὶς aorist passive participle; τὴν βασιλείαν ... ἐλευθερώσας ... περικοπτομένην ὑπὸ τοῦ ἀδελφοῦ, aorist active with the present middle-passive participle; Ἀωμαίοις ἐσ᾽ ἅπασι, the printed forms; δεξιὸς γεγονώς perfect active participle; πρὸς Αἴγυπτόν τε καὶ Ἄραβας διαπονουμένοις, dative participles with πρός; ἐπείπερ causal; ὑπὸ Πομπηΐου δέσμιος αἰσχρῶς ἐπὶ Ῥώμην ἐπέμφθη aorist passive with the predicate noun; δεδούλωτο pluperfect middle-passive with reduplicated augment; ηὐτύχησεν ... γενέσθαι, aorist with the aorist middle infinitive; ἐπιμελητὴς τῆς Παλαιστίνης predicate.",
+   "notes": [
+    [
+     "textual",
+     "γενόμετος is printed for γενόμενος; the form is kept as printed, the annotation to the aorist middle participle of γίνομαι."
+    ],
+    [
+     "textual",
+     "Ἀωμαίοις is printed for Ῥωμαίοις; the form is kept as printed, the annotation to the dative of Ῥωμαῖος."
+    ],
+    [
+     "textual",
+     "ἐσ᾽ is the elision of εἰς before the rough breathing of ἅπασι."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:657B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπεὶ{ἐπεί|conjunction|since [conjunction; the chapter-08 precedent]} δ’ ἐσύστερον{ἐσύστερον|adverb|afterwards [adverb]} αἰχμάλωτος{αἰχμάλωτος|adjective-nominative-masculine-singular|a prisoner [nominative predicate with ἑάλω]} καὶ Ὑρκανὸς{Ὑρκανός|noun-nominative-masculine-singular|Hyrcanus [nominative; subject of ἑάλω]} ὑπὸ Πάρθων{Πάρθος|noun-genitive-masculine-plural|by the Parthians [genitive agent with ὑπό]} ἑάλω{ἁλίσκομαι|verb-aorist-passive-indicative-third-person-singular|he was taken [aorist passive]}, εἰς ὃν ὕστατον{ὕστατος|adjective-accusative-neuter-singular|last [adverbial accusative; εἰς ὃν ὕστατον]} τὰ τῆς τῶν ἀρχιερέων{ἀρχιερεύς|noun-genitive-masculine-plural|of the high priests [genitive; τῶν ἀρχιερέων in apposition]} περιέστη{περιίστημι|verb-aorist-active-indicative-third-person-singular|came [aorist; intransitive, with the succession as subject]} διαδοχῆς{διαδοχή|noun-genitive-feminine-singular|of the succession [genitive; τὰ τῆς ... διαδοχῆς]}, καὶ Ἀντίπατρος{Ἀντίπατρος|noun-nominative-masculine-singular|Antipater [nominative; subject of ἄγεται]} ἐντεῦθεν{ἐντεῦθεν|adverb|thence [adverb; μέγας γενόμενος ἐντεῦθεν]} μέγας γενόμενος Μαλίχῳ{Μάλιχος|noun-dative-masculine-singular|to Malichus [dative of the agent; with δολίως ἀνῄρηται]} τινὶ{τις|pronoun-dative-masculine-singular|a certain [dative with Μαλίχῳ]} δολίως{δόλιος|adverb|by deceit [adverb from the adjective]} ἀνῄρηται{ἀναιρέω|verb-perfect-passive-indicative-third-person-singular|he has been killed [perfect passive; Lang: necatus esset]}, ὡς Ἡρώδου{Ἡρώδης|noun-genitive-masculine-singular|of Herod [genitive; Antipater and Herod]} πατὴρ ἦν·",
+   "english": "For afterwards Hyrcanus too was taken captive by the Parthians, at which the succession of the high priests came to its last; and Antipater, grown great from that, was killed by a certain Malichus with deceit, as he was the father of Herod;",
+   "reasoning": "Ἐπεὶ causal; αἰχμάλωτος ... ἑάλω aorist passive with the predicate; ὑπὸ Πάρθων agent; εἰς ὃν ὕστατον adverbial accusative; τὰ τῆς ... διαδοχῆς ... περιέστη aorist; ἐντεῦθεν μέγας γενόμενος participle; Μαλίχῳ τινὶ dative of the agent with ἀνῄρηται perfect passive; ὡς Ἡρώδου πατὴρ ἦν parenthetic.",
+   "notes": []
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:657C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οὗτος πάμπολλά{πολύς|adjective-accusative-neuter-plural|very many [neuter plural accusative with χρήματα; prefixed form, Lang: magnam vim pecuniae Romanis ducibus largitus]} τινα τοῖς Ῥωμαίων{Ῥωμαῖος|noun-genitive-masculine-plural|of the Romans [genitive; τῶν Ῥωμαίων]} στρατηγοῖς{στρατηγός|noun-dative-masculine-plural|to the generals [dative with κατατίθημι]} καταθέμενος{κατατίθημι|participle-aorist-middle-nominative-masculine-singular|having laid down [aorist middle participle]} χρήματα{χρήματα|noun-accusative-neuter-plural|money [accusative object of καταθέμενος]}, καὶ ὅλος{ὅλος|adjective-nominative-masculine-singular|wholly [adverbial use; with εἴκειν]} εἴκειν{εἴκω|infinitive-present-active|to comply [present infinitive; with ὑποσχόμενος]} ταῖς ἐκείνων προσεαγαῖς{προσταγή|noun-dative-feminine-plural|to the commands [as printed; = προσταγαῖς, dative with εἴκειν]} ὑποσχόμενος{ὑπισχνέομαι|participle-aorist-middle-nominative-masculine-singular|having promised [aorist middle participle]}, τὴν ἀρχὴν{ἀρχή|noun-accusative-feminine-singular|the rule [accusative object of ἐγχειρίζεται]} ἐγχειρίζεται{ἐγχειρίζω|verb-present-middle-indicative-third-person-singular|he undertakes [present middle; with τὴν ἀρχήν]}·",
+   "english": "This man, laying down very much money to the Roman generals, and promising to yield wholly to their commands, undertakes the rule;",
+   "reasoning": "πάμπολλά accusative neuter plural with χρήματα; καταθέμενος ... τοῖς στρατηγοῖς aorist middle participle with the dative; ὅλος εἴκειν, the adjective adverbially with the present infinitive; ταῖς ἐκείνων προσεαγαῖς, the printed form for προσταγαῖς; ὑποσχόμενος aorist middle participle; τὴν ἀρχὴν accusative of the present middle ἐγχειρίζεται.",
+   "notes": [
+    [
+     "textual",
+     "προσεαγαῖς is printed for προσταγαῖς; the form is kept as printed, the annotation to the dative of προσταγή."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:657C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τοῦ γὰρ Καίσαρος{Καῖσαρ|noun-genitive-masculine-singular|of Caesar [genitive with ὑπό]} Αὐγούστου{Αὔγουστος|noun-genitive-masculine-singular|of Augustus [genitive in apposition to Καίσαρος]} μετὰ βαρείας{βαρύς|adjective-genitive-feminine-plural|heavy [genitive with δυνάμεως; βαρείας δυνάμεως = a heavy force]} δυνάμεως{δύναμις|noun-genitive-feminine-singular|of force [genitive with μετά; μετὰ βαρείας δυνάμεως]} τοῖς κατ’ Αἴγυπτον{Αἴγυπτος|noun-accusative-feminine-singular|Egypt [accusative with κατά; κατ᾽ Αἴγυπτον = against Egypt; Lang: impetum in AEgyptum faceret]} σκηπτοῦ{σκηπτός|noun-genitive-neuter-singular|of a sceptre [genitive in the comparative phrase σκηπτοῦ δίκην]} δίκην{δίκη|noun-accusative-feminine-singular|in the manner [accusative of respect; σκηπτοῦ δίκην]} ἐπελθόντος{ἐπέρχομαι|participle-aorist-active-genitive-masculine-singular|having come against [aorist active participle in the genitive absolute]}·",
+   "english": "For when Caesar Augustus had come against those along Egypt with a heavy force, in the manner of a sceptre;",
+   "reasoning": "Genitive absolute τοῦ Καίσαρος Αὐγούστου ... ἐπελθόντος; μετὰ βαρείας δυνάμεως with the genitive; τοῖς κατ᾽ Αἴγυπτον, the dative harsh with ἐπελθόντος, Lang impetum in AEgyptum faceret; σκηπτοῦ δίκην, the comparative phrase.",
+   "notes": [
+    [
+     "grammar",
+     "τοῖς κατ᾽ Αἴγυπτον: the dative is harsh with ἐπελθόντος, which asks the genitive; Lang reads impetum in AEgyptum faceret. The plate prints τοῖς and the form is kept as printed; σκηπτοῦ δίκην is the comparative phrase, in the manner of a sceptre."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:657C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "σκοπὸς{σκοπός|noun-nominative-masculine-singular|the aim [nominative predicate; with the infinitive χειρώσασθαι]} δὲ αὐτῷ Κλεοπάτραν{Κλεοπάτρα|noun-accusative-feminine-singular|Cleopatra [accusative object of χειρώσασθαι]} χειρώσασθαι{χειρόω|infinitive-aorist-middle|to seize [aorist middle infinitive; subject of the implied ἦν σκοπός]}, εἰς ἣν ὑστάτην{ὕστατος|adjective-accusative-feminine-singular|last [accusative; εἰς ἣν ὑστάτην = unto whom last]} ἡ τῶν ἐξ Ἀλεξάνδρου{Ἀλέξανδρος|noun-genitive-masculine-singular|of Alexander [genitive; ἐξ Ἀλεξάνδρου Πτολεμαίου]} Πτολεμαίου{Πτολεμαῖος|noun-genitive-masculine-singular|of Ptolemy [genitive in apposition]} Μακεδονικὴ{Μακεδονικός|adjective-nominative-feminine-singular|Macedonian [nominative with δυναστεία]} δυναστεία{δυναστεία|noun-nominative-feminine-singular|the dynasty [nominative; subject of κατέληξε]} κατέληξε{καταλήγω|verb-aorist-active-indicative-third-person-singular|came [aorist; ἡ δυναστεία εἰς ἣν κατέληξε]}·",
+   "english": "his aim was to seize Cleopatra, to whom the Macedonian dynasty of the Ptolemaic line from Alexander had come last;",
+   "reasoning": "σκοπὸς αὐτῷ with the aorist middle infinitive χειρώσασθαι; Κλεοπάτραν accusative; εἰς ἣν ὑστάτην, into which [dynasty] it came last; ἡ τῶν ἐξ Ἀλεξάνδρου Πτολεμαίου Μακεδονικὴ δυναστεία, the genitive chain; κατέληξε aorist.",
+   "notes": []
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:657C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "πρὸς δὲ καὶ Ἀντώνιον{Ἀντώνιος|noun-accusative-masculine-singular|to Antony [accusative with πρός; πρὸς ... πρόσεισιν]}, τοῖς ἐκείνης ἱμέροις{ἵμερος|noun-dative-masculine-plural|by the passions [dative of means with ἑαλωκότα; τοῖς ἐκείνης ἱμέροις]} ἑαλωκότα{ἁλίσκομαι|participle-perfect-active-accusative-masculine-singular|having been captured [perfect active participle with Ἀντώνιον]}, πρόσεισιν{πρόσειμι|verb-present-active-indicative-third-person-singular|he draws near [present; subject Ἡρώδης]} Ἡρώδης{Ἡρώδης|noun-nominative-masculine-singular|Herod [nominative; subject of γενόμενος]} οὗτος, σύμπανθ’{σύμπας|adverb|everything [adverbial neuter; with ἕτοιμος]} ἕτοιμος{ἕτοιμος|adjective-nominative-masculine-singular|ready [nominative predicate with Ἡρώδης]} χορηγεῖν{χορηγέω|infinitive-present-active|to supply [present infinitive with ἕτοιμος]} ὅσα γ’{γε|particle|indeed [particle; with ὅσα]} ἐκείνῳ θυμήρᾳ{θυμός|noun-dative-masculine-singular|to the pleasure [as printed; corrupt form, the sense is whatever pleased him, Lang: quaecunque illi placerent]}, σῖτα{σῖτος|noun-accusative-neuter-plural|grain [accusative object of χορηγεῖν; Lang: frumentum]} καὶ ὅπλα{ὅπλον|noun-accusative-neuter-plural|arms [accusative objects of χορηγεῖν]} καὶ χρυσίον{χρυσίον|noun-accusative-neuter-singular|gold [accusative object of χορηγεῖν]} οὐκ εὐαρίθμητον{εὐαρίθμητος|adjective-accusative-neuter-singular|easily counted [with οὐκ, not easily counted, i.e. great in amount]}, καὶ συμμαχίαν{συμμαχία|noun-accusative-feminine-singular|alliance [accusative object of χορηγεῖν]} τὴν ἐφικτήν{ἐφικτός|adjective-accusative-feminine-singular|obtainable [accusative with συμμαχίαν]}.",
+   "english": "And to Antony also, taken captive by her passions, this Herod draws near, ready to supply whatsoever pleased him: grain and arms and gold not easily counted, and an alliance such as could be had.",
+   "reasoning": "πρὸς Ἀντώνιον with πρόσεισιν present; τοῖς ἐκείνης ἱμέροις dative of means with ἑαλωκότα perfect active participle; σύμπανθ᾽ ἕτοιμος χορηγεῖν; ὅσα γ᾽ ἐκείνῳ θυμήρᾳ, the printed form, the sense whatever pleased him; σῖτα καὶ ὅπλα καὶ χρυσίον accusatives of the supply; οὐκ εὐαρίθμητον; συμμαχίαν τὴν ἐφικτήν.",
+   "notes": [
+    [
+     "textual",
+     "θυμήρᾳ is corrupt as printed; the sense is whatever pleased him, Lang: quaecunque illi placerent. The form is kept as printed."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:657C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὡς δὲ καὶ Αἴγυπτος{Αἴγυπτος|noun-nominative-feminine-singular|Egypt [nominative; subject of γεγένηται]} καὶ Κλεοπάτρα{Κλεοπάτρα|noun-nominative-feminine-singular|Cleopatra [nominative; subject of γεγένηται]} ὑπὸ χεῖρα{χείρ|noun-accusative-feminine-singular|the hand [accusative; ὑπὸ χεῖρα = under the hand of]} Καίσαρι{Καῖσαρ|noun-dative-masculine-singular|to Caesar [dative with ὑπό]} καὶ Ῥωμαίοις{Ῥωμαῖος|noun-dative-masculine-plural|to the Romans [dative after ὑπό; ὑπὸ χεῖρα Ῥωμαίοις]} γεγένηται{γίνομαι|verb-perfect-middle-indicative-third-person-singular|has come [perfect; ὑπὸ χεῖρα Καίσαρι = under Caesar's hand]}, δυσὶ{δύο|numeral|two [with the dative ἔτεσι; δυσὶ πρὸς τοῖς δέκα = twelve in all]} πρὸς τοῖς δέκα{δέκα|numeral|ten [indeclinable; with δυσί, twelve years in all]} ἔτεσι{ἔτος|noun-dative-neuter-plural|in years [dative with δυσί]} τῷ Αὐγούστῳ{Αὔγουστος|noun-dative-masculine-singular|to Augustus [dative with διανύοντι]} διανύοντι{διανύω|participle-present-active-dative-masculine-singular|passing through [present active participle with Αὐγούστῳ]} τῇ ἀρχῇ{ἀρχή|noun-dative-feminine-singular|the rule [dative of reference; τῇ ἀρχῇ = in his rule]}, εἰς Ῥώμην{Ῥώμη|noun-accusative-feminine-singular|to Rome [accusative of motion with ἐπί]} τε ἧκεν{ἥκω|verb-aorist-active-indicative-third-person-singular|he came [aorist; εἰς Ῥώμην ἧκεν]} Ἡρώδης{Ἡρώδης|noun-nominative-masculine-singular|Herod [nominative; subject of γενόμενος]} οὗτος, ὃν καὶ τῆς θεραπείας{θεραπεία|noun-genitive-feminine-singular|of the service [genitive with ἀμειβόμενος]} ἀμειβόμενος{ἀμείβω|participle-present-middle-nominative-masculine-singular|repaying [present middle participle with Αὔγουστος]} Αὔγουστος{Αὔγουστος|noun-nominative-masculine-singular|Augustus [nominative; subject of ἀνηγόρευτο here and of ἀνεῖπεν in 657D]}, βουλῇ{βουλή|noun-dative-feminine-singular|by the counsel [dative of means; βουλῇ τῆς συγκλήτου]} τῆς Ῥωμαίων{Ῥωμαῖος|noun-genitive-masculine-plural|of the Romans [genitive; τῶν Ῥωμαίων]} συγκλήτου{σύγκλητος|noun-genitive-feminine-singular|of the senate [genitive; τῆς Ῥωμαίων συγκλήτου]} διάδημα{διάδημα|noun-accusative-neuter-singular|the diadem [accusative object of περιέθετο]} περιθέμενος{περιτίθημι|participle-aorist-middle-nominative-masculine-singular|having put on [aorist middle participle with Αὔγουστος]} τούτῳ, βασιλέα τῆς Ἰουδαίας{Ἰουδαία|noun-genitive-feminine-singular|of Judaea [genitive; ὁ Ἰουδαίας ἀρχιερεύς]} ἀνεῖπεν{ἀνειπεῖν|verb-aorist-active-indicative-third-person-singular|he proclaimed [aorist; βασιλέα ἀνεῖπεν = he declared him king]}·",
+   "english": "But when Egypt also and Cleopatra were come under the hand of Caesar and of the Romans, in the twelfth year after Augustus began to run his course of rule, this Herod came to Rome; and Augustus, repaying his service, by the counsel of the Roman senate putting the diadem on him, proclaimed him king of Judaea;",
+   "reasoning": "Ὡς clause; Αἴγυπτος καὶ Κλεοπάτρα ... ὑπὸ χεῖρα Καίσαρι γεγένηται perfect; δυσὶ πρὸς τοῖς δέκα ἔτεσι, the numerals with the dative; τῷ Αὐγούστῳ διανύοντι τῇ ἀρχῇ dative participle; εἰς Ῥώμην ἧκεν aorist; τῆς θεραπείας ἀμειβόμενος present middle participle with the genitive; βουλῇ τῆς Ῥωμαίων συγκλήτου dative of means; διάδημα περιθέμενος aorist middle participle; βασιλέα ... ἀνεῖπεν aorist with the accusative of the proclamation.",
+   "notes": []
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:657D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὃς ἐπεὶ{ἐπεί|conjunction|since [conjunction; the chapter-08 precedent]} τῶν Ἱεροσολύμων{Ἱεροσόλυμα|noun-genitive-neuter-plural|of Jerusalem [genitive with ἐκράτησε; the plate prints the rough breathing on the iota]} ἐκράτησε{κρατέω|verb-aorist-active-indicative-third-person-singular|he got possession [aorist; τῶν Ἱεροσολύμων ἐκράτησε]}, τοὺς Ἰουδαίους{Ἰουδαῖος|noun-accusative-masculine-plural|the Jews [accusative object of γνοὺς]} γνοὺς{γιγνώσκω|participle-aorist-active-nominative-masculine-singular|knowing [aorist active participle]} τὸ ἀλλόφυλον{ἀλλόφυλος|adjective-accusative-neuter-singular|foreign in race [neuter with τὸ; διὰ τὸ ἀλλόφυλον = because he was foreign]}, καὶ ἄλλως τῆς αὐτοῦ φύσεως{φύσις|noun-genitive-feminine-singular|of nature [genitive; τῆς αὐτοῦ φύσεως]} τὸ ἀπηνὲς{ἀπηνής|adjective-accusative-neuter-singular|harsh [neuter with τὸ]} καὶ θηριῶδες{θηριώδης|adjective-accusative-neuter-singular|brutish [neuter with τὸ]} ἐκτρεπομένους{ἐκτρέπω|participle-present-middle-passive-accusative-masculine-plural|shrinking back [present middle-passive participle with Ἰουδαίους]} ὡς μάλιστα{μάλιστα|adverb|as much as possible [adverb with ὡς; ὡς μάλιστα]}, τοὺς μὲν ἀπήλασεν{ἀπελαύνω|verb-aorist-active-indicative-third-person-singular|he sent away [aorist]}· ἄλλους{ἄλλος|adjective-accusative-masculine-plural|others [accusative object of διέθετο]} δὲ καὶ κακῶς{κακός|adverb|badly [adverb from the adjective]} διέθετο{διατίθημι|verb-aorist-middle-indicative-third-person-singular|he handled [aorist middle]}· τοὺς δὲ καὶ ξίφει{ξίφος|noun-dative-neuter-singular|with the sword [dative of means]} διεχειρίσατο{διαχειρίζομαι|verb-aorist-middle-indicative-third-person-singular|he killed [aorist middle; with the sword]}· σκυλεύει{σκυλεύω|verb-present-active-indicative-third-person-singular|he plunders [present]} τε τὸ ἱερὸν{ἱερόν|noun-accusative-neuter-singular|the temple [accusative object of σκυλεύει]}, καὶ τὴν πόλιν ἀναστατεῖ{ἀναστατέω|verb-present-active-indicative-third-person-singular|he uproots [present; τὴν πόλιν ἀναστατεῖ]}, μοχθηρῶς{μοχθηρός|adverb|wickedly [adverb from the adjective]} τῇ ἐξουσίᾳ{ἐξουσία|noun-dative-feminine-singular|the power [dative with χρώμενος]} χρώμενος{χράομαι|participle-present-middle-nominative-masculine-singular|using [present middle participle with ὅς]}.",
+   "english": "Who, when he had gotten the Jerusalem into his power, knowing the Jews foreign in race, and besides shrinking from the harshness and brutishness of his own nature as much as possible, sent some away; others he handled ill; others he also dispatched with the sword; and he plunders the temple and lays the city waste, using his power wickedly.",
+   "reasoning": "ὃς ἐπεὶ ... ἐκράτησε aorist; τοὺς Ἰουδαίους γνοὺς ... τὸ ἀλλόφυλον aorist active participle with the accusative; τῆς αὐτοῦ φύσεως τὸ ἀπηνὲς καὶ θηριῶδες, the neuter adjectives as accusative; ἐκτρεπομένους ὡς μάλιστα present middle-passive participle; τοὺς μὲν ἀπήλασεν ... ἄλλους δὲ ... τοὺς δὲ καί, the antithesis; ξίφει dative of means with διεχειρίσατο aorist middle; σκυλεύει ... ἀναστατεῖ presents; μοχθηρῶς τῇ ἐξουσίᾳ χρώμενος present middle participle with the dative.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints Ἱεροσολύμων with the rough breathing on the iota; the form is kept as printed, the annotation to the genitive plural of Ἱεροσόλυμα."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:657D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Πρὸς δὲ δὴ τοῖς ἄλλοις καὶ τοῦτο κακῶς{κακός|adverb|badly [adverb from the adjective]} διαπράττεται{διαπράσσω|verb-present-middle-indicative-third-person-singular|he acts [present middle; with τοῦτο κακῶς]}.",
+   "english": "To his other [deeds] also he adds this, done most ill.",
+   "reasoning": "Πρὸς τοῖς ἄλλοις, the idiom besides; τοῦτο κακῶς διαπράττεται present middle with the adverb.",
+   "notes": []
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:657D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὰς γὰρ τῶν φυλῶν{φυλή|noun-genitive-feminine-plural|of the tribes [genitive with ἀναγραφάς]} ἁπάσας{ἅπας|adjective-accusative-feminine-plural|all [accusative with ἀναγραφάς]} δημοσίας{δημόσιος|adjective-accusative-feminine-plural|public [accusative with ἀναγραφάς]} ἀναγραφὰς{ἀναγραφή|noun-accusative-feminine-plural|the registers [accusative object of δίδωσι]}, αἳ{ὅς|pronoun-nominative-feminine-plural|which [nominative; subject of ἐτύγχανον]} ἀπὸ τοῦ Ἔσδρα{Ἔσδρας|noun-genitive-masculine-singular|of Esdras [genitive; τοῦ Ἔσδρα, Ezra]} ἐτύγχανον{τυγχάνω|verb-imperfect-active-indicative-third-person-plural|they had been [imperfect with pluperfect sense; Lang: duraverant]}, μανικῶς{μανικός|adverb|madly [adverb from the adjective]} διακείμενος{διάκειμαι|participle-perfect-middle-passive-nominative-masculine-singular|being disposed [perfect middle-passive participle; with μανικῶς]}, ἔργον ποιεῖγαι{ποιέω|infinitive-present-middle|to make [as printed; corrupt, = ποιεῖσθαι; ἔργον ποιεῖσθαι φλογός = to make a work of fire]} φλογός{φλόξ|noun-genitive-feminine-singular|of fire [genitive; ἔργον φλογός = a work of fire]}.",
+   "english": "For, disposed madly, he made the registers of all the tribes, the public ones, which had been in force from Esdras, a work of fire.",
+   "reasoning": "Τὰς ἀναγραφάς accusative with ἔργον ποιεῖσθαι, the printed ποιεῖγαι; αἳ ... ἐτύγχανον imperfect with the pluperfect sense; μανικῶς διακείμενος perfect middle-passive participle; ἔργον φλογός, the genitive of the matter.",
+   "notes": [
+    [
+     "textual",
+     "ποιεῖγαι is printed for ποιεῖσθαι; the form is kept as printed, the annotation to the present middle infinitive."
+    ]
+   ]
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:657D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὸ δὲ βούλευμα{βούλευμα|noun-nominative-neuter-singular|the plan [nominative; with ὡς κομιδῇ πονηρόν]}, ὡς κομιδῇ{κομιδή|noun-dative-feminine-singular|utterly [dative of measure; ὡς κομιδῇ πονηρόν]} πονηρὸν{πονηρός|adjective-nominative-neuter-singular|wicked [neuter with τὸ]}, ὡς ἂν ἀγνῶτες{ἀγνώς|adjective-nominative-masculine-plural|ignorant [nominative predicate with εἶεν]} τοῦ λοιποῦ{λοιπός|noun-genitive-masculine-singular|of the rest [τοῦ λοιποῦ = for the rest]} εἶεν{εἰμί|verb-imperfect-active-optative-third-person-plural|they were [imperfect optative with ἄν; ὡς ἂν εἶεν = as if they were]} οἱ περὶ ταῦτα φυσώμενοι{φυσόομαι|participle-present-middle-nominative-masculine-plural|swelling up [present middle participle with οἱ; Lang: qui arroganter superbirent]}, ὅθεν{ὅθεν|adverb|whence [adverb]} δὴ τὸ γένος{γένος|noun-nominative-neuter-singular|race [nominative; τὸ γένος = as to race]} ἕλκουσι{ἕλκω|verb-present-active-indicative-third-person-plural|they draw [present; τὸ γένος ἕλκουσι]}· καὶ τινὲς μὲν οἱ ἐγχώριοι{ἐγχώριος|adjective-nominative-masculine-plural|natives [nominative predicate]}, τινὲς δ᾽ αὖ{αὖ|adverb|again [adverb]} οἱ ἀλλότριοι{ἀλλότριος|adjective-nominative-masculine-plural|foreigners [nominative predicate]}, οὓς καὶ γειώρας{γειώρας|noun-accusative-masculine-plural|sojourners [accusative; the local name for sojourners, Lang: advenas etiam et alienigenas vocant]} καλοῦσι{καλέω|verb-present-active-indicative-third-person-plural|they call [present]}.",
+   "english": "And the plan, being utterly wicked, was as if those swelling with pride about these things were ignorant for the time to come whence they draw their lineage; and some are the natives, and some again the foreigners, whom they also call γειώρας.",
+   "reasoning": "Τὸ βούλευμα nominative with ὡς κομιδῇ πονηρόν; ὡς ἂν εἶεν imperfect optative with ἄν; ἀγνῶτες predicate; φυσώμενοι present middle participle; ὅθεν relative adverb; τὸ γένος ἕλκουσι present; ἐγχώριοι ... ἀλλότριοι predicate adjectives; γειώρας, the local word, accusative with καλοῦσι.",
+   "notes": []
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:660A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀνοήτως{ἀνόητος|adverb|without thought [adverb from the adjective]} δ᾽ ἔχων{ἔχω|participle-present-active-nominative-masculine-singular|acting [present active participle]} περὶ ταῦτα καὶ ἀγεννῶς{ἀγεννής|adverb|unworthily [adverb from the adjective]}, καὶ τὴν τοῦ ἀρχιερέως{ἀρχιερεύς|noun-genitive-masculine-singular|of the high priest [genitive; ἡ τοῦ ἀρχιερέως στολή]} στολὴν{στολή|noun-accusative-feminine-singular|the robe [accusative object of περιορίσας]} πρῶτος{πρῶτος|adjective-nominative-masculine-singular|first [nominative with Ἡρώδης]} οὗτος κιβωτίῳ{κιβώτιον|noun-dative-neuter-singular|with a chest [dative of means; κιβωτίῳ περιορίσας = shutting it up in a chest]} περιορίσας{περιορίζω|participle-aorist-active-nominative-masculine-singular|having shut up [aorist active participle]}, καὶ τῷ σφραγιστῆρι{σφραγιστήρ|noun-dative-masculine-singular|with a seal [dative of means; τῷ σφραγιστῆρι δακτυλίῳ]} δακτυλίῳ{δακτύλιος|noun-dative-masculine-singular|with a ring [dative in apposition with σφραγιστῆρι]} ἀσφαλιζόμενος{ἀσφαλίζομαι|participle-present-middle-passive-nominative-masculine-singular|being made secure [present middle-passive participle]}, τοῖς τυχοῦσι{τυγχάνω|participle-present-active-dative-masculine-plural|to any who happen [present active participle with τοῖς; to chance-comers]} καὶ βουλομένοις{βούλομαι|participle-present-middle-dative-masculine-plural|to those willing [present middle participle with τοῖς]} ὤνιον{ὤνιος|adjective-accusative-feminine-singular|for sale [accusative; ὤνιον τὴν ἀρχιερωσύνην = the priesthood for sale]} τὴν ἀρχιερωσύνην{ἀρχιερωσύνη|noun-accusative-feminine-singular|the high priesthood [accusative object of ἐτίθει]} προὐτίθει{προτίθημι|verb-imperfect-active-indicative-third-person-singular|he set before [imperfect; with the infinitive? no, with the accusative ἀρχιερωσύνην]} ἐπετείαις{ἐπέτειος|noun-dative-feminine-plural|by the annual payments [dative of means; ἐπετείαις ταῖς εἰσφοραῖς]} ταῖς εἰσφοραῖς{εἰσφορά|noun-dative-feminine-plural|payments [dative in apposition with ἐπετείαις]}, τοὺς ἐξ ἀρχαίου{ἀρχαῖος|adjective-genitive-neuter-singular|of old [genitive with γένους; ἐξ ἀρχαίου γένους = of an ancient race]} γένους{γένος|noun-genitive-neuter-singular|of the lineage [genitive with περὶ τοῦ]} ὑπερορῶν{ὑπεροράω|participle-present-active-nominative-masculine-singular|despising [present active participle]}.",
+   "english": "Acting however thoughtlessly and unworthily about these things, and he it was who first shut the high priest’s robe up in a chest and made it secure with the sealing-ring, he put the high priesthood to sale to any chance-comers and willing, for the annual payments, despising those of ancient race.",
+   "reasoning": "Ἀνοήτως ... ἔχων present active participle with the adverbs; τὴν στολὴν accusative of περιορίσας aorist active; κιβωτίῳ dative of means; τῷ σφραγιστῆρι δακτυλίῳ dative in apposition; ἀσφαλιζόμενος present middle-passive participle; τοῖς τυχοῦσι καὶ βουλομένοις dative participles; ὤνιον accusative predicate with προὐτίθει imperfect; ἐπετείαις ταῖς εἰσφοραῖς dative of means; τοὺς ἐξ ἀρχαίου γένους ὑπερορῶν present active participle with the genitive.",
+   "notes": []
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:660A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ταῦτα δὲ πρᾶξαι{πράσσω|infinitive-aorist-active|to do [aorist infinitive; with Ταῦτα, object of the recorded act]} περί τε τὴν στολὴν{στολή|noun-accusative-feminine-singular|the robe [accusative object of περιορίσας]} καὶ τοὺς ἱερεῖς{ἱερεύς|noun-accusative-masculine-plural|the priests [accusative with περί]}, τόν τε υἱὸν τούτου Ἀρχέλαον{Ἀρχέλαος|noun-accusative-masculine-singular|Archelaus [accusative; ton υἱὸν τούτου Ἀρχέλαον]}, Ἰώσηπος{Ἰωσήφ|noun-nominative-masculine-singular|Josephus [nominative; subject of ἱστορεῖ]} ἱστορεῖ{ἱστορέω|verb-present-active-indicative-third-person-singular|he records [present]}, καὶ τοὺς μετ᾽ ἐκεῖνον ἐκ Ῥωμαίων{Ῥωμαῖος|noun-genitive-masculine-plural|of the Romans [genitive; τῶν Ῥωμαίων]} τὴν τῶν Ἰουδαίων ἐπιτραπέντας{ἐπιτρέπω|participle-aorist-middle-passive-accusative-masculine-plural|having received in charge [aorist middle-passive participle with τοὺς; Lang: Romanis Judaeorum obtinuerunt imperium]} ἀρχήν{ἀρχή|noun-accusative-feminine-singular|the rule [accusative object of ἐπιτραπέντας]}.",
+   "english": "That he did these things also concerning the robe and the priests, and his son Archelaus, and those who after him obtained the rule of the Jews from the Romans, Josephus records.",
+   "reasoning": "Ταῦτα πρᾶξαι, the aorist active infinitive in subordinate construction, with περί and the accusative, περί τε τὴν στολὴν καὶ τοὺς ἱερεῖς; τόν τε υἱὸν τούτου Ἀρχέλαον in the object slot of the infinitive; Ἰώσηπος ἱστορεῖ, the parenthetic main clause, present; τοὺς ... ἐπιτραπέντας ἀρχήν, aorist middle-passive participle with the accusative of the charge, ἐκ Ῥωμαίων the agent.",
+   "notes": []
+  },
+  {
+   "number": "025",
+   "patrologia_graeca": "145:660A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ταῦτα δ᾽ ἡμῖν μὴ παρέργως{παρέργως|adverb|lightly [adverb; μὴ παρέργως εἰρῆσθαι = not to be said lightly]} εἰρῆσθαι{λέγω|infinitive-perfect-passive|to have been said [perfect passive infinitive; with δοκείτω]} δοκείτω{δοκέω|verb-present-active-imperative-third-person-singular|let it seem [present imperative; with τισί]} τισὶν{τις|pronoun-dative-masculine-plural|to some [dative with δοκείτω]}, ἀλλὰ καὶ κατ᾽ ἄλλης προφητείας{προφητεία|noun-genitive-feminine-singular|of a prophecy [genitive; κατ᾽ ἄλλης προφητείας]} ἐπίδειξιν{ἐπίδειξις|noun-accusative-feminine-singular|a showing [accusative; κατὰ ... ἐπίδειξιν]}, πέρας{πέρας|noun-accusative-neuter-singular|to an end [εἰς πέρας = to its end; with ἐλθοῦσαν]} λαβούσης{λαμβάνω|participle-aorist-active-genitive-feminine-singular|having taken [aorist active participle with προφητείας]} τῇ τοῦ Σωτῆρος{Σωτήρ|noun-genitive-masculine-singular|of the Saviour [genitive; τοῦ Σωτῆρος ἡμῶν]} ἐπιφανείᾳ{ἐπιφάνεια|noun-dative-feminine-singular|the appearing [dative with πρός; τῇ τοῦ Σωτῆρος ἐπιφανείᾳ]}, καὶ κατὰ τὴν ἀληθῆ{ἀληθής|adjective-accusative-feminine-singular|true [accusative with παρατήρησιν]} τῶν χρόνων δὴ παρατήρησιν{παρατήρησις|noun-accusative-feminine-singular|observation [accusative object of κατά; κατὰ τὴν ἀληθῆ παρατήρησιν]}.",
+   "english": "Yet let not these things seem to have been said lightly by us to some, but also as a showing of another prophecy, taking its end at the appearing of the Saviour, according to the true observation of the times.",
+   "reasoning": "μὴ παρέργως εἰρῆσθαι δοκείτω, present imperative with perfect passive infinitive, ἡμῖν and τισὶν the datives; κατ᾽ ἄλλης προφητείας ἐπίδειξιν; πέρας λαβούσης, aorist active participle agreeing with ἄλλης προφητείας, τῇ τοῦ Σωτῆρος ἐπιφανείᾳ dative of time; κατὰ τὴν ἀληθῆ τῶν χρόνων παρατήρησιν.",
+   "notes": []
+  },
+  {
+   "number": "026",
+   "patrologia_graeca": "145:660B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Αἱ γὰρ παρὰ τῷ Δανιὴλ{Δανιήλ|noun-dative-masculine-singular|to Daniel [dative with παρά; παρὰ τῷ Δανιήλ]} ἐβδομάδες{ἑβδομάς|noun-nominative-feminine-plural|the weeks [as printed; = ἑβδομάδες, Daniel's weeks]} ἐνταῦθα{ἐνταῦθα|adverb|here [adverb; of this point in time]} Χριστοῦ ἡγουμένου{ἡγέομαι|participle-present-middle-genitive-masculine-singular|reigning [present middle participle in the genitive absolute with Χριστοῦ]} τὸν ἀριθμὸν{ἀριθμός|noun-accusative-masculine-singular|the number [accusative object of συμπεραίνουσιν]} συμπεραίνουσιν{συμπεραίνω|verb-present-active-indicative-third-person-plural|they conclude [present; with the accusative ἀριθμόν]}·",
+   "english": "For the weeks that are with Daniel conclude the number here, while Christ is ruler;",
+   "reasoning": "Αἱ παρὰ τῷ Δανιὴλ ἐβδομάδες, the printed form, nominative with συμπεραίνουσιν present; ἐνταῦθα adverb; Χριστοῦ ἡγουμένου genitive absolute; τὸν ἀριθμόν accusative.",
+   "notes": [
+    [
+     "textual",
+     "ἐβδομάδες is printed for ἑβδομάδες; the form is kept as printed, the annotation to the nominative plural of ἑβδομάς."
+    ]
+   ]
+  },
+  {
+   "number": "027",
+   "patrologia_graeca": "145:660B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐν αἷς{ὅς|pronoun-dative-feminine-plural|in which [dative with ἐν; μετὰ τὸ τούτων συμπέρασμα ἐν αἷς]} μετὰ τὸ τούτων συμπέρασμα{συμπέρασμα|noun-accusative-neuter-singular|the conclusion [accusative with μετά; μετὰ τὸ τούτων συμπέρασμα]}, σαφέστατα{σαφής|adverb|most clearly [superlative adverb from the adjective]} τὸ παρὰ Ἰουδαίοις{Ἰουδαῖος|noun-dative-masculine-plural|among the Jews [dative with παρά; τὸ παρὰ Ἰουδαίοις χρίσμα]} χρίσμα{χρίσμα|noun-nominative-neuter-singular|the anointing [accusative subject of ἐξολοθρευθήσεσθαι, the neuter form standing for the accusative]} πάμπαν{πάμπαν|adverb|utterly [adverb]} ἐξολοθρευθήσεσθαι{ἐξολοθρεύω|infinitive-future-passive|will be utterly destroyed [future passive infinitive]} ὁ θεόπτης{θεόπτης|noun-nominative-masculine-singular|seer of God [nominative in apposition with προφήτης]} προαγγέλλει{προαγγέλλω|verb-present-active-indicative-third-person-singular|he announces before [present]} προφήτης·",
+   "english": "in which, after the conclusion of these things, the seer, the prophet, announces beforehand most clearly that the anointing among the Jews shall be utterly destroyed;",
+   "reasoning": "ἐν αἷς relative dative; μετὰ τὸ τούτων συμπέρασμα; σαφέστατα superlative adverb; τὸ παρὰ Ἰουδαίοις χρίσμα, the accusative subject of the future passive infinitive ἐξολοθρευθήσεσθαι, the neuter form standing for the accusative; ὁ θεόπτης προφήτης apposition; προαγγέλλει present.",
+   "notes": []
+  },
+  {
+   "number": "028",
+   "patrologia_graeca": "145:660B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὃ δὴ καὶ πεπλήρωται{πληρόω|verb-perfect-middle-passive-indicative-third-person-singular|has been fulfilled [perfect middle-passive; with the dative παρουσίᾳ]} τῇ ἐπὶ γῆς παρουσίᾳ{παρουσία|noun-dative-feminine-singular|the coming [dative with ὁμοῦ; τῇ τοῦ Χριστοῦ παρουσίᾳ]} Χριστοῦ.",
+   "english": "which indeed is fulfilled at the coming of Christ upon earth.",
+   "reasoning": "ὃ δὴ καὶ πεπλήρωται perfect middle-passive with the dative τῇ παρουσίᾳ.",
+   "notes": []
+  }
+ ]
+}

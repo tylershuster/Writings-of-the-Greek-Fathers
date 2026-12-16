@@ -4,7 +4,7 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-44 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+43 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -16,7 +16,6 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | μυέω | 003 |
 | συντέλεια | 003 |
 | Βηθανία | 004 |
-| ὑπισχνέομαι | 005 |
 | πανοπλία | 005 |
 | ἀποστολή | 006 |
 | φωτοειδής | 006 |
@@ -55,7 +54,7 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 
 ## New forms
 
-49 forms of lemmas met in an earlier chapter are met here for the first time.
+48 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -73,11 +72,11 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | πιστεύοντας | πιστεύω | 003 |
 | ἐντολάς | ἐντολή | 003 |
 | φυλάττειν | φυλάσσω | 003 |
-| ἁπάσας | ἅπας | 003 |
 | διατρίβειν | διατρίβω | 003 |
 | πάσας | πᾶς | 003 |
 | ἡμέρας | ἡμέρα | 003 |
 | ὄρος | ὄρος | 004 |
+| ὑπισχνεῖται | ὑπισχνέομαι | 005 |
 | ἐνδύσωνται | ἐνδύω | 005 |
 | ἐξαισίας | ἐξαίσιος | 006 |
 | ὑπαγορεύσας | ὑπαγορεύω | 006 |
@@ -98,7 +97,6 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | ἐκδεχόμενοι | ἐκδέχομαι | 010 |
 | διατριβὴ | διατριβή | 011 |
 | θείῳ | θεῖος | 011 |
-| δοκεῖ | δοκέω | 011 |
 | ἐπάγει | ἐπάγω | 012 |
 | γυναιξὶ | γυνή | 012 |
 | Μαρίᾳ | Μαρία | 012 |

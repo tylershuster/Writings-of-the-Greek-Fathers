@@ -4,7 +4,7 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-131 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+129 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -16,7 +16,6 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | οἴκαδε | 001 |
 | μʹ | 002 |
 | Βηθλεεμίτης | 002 |
-| ἀπογραφή | 002 |
 | ἀμφότερος | 002 |
 | πορισμός | 002 |
 | εἰκάζω | 002 |
@@ -112,7 +111,6 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | ἀρχικός | 023 |
 | στηρίζω | 023 |
 | ἀκίνητος | 023 |
-| ἐνταῦθα | 023 |
 | εἴσω | 024 |
 | κατασπάζομαι | 024 |
 | καλύβη | 024 |
@@ -153,6 +151,7 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | ἀναλαβόμενοι | ἀναλαμβάνω | 001 |
 | ἐπανῄεσαν | ἐπάνειμι | 001 |
 | ἀφοσιωσαμένους | ἀφοσιόω | 002 |
+| ἀπογραφῇ | ἀπογραφή | 002 |
 | ἀναδραμεῖν | ἀνατρέχω | 002 |
 | προσοῦσαν | πρόσειμι | 002 |
 | διατρίβοντες | διατρίβω | 002 |
@@ -202,7 +201,6 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | ἕκαστα | ἕκαστος | 016 |
 | ποῦ | ποῦ | 016 |
 | μέλλειν | μέλλω | 016 |
-| παρ’ | παρά | 016 |
 | γεννᾶσθαι | γεννάω | 016 |
 | μάρτυς | μάρτυς | 018 |
 | παρήγετο | παράγω | 018 |
@@ -218,6 +216,7 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | φθάσας | φθάνω | 023 |
 | ἔστη | ἵστημι | 023 |
 | ἔμενεν | μένω | 023 |
+| ἐνταῦθά | ἐνταῦθα | 023 |
 | ζητούμενον | ζητέω | 023 |
 | οἰηθέντες | οἴομαι | 023 |
 | πρόσω | πρόσω | 023 |
@@ -235,7 +234,6 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | τετιμηκότες | τιμάω | 027 |
 | ἔκριναν | κρίνω | 027 |
 | μνηστευόμενοι | μνηστεύω | 027 |
-| Κατ’ | κατά | 028 |
 | ὁδηγοῦντος | ὁδηγέω | 028 |
 | χρήσαντος | χράω | 028 |
 | διδάσκαλοι | διδάσκαλος | 028 |
