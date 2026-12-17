@@ -50,14 +50,13 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 
 ## New forms
 
-47 forms of lemmas met in an earlier chapter are met here for the first time.
+46 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | Παράκλητος | παράκλητος | 000 |
 | εὑρίσκω | εὑρίσκω | 001 |
 | ῥίζης | ῥίζα | 001 |
-| ἔχει | ἔχω | 001 |
 | γεννώσης | γεννάω | 001 |
 | βούλει | βούλομαι | 001 |
 | τύπον | τύπος | 002 |

@@ -1,0 +1,318 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 11,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.11",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 11",
+ "description": "Patrologia Graeca 145, columns 661C-665C. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n335-n337). This chapter is complete: it holds the chapter heading and all twenty-five sentences, 000-024. The chapter runs to roughly 856 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:661C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπιστολὴ{ἐπιστολή|noun-nominative-feminine-singular|epistle} Ἰουλίου{Ἰούλιος|noun-genitive-masculine-singular|of Julius} Ἀφρικανοῦ{Ἀφρικανός|noun-genitive-masculine-singular|of Africanus} τοῦ ἱστορικοῦ{ἱστορικός|noun-genitive-masculine-singular|the historian} πρὸς Ἀριστείδην{Ἀριστείδης|noun-accusative-masculine-singular|Aristides} περὶ τῆς ἐν τῇ γενεαλογίᾳ{γενεαλογία|noun-dative-feminine-singular|genealogy} Χριστοῦ δοκούσης{δοκέω|participle-present-active-genitive-feminine-singular|seeming} διαφωνίας{διαφωνία|noun-genitive-feminine-singular|disagreement} τῶν θείων{θεῖος|adjective-genitive-masculine-plural|of the divine} εὐαγγελιστῶν{εὐαγγελιστής|noun-genitive-masculine-plural|evangelists} Ματθαίου{Ματθαῖος|noun-genitive-masculine-singular|of Matthew} τε καὶ Λουκᾶ{Λουκᾶς|noun-nominative-masculine-singular|Luke}.",
+   "english": "An epistle of Julius Africanus the historian to Aristides, concerning the apparent disagreement of the divine evangelists Matthew and Luke in the genealogy of Christ.",
+   "reasoning": "Ἐπιστολὴ Ἰουλίου Ἀφρικανοῦ τοῦ ἱστορικοῦ πρὸς Ἀριστείδην is the superscription, an epistle of Julius Africanus the historian to Aristides. περὶ τῆς ἐν τῇ γενεαλογίᾳ Χριστοῦ δοκούσης διαφωνίας gives the theme; δοκούσης is a present active participle agreeing with διαφωνίας, 'of the seeming disagreement'. τῶν θείων εὐαγγελιστῶν Ματθαίου τε καὶ Λουκᾶ is genitive of the persons disagreed.",
+   "notes": []
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:661C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπεὶ{ἐπεί|conjunction|since} δὲ Ματθαῖός{Ματθαῖος|noun-nominative-masculine-singular|Matthew} τε καὶ Λουκᾶς{Λουκᾶς|noun-nominative-masculine-singular|Luke} οἱ θεσπέσιοι{θεσπέσιος|adjective-nominative-masculine-plural|inspired} τὴν περὶ Χριστοῦ γενεαλογίαν{γενεαλογία|noun-accusative-feminine-singular|genealogy} διαφόρως{διαφόρως|adverb|differently} ἐξέδωκαν{ἐκδίδωμι|verb-aorist-active-indicative-third-person-plural|published}, καὶ περὶ τὴν δοκοῦσαν{δοκέω|participle-present-active-accusative-feminine-singular|seeming} διαφωνίαν{διαφωνία|noun-accusative-feminine-singular|disagreement} τῶν περὶ τὰ τοιαῦτα δεινῶν{δεινός|adjective-genitive-masculine-plural|of the skilled} οὐκ ὀλίγοι{ὀλίγος|adjective-nominative-masculine-plural|few} βίβλους{βίβλος|noun-accusative-feminine-plural|books} ὅλας{ὅλος|adjective-accusative-feminine-plural|whole} ἐνέταξαν{ἐντάσσω|verb-aorist-active-indicative-third-person-plural|inserted}, ἐγὼ τἄλλα{ἄλλος|adjective-accusative-neuter-plural|the rest} παρεὶς{παρίημι|participle-aorist-active-nominative-masculine-singular|having passed over}, Ἀφρικανῷ{Ἀφρικανός|noun-dative-masculine-singular|to Africanus} χρήσομαι{χράομαι|verb-future-middle-indicative-first-person-singular|I will use} ἱστορικῷ{ἱστορικός|noun-dative-masculine-singular|the historian}, ἀπελέγχοντι{ἀπελέγχω|participle-present-active-dative-masculine-singular|refuting} μὲν τὰς τῶν ἄλλων δόξας{δόξα|noun-accusative-feminine-plural|opinions}, ὡς μὴ τἀληθοῦς{ἀληθής|adjective-genitive-neuter-plural|of the true} ἐφικομένας{ἐφικνέομαι|participle-present-middle-accusative-feminine-plural|reaching}, ἣν δ᾽ αὐτὸς ἐκ τῶν ἀρχαίων{ἀρχαῖος|adjective-genitive-masculine-plural|of the ancient} παρείληφεν{παραλαμβάνω|verb-aorist-active-indicative-third-person-singular|he received} ἐν οἷς περὶ τῆς τῶν Εὐαγγελίων διαφωνίας{διαφωνία|noun-genitive-feminine-singular|disagreement} πρὸς Ἀριστείδην{Ἀριστείδης|noun-accusative-masculine-singular|Aristides} ἐπιστέλλει{ἐπιστέλλω|verb-present-active-indicative-third-person-singular|he writes} γράφων{γράφω|participle-present-active-nominative-masculine-singular|writing}, ἐκθήσομαι{ἐκτίθημι|verb-future-middle-passive-indicative-first-person-singular|I will set forth} τῷ συντάγματι{σύνταγμα|noun-dative-neuter-singular|to my composition}.",
+   "english": "For since Matthew and Luke, the divinely inspired, published the genealogy concerning Christ differently, and not a few have inserted whole books concerning the apparent disagreement of the experts in such matters, I, passing over the rest, will make use of Africanus the historian, refuting indeed the opinions of the others as not reaching the truth, but [the account] which he himself received from the ancient writers, in which [writings] he writes to Aristides concerning the disagreement of the gospels; I will set it forth according to the arrangement.",
+   "reasoning": "Ἐπεὶ δὲ is causal, 'since'. Ματθαῖός τε καὶ Λουκᾶς οἱ θεσπέσιοι is the subject, 'Matthew and Luke the divinely inspired', with ἐξέδωκαν aorist active, 'they published'. οὐκ ὀλίγοι, 'not few', means many. ἐγὼ τἄλλα παρεὶς, 'I passing over the rest', is an aorist participle. Ἀφρικανῷ χρήσομαι ἱστορικῷ is dative with χρήσομαι future middle, 'I will use Africanus the historian'. ἀπελέγχοντι μὲν τὰς τῶν ἄλλων δόξας ὡς μὴ τἀληθοῦς ἐφικομένας is a participle, 'refuting the opinions of the others as not reaching the truth'. ἣν δ᾽ αὐτὸς ἐκ τῶν ἀρχαίων παρείληφεν, 'which he himself received from the ancient writers'. ἐν οἷς περὶ τῆς τῶν Εὐαγγελίων διαφωνίας πρὸς Ἀριστείδην ἐπιστέλλει γράφων, 'in which he writes to Aristides concerning the disagreement of the gospels'. ἐκθήσομαι τῷ συντάγματι, 'I will set it forth according to the arrangement'.",
+   "notes": []
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:661D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Λέγει{λέγω|verb-present-active-indicative-third-person-singular|he says} δὲ αὐταῖς λέξεσιν{λέξις|noun-dative-feminine-plural|with these words} οὕτως· «Ἐπειδὴ{ἐπειδή|conjunction|because} γὰρ ὀνόματα{ὄνομα|noun-nominative-neuter-plural|names} τῶν γενῶν{γένος|noun-genitive-neuter-plural|of the families} ἐν Ἰσραὴλ{Ἰσραήλ|noun-dative-masculine-singular|in Israel} ἠρίθμητο{ἀριθμέω|verb-pluperfect-middle-indicative-third-person-singular|had been numbered} ἢ φύσει{φύσις|noun-dative-feminine-singular|by nature} ἢ νόμῳ· φύσει{φύσις|noun-dative-feminine-singular|by nature} μὲν γνησίου{γνήσιος|adjective-genitive-neuter-singular|of genuine} σπέρματος{σπέρμα|noun-genitive-neuter-singular|seed} διαδοχῇ{διαδοχή|noun-dative-feminine-singular|by succession}, νόμῳ δὲ ἑτέρῳ{ἕτερος|adjective-dative-neuter-singular|another} παιδοποιουμένῳ{παιδοποιέω|participle-present-middle-dative-neuter-singular|procuring offspring} εἰς ὄνομα τελευτήσαντος{τελευτάω|participle-aorist-active-genitive-masculine-singular|having died} ἀδελφοῦ{ἀδελφός|noun-genitive-masculine-singular|of a brother} ἀτέκνου{ἄτεκνος|adjective-genitive-masculine-singular|childless}· ὅτι γὰρ οὐδέπω{οὐδέπω|adverb|not yet} δέδυτο{δύω|verb-pluperfect-middle-indicative-third-person-singular|had sunk} ἐλπὶς{ἐλπίς|noun-nominative-feminine-singular|hope} σαφὴς{σαφής|adjective-nominative-feminine-singular|clear} ἀναστάσεως{ἀνάστασις|noun-genitive-feminine-singular|of resurrection}, τὴν μέλλουσαν{μέλλω|participle-present-active-accusative-feminine-singular|the coming} ἐπαγγελίαν{ἐπαγγελία|noun-accusative-feminine-singular|promise} ἐμιμοῦντο{μιμέομαι|verb-imperfect-middle-indicative-third-person-plural|they imitated} ἀναστάσει{ἀνάστασις|noun-dative-feminine-singular|by resurrection} θνητῇ{θνητός|adjective-dative-feminine-singular|to a mortal}· ἵνα ἀνέκλειπτον{ἀνέκλειπτος|adjective-accusative-neuter-singular|unfailing} τὸ ὄνομα μένῃ{μένω|verb-present-active-subjunctive-third-person-singular|may remain} τοῦ μετηλλαχότος{μεταλλάσσω|participle-aorist-middle-genitive-masculine-singular|of him who had changed}· ἐπεὶ{ἐπεί|conjunction|since} οὖν οἱ τῇ γενεαλογίᾳ{γενεαλογία|noun-dative-feminine-singular|genealogy} ταύτῃ{οὗτος|pronoun-dative-feminine-singular|this} ἐμφερόμενοι{ἐμφέρω|participle-present-middle-nominative-masculine-plural|referring}, οἱ μὲν διεδέξαντο{διαδέχομαι|verb-aorist-middle-indicative-third-person-plural|received in succession} παῖς{παῖς|noun-accusative-masculine-singular|son} πατέρα{πατήρ|noun-accusative-masculine-singular|father} γνησίως{γνησίως|adverb|genuinely}· οἱ δὲ ἐτέροις{ἕτερος|adjective-dative-masculine-plural|to others} μὲν ἐγεννήθησαν{γεννάω|verb-aorist-passive-indicative-third-person-plural|were born}, ἐτέροις{ἕτερος|adjective-dative-masculine-plural|to others} δὲ προσετέθησαν{προστίθημι|verb-aorist-passive-indicative-third-person-plural|were added} τῇ κλήσει{κλῆσις|noun-dative-feminine-singular|to the name}, ἀμφοτέρων{ἀμφότερος|adjective-genitive-neuter-plural|of both} γέγονεν ἡ μνήμη{μνήμη|noun-nominative-feminine-singular|the remembrance}, καὶ τῶν γεγεννηκότων{γεννάω|participle-perfect-active-genitive-masculine-plural|of those who begat}, καὶ τῶν ὡς γεγεννηκότων{γεννάω|participle-perfect-active-genitive-masculine-plural|of those as who begat}.",
+   "english": "But he says with these words thus: “For since the names of the families had been counted in Israel either by nature or by law — by nature, indeed, by the succession of genuine seed, but by law by a second procuring of offspring, to the name of a brother who had died childless — for since a clear hope of resurrection was not yet established, they imitated the promise that was to come by a mortal resurrection, that the name of him who had departed might remain unfailing; since then those who are reckoned in this genealogy, some indeed handed on son to father genuinely, but others were born to other men, and others were added to another name, of both has come the remembrance, both of those who begat and of those as though they had begat.",
+   "reasoning": "Λέγει δὲ αὐταῖς λέξεσιν οὕτως introduces the quotation. Ἐπειδὴ γὰρ ὀνόματα τῶν γενῶν ἐν Ἰσραὴλ ἠρίθμητο, 'since the names of the families had been counted in Israel'; ἠρίθμητο is pluperfect middle, 'had been counted'. ἢ φύσει ἢ νόμῳ, 'either by nature or by law', dative of means. φύσει μὲν γνησίου σπέρματος διαδοχῇ νόμῳ δὲ ἑτέρῳ παιδοποιουμένῳ, 'by nature by the succession of genuine seed, but by law by a second procuring of offspring'; παιδοποιουμένῳ is a present middle participle. εἰς ὄνομα τελευτήσαντος ἀδελφοῦ ἀτέκνου, 'to the name of a brother who had died childless'. ὅτι γὰρ οὐδέπω δέδυτο ἐλπὶς σαφὴς ἀναστάσεως, 'since a clear hope of resurrection was not yet established'; δέδυτο is pluperfect, 'had sunk in'. τὴν μέλλουσαν ἐπαγγελίαν ἐμιμοῦντο ἀναστάσει θνητῇ, 'they imitated the promise that was to come by a mortal resurrection'; ἐμιμοῦντο is imperfect middle. ἵνα ἀνέκλειπτον τὸ ὄνομα μένῃ τοῦ μετηλλαχότος states the purpose, 'that the name of him who had departed might remain unfailing'. ἐπεὶ οὖν οἱ τῇ γενεαλογίᾳ ταύτῃ ἐμφερόμενοι οἱ μὲν διεδέξαντο παῖς πατέρα γνησίως, 'those reckoned in this genealogy, some indeed handed on son to father genuinely'. οἱ δὲ ἐτέροις μὲν ἐγεννήθησαν ἐτέροις δὲ προσετέθησαν τῇ κλήσει, 'others were born to other men, others were added to another name'. ἀμφοτέρων γέγονεν ἡ μνήμη καὶ τῶν γεγεννηκότων καὶ τῶν ὡς γεγεννηκότων, 'of both has come the remembrance, of those who begat and of those as though they had begat'.",
+   "notes": [
+    [
+     "grammar",
+     "δέδυτο is the pluperfect middle of δύω, 'to go down, sink'; a hope that has not 'sunk in' is one not yet settled or clear. ἐμιμοῦντο is imperfect middle, 'they were imitating': the levirate resurrections foreshadow the resurrection promised."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:664A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὕτως οὐδέτερον{οὐδέτερος|pronoun-nominative-neuter-singular|neither} τῶν Εὐαγγελίων ψεύδεται{ψεύδω|verb-present-middle-indicative-third-person-singular|deceives}, καὶ φύσιν{φύσις|noun-accusative-feminine-singular|nature} ἀριθμοῦν{ἀριθμέω|participle-present-active-accusative-neuter-singular|counting} καὶ νόμον· ἐπεπλάκη{ἐπιπλάσσω|verb-perfect-active-indicative-third-person-singular|were tangled} γὰρ ἀλλήλοις{ἀλλήλων|pronoun-dative-neuter-plural|with each other} τὰ γένη{γένος|noun-nominative-neuter-plural|the families}, τό τε ἀπὸ τοῦ Σολομῶνος{Σολομών|noun-genitive-masculine-singular|of Solomon} καὶ τὸ ἀπὸ τοῦ Νάθαν{Νάθαν|noun-genitive-masculine-singular|Nathan}, ἀναστάσεσιν{ἀνάστασις|noun-dative-feminine-plural|by resurrections} ἀτέκνων{ἄτεκνος|adjective-genitive-masculine-plural|of the childless} καὶ δευτερογαμίαις{δευτερογαμία|noun-dative-feminine-plural|by second marriages} καὶ ἀναστάσει{ἀνάστασις|noun-dative-feminine-singular|by resurrection} σπερμάτων{σπέρμα|noun-genitive-neuter-plural|of seeds}· ὡς δικαίως{δικαίως|adverb|rightly} τοὺς αὐτοὺς ἄλλοτε{ἄλλοτε|adverb|at one time} ἄλλων νομίζεσθαι{νομίζω|infinitive-present-middle-passive|to be reckoned}, τῶν μὲν δοκούντων{δοκέω|participle-present-active-genitive-masculine-plural|of those seeming} πατέρων{πατήρ|noun-genitive-masculine-plural|of fathers}, τῶν δὲ ὑπαρχόντων{ὑπάρχω|participle-present-active-genitive-masculine-plural|of those existing} ὡς ἀμφοτέρας{ἀμφότερος|adjective-accusative-feminine-plural|both} τὰς διηγήσεις{διήγησις|noun-accusative-feminine-plural|narratives} ἀληθεῖς{ἀληθής|adjective-accusative-feminine-plural|true} οὔσας{εἰμί|participle-present-active-accusative-feminine-plural|being}, ἐπὶ τὸν Ἰωσὴφ{Ἰωσήφ|noun-accusative-masculine-singular|Joseph} πολυπλόκως{πολυπλόκως|adverb|manifoldly} μὲν, ἀλλ᾽ ἀκριβῶς{ἀκριβῶς|adverb|accurately}, κατελθεῖν{καταβαίνω|infinitive-aorist-active|to descend}.",
+   "english": "Thus neither of the Gospels deceives, counting both nature and law; for the families have been interwoven with each other, that from Solomon and that from Nathan, by resurrections of the childless, by second marriages, and by resurrection of seeds; so that it is rightly that the same men are at one time reckoned of one and at another of another, of those who seem [to be] fathers and of those that exist; since both the narratives being true, [the line] comes down to Joseph manifoldly indeed, but accurately.",
+   "reasoning": "Οὕτως οὐδέτερον τῶν Εὐαγγελίων ψεύδεται, 'thus neither of the Gospels deceives'; ψεύδεται is present, 'deceives'. φύσιν ἀριθμοῦν καὶ νόμον, 'counting both nature and law'. ἐπεπλάκη γὰρ ἀλλήλοις τὰ γένη, 'for the families have been interwoven with each other'; ἐπεπλάκη is perfect, 'have been interwoven'. τό τε ἀπὸ τοῦ Σολομῶνος καὶ τὸ ἀπὸ τοῦ Νάθαν, 'that from Solomon and that from Nathan'. ἀναστάσεσιν ἀτέκνων καὶ δευτερογαμίαις καὶ ἀναστάσει σπερμάτων, 'by resurrections of the childless, by second marriages, and by resurrection of seeds', dative of means; δευτερογαμίαις is kept as the plate prints it. ὡς δικαίως τοὺς αὐτοὺς ἄλλοτε ἄλλων νομίζεσθαι, 'that it is rightly the same men to be at one time reckoned of one and at another of another'; νομίζεσθαι is a present passive infinitive. τῶν μὲν δοκούντων πατέρων τῶν δὲ ὑπαρχόντων, 'of those who seem [to be] fathers and of those that exist'. ὡς ἀμφοτέρας τὰς διηγήσεις ἀληθεῖς οὔσας ἐπὶ τὸν Ἰωσὴφ πολυπλόκως μὲν ἀλλ᾽ ἀκριβῶς κατελθεῖν, 'since both the narratives being true, [the line] comes down to Joseph manifoldly indeed but accurately'; πολυπλόκως and ἀκριβῶς are adverbs, 'manifoldly' and 'accurately'.",
+   "notes": [
+    [
+     "textual",
+     "δευτερογαμίαις, 'by second marriages', is a dative plural formed from a compound (deuteros + gamos) that the standard lexica do not carry; the form is kept exactly as the plate prints it."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:664A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἵνα δὲ σαφὲς{σαφής|adjective-nominative-neuter-singular|clear} ᾖ{εἰμί|verb-present-active-subjunctive-third-person-singular|may be} τὸ λεγόμενον{λέγω|participle-present-middle-passive-accusative-neuter-singular|said}, τὴν ἐναλλαγὴν{ἐναλλαγή|noun-accusative-feminine-singular|the exchange} τῶν γενῶν{γένος|noun-genitive-neuter-plural|of the families} διηγήσομαι{διηγέομαι|verb-future-middle-indicative-first-person-singular|I will tell}, ἀπὸ τοῦ Δαυὶδ{Δαυΐδ|noun-genitive-masculine-singular|David} διὰ Σολομῶντος{Σολομών|noun-genitive-masculine-singular|Solomon} τὰς γενεὰς{γενεά|noun-accusative-feminine-plural|the generations} καταριθμούμενος{καταριθμέω|participle-present-middle-nominative-masculine-singular|counting}.",
+   "english": "But that what has been said may be clear, I will tell the exchange of the families, counting the generations from David through Solomon.",
+   "reasoning": "Ἵνα δὲ σαφὲς ᾖ τὸ λεγόμενον, 'that what has been said may be clear'; ᾖ is present subjunctive of the verb 'to be'. τὴν ἐναλλαγὴν τῶν γενῶν διηγήσομαι, 'I will tell the exchange of the families'; διηγήσομαι is future middle. ἀπὸ τοῦ Δαυὶδ διὰ Σολομῶντος τὰς γενεὰς καταριθμούμενος, 'counting the generations from David through Solomon'; καταριθμούμενος is a present middle participle.",
+   "notes": []
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:664B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τρίτος{τρίτος|adjective-nominative-masculine-singular|Third} ἀπὸ τέλους{τέλος|noun-genitive-neuter-singular|of the end} κατὰ τὸν Ματθαῖον{Ματθαῖος|noun-accusative-masculine-singular|Matthew} εὐρίσκεται{εὑρίσκω|verb-present-middle-passive-indicative-third-person-singular|is found} Ματθάν{Ματθάν|noun-nominative-masculine-singular|Matthan}· ὃς καὶ ἐγέννησε{γεννάω|verb-aorist-active-indicative-third-person-singular|begat} τὸν Ἰακὼβ{Ἰακώβ|noun-accusative-masculine-singular|Jacob} τοῦ Ἰωσὴφ{Ἰωσήφ|noun-genitive-masculine-singular|of Joseph} τὸν πατέρα{πατήρ|noun-accusative-masculine-singular|the father}.",
+   "english": "Third from the end, according to Matthew, Matthan is found; who also begat Jacob, the father of Joseph.",
+   "reasoning": "Τρίτος ἀπὸ τέλους κατὰ τὸν Ματθαῖον εὐρίσκεται Ματθάν, 'third from the end, according to Matthew, Matthan is found'; εὐρίσκεται is present middle-passive, 'is found'. ὃς καὶ ἐγέννησε τὸν Ἰακὼβ τοῦ Ἰωσὴφ τὸν πατέρα, 'who also begat Jacob, the father of Joseph'; ἐγέννησε is aorist active.",
+   "notes": []
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:664B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀπὸ δὲ Νάθαν{Νάθαν|noun-genitive-masculine-singular|Nathan} τοῦ Δαυὶδ{Δαυΐδ|noun-genitive-masculine-singular|of David} κατὰ τὸν Λουκᾶν{Λουκᾶς|noun-accusative-masculine-singular|Luke}, ὁμοίως{ὁμοίως|adverb|likewise} τρίτος{τρίτος|adjective-nominative-masculine-singular|third} ἀπὸ τέλους{τέλος|noun-genitive-neuter-singular|of the end} Μελχὶ{Μελχί|noun-nominative-masculine-singular|Melchi}, οὗ υἱὸς ὁ Ἡλεὶ{Ἡλεί|noun-nominative-masculine-singular|Heli} ὁ τοῦ Ἰωσὴφ{Ἰωσήφ|noun-genitive-masculine-singular|of Joseph} πατήρ.",
+   "english": "But from Nathan of David, according to Luke, likewise third from the end, [is] Melchi, whose son is Heli, the father of Joseph.",
+   "reasoning": "Ἀπὸ δὲ Νάθαν τοῦ Δαυὶδ κατὰ τὸν Λουκᾶν ὁμοίως τρίτος ἀπὸ τέλους Μελχὶ, 'but from Nathan of David, according to Luke, likewise third from the end, [is] Melchi'. οὗ υἱὸς ὁ Ἡλεὶ ὁ τοῦ Ἰωσὴφ πατήρ, 'whose son is Heli, the father of Joseph'; οὗ is a relative pronoun, 'whose'.",
+   "notes": []
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:664B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Σκοποῦ{σκοπός|noun-nominative-masculine-singular|the aim} τοίνυν{τοίνυν|conjunction|therefore} ἡμῖν κειμένου{κεῖμαι|participle-perfect-middle-passive-genitive-masculine-singular|being set} τοῦ Ἰωσὴφ{Ἰωσήφ|noun-genitive-masculine-singular|of Joseph}, ἀποδεικτέον{ἀποδεικτέος|adjective-nominative-neuter-singular|it must be shown} πῶς{πῶς|adverb|how} ἑκάτερος{ἑκάτερος|adjective-nominative-masculine-singular|each} αὐτοῦ πατὴρ ἱστορεῖται{ἱστορέω|verb-present-middle-passive-indicative-third-person-singular|is recorded}· ὅ τε Ἰακὼβ{Ἰακώβ|noun-nominative-masculine-singular|Jacob}, ὁ ἀπὸ Σολομῶνος{Σολομών|noun-genitive-masculine-singular|Solomon}, καὶ Ἡλεὶ{Ἡλεί|noun-nominative-masculine-singular|Heli} ὁ ἀπὸ τοῦ Νάθαν{Νάθαν|noun-genitive-masculine-singular|Nathan} ἑκάτερος{ἑκάτερος|adjective-nominative-masculine-singular|each} κατάγοντες{κατάγω|participle-present-active-nominative-masculine-plural|tracing down} γένος{γένος|noun-accusative-neuter-singular|his line}· ὅπως τε πρότερον{πρότερον|adverb|before} οὗτοι δὴ ὅ τε Ἰακὼβ{Ἰακώβ|noun-nominative-masculine-singular|Jacob} καὶ ὁ Ἡλεὶ{Ἡλεί|noun-nominative-masculine-singular|Heli} δύο ἀδελφοί{ἀδελφός|noun-nominative-masculine-plural|brothers}· καὶ πρό{πρό|preposition|before} γε τούτων πῶς{πῶς|adverb|how} οἱ τούτων πατέρες{πατήρ|noun-nominative-masculine-plural|the fathers} Ματθὰν{Ματθάν|noun-nominative-masculine-singular|Matthan} καὶ Μελχὶ{Μελχί|noun-nominative-masculine-singular|Melchi} ἐν μέρει{μέρος|noun-accusative-neuter-singular|in turn} τὴν αὐτὴν ἀγαγόμενοι{ἄγω|participle-aorist-middle-nominative-masculine-plural|taking to wife} γυναῖκα{γυνή|noun-accusative-feminine-singular|wife}, ὁμομητρίους{ὁμομήτριος|adjective-accusative-masculine-plural|of the same mother} ἀδελφοὺς{ἀδελφός|noun-accusative-masculine-plural|brothers} ἐπαιδοποιήσαντο{παιδοποιέω|verb-aorist-middle-indicative-third-person-plural|begat children}, τοῦ νόμου μὴ κωλύοντος{κωλύω|participle-present-active-genitive-masculine-singular|forbidding} χηρεύουσαν{χηρεύω|participle-present-active-accusative-feminine-singular|widowed} ἤτοι{ἤτοι|conjunction|either} ἀπολελυμένην{ἀπολύω|participle-perfect-middle-passive-accusative-feminine-singular|divorced}, ἢ καὶ τελευτήσαντος{τελευτάω|participle-aorist-active-genitive-masculine-singular|having died} τοῦ ἀνδρὸς{ἀνήρ|noun-genitive-masculine-singular|of the husband}, ἄλλῳ γαμεῖσθαι{γαμέω|infinitive-present-middle-passive|to be married}· ἐκ δὴ τῆς Ἐσθὰ{Ἐσθά|noun-genitive-feminine-singular|Estha}, τοῦτο γὰρ καλεῖσθαι{καλέω|infinitive-present-middle-passive|to be called} τὴν γυναῖκα{γυνή|noun-accusative-feminine-singular|the wife} παραδέδοται{παραδίδωμι|verb-perfect-middle-indicative-third-person-singular|is handed down}, πρῶτος{πρῶτος|adjective-nominative-masculine-singular|first} Ματθὰν{Ματθάν|noun-nominative-masculine-singular|Matthan} ὁ ἀπὸ τοῦ Σολομῶνος{Σολομών|noun-genitive-masculine-singular|Solomon} τὸ γένος{γένος|noun-accusative-neuter-singular|his line} κατάγων{κατάγω|participle-aorist-active-nominative-masculine-singular|tracing down}, τὸν Ἰακὼβ{Ἰακώβ|noun-accusative-masculine-singular|Jacob} γεννᾷ{γεννάω|verb-present-active-indicative-third-person-singular|begat}.",
+   "english": "The aim, then, being set before us concerning Joseph, it must be shown how each of his fathers is recorded — both Jacob, [the one] from Solomon, and Heli [the one] from Nathan, each tracing down a line — and how before this both Jacob and Heli were two brothers; and before these things, how the fathers of these, Matthan and Melchi, taking the same wife in turn, begat children who were brothers of the same mother, the law not forbidding a woman to be married to another, whether divorced or [after] the death of her husband. Then from Estha — for so it is handed down that the wife is called — Matthan first, tracing his line down from Solomon, begat Jacob.",
+   "reasoning": "Σκοποῦ τοίνυν ἡμῖν κειμένου τοῦ Ἰωσὴφ ἀποδεικτέον, 'the aim, then, being set before us concerning Joseph, it must be shown'; κειμένου is a perfect middle participle, ἀποδεικτέον is a verbal adjective in -τεος, 'it must be shown'. πῶς ἑκάτερος αὐτοῦ πατὴρ ἱστορεῖται ὅ τε Ἰακὼβ ὁ ἀπὸ Σολομῶνος καὶ Ἡλεὶ ὁ ἀπὸ τοῦ Νάθαν ἑκάτερος κατάγοντες γένος, 'how each of his fathers is recorded - both Jacob, [the one] from Solomon, and Heli [the one] from Nathan, each tracing down a line'; ἱστορεῖται is present middle-passive, 'is recorded'; κατάγοντες γένος is a present active participle, 'tracing down a line'. ὅπως τε πρότερον οὗτοι δὴ ὅ τε Ἰακὼβ καὶ ὁ Ἡλεὶ δύο ἀδελφοί καὶ πρό γε τούτων, 'and how before this both Jacob and Heli were two brothers'. πῶς οἱ τούτων πατέρες Ματθὰν καὶ Μελχὶ ἐν μέρει τὴν αὐτὴν ἀγαγόμενοι γυναῖκα ὁμομητρίους ἀδελφοὺς ἐπαιδοποιήσαντο, 'and before these things, how the fathers of these, Matthan and Melchi, taking the same wife in turn, begat children who were brothers of the same mother'; ἐπαιδοποιήσαντο is aorist middle, 'they begat'. τοῦ νόμου μὴ κωλύοντος χηρεύουσαν ἤτοι ἀπολελυμένην ἢ καὶ τελευτήσαντος τοῦ ἀνδρὸς ἄλλῳ γαμεῖσθαι, 'the law not forbidding a woman to be married to another, whether divorced or [after] the death of her husband'; κωλύοντος is a present active participle, γαμεῖσθαι a present passive infinitive. ἐκ δὴ τῆς Ἐσθὰ τοῦτο γὰρ καλεῖσθαι τὴν γυναῖκα παραδέδοται, 'then from Estha - for so it is handed down that the wife is called'; παραδέδοται is perfect middle-passive, 'is handed down'. πρῶτος Ματθὰν ὁ ἀπὸ τοῦ Σολομῶνος τὸ γένος κατάγων τὸν Ἰακὼβ γεννᾷ, 'Matthan first, tracing his line down from Solomon, begat Jacob'.",
+   "notes": [
+    [
+     "lexical",
+     "Ἐσθά is the name handed down (παραδέδοται) for the wife common to Matthan and Melchi; it does not appear in the genealogies of Matthew or Luke."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:664C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ τελευτήσαντος{τελευτάω|participle-aorist-active-genitive-masculine-singular|having died} τοῦ Ματθὰν{Ματθάν|noun-genitive-masculine-singular|Matthan}, Μελχὶ{Μελχί|noun-genitive-masculine-singular|Melchi} ὁ ἀπὸ τοῦ Νάθαν{Νάθαν|noun-genitive-masculine-singular|Nathan} κατὰ γένος{γένος|noun-accusative-neuter-singular|lineage} ἀναφερόμενος{ἀναφέρω|participle-present-middle-nominative-masculine-singular|tracing back}, χηρεύουσαν{χηρεύω|participle-present-active-accusative-feminine-singular|widowed}, ἐκ μὲν τῆς αὐτοῦ φυλῆς{φυλή|noun-genitive-feminine-singular|of the tribe}, ἐξ ἄλλου{ἄλλος|adjective-genitive-neuter-singular|of another} δὲ γένους{γένος|noun-genitive-neuter-singular|of family} ὢν{εἰμί|participle-present-active-nominative-masculine-singular|being}, ὡς προεῖπον{προλέγω|verb-aorist-active-indicative-first-person-singular|I said before}, ἀγόμενος{ἄγω|participle-present-middle-nominative-masculine-singular|taking} αὐτὴν, ἔσχεν υἱὸν τὸν Ἡλεί{Ἡλεί|noun-accusative-masculine-singular|Heli}.",
+   "english": "And Matthan having died, Melchi, [the one] from Nathan, tracing back his line, took to wife the widow — being of his own tribe indeed, but of another family, as I said before — and had a son, Heli.",
+   "reasoning": "Καὶ τελευτήσαντος τοῦ Ματθὰν, 'and Matthan having died'; τελευτήσαντος is an aorist active participle, genitive absolute. Μελχὶ ὁ ἀπὸ τοῦ Νάθαν κατὰ γένος ἀναφερόμενος, 'Melchi, [the one] from Nathan, tracing back his line'; ἀναφερόμενος is a present middle participle. χηρεύουσαν ἐκ μὲν τῆς αὐτοῦ φυλῆς ἐξ ἄλλου δὲ γένους ὢν ὡς προεῖπον ἀγόμενος αὐτὴν, 'took to wife the widow - being of his own tribe indeed, but of another family, as I said before'; ἀγόμενος αὐτὴν is a present middle participle, 'taking her to wife'. ἔσχεν υἱὸν τὸν Ἡλεί, 'and had a son, Heli'.",
+   "notes": []
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:664C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὕτω διαφόρων{διάφορος|adjective-genitive-neuter-plural|of different} δύο γενῶν{γένος|noun-genitive-neuter-plural|of families} εὐρήσομεν{εὑρίσκω|verb-future-active-indicative-first-person-plural|we shall find} τόν τε Ἰακὼβ{Ἰακώβ|noun-accusative-masculine-singular|Jacob} καὶ τὸν Ἡλεὶ{Ἡλεί|noun-accusative-masculine-singular|Heli}, ὁμομητρίους{ὁμομήτριος|adjective-accusative-masculine-plural|of the same mother} ἀδελφούς{ἀδελφός|noun-accusative-masculine-plural|brothers}· ὧν ὁ ἕτερος{ἕτερος|adjective-nominative-masculine-singular|the other} ἀδελφὸς{ἀδελφός|noun-nominative-masculine-singular|brother}, ἀτέκνου{ἄτεκνος|adjective-genitive-masculine-singular|childless} τοῦ ἀδελφοῦ{ἀδελφός|noun-genitive-masculine-singular|of the brother} τελευτήσαντος{τελευτάω|participle-aorist-active-genitive-masculine-singular|having died} Ἡλεὶ{Ἡλεί|noun-genitive-masculine-singular|Heli} τὴν γυναῖκα{γυνή|noun-accusative-feminine-singular|wife} παραλαβὼν{παραλαμβάνω|participle-aorist-active-nominative-masculine-singular|having taken}, ἐγέννησεν{γεννάω|verb-aorist-active-indicative-third-person-singular|begat} ἐξ αὐτῆς{αὐτός|pronoun-genitive-feminine-singular|of her} τρίτον τὸν Ἰωσὴφ{Ἰωσήφ|noun-accusative-masculine-singular|Joseph}, κατὰ φύσιν{φύσις|noun-accusative-feminine-singular|nature} μὲν ἑαυτῷ{ἑαυτοῦ|pronoun-dative-masculine-singular|to himself} καὶ κατὰ λόγον.",
+   "english": "Thus we shall find Jacob and Heli, of two different families, to be brothers of the same mother; of whom the other brother, Heli his brother having died childless, took Heli’s wife and begat from her a third son, Joseph — by nature indeed his own son, and by right.",
+   "reasoning": "Οὕτω διαφόρων δύο γενῶν εὐρήσομεν, 'thus we shall find Jacob and Heli, of two different families'; εὐρήσομεν is future indicative, 'we shall find', kept as the plate prints it. τόν τε Ἰακὼβ καὶ τὸν Ἡλεὶ ὁμομητρίους ἀδελφούς, 'to be brothers of the same mother'. ὧν ὁ ἕτερος ἀδελφὸς ἀτέκνου τοῦ ἀδελφοῦ τελευτήσαντος Ἡλεὶ, 'of whom the other brother, Heli his brother having died childless'; τελευτήσαντος is an aorist active participle. τὴν γυναῖκα παραλαβὼν ἐγέννησεν ἐξ αὐτῆς τρίτον τὸν Ἰωσὴφ, 'took Heli's wife and begat from her a third son, Joseph'; παραλαβὼν and ἐγέννησεν are aorist active. τρίτον is accusative; Lang takes it with a noun supplied ('a third son'), but it may stand substantivally; the son-reading is kept, the ambiguity noted. κατὰ φύσιν μὲν ἑαυτῷ καὶ κατὰ λόγον, 'by nature indeed his own son, and by right'.",
+   "notes": [
+    [
+     "textual",
+     "εὐρήσομεν, 'we shall find', is the future indicative of εὑρίσκω; the contracted form is kept as the plate prints it."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:664C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Διὸ γέγραπται{γράφω|verb-perfect-middle-indicative-third-person-singular|it is written}· Ἰακὼβ{Ἰακώβ|noun-nominative-masculine-singular|Jacob} δὲ ἐγέννησε{γεννάω|verb-aorist-active-indicative-third-person-singular|begat} τὸν Ἰωσήφ{Ἰωσήφ|noun-accusative-masculine-singular|Joseph}· κατὰ νόμον δὲ τοῦ Ἡλεὶ{Ἡλεί|noun-genitive-masculine-singular|of Heli} υἱὸς ἦν· ἐκείνῳ γὰρ ὁ Ἰακὼβ{Ἰακώβ|noun-nominative-masculine-singular|Jacob} ἀδελφὸς{ἀδελφός|noun-nominative-masculine-singular|brother} ὢν{εἰμί|participle-present-active-nominative-masculine-singular|being}, ἀνέστησε{ἀνίστημι|verb-aorist-active-indicative-third-person-singular|raised up} σπέρματα{σπέρμα|noun-accusative-neuter-plural|seed}· διόπερ{διόπερ|conjunction|wherefore} οὐκ ἀκυρωθήσεται{ἀκυρόω|verb-future-passive-indicative-third-person-singular|shall be invalidated} καὶ ἡ κατ᾽ αὐτὸν γενεαλογία{γενεαλογία|noun-nominative-feminine-singular|the genealogy}· ἦν Ματθαῖος{Ματθαῖος|noun-nominative-masculine-singular|Matthew} μὲν ὁ εὐαγγελιστὴς{εὐαγγελιστής|noun-nominative-masculine-singular|the evangelist} ἐξαριθμούμενος{ἐξαριθμέω|participle-present-middle-nominative-masculine-singular|counting up}, Ἰακὼβ{Ἰακώβ|noun-nominative-masculine-singular|Jacob} δὲ, φησὶν, ἐγέννησε{γεννάω|verb-aorist-active-indicative-third-person-singular|begat} τὸν Ἰωσήφ{Ἰωσήφ|noun-accusative-masculine-singular|Joseph}.",
+   "english": "Wherefore it is written: “And Jacob begat Joseph”; but by law he was the son of Heli; for Jacob, being the brother of that man, raised up seed to him; wherefore neither will the genealogy according to him be invalidated. Matthew the evangelist was indeed counting up [the generations], and Jacob, he says, begat Joseph.",
+   "reasoning": "Διὸ γέγραπται, 'wherefore it is written'; γέγραπται is perfect passive, 'it has been written'. Ἰακὼβ δὲ ἐγέννησε τὸν Ἰωσήφ quotes Matthew 1:16, 'And Jacob begat Joseph'. κατὰ νόμον δὲ τοῦ Ἡλεὶ υἱὸς ἦν, 'but by law he was the son of Heli'. ἐκείνῳ γὰρ ὁ Ἰακὼβ ἀδελφὸς ὢν ἀνέστησε σπέρματα, 'for Jacob, being the brother of that man, raised up seed to him'; ὢν is a present active participle, ἀνέστησε aorist active, 'he raised up'. διόπερ οὐκ ἀκυρωθήσεται καὶ ἡ κατ᾽ αὐτὸν γενεαλογία ἦν, 'wherefore neither will the genealogy according to him be invalidated'; ἀκυρωθήσεται is future passive, 'will be invalidated'. Ματθαῖος μὲν ὁ εὐαγγελιστὴς ἐξαριθμούμενος Ἰακὼβ δὲ φησὶν ἐγέννησε τὸν Ἰωσήφ, 'Matthew the evangelist was indeed counting up [the generations], and Jacob, he says, begat Joseph'; ἐξαριθμούμενος is a present middle participle, φησὶν is 'he says'.",
+   "notes": [
+    [
+     "scripture",
+     "Ἰακὼβ δὲ ἐγέννησε τὸν Ἰωσήφ is Matthew 1:16, quoted exactly; the levirate raising of seed is from Deuteronomy 25:5-6."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:664D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ δὲ Λουκᾶς{Λουκᾶς|noun-nominative-masculine-singular|Luke} ἀνάπαλιν{ἀνάπαλιν|adverb|in reverse order}, ὃς ἐνομίζετο{νομίζω|verb-imperfect-middle-passive-indicative-third-person-singular|he was thought}· (καὶ γὰρ τοῦτο προστίθησι{προστίθημι|verb-present-active-indicative-third-person-singular|he adds}·) τοῦ Ἰωσὴφ{Ἰωσήφ|noun-genitive-masculine-singular|of Joseph}, τοῦ Ἡλεὶ{Ἡλεί|noun-genitive-masculine-singular|of Heli}, τοῦ Μελχί{Μελχί|noun-genitive-masculine-singular|of Melchi}.",
+   "english": "But Luke, on the other hand, in reverse order, as he was supposed — (for he adds this also:) — of Joseph, of Heli, of Melchi.",
+   "reasoning": "Ὁ δὲ Λουκᾶς ἀνάπαλιν ὃς ἐνομίζετο, 'but Luke, on the other hand, in reverse order, as he was supposed'; ἀνάπαλιν is an adverb, 'in reverse order'; ἐνομίζετο is imperfect middle-passive, 'he was supposed', echoing Luke 3:23. καὶ γὰρ τοῦτο προστίθησι, 'for he adds this also'. τοῦ Ἰωσὴφ τοῦ Ἡλεὶ τοῦ Μελχί, 'of Joseph, of Heli, of Melchi', genitives in the list.",
+   "notes": []
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:664D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὰ γὰρ κατὰ νόμου γένεσιν{γένεσις|noun-accusative-feminine-singular|the generations} ἐπισημότε{ἐπίσημος|adjective-nominative-neuter-plural|the more marked}, ἅ οὐκ ἦν ἐξειπεῖν{ἐξεῖπον|infinitive-aorist-active|to tell out}.",
+   "english": "For the generations according to law are the more marked, which it was not possible to tell out.",
+   "reasoning": "Τὰ γὰρ κατὰ νόμου γένεσιν ἐπισημότε, 'for the generations according to law are the more marked'; ἐπισημότε is a comparative form, 'the more marked', kept as the plate prints it. ἅ οὐκ ἦν ἐξειπεῖν, 'which it was not possible to tell out'; ἦν ἐξειπεῖν is imperfect with the infinitive of possibility, 'it was not possible to tell'.",
+   "notes": [
+    [
+     "textual",
+     "ἐπισημότε is a short comparative of ἐπίσημος, 'marked, notable'; the form is kept as the plate prints it."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:664D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ τὸ, Ἐγέννησεν{γεννάω|verb-aorist-active-indicative-third-person-singular|he begat}, ἐπὶ τῆς τοιᾶσδε{τοιοῦτος|pronoun-genitive-feminine-singular|such} παιδοποιίας{παιδοποιία|noun-genitive-feminine-singular|the procuring of offspring} ἄχρι{ἄχρι|preposition|up to} τέλους{τέλος|noun-genitive-neuter-singular|the end} ἀνεσιώπησε{ἀνασιωπάω|verb-aorist-active-indicative-third-person-singular|he passed over in silence}· τὴν ἀναφορὰν{ἀναφορά|noun-accusative-feminine-singular|the reference} ποιησάμενος{ποιέω|participle-aorist-middle-nominative-masculine-singular|having made} ἕως τοῦ Ἀδὰμ{Ἀδάμ|noun-genitive-masculine-singular|Adam}, τοῦ Θεοῦ, κατ᾽ ἀνάλυσιν{ἀνάλυσις|noun-accusative-feminine-singular|analysis}.»",
+   "english": "And “He begat,” in the case of such a procuring of offspring, he passed over in silence to the very end; having made the reference up to Adam, [who is] of God, by analysis.”",
+   "reasoning": "Καὶ τὸ Ἐγέννησεν, 'and \"He begat\"'; Ἐγέννησεν is a quoted verb, the formula 'he begat'. ἐπὶ τῆς τοιᾶσδε παιδοποιίας, 'in the case of such a procuring of offspring'. ἄχρι τέλους ἀνεσιώπησε, 'he passed over in silence to the very end'; ἀνεσιώπησε is aorist active. τὴν ἀναφορὰν ποιησάμενος ἕως τοῦ Ἀδὰμ τοῦ Θεοῦ κατ᾽ ἀνάλυσιν, 'having made the reference up to Adam, [who is] of God, by analysis'; ποιησάμενος is an aorist middle participle, κατ᾽ ἀνάλυσιν gives the manner, 'by analysis'.",
+   "notes": []
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:665A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπὶ τούτοις τὰ κατὰ τὴν γενεὰν{γενεά|noun-accusative-feminine-singular|the line} Ἡρώδου{Ἡρώδης|noun-genitive-masculine-singular|of Herod} ἐφεξῆς{ἐφεξῆς|adverb|in order} ὁ Ἀφρικανὸς{Ἀφρικανός|noun-nominative-masculine-singular|Africanus} καταλέγων{καταλέγω|participle-present-active-nominative-masculine-singular|recounting}, ἐκ τῶν συγγενῶν{συγγενής|adjective-genitive-masculine-plural|of the kinsmen} Χριστοῦ παρειλημμένα{παραλαμβάνω|participle-perfect-middle-passive-accusative-neuter-plural|having been received} οὑτωσί{οὕτως|adverb|in this wise} πως{πῶς|adverb|in a sort} διέξεισι{διέξειμι|verb-present-active-indicative-third-person-singular|he proceeds}· «Τῶν Ἑβραϊκῶν{Ἑβραϊκός|adjective-genitive-neuter-plural|of the Hebrew} γενῶν{γένος|noun-genitive-neuter-plural|of the families} ἀναγράπτων{ἀναγράφω|participle-present-middle-passive-genitive-neuter-plural|being registered} ἐν τοῖς ἀρχείοις{ἀρχεῖον|noun-dative-neuter-plural|in the archives} ὄντων{εἰμί|participle-present-active-genitive-neuter-plural|being}, καὶ τῶν ἄχρι{ἄχρι|preposition|up to} προσηλύτων{προσήλυτος|noun-genitive-masculine-plural|of proselytes} ἀναφερομένων{ἀναφέρω|participle-present-middle-passive-genitive-neuter-plural|being traced up}, ἕως Ἀχιώρ{Ἀχιώρ|noun-genitive-masculine-singular|Achior} τοῦ Ἀμανίτου{Ἀμανίτης|noun-genitive-masculine-singular|of the Amanite}, καὶ Ῥοὺθ{Ῥούθ|noun-genitive-feminine-singular|Ruth} τῆς Μωαβίτιδος{Μωαβῖτις|noun-genitive-feminine-singular|of the Moabite}, τῶν τε ἀπ’{ἀπό|preposition|from} Αἰγύπτου{Αἴγυπτος|noun-genitive-feminine-singular|of Egypt} συνεκπεσόντων{συνεκπίπτω|participle-aorist-active-genitive-masculine-plural|having come in} ἐπιμίκτων{ἐπίμικτος|adjective-genitive-masculine-plural|of the mixed race}, ὁ Ἡρώδης{Ἡρώδης|noun-nominative-masculine-singular|Herod} οὐδέν τι συμβαλλομένου{συμβάλλω|participle-present-middle-genitive-neuter-singular|contributing} τοῦ τῶν Ἰσραηλιτῶν{Ἰσραηλίτης|noun-genitive-masculine-plural|of the Israelites} γένους{γένος|noun-genitive-neuter-singular|of the line} αὐτῷ, καὶ τῷ συνειδότι{σύνοιδα|participle-perfect-active-dative-masculine-singular|knowing} τῆς δυσγενείας{δυσγένεια|noun-genitive-feminine-singular|of his ignoble birth} κρουόμενος{κρούω|participle-present-middle-passive-nominative-masculine-singular|being struck}, ἐνέπρησεν{ἐμπίμπρημι|verb-aorist-active-indicative-third-person-singular|he burned} αὐτῶν τὰς ἀναγραφὰς{ἀναγραφή|noun-accusative-feminine-plural|the registers} τῶν γενῶν{γένος|noun-genitive-neuter-plural|of the families}· οἰόμενος{οἰόμενος|participle-present-middle-nominative-masculine-singular|thinking} [εὐγενὴς{εὐγενής|adjective-nominative-masculine-singular|noble} ἀναφανεῖσθαι{ἀναφαίνω|infinitive-future-middle|to appear}, τῷ μηδ’{μηδέ|conjunction|and not} ἄλλον{ἄλλος|adjective-accusative-masculine-singular|another} ἔχειν ἐκ δημοσίου{δημόσιος|adjective-genitive-neuter-singular|public} συγγραφῆς{συγγραφή|noun-genitive-feminine-singular|of registration} τὸ γένος{γένος|noun-accusative-neuter-singular|his lineage} ἀνάγειν{ἀνάγω|infinitive-present-active|to trace up} ἐπὶ τοὺς πατριάρχας{πατριάρχης|noun-accusative-masculine-plural|the patriarchs} ἢ προσηλύτους{προσήλυτος|noun-accusative-masculine-plural|proselytes}, τούς τε καλουμένους{καλέω|participle-present-middle-passive-accusative-masculine-plural|being called} γειώρας{γειώρας|noun-accusative-masculine-plural|georae} τοὺς ἐπιμίκτους{ἐπίμικτος|adjective-accusative-masculine-plural|the mixed}· [ὀλίγοι{ὀλίγος|adjective-nominative-masculine-plural|few} δὲ τῶν ἐπιμελῶν{ἐπιμελής|adjective-genitive-masculine-plural|of the careful}, ἰδιωτικὰς{ἰδιωτικός|adjective-accusative-feminine-plural|private} ἑαυτοῖς{ἑαυτοῦ|pronoun-dative-masculine-plural|for themselves} ἀπογραφὰς{ἀπογραφή|noun-accusative-feminine-plural|registers}, ἢ μνημονεύσαντες{μνημονεύω|participle-aorist-active-nominative-masculine-plural|having mentioned} τῶν ὀνομάτων{ὄνομα|noun-genitive-neuter-plural|of the names}, ἢ ἄλλως ἔχοντες{ἔχω|participle-present-active-nominative-masculine-plural|having}· ἐξ ἀντιγράφων{ἀντίγραφον|noun-genitive-neuter-plural|of copies}, ἐναβρύνονται{ἐναβρύνομαι|verb-present-middle-indicative-third-person-plural|they puff themselves up}, σωζομένης{σῴζω|participle-present-middle-passive-genitive-feminine-singular|being preserved} τῇ μνήμῃ{μνήμη|noun-dative-feminine-singular|in memory} τῆς εὐγενείας{εὐγένεια|noun-genitive-feminine-singular|of the nobility}· ὧν ἐτύγχανον{τυγχάνω|verb-imperfect-active-indicative-third-person-plural|they were} οἱ προειρημένοι{προερέω|participle-perfect-middle-passive-nominative-masculine-plural|having been before named} δεσπόσυνοι{δεσπόσυνος|noun-nominative-masculine-plural|despousinoi} καλούμενοι{καλέω|participle-present-middle-passive-nominative-masculine-plural|being called} διὰ τὴν πρὸς τὸ σωτήριον{σωτήριος|adjective-accusative-neuter-singular|saving} γένος{γένος|noun-accusative-neuter-singular|the line} συνάφειαν{συνάφεια|noun-accusative-feminine-singular|affinity}, ἀπό τε Ναζαρῶν{Ναζαρῶν|noun-genitive-feminine-singular|of Nazara} καὶ Χωχαβᾶ{Χωχαβᾶ|noun-genitive-feminine-singular|of Cochaba} κωμῶν{κώμη|noun-genitive-feminine-plural|of the villages} Ἰουδαϊκῶν{Ἰουδαϊκός|adjective-genitive-feminine-plural|Jewish} τῇ λοιπῇ{λοιπός|adjective-dative-feminine-singular|the rest} γῇ{γῆ|noun-dative-feminine-singular|in the land} ἐπιφοιτήσαντες{ἐπιφοιτάω|participle-aorist-active-nominative-masculine-plural|having resorted to}· καὶ τὴν προκειμένην{πρόκειμαι|participle-perfect-middle-passive-accusative-feminine-singular|being set before} γενεαλογίαν{γενεαλογία|noun-accusative-feminine-singular|the genealogy} ἔκ{ἐκ|preposition|from} τε τῆς βίβλου{βίβλος|noun-genitive-feminine-singular|of the book} τῶν ἡμερῶν ἐς ἴσον{ἴσος|adjective-accusative-neuter-singular|to the same point} ἐξικνοῦντο{ἐξικνέομαι|verb-imperfect-middle-indicative-third-person-plural|they reached} ἐξηγησάμενοι{ἐξηγέομαι|participle-aorist-middle-nominative-masculine-plural|having explained}.",
+   "english": "After these things Africanus, recounting in order the things concerning the generation of Herod, received from the kinsmen of Christ, proceeds in a sort as follows: “The Hebrew families being registered in the archives, and [others] being traced up even to the proselytes, as far as Achior the Ammanite and Ruth the Moabitess, and those of the mixed race who came in from Egypt — Herod, nothing of the line of the Israelites contributing to him, and being struck by a consciousness of his ignoble birth — burned their registers of the families, thinking that he would appear noble, since no other [man] has [it] in his power from a public registration to trace his lineage up to the patriarchs or proselytes, and those called georae, the mixed; [few] indeed of the careful [men] have private registers for themselves, either having mentioned the names or having [them] otherwise; from copies they puff themselves up, nobility being preserved in memory. Of these were the before-named despousinoi, so called because of the affinity toward the saving line, who resorted from the Judean villages of Nazara and Cochaba to the rest of the land; and they reached to the same point as the genealogy set before, having explained [it] from the book of the days.",
+   "reasoning": "Ἐπὶ τούτοις τὰ κατὰ τὴν γενεὰν Ἡρώδου ἐφεξῆς, 'after these things, in order the things concerning the generation of Herod'; ἐφεξῆς is an adverb, 'in order'. ὁ Ἀφρικανὸς καταλέγων ἐκ τῶν συγγενῶν Χριστοῦ παρειλημμένα, 'Africanus, recounting ... received from the kinsmen of Christ'; καταλέγων is a present active participle, παρειλημμένα a perfect passive participle, 'received'. οὑτωσί πως διέξεισι, 'proceeds in a sort as follows'; οὑτωσί is kept as the plate prints it. The quotation then begins at Τῶν. Τῶν Ἑβραϊκῶν γενῶν ἀναγράπτων ἐν τοῖς ἀρχείοις ὄντων, 'the Hebrew families being registered in the archives'; ἀναγράπτων is a present middle participle, 'being registered'. τῶν ἄχρι προσηλύτων ἀναφερομένων ἕως Ἀχιώρ τοῦ Ἀμανίτου καὶ Ῥοὺθ τῆς Μωαβίτιδος, 'and [others] being traced up even to the proselytes, as far as Achior the Ammanite and Ruth the Moabitess'. τῶν τε ἀπ’ Αἰγύπτου συνεκπεσόντων ἐπιμίκτων, 'and those of the mixed race who came in from Egypt'. ὁ Ἡρώδης οὐδέν τι συμβαλλομένου τοῦ τῶν Ἰσραηλιτῶν γένους αὐτῷ καὶ τῷ συνειδότι τῆς δυσγενείας κρουόμενος ἐνέπρησεν αὐτῶν τὰς ἀναγραφὰς τῶν γενῶν, 'Herod, nothing of the line of the Israelites contributing to him, and being struck by a consciousness of his ignoble birth, burned their registers of the families'; ἐνέπρησεν is aorist active, 'he burned'. οἰόμενος εὐγενὴς ἀναφανεῖσθαι τῷ μηδ’ ἄλλον ἔχειν ἐκ δημοσίου συγγραφῆς τὸ γένος ἀνάγειν ἐπὶ τοὺς πατριάρχας ἢ προσηλύτους, 'thinking that he would appear noble, since no other [man] has [it] in his power from a public registration to trace his lineage up to the patriarchs or proselytes'; οἰόμενος is a present middle participle. τούς τε καλουμένους γειώρας τοὺς ἐπιμίκτους, 'and those called georae, the mixed'. ὀλίγοι δὲ τῶν ἐπιμελῶν ἰδιωτικὰς ἑαυτοῖς ἀπογραφὰς ἢ μνημονεύσαντες τῶν ὀνομάτων ἢ ἄλλως ἔχοντες ἐξ ἀντιγράφων ἐναβρύνονται σωζομένης τῇ μνήμῃ τῆς εὐγενείας, '[few] indeed of the careful [men] have private registers for themselves ... from copies they puff themselves up, nobility being preserved in memory'; ἐναβρύνονται is present middle, 'they puff themselves up'. ὧν ἐτύγχανον οἱ προειρημένοι δεσπόσυνοι καλούμενοι διὰ τὴν πρὸς τὸ σωτήριον γένος συνάφειαν, 'of these were the before-named despousinoi, so called because of the affinity toward the saving line'. ἀπό τε Ναζαρῶν καὶ Χωχαβᾶ κωμῶν Ἰουδαϊκῶν τῇ λοιπῇ γῇ ἐπιφοιτήσαντες, 'who resorted from the Judean villages of Nazara and Cochaba to the rest of the land'. καὶ τὴν προκειμένην γενεαλογίαν ἔκ τε τῆς βίβλου τῶν ἡμερῶν ἐς ἴσον ἐξικνοῦντο ἐξηγησάμενοι, 'and they reached to the same point as the genealogy set before, having explained [it] from the book of the days'; ἐξηγησάμενοι is an aorist middle participle.",
+   "notes": [
+    [
+     "historical",
+     "Ἀχιώρ τοῦ Ἀμανίτου is Achior the Ammanite, a commander of the Ammonites in Judith 14; Ruth the Moabitess is the ancestress of David. The despousinoi are left untranslated, a title Africanus explains by their kinship toward the saving line."
+    ],
+    [
+     "latin",
+     "Lang reads the clause affirmatively: se nobilem genere & illustrem vulgo fore putans, si neque alius quisquam ex publico scripto genus suum ad ipsos Patriarchas aut proselytos referre possent, 'thinking he would be noble by birth and illustrious among the people, if no other could refer his lineage from a public registration to the patriarchs or proselytes'. He renders δεσπόσυνοι as Dominici or Domesticelli, and βίβλος τῶν ἡμερῶν as diurnarum rerum libri, 'books of daily records'."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:665B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εἴτ’{εἴτε|conjunction|Whether} οὖν οὕτως, εἴτ’{εἴτε|conjunction|or} ἄλλως ἔχει, σαφεστέραν{σαφής|adjective-accusative-feminine-singular|clearer} ἐξήγησιν{ἐξήγησις|noun-accusative-feminine-singular|explanation} οὐκ ἂν ἔχοι{ἔχω|verb-present-active-optative-third-person-singular|would have} τις ἄλλως ἐξευρεῖν{ἐξευρίσκω|infinitive-aorist-active|to find out}, ὡς ἔγωγε{ἐγώ|pronoun-nominative-masculine-singular|I myself} νομίζω{νομίζω|verb-present-active-indicative-first-person-singular|think}, πᾶς{πᾶς|pronoun-nominative-masculine-singular|every one} γε ὃς εὐγνώμων{εὐγνώμων|adjective-nominative-masculine-singular|nobly-minded} τυγχάνει{τυγχάνω|verb-present-active-indicative-third-person-singular|happens}.",
+   "english": "Whether then it is so, or whether it is otherwise, no one would be able to find out a clearer explanation by any other way, as I myself think — every one indeed who happens to be nobly-minded.",
+   "reasoning": "Εἴτ’ οὖν οὕτως εἴτ’ ἄλλως ἔχει, 'whether then it is so, or whether it is otherwise'; Εἴτ’ and εἴτ’ are correlative particles, 'whether ... or'. σαφεστέραν ἐξήγησιν οὐκ ἂν ἔχοι τις ἄλλως ἐξευρεῖν, 'no one would be able to find out a clearer explanation by any other way'; ἂν ἔχοι is the potential optative with the negative, 'would not have'. ὡς ἔγωγε νομίζω, 'as I myself think'. πᾶς γε ὃς εὐγνώμων τυγχάνει, 'every one indeed who happens to be nobly-minded'; τυγχάνει is present, 'happens to be'.",
+   "notes": []
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:665B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ ὑμῖν{σύ|pronoun-dative-masculine-plural|to you} αὕτη μελέτω{μέλω|verb-present-active-imperative-third-person-singular|let it be a concern}, εἰ καὶ ἀμάρτυρός{ἀμάρτυρος|adjective-nominative-feminine-singular|without witness} ἐστι{εἰμί|verb-present-active-indicative-third-person-singular|it is}, τῷ μὴ κρείττονα{κρείσσων|adjective-accusative-neuter-singular|better} ἢ ἀληθέστερον{ἀληθέστερον|adjective-accusative-neuter-singular|more true} ἔχειν εἰπεῖν{λέγω|infinitive-aorist-active|to say}.",
+   "english": "And let this be a concern to you, even though it is without witness — [for] there is nothing better or more true to say.",
+   "reasoning": "Καὶ ὑμῖν αὕτη μελέτω, 'and let this be a concern to you'; μελέτω is an imperative, 'let it be a concern'. εἰ καὶ ἀμάρτυρός ἐστι, 'even though it is without witness'. τῷ μὴ κρείττονα ἢ ἀληθέστερον ἔχειν εἰπεῖν, 'for there is nothing better or more true to say'; κρείττονα and ἀληθέστερον are comparatives, 'better' and 'more true'.",
+   "notes": []
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:665B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὸ γέ{γέ|particle|indeed} τοι{τοί|particle|then} θεῖον{θεῖος|adjective-nominative-neuter-singular|divine} καὶ ἱερὸν{ἱερός|adjective-nominative-neuter-singular|holy} Εὐαγγέλιον{εὐαγγέλιον|noun-nominative-neuter-singular|Gospel} πάντως{πάντως|adverb|infallibly} ἀληθεύει{ἀληθεύω|verb-present-active-indicative-third-person-singular|speaks the truth}.",
+   "english": "But the divine and holy Gospel indeed speaks the truth in every way.",
+   "reasoning": "Τὸ γέ τοι θεῖον καὶ ἱερὸν Εὐαγγέλιον, 'the divine and holy Gospel'; γέ τοι are enclitic particles. θεῖον is a divine epithet. πάντως ἀληθεύει, 'speaks the truth in every way'; ἀληθεύει is present active, 'he speaks the truth'.",
+   "notes": []
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:665B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ ταῦτα δ’ ἐν τῷ τέλει{τέλος|noun-dative-neuter-singular|the end} τῆς εἰρημένης{λέγω|participle-perfect-middle-passive-genitive-feminine-singular|having been mentioned} ἐπιστολῆς{ἐπιστολή|noun-genitive-feminine-singular|of the epistle} ἐπιτίθησι{ἐπιτίθημι|verb-present-active-indicative-third-person-singular|he adds}.",
+   "english": "And he adds these things also at the end of the said epistle:",
+   "reasoning": "Καὶ ταῦτα δ’ ἐν τῷ τέλει, 'and these things also at the end'; δ’ is the enclitic conjunction. τῆς εἰρημένης ἐπιστολῆς ἐπιτίθησι, 'of the said epistle, he adds'; ἐπιτίθησι is present active, 'he adds'. εἰρημένης is a perfect passive participle, 'having been said'.",
+   "notes": []
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:665B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ματθὰν{Ματθάν|noun-nominative-masculine-singular|Matthan} ὁ ἀπὸ Σαλομῶνος{Σολομών|noun-genitive-masculine-singular|of Solomon}, ἐγέννησε{γεννάω|verb-aorist-active-indicative-third-person-singular|begat} τὸν Ἰακώβ{Ἰακώβ|noun-accusative-masculine-singular|Jacob}.",
+   "english": "Matthan, [the one] from Solomon, begat Jacob.",
+   "reasoning": "Ματθὰν ὁ ἀπὸ Σαλομῶνος ἐγέννησε τὸν Ἰακώβ, 'Matthan, [the one] from Solomon, begat Jacob'; Σαλομῶνος prints a variant spelling of the Solomon name, covered by its lemma; ἐγέννησε is aorist active.",
+   "notes": []
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:665C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Μετθὰν{Ματθάν|noun-nominative-masculine-singular|Matthan} ἀποθανόντος{ἀποθνήσκω|participle-aorist-active-genitive-masculine-singular|having died}, Μελχὶ{Μελχί|noun-nominative-masculine-singular|Melchi} ὁ ἀπὸ Νάθαν{Νάθαν|noun-genitive-masculine-singular|Nathan} ἐκ τῆς αὐτοῦ γυναικὸς{γυνή|noun-genitive-feminine-singular|of the wife} ἐγέννησε{γεννάω|verb-aorist-active-indicative-third-person-singular|begat} τὸν Ἡλεί{Ἡλεί|noun-accusative-masculine-singular|Heli}.",
+   "english": "Matthan having died, Melchi, [the one] from Nathan, begat Heli from his [Matthan’s] wife.",
+   "reasoning": "Μετθὰν ἀποθανόντος Μελχὶ, 'Matthan having died'; Μετθὰν prints a variant spelling covered by the lemma; ἀποθανόντος is an aorist active participle, genitive absolute. ὁ ἀπὸ Νάθαν ἐκ τῆς αὐτοῦ γυναικὸς, 'Melchi, [the one] from Nathan, from his [Matthan's] wife'. ἐγέννησε τὸν Ἡλεί, 'begat Heli'; ἐγέννησε is aorist active.",
+   "notes": []
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:665C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁμομήτριοι{ὁμομήτριος|adjective-nominative-masculine-plural|of the same mother} ἄρα{ἄρα|particle|therefore} ἀδελφοὶ{ἀδελφός|noun-nominative-masculine-plural|brothers} Ἡλεὶ{Ἡλεί|noun-nominative-masculine-singular|Heli} καὶ Ἰακώβ{Ἰακώβ|noun-nominative-masculine-singular|Jacob}.",
+   "english": "So Heli and Jacob are brothers of the same mother.",
+   "reasoning": "Ὁμομήτριοι ἄρα ἀδελφοὶ Ἡλεὶ καὶ Ἰακώβ, 'so Heli and Jacob are brothers of the same mother'; ἄρα is a postpositive particle, 'therefore, so'. The construction is verbless, predicate first.",
+   "notes": []
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:665C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἡλεὶ{Ἡλεί|noun-nominative-masculine-singular|Heli} ἀτέκνου{ἄτεκνος|adjective-genitive-masculine-singular|childless} ἀποθανόντος{ἀποθνήσκω|participle-aorist-active-genitive-masculine-singular|having died}, ὁ Ἰακὼβ{Ἰακώβ|noun-nominative-masculine-singular|Jacob} ἀνέστησεν{ἀνίστημι|verb-aorist-active-indicative-third-person-singular|raised up} αὐτῷ σπέρμα{σπέρμα|noun-accusative-neuter-singular|seed}, γεννήσας{γεννάω|participle-aorist-active-nominative-masculine-singular|having begotten} τὸν Ἰωσὴφ{Ἰωσήφ|noun-accusative-masculine-singular|Joseph} κατὰ φύσιν{φύσις|noun-accusative-feminine-singular|nature} ἑαυτῷ{ἑαυτοῦ|pronoun-dative-masculine-singular|to himself}, κατὰ νόμον δὲ τῷ Ἡλεί{Ἡλεί|noun-dative-masculine-singular|to Heli}· οὕτως ἀμφοτέρων{ἀμφότερος|adjective-genitive-masculine-plural|of both} ἦν υἱὸς ὁ Ἰωσήφ{Ἰωσήφ|noun-nominative-masculine-singular|Joseph}.»",
+   "english": "Heli having died childless, Jacob raised up seed to him, having begotten Joseph by nature his own son, but by law the son of Heli; thus Joseph was the son of both.”",
+   "reasoning": "Ἡλεὶ ἀτέκνου ἀποθανόντος, 'Heli having died childless'; ἀτέκνου ἀποθανόντος genitive absolute. ὁ Ἰακὼβ ἀνέστησεν αὐτῷ σπέρμα, 'Jacob raised up seed to him'; ἀνέστησεν is aorist active. γεννήσας τὸν Ἰωσὴφ κατὰ φύσιν ἑαυτῷ, 'having begotten Joseph by nature his own son'; γεννήσας is an aorist active participle. κατὰ νόμον δὲ τῷ Ἡλεί, 'but by law the son of Heli'. οὕτως ἀμφοτέρων ἦν υἱὸς ὁ Ἰωσήφ, 'thus Joseph was the son of both'; ἦν is imperfect, 'he was'.",
+   "notes": []
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:665C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ταῦτα μὲν ὁ Ἀφρικανάς{Ἀφρικανός|noun-nominative-masculine-singular|Africanus}.",
+   "english": "These things, then, [are] Africanus.",
+   "reasoning": "Ταῦτα μὲν ὁ Ἀφρικανάς is an elliptical closing formula, 'these things, then, [are] Africanus', attributing the preceding to him.",
+   "notes": [
+    [
+     "textual",
+     "A marginal flag (263) records a variant reading of the cognomen in this closing formula; the plate for column 665C shows the form as the body prints it, with no additional nu, and the body reading is kept here."
+    ],
+    [
+     "latin",
+     "Lang closes with Hæc quidem sic, 'these things indeed so', taking the formula as a simple attribution."
+    ]
+   ]
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:665C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Συνάγεται{συνάγω|verb-present-middle-passive-indicative-third-person-singular|it is gathered} τοίνυν{τοίνυν|conjunction|therefore} δυνάμει{δύναμις|noun-dative-feminine-singular|in force} καὶ τὴν Μαρίαν{Μαρία|noun-accusative-feminine-singular|Mary} ἐκ τῆς αὐτῷ ἐκείνης εἶναι φυλῆς{φυλή|noun-genitive-feminine-singular|of the tribe}· ἐπεί{ἐπεί|conjunction|since} τοί{τοί|particle|indeed} γε κατὰ τὸν Μωσέως{Μωσῆς|noun-genitive-masculine-singular|of Moses} νόμον, τὴν φυλὴν{φυλή|noun-accusative-feminine-singular|the tribe} μὴ ἄλλαις{ἄλλος|adjective-dative-feminine-plural|with other} φυλαῖς{φυλή|noun-dative-feminine-plural|with tribes} ἐπιμίγνυσθαι{ἐπιμίγνυμι|infinitive-present-middle-passive|to be mixed with} ὥρισται{ὁρίζω|verb-perfect-middle-indicative-third-person-singular|it has been fixed}· ἵνα γὰρ μὴ ὁ κλῆρος{κλῆρος|noun-genitive-masculine-singular|of the lot} ἀπὸ φυλῆς{φυλή|noun-genitive-feminine-singular|from tribe} εἰς φυλὴν{φυλή|noun-accusative-feminine-singular|into tribe} περιστρέφοιτο{περιστρέφω|verb-present-middle-passive-optative-third-person-singular|should turn}, ἀπὸ τοῦ αὐτοῦ δήμου{δῆμος|noun-genitive-masculine-singular|of the people} καὶ τῆς αὐτῆς{αὐτός|pronoun-genitive-feminine-singular|of the same} πατριᾶς{πατριά|noun-genitive-feminine-singular|of the family} τὰς τῶν γάμων{γάμος|noun-genitive-masculine-plural|of the marriages} ἐπιμιξίας{ἐπιμιξία|noun-accusative-feminine-plural|the intermarriages} ἐνομοθέτησε{νομοθετέω|verb-aorist-active-indicative-third-person-singular|he enacted} γίνεσθαι{γίγνομαι|infinitive-present-middle-passive|to take place}.",
+   "english": "It is gathered, therefore, in force also that Mary is of that same tribe with him; for indeed according to the law of Moses the tribe has been fixed not to be mixed with other tribes; for so that the lot should not turn from tribe to tribe, he enacted that the intermarriages should take place from the same people and the same family.",
+   "reasoning": "Συνάγεται τοίνυν δυνάμει, 'it is gathered, therefore, in force'; Συνάγεται is present middle-passive, 'it is gathered'. καὶ τὴν Μαρίαν ἐκ τῆς αὐτῷ ἐκείνης εἶναι φυλῆς, 'also that Mary is of that same tribe'; εἶναι is a present infinitive, 'to be'. ἐπεί τοί γε κατὰ τὸν Μωσέως νόμον τὴν φυλὴν μὴ ἄλλαις φυλαῖς ἐπιμίγνυσθαι ὥρισται, 'for indeed according to the law of Moses the tribe has been fixed not to be mixed with other tribes'; ἐπιμίγνυσθαι is a present passive infinitive, ὥρισται perfect middle-passive, 'has been fixed'. ἵνα γὰρ μὴ ὁ κλῆρος ἀπὸ φυλῆς εἰς φυλὴν περιστρέφοιτο, 'for so that the lot should not turn from tribe to tribe'; περιστρέφοιτο is a present middle-passive optative. ἀπὸ τοῦ αὐτοῦ δήμου καὶ τῆς αὐτῆς πατριᾶς τὰς τῶν γάμων ἐπιμιξίας ἐνομοθέτησε γίνεσθαι, 'he enacted that the intermarriages should take place from the same people and the same family'; ἐνομοθέτησε is aorist active, γίνεσθαι a present middle infinitive, 'to take place'.",
+   "notes": [
+    [
+     "scripture",
+     "The ban on mixing tribes and the keeping of the lot within the tribe are the law of Numbers 36, where the inheritance must not pass from tribe to tribe."
+    ],
+    [
+     "latin",
+     "Lang: collegere quoque licet Mariam ipsam ex eadem, qua Ioseph fuit, tribu, 'it may also be gathered that Mary herself was of the same tribe in which Joseph was'."
+    ]
+   ]
+  }
+ ]
+}

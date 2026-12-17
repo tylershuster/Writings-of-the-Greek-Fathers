@@ -4,13 +4,12 @@ Covers sentences 000-010, 190 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-12 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+11 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | μιμνῄσκω | 000 |
 | ιηʹ | 000 |
-| λέξις | 000 |
 | ἀρχαιολογία | 002 |
 | κορωνίς | 002 |
 | πρόδρομος | 003 |
@@ -23,14 +22,12 @@ Covers sentences 000-010, 190 Greek words. This part is written by `tools/update
 
 ## New forms
 
-28 forms of lemmas met in an earlier chapter are met here for the first time.
+26 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | Σωτῆροι | Σωτήρ | 000 |
 | συγγραφῇ | συγγραφή | 000 |
-| αὐταῖς | αὐτός | 000 |
-| Εὐαγγελίων | εὐαγγέλιον | 001 |
 | βίβλῳ | βίβλος | 001 |
 | σοντεμόντα | συντέμνω | 001 |
 | τρόπον | τρόπος | 001 |

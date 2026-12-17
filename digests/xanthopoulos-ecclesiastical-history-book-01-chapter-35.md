@@ -4,7 +4,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-88 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+86 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -83,9 +83,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ἐξιχνιάζω | 021 |
 | ἐπισκώπτω | 021 |
 | ἐμμένω | 021 |
-| ὁρίζω | 022 |
 | ἀκολούθως | 022 |
-| μέλω | 023 |
 | κἀντεῦθεν | 024 |
 | φήμη | 024 |
 | διαπέτομαι | 024 |
@@ -99,7 +97,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 ## New forms
 
-81 forms of lemmas met in an earlier chapter are met here for the first time.
+83 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -174,8 +172,10 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ζωῇ | ζωή | 021 |
 | ἔρχομαι | ἔρχομαι | 021 |
 | ἐπεξιὼν | ἐπέξειμι | 021 |
+| ὡρίσθης | ὁρίζω | 022 |
 | ἐμοὶ | ἐγώ | 022 |
 | εὐτρεπίζου | εὐτρεπίζω | 022 |
+| μελήσει | μέλω | 023 |
 | κατιδεῖν | καθοράω | 024 |
 | εἶπεν | λέγω | 025 |
 | Θεομήτορι | Θεομήτωρ | 026 |

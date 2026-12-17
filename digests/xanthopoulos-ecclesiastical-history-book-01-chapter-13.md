@@ -4,7 +4,7 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-127 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+125 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -16,7 +16,6 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | οἴκαδε | 001 |
 | μʹ | 002 |
 | Βηθλεεμίτης | 002 |
-| ἀμφότερος | 002 |
 | πορισμός | 002 |
 | εἰκάζω | 002 |
 | ἑκατέρωθεν | 002 |
@@ -81,7 +80,6 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | συγκαλέω | 016 |
 | ἱεράομαι | 016 |
 | λαγχάνω | 016 |
-| προλέγω | 016 |
 | σημαίνω | 017 |
 | Μιχαίας | 018 |
 | κἀκεῖθεν | 018 |
@@ -138,7 +136,7 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 
 ## New forms
 
-98 forms of lemmas met in an earlier chapter are met here for the first time.
+99 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -152,6 +150,7 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | ἀπογραφῇ | ἀπογραφή | 002 |
 | ἀναδραμεῖν | ἀνατρέχω | 002 |
 | προσοῦσαν | πρόσειμι | 002 |
+| ἀμφοτέραις | ἀμφότερος | 002 |
 | διατρίβοντες | διατρίβω | 002 |
 | ὥς | ὡς | 002 |
 | ἐνιαυτῶν | ἐνιαυτός | 003 |
@@ -163,7 +162,6 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | διαφέροντες | διαφέρω | 004 |
 | οὐρανίῳ | οὐράνιος | 005 |
 | ὀνομάζουσιν | ὀνομάζω | 006 |
-| γένεσιν | γένεσις | 007 |
 | φασι | φημί | 007 |
 | σύστασιν | σύστασις | 007 |
 | ξένον | ξένος | 008 |
@@ -199,6 +197,7 @@ Covers sentences 000-028, 771 Greek words. This part is written by `tools/update
 | ποῦ | ποῦ | 016 |
 | μέλλειν | μέλλω | 016 |
 | γεννᾶσθαι | γεννάω | 016 |
+| προείρηται | προλέγω | 016 |
 | μάρτυς | μάρτυς | 018 |
 | παρήγετο | παράγω | 018 |
 | διδούς | δίδωμι | 018 |

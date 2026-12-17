@@ -4,13 +4,12 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-42 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+41 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | ἐλαία | 000 |
 | ὑψηλός | 001 |
-| Ματθαῖος | 001 |
 | βεβαιόω | 002 |
 | φοιτάω | 003 |
 | μυέω | 003 |
