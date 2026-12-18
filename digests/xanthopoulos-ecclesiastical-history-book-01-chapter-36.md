@@ -4,7 +4,7 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-41 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+39 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -21,11 +21,9 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | ἀνέρχομαι | 007 |
 | πρόσλημμα | 007 |
 | θεόω | 007 |
-| λύπη | 008 |
 | ὀδύνη | 008 |
 | ἐμβάλλω | 008 |
 | στέρησις | 008 |
-| ποιμήν | 008 |
 | ἐπιπέμπω | 009 |
 | ἄνοδος | 009 |
 | ὑπεμφαίνω | 009 |
@@ -52,7 +50,7 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 
 ## New forms
 
-49 forms of lemmas met in an earlier chapter are met here for the first time.
+48 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -84,9 +82,9 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | νεφέλης | νεφέλη | 006 |
 | περισχούσης | περιέχω | 006 |
 | πρᾶγμα | πρᾶγμα | 008 |
-| ἄπειρον | ἄπειρος | 008 |
 | ἐμέλησε | μέλω | 008 |
 | καλῷ | καλός | 008 |
+| ποιμένι | ποιμήν | 008 |
 | ἀγγέλους | ἄγγελος | 009 |
 | διττοὺς | διττός | 009 |
 | θαυμαστῆς | θαυμαστός | 009 |
@@ -95,7 +93,6 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | ἐκδεχόμενοι | ἐκδέχομαι | 010 |
 | διατριβὴ | διατριβή | 011 |
 | Λουκᾷ | Λουκᾶς | 011 |
-| θείῳ | θεῖος | 011 |
 | ἐπάγει | ἐπάγω | 012 |
 | γυναιξὶ | γυνή | 012 |
 | Μαρίᾳ | Μαρία | 012 |

@@ -4,7 +4,7 @@ Covers sentences 000-014, 261 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-44 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+43 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -13,7 +13,6 @@ Covers sentences 000-014, 261 Greek words. This part is written by `tools/update
 | τοιόσδε | 001 |
 | περιλαμβάνω | 001 |
 | ὡραῖος | 002 |
-| ὄψις | 002 |
 | ἀναδρομή | 002 |
 | σπιθαμή | 002 |
 | ἐπίξανθος | 002 |
@@ -55,17 +54,17 @@ Covers sentences 000-014, 261 Greek words. This part is written by `tools/update
 
 ## New forms
 
-22 forms of lemmas met in an earlier chapter are met here for the first time.
+21 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | μορφῆς | μορφή | 000 |
 | παρειλήφαμεν | παραλαμβάνω | 001 |
 | τύπῳ | τύπος | 001 |
+| ὄψιν | ὄψις | 002 |
 | τελείων | τέλειος | 002 |
 | ἀποκλίνουσαν | ἀποκλίνω | 002 |
 | ὀφθαλμοὺς | ὀφθαλμός | 003 |
-| ποτε | ποτέ | 007 |
 | ἀνέβη | ἀναβαίνω | 007 |
 | χεὶρ | χείρ | 007 |
 | ὑποφαίνειν | ὑποφαίνω | 009 |
@@ -76,7 +75,6 @@ Covers sentences 000-014, 261 Greek words. This part is written by `tools/update
 | ἀρξαμένη | ἄρχω | 012 |
 | τεσσαρακοστοῦ | τεσσαρακοστός | 012 |
 | δευτέρου | δεύτερος | 012 |
-| σαρκὸς | σάρξ | 012 |
 | προῆλθε | προέρχομαι | 012 |
 | καταλήξασα | καταλήγω | 013 |
 | ἐννεακαιδεκάτου | ἐννεακαιδέκατος | 013 |
