@@ -97,7 +97,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 ## New forms
 
-82 forms of lemmas met in an earlier chapter are met here for the first time.
+78 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -115,7 +115,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | εἷς | εἰμί | 004 |
 | γνωσθεὶς | γινώσκω | 004 |
 | Πέτρον | Πέτρος | 004 |
-| εἶχεν | ἔχω | 004 |
 | διακοσίοις | διακόσιοι | 005 |
 | ἀφειστήκεισαν | ἀφίστημι | 005 |
 | πόθου | πόθος | 006 |
@@ -145,11 +144,9 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | γνῶναι | γινώσκω | 015 |
 | βουλόμενος | βούλομαι | 015 |
 | δῆλα | δῆλος | 015 |
-| ἵν᾽ | ἵνα | 015 |
 | ὁμολογίᾳ | ὁμολογία | 015 |
 | ὡμολόγει | ὁμολογέω | 016 |
 | ἤκουεν | ἀκούω | 016 |
-| γνήσιον | γνήσιος | 016 |
 | παριστᾷν | παρίστημι | 016 |
 | βούλοιτο | βούλομαι | 017 |
 | τιθέναι | τίθημι | 017 |
@@ -164,7 +161,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ἑπόμενον | ἕπομαι | 020 |
 | θεασάμενος | θεάομαι | 020 |
 | τελευτῆς | τελευτή | 020 |
-| βάθος | βάθος | 021 |
 | ἐθέλοντα | ἐθέλω | 021 |
 | Ἐὰν | ἐάν | 021 |
 | θέλω | θέλω | 021 |

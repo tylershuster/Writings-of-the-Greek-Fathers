@@ -4,7 +4,7 @@ Covers sentences 000-014, 261 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-43 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+42 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -16,7 +16,6 @@ Covers sentences 000-014, 261 Greek words. This part is written by `tools/update
 | ἀναδρομή | 002 |
 | σπιθαμή | 002 |
 | ἐπίξανθος | 002 |
-| θρίξ | 002 |
 | δασύς | 002 |
 | οὖλος | 002 |
 | μετρίως | 002 |
@@ -63,6 +62,7 @@ Covers sentences 000-014, 261 Greek words. This part is written by `tools/update
 | τύπῳ | τύπος | 001 |
 | ὄψιν | ὄψις | 002 |
 | τελείων | τέλειος | 002 |
+| τρίχα | θρίξ | 002 |
 | ἀποκλίνουσαν | ἀποκλίνω | 002 |
 | ὀφθαλμοὺς | ὀφθαλμός | 003 |
 | ἀνέβη | ἀναβαίνω | 007 |
@@ -71,7 +71,6 @@ Covers sentences 000-014, 261 Greek words. This part is written by `tools/update
 | ἤθους | ἦθος | 009 |
 | Περιέχει | περιέχω | 012 |
 | παροῦσά | πάρειμι | 012 |
-| τριῶν | τρεῖς | 012 |
 | ἀρξαμένη | ἄρχω | 012 |
 | τεσσαρακοστοῦ | τεσσαρακοστός | 012 |
 | δευτέρου | δεύτερος | 012 |

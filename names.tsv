@@ -71,7 +71,7 @@ greek	english	exception	identification	first_occurrence
 Σύρος	Syrian	english-usage	a Syrian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Ζώσιμος	Zosimos		Zosimos, historian; printed Ζωσιμου	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Πρίσκος	Priskos		Priskos of Panion, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
-Ἰωάννης	John	english-usage	John of Epiphaneia here; John of Damascus at sentence 079; John the apostle and evangelist (chapters 35 and 39)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
+Ἰωάννης	John	english-usage	John of Epiphaneia here; John of Damascus at sentence 079; John the apostle and evangelist (chapters 35 and 39); John the Baptist (chapters 8 and 14)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Προκόπιος	Prokopios		Prokopios of Caesarea, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Καισάρεια	Caesarea	english-usage	Caesarea in Palestine	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Ἀγαθίας	Agathias		Agathias, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
@@ -156,7 +156,7 @@ greek	english	exception	identification	first_occurrence
 Στουδίτης	Stoudites		Theodoros the Stoudite	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-080
 Ῥαγκαβᾶς	Rangabe	english-usage	Michael I Rangabe, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-080
 Ἀμορεύς	Amorian	english-usage	said of Michael II	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-081
-Ἰωσήφ	Joseph	biblical	Joseph the Hymnographer	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-081
+Ἰωσήφ	Joseph	biblical	Joseph the Hymnographer (chapter 1); Joseph the foster-father of the Lord (chapter 14)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-081
 Ἰωαννίκιος	Ioannikios		Ioannikios the Great, monk of Olympos	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
 Λιζικιανός	Lizikian		a sect named with the Manichaeans; identification uncertain	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
 Μανιχαῖος	Manichaean	english-usage	a Manichaean	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
@@ -309,3 +309,5 @@ greek	english	exception	identification	first_occurrence
 Δεκέμβριος	December		the month of December	xanthopoulos-ecclesiastical-history-book-01-chapter-12-sentence-003
 Χερουβίμ	Cherubim		the Cherubim, angelic beings of the divine throne	xanthopoulos-ecclesiastical-history-book-01-chapter-12-sentence-015
 Ἡσαΐας	Isaiah	biblical	the prophet Isaiah (Isaiah 7:14)	xanthopoulos-ecclesiastical-history-book-01-chapter-12-sentence-017
+Ῥαχήλ	Rachel	biblical	the mother of Benjamin; Herod's slaughter of her children is cited from Matthew 2:18	xanthopoulos-ecclesiastical-history-book-01-chapter-14-sentence-006
+Ζαχαρίας	Zacharias	biblical	the father of John the Baptist (Luke 1)	xanthopoulos-ecclesiastical-history-book-01-chapter-14-sentence-007
