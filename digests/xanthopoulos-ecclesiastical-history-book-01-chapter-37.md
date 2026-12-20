@@ -4,7 +4,7 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-39 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+38 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -42,7 +42,6 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 | πρωτότοκος | 007 |
 | ἀφθαρσία | 007 |
 | καινίζω | 007 |
-| πλάσμα | 007 |
 | ὑπερουράνιος | 007 |
 | ἀχειροποίητος | 007 |
 | φαιδρῶς | 007 |
@@ -50,7 +49,7 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 
 ## New forms
 
-53 forms of lemmas met in an earlier chapter are met here for the first time.
+54 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -105,6 +104,7 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 | ἅγιον | ἅγιος | 006 |
 | ἐχαρίζετο | χαρίζομαι | 006 |
 | νεκρῶν | νεκρός | 007 |
+| πλάσματι | πλάσμα | 007 |
 | ἱερώτερον | ἱερός | 007 |
 | ἀναλαμβάνεται | ἀναλαμβάνω | 007 |
 
