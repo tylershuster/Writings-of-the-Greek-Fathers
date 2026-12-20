@@ -4,7 +4,7 @@ Covers sentences 000-014, 261 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-42 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+41 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -35,7 +35,6 @@ Covers sentences 000-014, 261 Greek words. This part is written by `tools/update
 | νηπιάζω | 007 |
 | ἐπικλινής | 008 |
 | αὐχήν | 008 |
-| ὄρθιος | 008 |
 | ἐντείνω | 008 |
 | σιτόχροος | 009 |
 | στρογγύλος | 009 |
@@ -64,9 +63,9 @@ Covers sentences 000-014, 261 Greek words. This part is written by `tools/update
 | τελείων | τέλειος | 002 |
 | τρίχα | θρίξ | 002 |
 | ἀποκλίνουσαν | ἀποκλίνω | 002 |
-| ὀφθαλμοὺς | ὀφθαλμός | 003 |
 | ἀνέβη | ἀναβαίνω | 007 |
 | χεὶρ | χείρ | 007 |
+| ὄρθιον | ὄρθιος | 008 |
 | ὑποφαίνειν | ὑποφαίνω | 009 |
 | ἤθους | ἦθος | 009 |
 | Περιέχει | περιέχω | 012 |

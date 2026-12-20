@@ -4,7 +4,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-86 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+83 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -19,15 +19,12 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ἀναλίσκω | 002 |
 | πονέω | 002 |
 | ὅλως | 002 |
-| ἐλπίζω | 002 |
-| χαλάω | 003 |
 | δίκτυον | 003 |
 | ἐγκελεύομαι | 003 |
 | σαγήνη | 003 |
 | αἰγιαλός | 004 |
 | πλοῦς | 004 |
 | πῆχυς | 005 |
-| θερμός | 006 |
 | διαπλοΐζομαι | 006 |
 | ὀθόνιον | 006 |
 | κύκλος | 006 |
@@ -103,11 +100,12 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 |---|---|---|
 | ἐφάνη | φαίνω | 000 |
 | Πέτρῳ | Πέτρος | 000 |
-| τροφῆς | τροφή | 000 |
 | μετέσχεν | μετέχω | 000 |
 | Νὺξ | νύξ | 002 |
 | ὅλη | ὅλος | 002 |
+| ἠλπισμένων | ἐλπίζω | 002 |
 | ἐπιστάντος | ἐφίστημι | 003 |
+| χαλᾷν | χαλάω | 003 |
 | δεξιοῖς | δεξιός | 003 |
 | εἵλκετο | ἕλκω | 003 |
 | παραδόξῳ | παράδοξος | 004 |
@@ -160,7 +158,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | συνῆκε | συνίημι | 020 |
 | ἑπόμενον | ἕπομαι | 020 |
 | θεασάμενος | θεάομαι | 020 |
-| τελευτῆς | τελευτή | 020 |
 | ἐθέλοντα | ἐθέλω | 021 |
 | Ἐὰν | ἐάν | 021 |
 | θέλω | θέλω | 021 |
