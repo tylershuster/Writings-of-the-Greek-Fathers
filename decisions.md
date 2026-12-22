@@ -1252,3 +1252,13 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - John 20:22 at 020 takes the King James wording; the other scripture is paraphrased and translated literally.
 - Names: Κλεόπας, Μαγδαληνή and Δίδυμος are entered.
 - Corrections to earlier chapters: the quotation marks round the Greek of 1.35.025 and 1.36, which the plates (n374–n375) do not print, are removed; n375 marks the quotation of 1.36 by spaced type. "I" is capitalised in the English of 1.35.008 and 1.37, and the words supplied at 1.35.006 are marked as supplied.
+
+## 2026-12-21 — n369–n371 (chapter 33, sentences 000–053)
+
+- Chapter 33 opens at 729C on n369, fills the Greek column of n370, 732A–D, and ends at 733D at the foot of n371; the plate numbers it ΚΓ΄, 23, for ΛΓ΄. The Greek stands in the left column of n369 (729) and n371 (733) and the right column of n370 (732). Margin letters, from the gutter fragments of the column crops and the first OCR: on n369, C at the heading, D at «καὶ τὰ πρὸς χρείαν»; on n370, B at «κατηναγκάζοντο», C at «τον ἀπιέναι», D at «θητῶν, ἦρθαι»; on n371, B at «Τὴν δ᾽ αὐτίκα», C at «Γαλιλαίας συναναβᾶσαι», D at «βουλὴν ὑφάναντες».
+- Kept as the plate clearly prints them, each with a textual note: μοροφόρων for μυροφόρων (001), σύνδιατρίβειν (008), ἐκδέδωκασι (010), Ἰνύδα for Ἰούδα (011), ἡσυχῆ (014), Μάρκος (023), γεγενημήνην (039), πρὶς for τρὶς (042), θεσπέσεον for θεσπέσιον (044), ἄργυρίῳ (052).
+- The attested form is given where the letter or accent is worn or blotted, with a note: Κύριος (004), ἄπαιδος (009), ἀνάστασιν (023), ηὐλίζετο (031), Κύριον (032), κἀγὼ (037), Ἰακώβου (046), ἤροντο (047), Λῆρον (051), the relative Ὃ (053).
+- Corrected from the plate: ὁσάκις (000), Ἐπεί (003), ὥς (004), αὐτοὺς ἕτεροι without a stop (005), ᾗ θέμις (014), οἱονεὶ and ἑβδομάδος (016), ἑωθινοῦ (019), ἥκειν (021), ἀπῄεσαν (022), ἥκει (025), ᾤετο (026), ἑστῶσαν (030), ἅτερος (031), ὄπισθεν (033), τοὐπίσω (035), ἀρῶ (037), ὁραθέντα (050).
+- King James wording is used at 021 (Matthew 28:9), 036 (John 20:14) and the last clause of 037 (John 20:15), which are word for word; the other scripture is paraphrased and translated literally.
+- «The other Mary» is a daughter of Joseph at 009 and the Theotokos at 018; both are left as he has them, with a note.
+- Names: Μάγδαλα, Κλωπᾶς, Χαναναῖος, Ἰάκωβος, Ἰωσῆς, Ἰωάννα and Μᾶρκος are entered; Ἰούδας is Judas here, against Judah for the son of Jacob, and the other Marys are added to the row of Μαρία.

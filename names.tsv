@@ -71,7 +71,7 @@ greek	english	exception	identification	first_occurrence
 Σύρος	Syrian	english-usage	a Syrian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Ζώσιμος	Zosimos		Zosimos, historian; printed Ζωσιμου	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Πρίσκος	Priskos		Priskos of Panion, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
-Ἰωάννης	John	english-usage	John of Epiphaneia here; John of Damascus at sentence 079; John the apostle and evangelist (chapters 34, 35 and 39); John the Baptist (chapters 8 and 14)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
+Ἰωάννης	John	english-usage	John of Epiphaneia here; John of Damascus at sentence 079; John the apostle and evangelist (chapters 33, 34, 35 and 39); John the Baptist (chapters 8 and 14)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Προκόπιος	Prokopios		Prokopios of Caesarea, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Καισάρεια	Caesarea	english-usage	Caesarea in Palestine	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Ἀγαθίας	Agathias		Agathias, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
@@ -120,7 +120,7 @@ greek	english	exception	identification	first_occurrence
 Βασίλισκος	Basiliskos		Basiliskos, usurper	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
 Δίκορος	Dikoros		epithet of the emperor Anastasios I	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
 Ἀναστάσιος	Anastasios		Anastasios I at sentence 072; Anastasios II at 077	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
-Πέτρος	Peter	biblical	Peter the Fuller and Peter Mongos at sentence 073; another Peter at 077; Peter the apostle (chapters 34 and 35)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
+Πέτρος	Peter	biblical	Peter the Fuller and Peter Mongos at sentence 073; another Peter at 077; Peter the apostle (chapters 33, 34 and 35)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Κναφεύς	Knapheus		Peter the Fuller, patriarch of Antioch	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Μόγγος	Mongos		Peter Mongos, patriarch of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Τιμόθεος	Timothy	english-usage	Timothy Ailouros, patriarch of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
@@ -156,7 +156,7 @@ greek	english	exception	identification	first_occurrence
 Στουδίτης	Stoudites		Theodoros the Stoudite	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-080
 Ῥαγκαβᾶς	Rangabe	english-usage	Michael I Rangabe, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-080
 Ἀμορεύς	Amorian	english-usage	said of Michael II	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-081
-Ἰωσήφ	Joseph	biblical	Joseph the Hymnographer (chapter 1); Joseph the foster-father of the Lord (chapter 14)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-081
+Ἰωσήφ	Joseph	biblical	Joseph the Hymnographer (chapter 1); Joseph the foster-father of the Lord (chapters 14 and 33)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-081
 Ἰωαννίκιος	Ioannikios		Ioannikios the Great, monk of Olympos	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
 Λιζικιανός	Lizikian		a sect named with the Manichaeans; identification uncertain	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
 Μανιχαῖος	Manichaean	english-usage	a Manichaean	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
@@ -172,7 +172,7 @@ greek	english	exception	identification	first_occurrence
 Ἕλλην	Greek	english-usage	a Greek	xanthopoulos-ecclesiastical-history-book-01-chapter-04-sentence-027
 Βηθλεεμίτης	Bethlehemite	biblical	an inhabitant of Bethlehem	xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-002
 Ἑβραϊκός	Hebrew	english-usage	adjective, used substantively of the Hebrew records	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-000
-Ἰούδας	Judah	biblical	the son of Jacob and the tribe	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-000
+Ἰούδας	Judah	biblical	the son of Jacob and the tribe; written Judas for the son of Joseph, one of the twelve (chapter 33)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-000
 Σωτήρ	Saviour	biblical	of Christ	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-001
 Μωυσῆς	Moses	biblical	the lawgiver	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-004
 Ἑβραος	Hebrew	biblical	the people of the Hebrews	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-009
@@ -267,7 +267,7 @@ greek	english	exception	identification	first_occurrence
 Ματθαῖος	Matthew	biblical	the evangelist	xanthopoulos-ecclesiastical-history-book-01-chapter-36-sentence-001
 Βηθανία	Bethany	biblical	the village on the Mount of Olives	xanthopoulos-ecclesiastical-history-book-01-chapter-36-sentence-004
 Λουκᾶς	Luke	biblical	the evangelist	xanthopoulos-ecclesiastical-history-book-01-chapter-36-sentence-011
-Μαρία	Mary	biblical	the mother of Jesus; the Semitic form Μαριάμ in 7-005	xanthopoulos-ecclesiastical-history-book-01-chapter-07-sentence-001
+Μαρία	Mary	biblical	the mother of Jesus; the Semitic form Μαριάμ in 7-005; Mary Magdalene, Mary the daughter of Joseph and Mary the mother of James and Joses (chapter 33)	xanthopoulos-ecclesiastical-history-book-01-chapter-07-sentence-001
 Θωμᾶς	Thomas	biblical	the apostle, called Didymus	xanthopoulos-ecclesiastical-history-book-01-chapter-35-sentence-000
 Ναθαναήλ	Nathanael	biblical	the disciple of Cana (John 21:2)	xanthopoulos-ecclesiastical-history-book-01-chapter-35-sentence-000
 Τιβεριάς	Tiberias	biblical	the sea of Tiberias, the lake of Galilee	xanthopoulos-ecclesiastical-history-book-01-chapter-35-sentence-000
@@ -305,7 +305,7 @@ greek	english	exception	identification	first_occurrence
 Ναζαρῶν	Nazara		a Judean village	xanthopoulos-ecclesiastical-history-book-01-chapter-11-sentence-014
 Χωχαβᾶ	Cochaba		a Judean village	xanthopoulos-ecclesiastical-history-book-01-chapter-11-sentence-014
 Συμεών	Simeon		the righteous man who received the child Jesus (Luke 2)	xanthopoulos-ecclesiastical-history-book-01-chapter-12-sentence-000
-Σαλώμη	Salome			xanthopoulos-ecclesiastical-history-book-01-chapter-12-sentence-002
+Σαλώμη	Salome		one of the myrrh-bearing women in chapter 33	xanthopoulos-ecclesiastical-history-book-01-chapter-12-sentence-002
 Δεκέμβριος	December		the month of December	xanthopoulos-ecclesiastical-history-book-01-chapter-12-sentence-003
 Χερουβίμ	Cherubim		the Cherubim, angelic beings of the divine throne	xanthopoulos-ecclesiastical-history-book-01-chapter-12-sentence-015
 Ἡσαΐας	Isaiah	biblical	the prophet Isaiah (Isaiah 7:14)	xanthopoulos-ecclesiastical-history-book-01-chapter-12-sentence-017
@@ -324,3 +324,10 @@ greek	english	exception	identification	first_occurrence
 Κλεόπας	Cleopas	biblical	the disciple on the road to Emmaus (Luke 24:18)	xanthopoulos-ecclesiastical-history-book-01-chapter-34-sentence-000
 Μαγδαληνή	Magdalene	biblical	Mary Magdalene	xanthopoulos-ecclesiastical-history-book-01-chapter-34-sentence-010
 Δίδυμος	Didymus	biblical	the surname of Thomas the apostle	xanthopoulos-ecclesiastical-history-book-01-chapter-34-sentence-028
+Μάγδαλα	Magdala	biblical	the town of Mary Magdalene	xanthopoulos-ecclesiastical-history-book-01-chapter-33-sentence-007
+Κλωπᾶς	Klopas		the brother of Joseph (John 19:25); Κλοπᾶ on the plate	xanthopoulos-ecclesiastical-history-book-01-chapter-33-sentence-009
+Χαναναῖος	Canaanite	biblical	the Canaanite woman of Matthew 15:22	xanthopoulos-ecclesiastical-history-book-01-chapter-33-sentence-010
+Ἰάκωβος	James	biblical	James the little; James the son of Zebedee at 012	xanthopoulos-ecclesiastical-history-book-01-chapter-33-sentence-011
+Ἰωσῆς	Joses	biblical	the brother of James the little	xanthopoulos-ecclesiastical-history-book-01-chapter-33-sentence-011
+Ἰωάννα	Joanna	biblical	one of the women at the tomb (Luke 24:10); here called mother of the sons of Zebedee	xanthopoulos-ecclesiastical-history-book-01-chapter-33-sentence-012
+Μᾶρκος	Mark	biblical	the evangelist	xanthopoulos-ecclesiastical-history-book-01-chapter-33-sentence-023

@@ -1,0 +1,947 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 33,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.33",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 33",
+ "description": "Patrologia Graeca 145, columns 729C-733D. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n369-n371). This chapter is complete: it holds the chapter heading and all fifty-four sentences, 000-053. The chapter runs to roughly 933 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:729C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ τῶν ἁγίων γυναικῶν μυροφόρων,{μυροφόρος|adjective-genitive-feminine-plural|myrrh-bearing [the liturgical title of these women]} ὁσάκις{ὁσάκις|adverb|how often [indirect question]} ἐπὶ τὸν ζωηφόρον{ζωηφόρος|adjective-accusative-masculine-singular|life-bearing} ἧκον{ἥκω|verb-imperfect-active-indicative-third-person-plural|they came} τάφον{τάφος|noun-accusative-masculine-singular|tomb} Χριστοῦ.",
+   "english": "Concerning the holy myrrh-bearing women, how often they came to the life-bearing tomb of Christ.",
+   "reasoning": "Chapter title. περί governs τῶν ἁγίων γυναικῶν μυροφόρων; ὁσάκις ... ἧκον is an indirect question loosely added to it.",
+   "notes": [
+    [
+     "textual",
+     "The plate numbers this chapter ΚΓ΄, 23, by misprint for ΛΓ΄, 33; the Latin beside it has XXXIII."
+    ],
+    [
+     "textual",
+     "The draft had ὅσακις (n369 flags, word 156); the plate reads ὁσάκις."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:729C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὐχ ἧττον{ἥσσων|adverb|less [Attic -ττ-; Οὐχ ἧττον: no less]} δὲ εἰς βεβαίωσιν{βεβαίωσις|noun-accusative-feminine-singular|confirmation} τῆς ἀληθοῦς{ἀληθής|adjective-genitive-feminine-singular|true} ἀναστάσεως{ἀνάστασις|noun-genitive-feminine-singular|resurrection} καὶ ἡ παρὰ τῶν μοροφόρων{μυροφόρος|adjective-genitive-feminine-plural|myrrh-bearing} γυναικῶν μαρτυρία.{μαρτυρία|noun-nominative-feminine-singular|testimony}",
+   "english": "And no less toward confirmation of the true resurrection <span class=\"supplied\">is</span> also the testimony from the myrrh-bearing women.",
+   "reasoning": "A nominal sentence: ἡ παρὰ τῶν μυροφόρων γυναικῶν μαρτυρία is the subject, and a verb such as 'serves' is understood with εἰς βεβαίωσιν. Οὐχ ἧττον joins this chapter to the appearances told before it.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints μοροφόρων, a misprint for μυροφόρων (n369 flags, word 175); the title has the right form."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:729C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Πισταὶ{πιστός|adjective-nominative-feminine-plural|trustworthy [predicate]} γὰρ παρὰ Θεῷ καὶ αὗται.",
+   "english": "For trustworthy with God <span class=\"supplied\">are</span> these too.",
+   "reasoning": "A nominal sentence with 'are' understood; αὗται, the women, is the subject. πιστός is 'trustworthy' and not 'believing', since the matter is their testimony, as Lang takes it ('fidem apud Deum merentur').",
+   "notes": []
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:729C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπεί{ἐπεί|conjunction|since} τοί{τοι|particle|indeed} γε ἐν Χριστῷ Ἰησοῦ οὐκ ἄρσεν,{ἄρσην|adjective-nominative-neuter-singular|male} οὐ θῆλυ,{θῆλυς|adjective-nominative-neuter-singular|female} οὔτε δοῦλος, οὔτε ἐλεύθερος·{ἐλεύθερος|adjective-nominative-masculine-singular|free}",
+   "english": "Since indeed in Christ Jesus <span class=\"supplied\">there is</span> not male, not female, neither slave nor free;",
+   "reasoning": "The first member of a period that ends with 004, joined to 002 as its reason. 'There is' (ἔνι in Galatians) is understood.",
+   "notes": [
+    [
+     "scripture",
+     "Galatians 3:28 (οὐκ ἔνι δοῦλος οὐδὲ ἐλεύθερος, οὐκ ἔνι ἄρσεν καὶ θῆλυ), reordered and reworded, so translated literally."
+    ],
+    [
+     "textual",
+     "The draft had Ἐπεὶ (n369 flags, word 184); the plate prints Ἐπεί, with the acute before the enclitic τοι, and a full stop before it."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:729C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ἀλλ᾽ εἷς ἐν τοῖς ἀξίοις{ἄξιος|adjective-dative-masculine-plural|worthy [substantive]} καὶ ἐπὶ πᾶσιν ὁ Κύριος, μία τε πίστις, ἕν τε ἅγιον Πνεῦμα, τὸ πάντα ἐνεργοῦν,{ἐνεργέω|participle-present-active-nominative-neuter-singular|working [attributive with Πνεῦμα]} ὥς γε βουλομένῳ{βούλομαι|participle-present-middle-dative-masculine-singular|willing [βουλομένῳ ἐστὶν αὐτῷ: it is to his liking]} ἐστὶν αὐτῷ.",
+   "english": "but one <span class=\"supplied\">is</span> the Lord in the worthy and over all, and one faith, and one Holy Spirit who works all things, just as it is his pleasure.",
+   "reasoning": "εἷς is predicate to ὁ Κύριος, and μία πίστις and ἓν ἅγιον Πνεῦμα follow in the same construction. βουλομένῳ ἐστὶν αὐτῷ is the idiom of a dative participle of wishing with εἰμί. Confidence probable: εἷς ἐν τοῖς ἀξίοις may instead stand by itself, 'but there is one [man] in the worthy, and over all the Lord', after Galatians 3:28 (πάντες γὰρ ὑμεῖς εἷς ἐστε); Lang takes εἷς with ὁ Κύριος, as here.",
+   "notes": [
+    [
+     "scripture",
+     "Ephesians 4:4-6 (ἓν πνεῦμα ... εἷς κύριος, μία πίστις ... ὁ ἐπὶ πάντων) and 1 Corinthians 12:11 (πάντα δὲ ταῦτα ἐνεργεῖ τὸ ἓν καὶ τὸ αὐτὸ πνεῦμα ... καθὼς βούλεται), run together and reworded."
+    ],
+    [
+     "textual",
+     "The plate prints Κύριοσ with a medial sigma (n369 flags, word 207); the final form is given. The draft had ὡς (word 218); the plate reads ὥς, with the accent of the enclitic γε. A speck after ἀξίοις, much smaller than a printed point, is not taken as punctuation."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:729C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὡς γοῦν{γοῦν|particle|then, at any rate} οἱ εὐθεῖς{εὐθύς|adjective-nominative-masculine-plural|upright [substantive]} τῶν ἀνθρώπων παραδεκτέοι{παραδεκτέος|adjective-nominative-masculine-plural|to be accepted [verbal adjective of παραδέχομαι]} μᾶλλον ἔδοξαν{δοκέω|verb-aorist-active-indicative-third-person-plural|they were thought} καὶ πιστοὶ,{πιστός|adjective-nominative-masculine-plural|trustworthy} δι᾽ ὧν καὶ ὁ κόσμος ὅλος τῇ εὐαγγελικῇ{εὐαγγελικός|adjective-dative-feminine-singular|of the gospel} ἐζωγρήθη{ζωγρέω|verb-aorist-passive-indicative-third-person-singular|was taken alive} σαγήνῃ,{σαγήνη|noun-dative-feminine-singular|drag-net} καὶ μετ᾽ αὐτοὺς ἕτεροι τὰ δευτερεῖα{δευτερεῖα|noun-accusative-neuter-plural|second prize, second place} πρός τε πίστιν καὶ τὴν ἀληθῆ{ἀληθής|adjective-accusative-feminine-singular|true} γνῶσιν{γνῶσις|noun-accusative-feminine-singular|knowledge} φέροντες·",
+   "english": "As then the upright among men were thought rather to be accepted and trustworthy, through whom also the whole world was taken alive in the drag-net of the gospel, and after them others bearing the second place as regards faith and true knowledge;",
+   "reasoning": "The first member of a comparison answered by οὕτω in 006. οἱ εὐθεῖς are the apostles, as δι᾽ ὧν shows; ἕτεροι ... φέροντες is a second subject of ἔδοξαν.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 5:10 (ἀνθρώπους ἔσῃ ζωγρῶν) and the parable of the net, Matthew 13:47 (σαγήνῃ)."
+    ],
+    [
+     "textual",
+     "The draft had a full stop after αὐτοὺς and a capital, Ἕτεροι (n369 flags, words 246-247); the plate has no stop, only specks in the margin, and ἕτεροι in small letters."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:729C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "οὕτω καὶ γυναῖκες ὅτι{ὅτι|adverb|as ... as possible [strengthening the superlative]} πλεῖσται{πολύς|adjective-nominative-feminine-plural|very many [superlative]} παρελήφθησαν{παραλαμβάνω|verb-aorist-passive-indicative-third-person-plural|they were received, taken in} τῷ Χριστῷ πιστεύσασαι{πιστεύω|participle-aorist-active-nominative-feminine-plural|having believed} καὶ τὰ πρὸς χρείαν{χρεία|noun-accusative-feminine-singular|need} διακονοῦσαι.{διακονέω|participle-present-active-nominative-feminine-plural|ministering [with the accusative]}",
+   "english": "so also women, as many as could be, were received, having believed in Christ and ministering what was for <span class=\"supplied\">his</span> need.",
+   "reasoning": "οὕτω answers Ὡς in 005. ὅτι πλεῖσται is the superlative strengthened by ὅτι. The two participles give the ground of their reception. Confidence probable: τῷ Χριστῷ is taken with πιστεύσασαι; it may instead go with παρελήφθησαν, 'were received by Christ', as Lang has it ('Christo sunt admissae').",
+   "notes": [
+    [
+     "scripture",
+     "Luke 8:2-3 (αἵτινες διηκόνουν αὐτοῖς ἐκ τῶν ὑπαρχόντων αὐταῖς)."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:729D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Πασῶν δ᾽ ἐπισημοτάτη{ἐπίσημος|adjective-nominative-feminine-singular|most notable [superlative]} ἐστὶ Μαρία,{Μαρία|noun-nominative-feminine-singular|Mary [the Magdalene]} ἣ ἐκ Μαγδάλων{Μάγδαλα|noun-genitive-neuter-plural|Magdala} ὥρμητο·{ὁρμάω|verb-pluperfect-middle-passive-indicative-third-person-singular|had set out, came from}",
+   "english": "And most notable of them all is Mary, who came from Magdala;",
+   "reasoning": "The first member of a period that ends with 008. Πασῶν is a partitive genitive with the superlative.",
+   "notes": [
+    [
+     "historical",
+     "A footnote to the Latin on plate n369 says that this account is drawn from the writers of saints' lives ('ex Hagiographis')."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:729D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἥτις καὶ πρότερον,{πρότερος|adverb|formerly} ἑπτὰ πνεύμασι{πνεῦμα|noun-dative-neuter-plural|spirits [with κάτοχος]} κάτοχος{κάτοχος|adjective-nominative-feminine-singular|possessed} οὖσα, καὶ ὑπὸ τοῦ Ἰησοῦ τοῦ ὄχλου ἐκείνων ἀπαλλαγεῖσα,{ἀπαλλάσσω|participle-aorist-passive-nominative-feminine-singular|set free [with the genitive]} τοῦ λοιποῦ{λοιπός|adjective-genitive-neuter-singular|for the rest [τοῦ λοιποῦ: from then on]} συνεῖναι{σύνειμι|infinitive-present-active|to be with [with the dative]} καὶ σύνδιατρίβειν{συνδιατρίβω|infinitive-present-active|to spend time with [with the dative]} τῷ θεραπευτῇ{θεραπευτής|noun-dative-masculine-singular|healer} δεῖν{δεῖ|infinitive-present-active|to be needful} ᾤετο.{οἴομαι|verb-imperfect-middle-indicative-third-person-singular|she thought}",
+   "english": "who also formerly, being possessed by seven spirits, and having been set free by Jesus from the throng of them, thought that from then on she must be with her healer and spend her time with him.",
+   "reasoning": "ἥτις is the subject of ᾤετο, on which δεῖν depends with its two infinitives. ἐκείνων refers to the spirits, and τοῦ ὄχλου is the genitive of separation with ἀπαλλαγεῖσα.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 8:2; Mark 16:9."
+    ],
+    [
+     "textual",
+     "The plate prints σύνδιατρίβειν with a second accent on the first syllable, a misprint for συνδιατρίβειν (n369 flags, word 300)."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:729D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὅθεν{ὅθεν|adverb|wherefore} καὶ τῇ τοῦ Θεοῦ Μητρὶ καὶ Σαλώμῃ{Σαλώμη|noun-dative-feminine-singular|Salome} καὶ τῇ ἄλλῃ Μαρίᾳ,{Μαρία|noun-dative-feminine-singular|Mary [the other Mary, daughter of Joseph]} θυγατρὶ{θυγάτηρ|noun-dative-feminine-singular|daughter} μὲν τοῦ μνήστορος{μνήστωρ|noun-genitive-masculine-singular|betrothed} Ἰωσὴφ,{Ἰωσήφ|noun-genitive-masculine-singular|Joseph} ἐκ Κλοπᾶ{Κλωπᾶς|noun-genitive-masculine-singular|Klopas [genitive in -ᾶ]} δὲ τῆς τοῦ ἀδελφοῦ γυναικὸς, ἄπαιδος{ἄπαις|adjective-genitive-masculine-singular|childless [predicate]} τεθνηκότος,{θνῄσκω|participle-perfect-active-genitive-masculine-singular|having died [with Κλοπᾶ]} αὐτῷ γεννηθείσῃ,{γεννάω|participle-aorist-passive-dative-feminine-singular|born [with Μαρίᾳ]} συνοῦσα,{σύνειμι|participle-present-active-nominative-feminine-singular|being with [with the dative]} καὶ ταῖς λοιπαῖς θεραπεύουσα{θεραπεύω|participle-present-active-nominative-feminine-singular|tending [supplementary with ἀνίει]} καὶ διακονοῦσα{διακονέω|participle-present-active-nominative-feminine-singular|serving [supplementary with ἀνίει]} Χριστῷ τε καὶ τοῖς αὐτοῦ μαθηταῖς{μαθητής|noun-dative-masculine-plural|disciples} οὐκ ἀνίει.{ἀνίημι|verb-imperfect-active-indicative-third-person-singular|she left off [with a participle]}",
+   "english": "Wherefore, being in the company both of the Mother of God and of Salome and of the other Mary, a daughter of the betrothed Joseph, but born to him from the wife of Klopas his brother, who had died childless, and of the rest, she did not leave off tending and serving both Christ and his disciples.",
+   "reasoning": "συνοῦσα governs the datives before it and καὶ ταῖς λοιπαῖς after it; οὐκ ἀνίει takes the supplementary participles θεραπεύουσα and διακονοῦσα. μέν and δέ set her father, Joseph, against her mother, the wife of Klopas; ἄπαιδος τεθνηκότος agrees with Κλοπᾶ, and αὐτῷ is Joseph.",
+   "notes": [
+    [
+     "scripture",
+     "John 19:25 names Mary of Klopas (Μαρία ἡ τοῦ Κλωπᾶ) at the cross. The marriage told here is that of Deuteronomy 25:5-6, by which a man raises up children to a brother who died childless."
+    ],
+    [
+     "source",
+     "That Klopas was the brother of Joseph is said by Hegesippos, in Eusebios, Ecclesiastical History 3.11."
+    ],
+    [
+     "textual",
+     "The third letter from the end of ἄπαιδος is worn on the plate and looks like υ; the attested form is given. Κλοπᾶ has the short vowel on the plate, for Κλωπᾶ."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:732A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὴν Μαγδαληνὴν{Μαγδαληνή|noun-accusative-feminine-singular|Magdalene} δὲ ταύτην καὶ θυγατέρα{θυγάτηρ|noun-accusative-feminine-singular|daughter [predicate]} τῆς Χαναναίας{Χαναναῖος|noun-genitive-feminine-singular|Canaanite woman} εἶναί τινες ἐκδέδωκασι·{ἐκδίδωμι|verb-perfect-active-indicative-third-person-plural|have given out, published}",
+   "english": "And some have given out that this Magdalene was also a daughter of the Canaanite woman;",
+   "reasoning": "The first member of a period that runs to 012. The accusative and infinitive Τὴν Μαγδαληνὴν ... εἶναι depends on ἐκδεδώκασι.",
+   "notes": [
+    [
+     "scripture",
+     "The Canaanite woman of Matthew 15:22-28."
+    ],
+    [
+     "textual",
+     "The plate prints ἐκδέδωκασι, a misprint for ἐκδεδώκασι (n370 flags, word 31); 018 has the right accent."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:732A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "μετά γε μὴν τῶν εἰρημένων{λέγω|participle-perfect-middle-passive-genitive-feminine-plural|named [substantive with τῶν]} καὶ Μαρίαν{Μαρία|noun-accusative-feminine-singular|Mary [wife of Judas]} ἄλλην, Ἰνύδα{Ἰούδας|noun-genitive-masculine-singular|Judas [genitive in -α]} μὲν υἱοῦ Ἰωσὴφ{Ἰωσήφ|noun-genitive-masculine-singular|Joseph} ἑνὸς τῶν δώδεκα{δώδεκα|numeral|twelve} σύζυγον,{σύζυγος|noun-accusative-feminine-singular|wife} ἣν καὶ μητέρα{μήτηρ|noun-accusative-feminine-singular|mother [predicate]} Ἰακώβου{Ἰάκωβος|noun-genitive-masculine-singular|James [the little]} τοῦ μικροῦ{μικρός|adjective-genitive-masculine-singular|little} καὶ Ἰωσῆ{Ἰωσῆς|noun-genitive-masculine-singular|Joses} ἱστοροῦσι·{ἱστορέω|verb-present-active-indicative-third-person-plural|they record}",
+   "english": "and after those named, moreover, <span class=\"supplied\">they name</span> another Mary also, wife of Judas son of Joseph, one of the twelve, whom they record also as mother of James the little and Joses;",
+   "reasoning": "The accusatives Μαρίαν ἄλλην here and Ἰωάνναν in 012 have no verb of their own; 'they name' is supplied from ἐκδεδώκασι and ἱστοροῦσι. ἑνὸς τῶν δώδεκα agrees with Ἰούδα. Confidence probable: the accusatives may instead hang on ἱστοροῦσι alone, 'they record another Mary', with ἣν καὶ running into the same verb; Lang makes them nominatives ('alia rursum Maria erat').",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 27:56 and Mark 15:40 (Μαρία ἡ Ἰακώβου τοῦ μικροῦ καὶ Ἰωσῆ μήτηρ)."
+    ],
+    [
+     "textual",
+     "The plate prints Ἰνύδα, a misprint for Ἰούδα (n370 flags, word 40)."
+    ],
+    [
+     "latin",
+     "A footnote on plate n370 would read 'mother' for 'wife' here, allows that Judas had a wife since his grandsons are told of in 3.10, and holds that she must then be another than the mother of James and Joses. A second says that this account differs from 2.3."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:732A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ Ἰωάνναν{Ἰωάννα|noun-accusative-feminine-singular|Joanna} μητέρα{μήτηρ|noun-accusative-feminine-singular|mother} τῶν υἱῶν Ζεβεδαίου,{Ζεβεδαῖος|noun-genitive-masculine-singular|Zebedee} Ἰακώβου{Ἰάκωβος|noun-genitive-masculine-singular|James [son of Zebedee]} δηλονότι{δηλονότι|adverb|namely} καὶ Ἰωάννου.",
+   "english": "and Joanna, mother of the sons of Zebedee, namely of James and John.",
+   "reasoning": "Ἰωάνναν is parallel to Μαρίαν ἄλλην in 011 and has the same verb understood.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 27:56 speaks of the mother of the sons of Zebedee without naming her. Joanna is the wife of Chuza in Luke 8:3, and is among the women at the tomb in Luke 24:10."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:732A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ταύταις οὖν ὡς τὰ πιστὰ{πιστός|adjective-accusative-neuter-plural|faithful things [τὰ πιστὰ φρονεῖν: to be loyal]} τῇ μητρὶ τοῦ Ἰησοῦ καὶ αὐτῷ γ᾽ ἐκείνῳ φρονούσαις{φρονέω|participle-present-active-dative-feminine-plural|being minded [with ὡς, the reason]} καὶ ἄλλαι πλείους{πολύς|adjective-nominative-feminine-plural|more, several [comparative]} ἀπὸ τῆς Γαλιλαίας ἐφείποντο,{ἐφέπω|verb-imperfect-middle-indicative-third-person-plural|they followed [with the dative]} πρὸς τὴν τῶν ἐνδυμάτων{ἔνδυμα|noun-genitive-neuter-plural|garments} χρείαν{χρεία|noun-accusative-feminine-singular|need} καὶ ἄλλην διακονίαν{διακονία|noun-accusative-feminine-singular|service} δεξιαὶ{δεξιός|adjective-nominative-feminine-plural|apt, skilful [predicate]} καθορώμεναι.{καθοράω|participle-present-middle-passive-nominative-feminine-plural|being seen}",
+   "english": "These, then, as being loyally minded toward the mother of Jesus and toward himself, several others also followed from Galilee, being seen to be apt for the need of garments and for other service.",
+   "reasoning": "ἄλλαι πλείους is the subject and Ταύταις the object of ἐφείποντο. ὡς ... φρονούσαις gives the reason. δεξιαί is predicate with καθορώμεναι and takes πρός.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 27:55; Mark 15:41; Luke 8:3 and 23:55."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:732A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Αὗται τοίνυν{τοίνυν|conjunction|then} τῷ πόθῳ{πόθος|noun-dative-masculine-singular|longing [dative of cause]} τοῦ διδασκάλου φλεγόμεναι,{φλέγω|participle-present-middle-passive-nominative-feminine-plural|burning} τῷ δὲ φόβῳ{φόβος|noun-dative-masculine-singular|fear} τῶν διωκτῶν{διώκτης|noun-genitive-masculine-plural|persecutors [objective genitive]} συστελλόμεναι,{συστέλλω|participle-present-middle-passive-nominative-feminine-plural|drawing back, holding themselves in} τὸ μὲν Σάββατον{σάββατον|noun-accusative-neuter-singular|Sabbath [accusative of duration]} ἡσυχῆ{ἡσυχῇ|adverb|quietly} μένειν{μένω|infinitive-present-active|to remain} ᾗ θέμις{θέμις|noun-nominative-feminine-singular|right, lawful [ᾗ θέμις: as is right]} κατηναγκάζοντο·{καταναγκάζω|verb-imperfect-middle-passive-indicative-third-person-plural|they were constrained}",
+   "english": "These women then, burning with longing for the teacher, but drawing back for fear of the persecutors, were constrained to remain quiet through the Sabbath, as is right;",
+   "reasoning": "The first member of a period that runs to 019, where παρεγένοντο is the main verb of the second half. τὸ μὲν Σάββατον is answered by ὀψὲ δὲ Σαββάτων in 015. ᾗ θέμις is a parenthesis with ἐστί understood.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 23:56 (τὸ μὲν σάββατον ἡσύχασαν κατὰ τὴν ἐντολήν)."
+    ],
+    [
+     "textual",
+     "The draft had ἢ θέμις; the plate prints ᾗ, with the iota beneath. ἡσυχῆ is without the iota on the plate, as at 1.34.034."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:732B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὀψὲ{ὀψέ|adverb|late [with the genitive; explained here as 'after']} δὲ Σαββάτων,{σάββατον|noun-genitive-neuter-plural|Sabbaths, week} ὃ δηλοῦν{δηλόω|participle-present-active-nominative-neuter-singular|signifying [periphrastic with ἐστι]} ἐστι μετὰ πάντα τὰ Σάββατα·{σάββατον|noun-accusative-neuter-plural|Sabbaths, the days of the week}",
+   "english": "but late in the Sabbaths, which signifies after all the Sabbaths;",
+   "reasoning": "The time of the coming told in 019. δηλοῦν ἐστι is a periphrasis for δηλοῖ, with the relative ὅ as subject.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 28:1 (ὀψὲ δὲ σαββάτων), two words taken from the evangelist to be explained; they are translated literally because the explanation turns on the plural."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:732B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἔθος{ἔθος|noun-nominative-neuter-singular|custom} δὲ Ἑβραίοις{Ἑβραῖος|noun-dative-masculine-plural|Hebrews [dative of possession]} Σάββατα{σάββατον|noun-accusative-neuter-plural|Sabbaths [predicate]} τὰς ἑπτὰ ἡμέρας καλεῖν,{καλέω|infinitive-present-active|to call [with two accusatives]} οἱονεὶ{οἱονεί|adverb|as if, as though to say} μετὰ τὴν τῆς ἑβδομάδος{ἑβδομάς|noun-genitive-feminine-singular|week} ὅλην περίοδον·{περίοδος|noun-accusative-feminine-singular|circuit}",
+   "english": "and it is a custom with Hebrews to call the seven days Sabbaths, as though to say, after the whole circuit of the week;",
+   "reasoning": "A parenthesis explaining 015. ἔθος takes ἐστί understood with the infinitive καλεῖν; οἱονεὶ μετά takes up μετὰ πάντα τὰ Σάββατα.",
+   "notes": [
+    [
+     "textual",
+     "The draft had οἷονεὶ and ἐβδομάδος (n370 flags, word 137); the plate reads οἱονεὶ and ἑβδομάδος."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:732B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "μετὰ τὰς μεσονυκτίους{μεσονύκτιος|adjective-accusative-feminine-plural|of midnight} ὥρας τῆς μιᾶς Σαββάτων,{σάββατον|noun-genitive-neuter-plural|week [ἡ μία Σαββάτων: the first day of the week]} εἴτουν{εἴτε|conjunction|that is [εἴτουν = εἴτε οὖν]} αὐτῆς ἐπιφωσκούσης{ἐπιφώσκω|participle-present-active-genitive-feminine-singular|dawning [genitive absolute]} Κυριακῆς,{κυριακή|noun-genitive-feminine-singular|Lord's Day, Sunday} ἡ Μαγδαληνὴ{Μαγδαληνή|noun-nominative-feminine-singular|Magdalene} Μαρία,{Μαρία|noun-nominative-feminine-singular|Mary} καὶ ἡ ἄλλη Μαρία·{Μαρία|noun-nominative-feminine-singular|Mary [the mother of the Lord, as 018 explains]}",
+   "english": "after the midnight hours of the first of the Sabbaths, that is, as the Lord's Day itself was dawning, Mary Magdalene and the other Mary;",
+   "reasoning": "The time is given a second way, and the subject of παρεγένοντο (019) is named. αὐτῆς ἐπιφωσκούσης Κυριακῆς is a genitive absolute.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 28:1 (τῇ ἐπιφωσκούσῃ εἰς μίαν σαββάτων ἦλθεν Μαριὰμ ἡ Μαγδαληνὴ καὶ ἡ ἄλλη Μαρία)."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:732B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τὴν Θεοτόκον{Θεοτόκος|noun-accusative-feminine-singular|Theotokos, God-bearer [predicate]} δ᾽ εἶναι ταύτην ἱεραὶ{ἱερός|adjective-nominative-feminine-plural|sacred} βίβλοι{βίβλος|noun-nominative-feminine-plural|books} ἡμῖν ἐκδεδώκασιν·{ἐκδίδωμι|verb-perfect-active-indicative-third-person-plural|have given out}",
+   "english": "and that this one is the Theotokos sacred books have given out to us;",
+   "reasoning": "A parenthesis on 'the other Mary'. ταύτην is the subject of εἶναι and τὴν Θεοτόκον its predicate.",
+   "notes": [
+    [
+     "lexical",
+     "ἱεραὶ βίβλοι without the article is not the scriptures, which do not say this, but books read in the church."
+    ],
+    [
+     "historical",
+     "In 009 'the other Mary' is a daughter of Joseph; here Matthew's 'other Mary' is taken as the mother of the Lord."
+    ]
+   ]
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:732B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὡς τῶν ἄλλων θερμότεραι{θερμός|adjective-nominative-feminine-plural|more fervent [comparative]} καὶ περιπαθέστεραι,{περιπαθής|adjective-nominative-feminine-plural|more deeply moved [comparative]} μύρα{μύρον|noun-accusative-neuter-plural|ointments, myrrhs} τινὰ εὐτρεπίσασαι,{εὐτρεπίζω|participle-aorist-active-nominative-feminine-plural|having made ready} παρεγένοντο,{παραγίνομαι|verb-aorist-middle-indicative-third-person-plural|they came, arrived} ὥσπερ{ὥσπερ|conjunction|just as} ἦν Ἰουδαίοις ἔθος,{ἔθος|noun-nominative-neuter-singular|custom} μυρίσαι{μυρίζω|infinitive-aorist-active|to anoint [of purpose]} τὸν Ἰησοῦν, κλαῦσαί{κλαίω|infinitive-aorist-active|to weep [of purpose]} τε ἐξ ἑωθινοῦ,{ἑωθινός|adjective-genitive-neuter-singular|early morning [ἐξ ἑωθινοῦ: from early morning]} καὶ τοῖς δάκρυσι{δάκρυον|noun-dative-neuter-plural|tears [dative of means]} τὸ τῆς ψυχῆς ἄλγος{ἄλγος|noun-accusative-neuter-singular|pain} ἀκέσασθαι.{ἀκέομαι|infinitive-aorist-middle|to heal [of purpose]}",
+   "english": "as being more fervent and more deeply moved than the others, having made ready certain ointments, came, as was the custom with Jews, to anoint Jesus, and to weep from early morning, and with their tears to heal the pain of the soul.",
+   "reasoning": "παρεγένοντο is the main verb for the subject named in 017. ὡς with the comparatives gives the reason; the infinitives μυρίσαι, κλαῦσαι and ἀκέσασθαι express purpose.",
+   "notes": [
+    [
+     "scripture",
+     "Mark 16:1; Luke 24:1."
+    ],
+    [
+     "lexical",
+     "μύρον is the word in μυροφόρος, 'myrrh-bearing' (000, 001)."
+    ],
+    [
+     "textual",
+     "The draft had ἐωθινοῦ (n370 flags, word 191); the plate reads ἑωθινοῦ."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:732B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ δὴ τὸν λίθον ὁρῶσι{ὁράω|verb-present-active-indicative-third-person-plural|they see [historic present]} μακρὰν{μακράν|adverb|far [with the genitive]} τῆς θύρας{θύρα|noun-genitive-feminine-singular|door} διαπεσόντα,{διαπίπτω|participle-aorist-active-accusative-masculine-singular|having fallen away} καὶ ἄγγελον τούτῳ ὑπερκαθήμενον,{ὑπερκάθημαι|participle-present-middle-accusative-masculine-singular|sitting upon [with the dative]} φωτὸς ἀστραπῇ{ἀστραπή|noun-dative-feminine-singular|lightning, flash} τὰς ὄψεις{ὄψις|noun-accusative-feminine-plural|eyes, sight} ἐκπλήττοντα,{ἐκπλήσσω|participle-present-active-accusative-masculine-singular|astounding [Attic -ττ-]} θαῤῥεῖν{θαρρέω|infinitive-present-active|to take courage} τε ἐγκελευόμενον,{ἐγκελεύομαι|participle-present-middle-accusative-masculine-singular|bidding} καὶ θᾶττον{ταχύς|adverb|quickly [comparative]} ἀπιέναι{ἄπειμι|infinitive-present-active|to go away [from εἶμι]} τοῖς μύσταις{μύστης|noun-dative-masculine-plural|initiates [the disciples]} εὐαγγελίσασθαι τὴν ἀνάστασιν.{ἀνάστασις|noun-accusative-feminine-singular|resurrection}",
+   "english": "And now they see the stone fallen away far from the door, and an angel sitting upon it, astounding their eyes with a flash of light, and bidding them take courage, and go away quickly to bring the good tidings of the resurrection to the initiates.",
+   "reasoning": "ὁρῶσι has two objects, τὸν λίθον and ἄγγελον, each with its participles. θαῤῥεῖν and ἀπιέναι depend on ἐγκελευόμενον, and εὐαγγελίσασθαι is of purpose with ἀπιέναι. τούτῳ is the stone.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 28:2-7."
+    ]
+   ]
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:732C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ὄπισθεν{ὄπισθεν|adverb|from behind, back} τοίνυν{τοίνυν|conjunction|then} ἀνατρεχούσαις{ἀνατρέχω|participle-present-active-dative-feminine-plural|running back} προσυπήντα{προσυπαντάω|verb-imperfect-active-indicative-third-person-singular|he met [with the dative]} ταύταις Χριστὸς, Χαίρετε, προσφθεγγόμενος,{προσφθέγγομαι|participle-present-middle-nominative-masculine-singular|addressing} Πέτρῳ τε καὶ τοῖς μαθηταῖς{μαθητής|noun-dative-masculine-plural|disciples} ἀπαγγέλλειν,{ἀπαγγέλλω|infinitive-present-active|to report [of command, with προσφθεγγόμενος]} οἷ{οἷ|adverb|whither, as [οἷ ποδῶν ἔχειν: as fast as they had feet]} ποδῶν{πούς|noun-genitive-masculine-plural|feet [genitive with ἔχειν and an adverb]} ἔχειν{ἔχω|infinitive-present-active|to be able, to be in a state [infinitive by assimilation]} ἥκειν{ἥκω|infinitive-present-active|to come} εἰς Γαλιλαίαν, καὶ θεᾶσθαι{θεάομαι|infinitive-present-middle|to behold} δὴ τὸν ποθούμενον.{ποθέω|participle-present-middle-passive-accusative-masculine-singular|longed for [substantive]}",
+   "english": "As they were running back, then, Christ met them, addressing them, <q class=\"scripture\" data-reference=\"Matthew 28:9\">All hail</q>, <span class=\"supplied\">bidding them</span> report to Peter and the disciples that they should come to Galilee as fast as their feet could carry them, and behold the one longed for.",
+   "reasoning": "Χριστός is the subject of προσυπήντα and ταύταις with ἀνατρεχούσαις its object. ἀπαγγέλλειν is an infinitive of command after προσφθεγγόμενος, and ἥκειν and θεᾶσθαι give what is to be reported. οἷ ποδῶν ἔχειν is a form of the idiom ὡς ποδῶν εἶχον, its verb drawn into the infinitive. Confidence probable: Ὄπισθεν is taken with ἀνατρεχούσαις, 'running back', as Lang takes it ('Revertentibus'); it may go with προσυπήντα, 'met them from behind'.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 28:9-10; Peter is named from Mark 16:7. The plate sets Χαίρετε in spaced type as a quotation."
+    ],
+    [
+     "textual",
+     "The draft had ἧκειν (n370 flags, word 246); the plate reads ἥκειν."
+    ]
+   ]
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:732C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ αἱ μὲν θάμβει{θάμβος|noun-dative-neuter-singular|amazement} περισχεθεῖσαι{περιέχω|participle-aorist-passive-nominative-feminine-plural|seized, encompassed} πολλῷ ἀπῄεσαν.{ἄπειμι|verb-imperfect-active-indicative-third-person-plural|they went away [from εἶμι]}",
+   "english": "And they, seized with great amazement, went away.",
+   "reasoning": "αἱ μέν is the two women; πολλῷ agrees with θάμβει across the participle.",
+   "notes": [
+    [
+     "scripture",
+     "Mark 16:8 (εἶχεν γὰρ αὐτὰς τρόμος καὶ ἔκστασις)."
+    ],
+    [
+     "textual",
+     "The draft had ἀπῆεσαν (n370 flags, word 260); the plate reads ἀπῄεσαν."
+    ]
+   ]
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:732C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Πρώτη αὕτη μετὰ τὴν ἀνάστασιν{ἀνάστασις|noun-accusative-feminine-singular|resurrection} ταῖς δυσὶ Μαρίαις{Μαρία|noun-dative-feminine-plural|Marys} ἐμφάνεια,{ἐμφάνεια|noun-nominative-feminine-singular|appearance} ἣν Ματθαῖός{Ματθαῖος|noun-nominative-masculine-singular|Matthew} τε καὶ Μάρκος{Μᾶρκος|noun-nominative-masculine-singular|Mark} διαγορεύουσιν.{διαγορεύω|verb-present-active-indicative-third-person-plural|they declare}",
+   "english": "This <span class=\"supplied\">is</span> the first appearance after the resurrection, to the two Marys, which both Matthew and Mark declare.",
+   "reasoning": "A nominal sentence: αὕτη is the subject and Πρώτη ... ἐμφάνεια the predicate, with the dative ταῖς δυσὶ Μαρίαις depending on the noun.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 28:9-10. Mark 16:9 has the first appearance to the Magdalene alone."
+    ],
+    [
+     "textual",
+     "The plate prints Μάρκος with an acute, for Μᾶρκος (n370 flags, word 274). The breathing of ἀνάστασιν is blotted, and looks as though it had an accent beside it."
+    ]
+   ]
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:732C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Αἱ μὲν οὖν οὕτως ἀπῆλθον, τῷ φόβῳ{φόβος|noun-dative-masculine-singular|fear [dative of cause]} διαφωνήσασαι,{διαφωνέω|participle-aorist-active-nominative-feminine-plural|being at odds, out of accord [Lang: a se ipsis dissidentes]} μηδὲν εἰποῦσαι{λέγω|participle-aorist-active-nominative-feminine-plural|having said [suppletive aorist]} ὧν ἑωράκεισαν.{ὁράω|verb-pluperfect-active-indicative-third-person-plural|they had seen}",
+   "english": "So these went away in this manner, at odds with themselves from fear, having said nothing of what they had seen.",
+   "reasoning": "ὧν is a relative attracted into the case of its unexpressed antecedent, 'of the things which'. Confidence probable: διαφωνήσασαι is given its usual sense, to be out of accord, with Lang; since saying nothing follows at once, it may mean that their voice failed them.",
+   "notes": [
+    [
+     "scripture",
+     "Mark 16:8 (καὶ οὐδενὶ οὐδὲν εἶπαν· ἐφοβοῦντο γάρ)."
+    ],
+    [
+     "textual",
+     "A speck before ὧν, much smaller than a printed point, is not taken as punctuation."
+    ]
+   ]
+  },
+  {
+   "number": "025",
+   "patrologia_graeca": "145:732C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἡ μέντοι{μέντοι|conjunction|however} Μαγδαληνὴ,{Μαγδαληνή|noun-nominative-feminine-singular|Magdalene} κατὰ τὸν Ἰωάννην, τῷ πόθῳ{πόθος|noun-dative-masculine-singular|longing} ἐκτηκομένη,{ἐκτήκω|participle-present-middle-passive-nominative-feminine-singular|melting, wasting away} πάλιν ἐπὶ τὸ μνῆμα{μνῆμα|noun-accusative-neuter-singular|sepulchre} ἥκει·{ἥκω|verb-present-active-indicative-third-person-singular|she comes [historic present]}",
+   "english": "The Magdalene, however, according to John, wasting away with longing, comes again to the sepulchre;",
+   "reasoning": "The first member of a period that ends with 026. κατὰ τὸν Ἰωάννην names the evangelist whose account begins here.",
+   "notes": [
+    [
+     "scripture",
+     "John 20:1."
+    ],
+    [
+     "textual",
+     "The draft had ἤκει; the plate reads ἥκει."
+    ]
+   ]
+  },
+  {
+   "number": "026",
+   "patrologia_graeca": "145:732C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τόν τε λίθον ἀρθέντα{αἴρω|participle-aorist-passive-accusative-masculine-singular|taken away} ἰδοῦσα αὖθις,{αὖθις|adverb|again} ὄναρ{ὄναρ|noun-nominative-neuter-singular|dream [predicate]} γὰρ ᾤετο{οἴομαι|verb-imperfect-middle-indicative-third-person-singular|she thought} ἃ προεώρακε,{προοράω|verb-perfect-active-indicative-third-person-singular|she has seen before} δραμεῖν{τρέχω|infinitive-aorist-active|to run [suppletive aorist; infinitive of report]} αὐτίκα{αὐτίκα|adverb|at once} καὶ Πέτρῳ τε καὶ Ἰωάννῃ τοῖς θερμοτέροις{θερμός|adjective-dative-masculine-plural|more fervent [comparative]} ἀπαγγεῖλαι{ἀπαγγέλλω|infinitive-aorist-active|to report [infinitive of report]} τῶν μαθητῶν, ἦρθαι{αἴρω|infinitive-perfect-middle-passive|to have been taken away} μὲν τοῦ μνημείου{μνημεῖον|noun-genitive-neuter-singular|sepulchre [genitive of separation]} τὸν Ἰησοῦν, ἀγνοεῖν{ἀγνοέω|infinitive-present-active|not to know} μέντοι{μέντοι|conjunction|however} ὅπη{ὅπη|adverb|where [with γῆς]} γῆς εἴη.{εἰμί|verb-present-active-optative-third-person-singular|he might be [oblique optative]}",
+   "english": "and having seen again the stone taken away, for she thought what she had seen before a dream, she ran at once and reported to Peter and John, the more fervent of the disciples, that Jesus had been taken from the sepulchre, but that she did not know where on earth he was.",
+   "reasoning": "δραμεῖν and ἀπαγγεῖλαι are infinitives of report, John's account being told indirectly after κατὰ τὸν Ἰωάννην (025); the construction runs on to 030. ὄναρ γὰρ ᾤετο ἃ προεώρακε is a parenthesis explaining αὖθις. τῶν μαθητῶν depends on τοῖς θερμοτέροις, and ἦρθαι and ἀγνοεῖν on ἀπαγγεῖλαι.",
+   "notes": [
+    [
+     "scripture",
+     "John 20:1-2."
+    ],
+    [
+     "textual",
+     "The draft had ᾖετο (n370 flags, word 310); the plate reads ᾤετο."
+    ]
+   ]
+  },
+  {
+   "number": "027",
+   "patrologia_graeca": "145:732D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐν ἀγῶνι{ἀγών|noun-dative-masculine-singular|anguish, struggle} δ᾽ ἐκείνους γεγονότας,{γίνομαι|participle-perfect-active-accusative-masculine-plural|having come to be} ἐπὶ τὸν τάφον{τάφος|noun-accusative-masculine-singular|tomb} εὐθὺς ἀφικέσθαι.{ἀφικνέομαι|infinitive-aorist-middle|to arrive [infinitive of report]}",
+   "english": "And they, having come to be in anguish, arrived at once at the tomb.",
+   "reasoning": "The accusative and infinitive of report continues from 026; ἐκείνους is Peter and John.",
+   "notes": [
+    [
+     "scripture",
+     "John 20:3-4."
+    ]
+   ]
+  },
+  {
+   "number": "028",
+   "patrologia_graeca": "145:732D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἔνδον{ἔνδον|adverb|within} δὲ γενομένους καὶ ἐν κόσμῳ{κόσμος|noun-dative-masculine-singular|order [ἐν κόσμῳ: in order]} κείμενα{κεῖμαι|participle-present-middle-accusative-neuter-plural|lying} τὰ ὀθόνια{ὀθόνιον|noun-accusative-neuter-plural|linen cloths} κατιδόντας,{καθοράω|participle-aorist-active-accusative-masculine-plural|having seen clearly [suppletive aorist]} τῇ μὲν ἀναστάσει{ἀνάστασις|noun-dative-feminine-singular|resurrection} πιστεῦσαι,{πιστεύω|infinitive-aorist-active|to believe [infinitive of report]} τῶν τοῦ ἀναστάντος{ἀνίστημι|participle-aorist-active-genitive-masculine-singular|having risen [substantive]} ἐν μνήμῃ{μνήμη|noun-dative-feminine-singular|memory} γεγονότας{γίνομαι|participle-perfect-active-accusative-masculine-plural|having come to be [ἐν μνήμῃ γεγονότας: having remembered]} φωνῶν·",
+   "english": "And when they were within and had seen the linen cloths lying in order, they believed in the resurrection, having called to memory the words of the risen one;",
+   "reasoning": "The first member of a period that runs to 030, in the same accusative and infinitive. τῇ μὲν ἀναστάσει is answered by διά γε μὴν τὸν φόβον in 029. τῶν ... φωνῶν depends on ἐν μνήμῃ.",
+   "notes": [
+    [
+     "scripture",
+     "John 20:5-8. John 20:9 says that they did not yet know the scripture; that they remembered the words of the Lord comes from Luke 24:8, where it is said of the women."
+    ]
+   ]
+  },
+  {
+   "number": "029",
+   "patrologia_graeca": "145:732D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "διά γε μὴν τὸν φόβον{φόβος|noun-accusative-masculine-singular|fear} αὖθις{αὖθις|adverb|again} πρὸς ἑαυτοὺς συσταλῆναι·{συστέλλω|infinitive-aorist-passive|to draw back, withdraw [infinitive of report]}",
+   "english": "yet because of their fear they drew back again to themselves;",
+   "reasoning": "συσταλῆναι is parallel to πιστεῦσαι in 028, with the same subject. Confidence probable: πρὸς ἑαυτούς answers John's πρὸς αὐτούς, 'to their own homes', and so may mean here; the literal wording is kept, since συστέλλω with φόβος is used of shrinking back (014), and Lang has 'metum rursum se cohibere'.",
+   "notes": [
+    [
+     "scripture",
+     "John 20:10 (ἀπῆλθον οὖν πάλιν πρὸς αὐτοὺς οἱ μαθηταί)."
+    ]
+   ]
+  },
+  {
+   "number": "030",
+   "patrologia_graeca": "145:732D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Μαρίαν{Μαρία|noun-accusative-feminine-singular|Mary [the Magdalene]} δ᾽ ἑστῶσαν{ἵστημι|participle-perfect-active-accusative-feminine-singular|standing} πρὸ{πρό|preposition|before [with the genitive]} τοῦ μνήματος{μνῆμα|noun-genitive-neuter-singular|sepulchre} κλαίειν,{κλαίω|infinitive-present-active|to weep [infinitive of report]} καὶ ἐν ἀπόρῳ{ἄπορος|adjective-dative-neuter-singular|perplexity [substantive after ἐν]} ποιεῖσθαι,{ποιέω|infinitive-present-middle|to hold, to count [ἐν ἀπόρῳ ποιεῖσθαι: to be at a loss]} πῶς ποτε{ποτέ|particle|ever [with πῶς]} ἄρα{ἄρα|particle|then} ὁ νεκρὸς ἀπόδημος{ἀπόδημος|adjective-nominative-masculine-singular|away from home, gone abroad [predicate]} ἦν.",
+   "english": "but Mary, standing before the sepulchre, was weeping and was at a loss how ever the dead man was gone abroad.",
+   "reasoning": "The last of the infinitives of report. πῶς ποτε ἄρα opens an indirect question depending on ἐν ἀπόρῳ ποιεῖσθαι.",
+   "notes": [
+    [
+     "scripture",
+     "John 20:11."
+    ],
+    [
+     "textual",
+     "The draft had ἐστῶσαν (n370 flags, word 378); the plate reads ἑστῶσαν. ἀπόδημος is divided between plates n370 and n371."
+    ]
+   ]
+  },
+  {
+   "number": "031",
+   "patrologia_graeca": "145:733A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Δύο δὲ ἄρα{ἄρα|particle|then} φωτοφανεῖς{φωτοφανής|adjective-nominative-masculine-plural|shining with light} παρακαθήμενοι{παρακάθημαι|participle-present-middle-nominative-masculine-plural|sitting beside} ἄγγελοι, ὧν ὁ μὲν πρὸς τῷ τόπῳ τῆς κεφαλῆς, ἅτερος{ἕτερος|adjective-nominative-masculine-singular|the other [crasis of ὁ ἕτερος]} δὲ πρὸς τὸ κάτωθεν{κάτωθεν|adverb|below [attributive]} ηὐλίζετο{αὐλίζομαι|verb-imperfect-middle-indicative-third-person-singular|was lodged, was stationed} μέρος,{μέρος|noun-accusative-neuter-singular|part} ὅτου{ὅστις|pronoun-genitive-neuter-singular|what [ὅτου χάριν: for what reason]} χάριν{χάριν|preposition|for the sake of [postpositive, with the genitive]} ἐκείνῃ ὁ θρῆνος{θρῆνος|noun-nominative-masculine-singular|lamentation} διεπυνθάνοντο·{διαπυνθάνομαι|verb-imperfect-middle-indicative-third-person-plural|they were inquiring}",
+   "english": "And two angels shining with light, then, sitting by, of whom the one was stationed at the place of the head and the other at the lower part, were inquiring for what reason she had her lamentation;",
+   "reasoning": "The first member of a period that ends with 032; the report turns to the indicative with διεπυνθάνοντο. ὅτου χάριν ἐκείνῃ ὁ θρῆνος is an indirect question with ἦν understood and a dative of possession.",
+   "notes": [
+    [
+     "scripture",
+     "John 20:12-13."
+    ],
+    [
+     "textual",
+     "The draft had ἕτερος (n371 flags, word 17); the plate reads ἅτερος. The ζ of ηὐλίζετο looks like ξ on the plate; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "032",
+   "patrologia_graeca": "145:733A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τὴν δὲ τὸ μὴ παρεῖναι{πάρειμι|infinitive-present-active|to be present [articular, object of προβαλέσθαι]} τὸν Κύριον ταύτῃ,{ταύτῃ|adverb|here, in this place} καὶ τὸ μὴ εἰδέναι{οἶδα|infinitive-perfect-active|to know [articular]} ὅπου δὴ τέθειται,{τίθημι|verb-perfect-middle-passive-indicative-third-person-singular|he has been laid} προβαλέσθαι.{προβάλλω|infinitive-aorist-middle|to put forward [infinitive of report]}",
+   "english": "and she put forward that the Lord was not present there, and that she did not know where he had been laid.",
+   "reasoning": "τὴν δέ is Mary, subject of προβαλέσθαι in the accusative and infinitive of report, which returns here; the two articular infinitives are its objects.",
+   "notes": [
+    [
+     "scripture",
+     "John 20:13 (ἦραν τὸν κύριόν μου, καὶ οὐκ οἶδα ποῦ ἔθηκαν αὐτόν)."
+    ],
+    [
+     "textual",
+     "No accent is visible on Κύριον on the plate (n371 flags, word 36); it is given."
+    ]
+   ]
+  },
+  {
+   "number": "033",
+   "patrologia_graeca": "145:733A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τούτων λεγομένων,{λέγω|participle-present-middle-passive-genitive-neuter-plural|being said [genitive absolute]} ἐκ τῶν ὄπισθεν{ὄπισθεν|adverb|behind [ἐκ τῶν ὄπισθεν: from behind]} ταύτῃ ἐφίσταται{ἐφίστημι|verb-present-middle-indicative-third-person-singular|he comes and stands by [historic present, with the dative]} ὁ Σωτήρ.{Σωτήρ|noun-nominative-masculine-singular|Saviour}",
+   "english": "While these things were being said, the Saviour comes and stands by her from behind.",
+   "reasoning": "Τούτων λεγομένων is a genitive absolute; ταύτῃ, Mary, depends on ἐφίσταται.",
+   "notes": [
+    [
+     "scripture",
+     "John 20:14."
+    ],
+    [
+     "textual",
+     "The draft had ὀπισθεν (n371 flags, word 50); the plate reads ὄπισθεν."
+    ]
+   ]
+  },
+  {
+   "number": "034",
+   "patrologia_graeca": "145:733A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οἱ δὲ ἄγγελοι εὐθὺς ἐκεῖνον ἰδόντες, ἀνίσταντο.{ἀνίστημι|verb-imperfect-middle-indicative-third-person-plural|they rose}",
+   "english": "And the angels, having seen him, at once rose.",
+   "reasoning": "ἐκεῖνον is the Saviour. εὐθύς may go with the participle or the verb, with no change of sense.",
+   "notes": [
+    [
+     "scripture",
+     "John does not tell of the angels rising; it is added to explain why Mary turned."
+    ]
+   ]
+  },
+  {
+   "number": "035",
+   "patrologia_graeca": "145:733A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐκείνη δὲ καταπλαγεῖσα{καταπλήσσω|participle-aorist-passive-nominative-feminine-singular|struck with astonishment} τῶν ἀγγέλων τὴν στάσιν,{στάσις|noun-accusative-feminine-singular|standing, posture} εἰς τοὐπίσω{ὀπίσω|adverb|back [crasis of τὸ ὀπίσω]} ἐστρέφετο·{στρέφω|verb-imperfect-middle-indicative-third-person-singular|she turned}",
+   "english": "And she, struck with astonishment at the standing of the angels, turned back;",
+   "reasoning": "The first member of a sentence that ends with 036. καταπλαγεῖσα takes the accusative στάσιν of the thing that astonishes.",
+   "notes": [
+    [
+     "scripture",
+     "John 20:14 (ἐστράφη εἰς τὰ ὀπίσω)."
+    ],
+    [
+     "textual",
+     "The draft had τοῦπίσω (n371 flags, word 70); the plate reads τοὐπίσω."
+    ]
+   ]
+  },
+  {
+   "number": "036",
+   "patrologia_graeca": "145:733A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ θεωρεῖ{θεωρέω|verb-present-active-indicative-third-person-singular|sees [historic present]} τὸν Ἰησοῦν ἑστῶτα.{ἵστημι|participle-perfect-active-accusative-masculine-singular|standing}",
+   "english": "<q class=\"scripture\" data-reference=\"John 20:14\">and saw Jesus standing</q>.",
+   "reasoning": "θεωρεῖ has the subject of ἐστρέφετο in 035.",
+   "notes": [
+    [
+     "scripture",
+     "John 20:14, word for word (καὶ θεωρεῖ τὸν Ἰησοῦν ἑστῶτα). The plate does not mark it as a quotation."
+    ]
+   ]
+  },
+  {
+   "number": "037",
+   "patrologia_graeca": "145:733A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Κηπουρὸν{κηπουρός|noun-accusative-masculine-singular|gardener [predicate]} δὲ αὐτὸν οἰομένη,{οἴομαι|participle-present-middle-nominative-feminine-singular|supposing} ὅτι γε τὸ μνῆμα{μνῆμα|noun-nominative-neuter-singular|sepulchre} ἐν κήπῳ{κῆπος|noun-dative-masculine-singular|garden} ἦν, ἐρομένῳ{ἔρομαι|participle-aorist-middle-dative-masculine-singular|having asked} τούτῳ τὰς τῆς ὀλιγοπιστίας{ὀλιγοπιστία|noun-genitive-feminine-singular|little faith} ἀφῆκε{ἀφίημι|verb-aorist-active-indicative-third-person-singular|she let go, uttered} φωνὰς, Εἰ σὺ, λέγουσα, τοῦτον ἐντεῦθεν{ἐντεῦθεν|adverb|from here} μεταθεὶς{μετατίθημι|participle-aorist-active-nominative-masculine-singular|having moved} ἐβάστασας,{βαστάζω|verb-aorist-active-indicative-second-person-singular|you carried off} λέγε μοι ὅπου δὴ τῆς γῆς εἴη,{εἰμί|verb-present-active-optative-third-person-singular|he may be [optative in an indirect question]} κἀγὼ αὐτὸν ἀρῶ.{αἴρω|verb-future-active-indicative-first-person-singular|I will take away}",
+   "english": "And supposing him to be the gardener, since the sepulchre was in a garden, to him, when he asked, she let go the words of little faith, saying, If you have moved this man from here and carried him off, tell me where on earth he may be, <q class=\"scripture\" data-reference=\"John 20:15\">and I will take him away</q>.",
+   "reasoning": "ἐρομένῳ τούτῳ is the dative with ἀφῆκε φωνάς: he had asked why she wept. The quotation is broken by λέγουσα. ὅπου δὴ τῆς γῆς εἴη is an indirect question.",
+   "notes": [
+    [
+     "scripture",
+     "John 20:15; the garden is from John 19:41. Only the last clause is word for word (κἀγὼ αὐτὸν ἀρῶ); the rest is reworded (εἰ σὺ ἐβάστασας αὐτόν, εἰπέ μοι ποῦ ἔθηκας αὐτόν) and translated literally. The plate sets the speech in spaced type."
+    ],
+    [
+     "textual",
+     "The draft had νἀγὼ and ἄρῶ (n371 flags, words 109 and 111); the first letter of κἀγὼ is broken on the plate, and ἀρῶ has one accent."
+    ]
+   ]
+  },
+  {
+   "number": "038",
+   "patrologia_graeca": "145:733A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀλλ᾽ ὁ Κύριος τὴν ἄνοιαν{ἄνοια|noun-accusative-feminine-singular|want of understanding} καὶ ἀπιστίαν{ἀπιστία|noun-accusative-feminine-singular|unbelief} ταύτης προσηγορίᾳ{προσηγορία|noun-dative-feminine-singular|address, calling by name [dative of means]} διωρθοῦτο{διορθόω|verb-imperfect-middle-indicative-third-person-singular|he set right} μιᾷ.",
+   "english": "But the Lord set right her want of understanding and her unbelief with a single address.",
+   "reasoning": "προσηγορίᾳ ... μιᾷ is the dative of means, the numeral held to the end for weight. The one address is her name.",
+   "notes": [
+    [
+     "scripture",
+     "John 20:16 (λέγει αὐτῇ ὁ Ἰησοῦς· Μαριάμ)."
+    ]
+   ]
+  },
+  {
+   "number": "039",
+   "patrologia_graeca": "145:733B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὴν δ᾽ αὐτίκα{αὐτίκα|adverb|at once} τῆς συνήθους{συνήθης|adjective-genitive-feminine-singular|accustomed, familiar} καὶ γλυκείας{γλυκύς|adjective-genitive-feminine-singular|sweet} ἐν αἰσθήσει{αἴσθησις|noun-dative-feminine-singular|perception} γεγενημήνην{γίνομαι|participle-perfect-middle-passive-accusative-feminine-singular|having come to be [ἐν αἰσθήσει γεγενημένην: having perceived]} φωνῆς, διδάσκαλόν{διδάσκαλος|noun-accusative-masculine-singular|Teacher [object of εἰπεῖν]} τε ἐκ περιχαρείας{περιχάρεια|noun-genitive-feminine-singular|exceeding joy} εἰπεῖν,{λέγω|infinitive-aorist-active|to say, to call [infinitive of report]} καὶ πιστεύσασαν τῷ μυστηρίῳ,{μυστήριον|noun-dative-neuter-singular|mystery} αὐτίκα{αὐτίκα|adverb|at once} τῶν ζωαρχικῶν{ζωαρχικός|adjective-genitive-masculine-plural|that are the source of life} ποδῶν{πούς|noun-genitive-masculine-plural|feet} ζητεῖν{ζητέω|infinitive-present-active|to seek [infinitive of report]} ἅπτεσθαι·{ἅπτω|infinitive-present-middle|to touch [with the genitive]}",
+   "english": "And she at once, having perceived the accustomed and sweet voice, out of exceeding joy called him Teacher, and, having believed the mystery, sought at once to touch the feet that are the source of life;",
+   "reasoning": "The first member of a period that ends with 040. The accusative and infinitive of report returns: Τὴν δέ, Mary, is the subject of εἰπεῖν and ζητεῖν. τῆς ... φωνῆς depends on ἐν αἰσθήσει.",
+   "notes": [
+    [
+     "scripture",
+     "John 20:16 (Ραββουνι, ὃ λέγεται Διδάσκαλε); that she sought to touch the feet is drawn from Matthew 28:9."
+    ],
+    [
+     "textual",
+     "The plate prints γεγενημήνην, a misprint for γεγενημένην (n371 flags, word 132)."
+    ]
+   ]
+  },
+  {
+   "number": "040",
+   "patrologia_graeca": "145:733B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "αὐτὸν δὲ μὴ ἅπτεσθαί{ἅπτω|infinitive-present-middle|to touch [the second accent from the enclitic γε]} γε οὕτω παχέως{παχύς|adverb|thickly, grossly} ἔχουσαν{ἔχω|participle-present-active-accusative-feminine-singular|being disposed [with the adverb]} παρεγγυᾷν,{παρεγγυάω|infinitive-present-active|to charge [infinitive of report; Migne's -ᾷν]} ἕως ἂν πρὸς τὸν Πατέρα παλινδρομήσειε.{παλινδρομέω|verb-aorist-active-optative-third-person-singular|he should run back [optative with ἕως ἄν]}",
+   "english": "but he charged her not to touch him, being so grossly disposed, until he should run back to the Father.",
+   "reasoning": "αὐτόν, the Lord, is the subject of παρεγγυᾷν, and ἔχουσαν, Mary, the subject of ἅπτεσθαι. παχέως ἔχειν is of thought still held to the flesh; Lang has 'tam crassa etiamnum mente'.",
+   "notes": [
+    [
+     "scripture",
+     "John 20:17 (μή μου ἅπτου, οὔπω γὰρ ἀναβέβηκα πρὸς τὸν πατέρα)."
+    ]
+   ]
+  },
+  {
+   "number": "041",
+   "patrologia_graeca": "145:733B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τότε γὰρ, ὁ δυνάμενος{δύναμαι|participle-present-middle-nominative-masculine-singular|able [substantive]} ἐν πνεύματι προσκολλᾶσθαι{προσκολλάω|infinitive-present-middle-passive|to cleave to} τῆς ἐξουσίας ἀπολαυέτω,{ἀπολαύω|verb-present-active-imperative-third-person-singular|let him enjoy [with the genitive]} φησίν.",
+   "english": "For then, he says, let him who is able to cleave in spirit enjoy the right.",
+   "reasoning": "φησίν makes this the Lord's own word, given as the sense of John 20:17 and not as a quotation. τῆς ἐξουσίας is the right to touch him.",
+   "notes": [
+    [
+     "scripture",
+     "1 Corinthians 6:17 (ὁ δὲ κολλώμενος τῷ κυρίῳ ἓν πνεῦμά ἐστιν) lies behind the thought."
+    ]
+   ]
+  },
+  {
+   "number": "042",
+   "patrologia_graeca": "145:733B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἡ μὲν οὖν Μαγδαληνὴ{Μαγδαληνή|noun-nominative-feminine-singular|Magdalene} πρὶς{τρίς|adverb|three times} τῷ τάφῳ{τάφος|noun-dative-masculine-singular|tomb} παραγενομένη,{παραγίνομαι|participle-aorist-middle-nominative-feminine-singular|having come to [with the dative]} δὶς{δίς|adverb|twice} ἑώρακε{ὁράω|verb-perfect-active-indicative-third-person-singular|she has seen} τὸν Χριστόν·",
+   "english": "So the Magdalene, having come three times to the tomb, has seen Christ twice;",
+   "reasoning": "The first member of a period that ends with 044, which counts her comings to the tomb.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints πρὶς, a misprint for τρὶς (n371 flags, word 179), as the count in 043 and 044 and Lang's 'ter' show."
+    ]
+   ]
+  },
+  {
+   "number": "043",
+   "patrologia_graeca": "145:733B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "μετὰ τῆς Θεοτόκου{Θεοτόκος|noun-genitive-feminine-singular|Theotokos, God-bearer} τὴν πρώτην, ὡς ὁ μακάριος ἱστορεῖ{ἱστορέω|verb-present-active-indicative-third-person-singular|records} Ματθαῖος·{Ματθαῖος|noun-nominative-masculine-singular|Matthew}",
+   "english": "the first time with the Theotokos, as the blessed Matthew records;",
+   "reasoning": "τὴν πρώτην is an adverbial accusative, 'the first time', in apposition to the count in 042.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 28:1 and 9, with 'the other Mary' taken as in 018."
+    ]
+   ]
+  },
+  {
+   "number": "044",
+   "patrologia_graeca": "145:733B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τὴν δευτέραν{δεύτερος|adjective-accusative-feminine-singular|second [adverbial]} δὲ καὶ τρίτην, κατὰ μόνας, κατὰ τὸν θεσπέσεον{θεσπέσιος|adjective-accusative-masculine-singular|inspired} Ἰωάννην.",
+   "english": "and the second and the third by herself, according to the inspired John.",
+   "reasoning": "τὴν δευτέραν ... καὶ τρίτην is parallel to τὴν πρώτην. κατὰ μόνας is the set phrase for 'alone'.",
+   "notes": [
+    [
+     "scripture",
+     "John 20:1 and 20:11-17."
+    ],
+    [
+     "textual",
+     "The plate prints θεσπέσεον, a misprint for θεσπέσιον (n371 flags, word 206); the mark over the first ε is a speck."
+    ]
+   ]
+  },
+  {
+   "number": "045",
+   "patrologia_graeca": "145:733B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἤδη δὲ καὶ τέταρτον{τέταρτος|adverb|a fourth time} πρόσεισι.{πρόσειμι|verb-present-active-indicative-third-person-singular|she comes to [from εἶμι]}",
+   "english": "And now she comes to it a fourth time also.",
+   "reasoning": "The subject is still the Magdalene; the verb is a historic present. 'It' is the tomb.",
+   "notes": []
+  },
+  {
+   "number": "046",
+   "patrologia_graeca": "145:733B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Συμπαρῆσαν{συμπάρειμι|verb-imperfect-active-indicative-third-person-plural|they were present with [with the dative]} δὲ ταύτῃ ἥ τε Ἰακώβου{Ἰάκωβος|noun-genitive-masculine-singular|James [ἡ Ἰακώβου Μαρία: the mother of James]} Μαρία,{Μαρία|noun-nominative-feminine-singular|Mary [the mother of James]} καὶ Ἰωάννα,{Ἰωάννα|noun-nominative-feminine-singular|Joanna} καὶ Σαλώμη,{Σαλώμη|noun-nominative-feminine-singular|Salome} καὶ ἄλλαι πλεῖσται{πολύς|adjective-nominative-feminine-plural|very many [superlative]} αἱ ἀπὸ τῆς Γαλιλαίας συναναβᾶσαι,{συναναβαίνω|participle-aorist-active-nominative-feminine-plural|having come up together [attributive]} ἡλίου{ἥλιος|noun-genitive-masculine-singular|sun [genitive absolute]} ἄρτι{ἄρτι|adverb|just now} τὸ πρωϊνὸν{πρωϊνός|adjective-accusative-neuter-singular|of the morning [adverbial]} ὑπαυγάζοντος.{ὑπαυγάζω|participle-present-active-genitive-masculine-singular|beginning to shine [genitive absolute]}",
+   "english": "And there were present with her Mary <span class=\"supplied\">the mother</span> of James, and Joanna, and Salome, and very many others who had come up together from Galilee, the sun just beginning to shine in the morning.",
+   "reasoning": "ταύτῃ is the Magdalene. ἡλίου ... ὑπαυγάζοντος is a genitive absolute of time, and τὸ πρωϊνόν an adverbial accusative.",
+   "notes": [
+    [
+     "scripture",
+     "Mark 16:1-2 (ἀνατείλαντος τοῦ ἡλίου; Mark 15:41, αἱ συναναβᾶσαι αὐτῷ); Luke 24:10."
+    ],
+    [
+     "textual",
+     "The υ of Ἰακώβου is broken on the plate (n371 flags, word 218)."
+    ]
+   ]
+  },
+  {
+   "number": "047",
+   "patrologia_graeca": "145:733C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Αἷς κατὰ τὸν θεῖον{θεῖος|adjective-accusative-masculine-singular|divine} Λουκᾶν{Λουκᾶς|noun-accusative-masculine-singular|Luke} οἱ ἔξαλλοι{ἔξαλλος|adjective-nominative-masculine-plural|strange, out of the common} ταῖς στολαῖς{στολή|noun-dative-feminine-plural|robes [dative of respect]} ἐκεῖνοι καὶ φωτοειδεῖς{φωτοειδής|adjective-nominative-masculine-plural|full of light} ἤροντο{ἔρομαι|verb-aorist-middle-indicative-third-person-plural|they asked} ἄγγελοι, μὴ τὸν ζῶντα μετὰ τῶν τεθνεώτων{θνῄσκω|participle-perfect-active-genitive-masculine-plural|dead [substantive]} πολυπραγμονεῖν·{πολυπραγμονέω|infinitive-present-active|to be busy about, to inquire after}",
+   "english": "Of whom, according to the divine Luke, those angels, strange in their robes and full of light, asked that they not be busy after the living one among the dead;",
+   "reasoning": "The first member of a period that ends with 049; the relative Αἷς is the women of 046. Confidence probable: ἔρομαι properly takes the accusative of the person and means to ask a question; here it is taken as a request with the dative Αἷς and μή with the infinitive, because Luke's question (Τί ζητεῖτε) is turned into a prohibition. Αἷς may instead belong to παρηγγύων (049). Lang has simply 'dicunt'.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 24:4-5 (ἐν ἐσθῆτι ἀστραπτούσῃ ... Τί ζητεῖτε τὸν ζῶντα μετὰ τῶν νεκρῶν)."
+    ],
+    [
+     "textual",
+     "The draft had ἤρου, τὸ (n371 flags, words 249-250); the plate reads ἤροντο, with the ν broken."
+    ]
+   ]
+  },
+  {
+   "number": "048",
+   "patrologia_graeca": "145:733C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐγηγέρθαι{ἐγείρω|infinitive-perfect-middle-passive|to have been raised} γὰρ καὶ μὴ παρεῖναι{πάρειμι|infinitive-present-active|to be present} τῷ τάφῳ{τάφος|noun-dative-masculine-singular|tomb} διεμαρτύροντο·{διαμαρτύρομαι|verb-imperfect-middle-indicative-third-person-plural|they solemnly testified}",
+   "english": "for they solemnly testified that he was risen and was not present in the tomb;",
+   "reasoning": "The subject of the infinitives, the Lord, is understood from τὸν ζῶντα in 047.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 24:6 (οὐκ ἔστιν ὧδε, ἀλλὰ ἠγέρθη)."
+    ]
+   ]
+  },
+  {
+   "number": "049",
+   "patrologia_graeca": "145:733C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τῶν ἐκείνου ῥημάτων{ῥῆμα|noun-genitive-neuter-plural|words} ἐν μνείᾳ{μνεία|noun-dative-feminine-singular|remembrance} γενέσθαι παρηγγύων,{παρεγγυάω|verb-imperfect-active-indicative-third-person-plural|they charged} καὶ τοῖς μαθηταῖς πορευθείσας{πορεύομαι|participle-aorist-passive-accusative-feminine-plural|having gone} τὰ ἴσα{ἴσος|adjective-accusative-neuter-plural|equal, the same} διαμηνύεσθαι.{διαμηνύω|infinitive-present-middle|to make known}",
+   "english": "and they charged them to call his words to remembrance, and to go and make the same known to the disciples.",
+   "reasoning": "γενέσθαι and διαμηνύεσθαι depend on παρηγγύων; πορευθείσας is accusative as subject of the second infinitive.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 24:6-8 (μνήσθητε ὡς ἐλάλησεν ὑμῖν); the charge to go to the disciples is from Mark 16:7 and Matthew 28:7."
+    ]
+   ]
+  },
+  {
+   "number": "050",
+   "patrologia_graeca": "145:733C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ δῆθ᾽{δῆτα|particle|then, indeed [elided]} ὑποστρέψασαι{ὑποστρέφω|participle-aorist-active-nominative-feminine-plural|having returned} σύναμα{σύναμα|adverb|together [with the dative]} τῇ θερμοτάτῃ{θερμός|adjective-dative-feminine-singular|most fervent [superlative]} Μαγδαληνῇ,{Μαγδαληνή|noun-dative-feminine-singular|Magdalene} τὰ ὁραθέντα{ὁράω|participle-aorist-passive-accusative-neuter-plural|things seen [substantive]} τοῖς ἕνδεκα{ἕνδεκα|numeral|eleven [dative]} καὶ πᾶσι τοῖς λοιποῖς ἀνήγγελλον.{ἀναγγέλλω|verb-imperfect-active-indicative-third-person-plural|they reported}",
+   "english": "And so, having returned together with the most fervent Magdalene, they reported the things seen to the eleven and to all the rest.",
+   "reasoning": "The women of 046 are the subject; σύναμα governs τῇ θερμοτάτῃ Μαγδαληνῇ.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 24:9-10 (ἀπήγγειλαν ταῦτα πάντα τοῖς ἕνδεκα καὶ πᾶσιν τοῖς λοιποῖς)."
+    ],
+    [
+     "textual",
+     "The draft had δραθέντα (n371 flags, word 290); the plate reads ὁραθέντα."
+    ]
+   ]
+  },
+  {
+   "number": "051",
+   "patrologia_graeca": "145:733C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Λῆρον{λῆρος|noun-accusative-masculine-singular|nonsense, idle talk [predicate]} δὲ γυναικῶν τοὺς λόγους ἡγούμενοι,{ἡγέομαι|participle-present-middle-nominative-masculine-plural|holding, considering} πιστεύειν ἥκιστα{ἥκιστα|adverb|least, by no means} εἶχον.",
+   "english": "But they, holding the words of women to be nonsense, were by no means able to believe.",
+   "reasoning": "The subject passes to the disciples, marked by the masculine ἡγούμενοι. ἔχω with the infinitive is 'to be able'.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 24:11 (ἐφάνησαν ἐνώπιον αὐτῶν ὡσεὶ λῆρος τὰ ῥήματα ταῦτα, καὶ ἠπίστουν αὐταῖς)."
+    ],
+    [
+     "textual",
+     "The draft had Αἷρον (n371 flags, word 298); the plate has a blotted Λῆρον, which Luke and Lang's 'nugis' confirm."
+    ]
+   ]
+  },
+  {
+   "number": "052",
+   "patrologia_graeca": "145:733C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Τῆς δὲ φήμης{φήμη|noun-genitive-feminine-singular|report, rumour [genitive absolute]} πτερὰ{πτερόν|noun-accusative-neuter-plural|wings} λαβούσης,{λαμβάνω|participle-aorist-active-genitive-feminine-singular|having taken [genitive absolute]} καὶ ἁπανταχοῦ{ἁπανταχοῦ|adverb|everywhere} γε διατρεχούσης{διατρέχω|participle-present-active-genitive-feminine-singular|running about [genitive absolute]} ἅμα{ἅμα|preposition|together with [ἅμα ἡμέρᾳ: at daybreak]} ἡμέρᾳ ὡς ἐκ τῶν νεκρῶν ἀνέστη ὁ Ἰησοῦς, οἱ ἀρχιερεῖς καὶ οἱ τοῦ συνεδρίου{συνέδριον|noun-genitive-neuter-singular|council} ἐν λόγοις ἦσαν, βουλὴν{βουλή|noun-accusative-feminine-singular|plan, plot} ὑφάναντες,{ὑφαίνω|participle-aorist-active-nominative-masculine-plural|having woven} ἄργυρίῳ{ἀργύριον|noun-dative-neuter-singular|silver, money [dative of means]} τε τὰς τῶν στρατιωτῶν{στρατιώτης|noun-genitive-masculine-plural|soldiers} δεξιὰς{δεξιός|adjective-accusative-feminine-plural|right hands [substantive]} διαφθείραντες,{διαφθείρω|participle-aorist-active-nominative-masculine-plural|having corrupted} πείθειν{πείθω|infinitive-present-active|to persuade} ἐπεχείρουν{ἐπιχειρέω|verb-imperfect-active-indicative-third-person-plural|they attempted} ὡς οἱ μαθηταὶ συλήσειαν{συλάω|verb-aorist-active-optative-third-person-plural|had carried off, stolen [oblique optative]} τὸν τοῦ διδασκάλου νεκρὸν, βαθεῖ{βαθύς|adjective-dative-masculine-singular|deep [predicate position]} τῷ ὕπνῳ{ὕπνος|noun-dative-masculine-singular|sleep} κατεχομένων{κατέχω|participle-present-middle-passive-genitive-masculine-plural|held fast [genitive absolute]} αὐτῶν.",
+   "english": "But when the report had taken wings, and was running about everywhere at daybreak, that Jesus had risen from the dead, the chief priests and those of the council were in conference; having woven a plot, and corrupted the right hands of the soldiers with silver, they attempted to persuade <span class=\"supplied\">people</span> that the disciples had stolen the dead body of the teacher while they themselves were held fast by deep sleep.",
+   "reasoning": "Two genitives absolute with Τῆς φήμης, on which ὡς ... ἀνέστη depends, lead to ἦσαν and ἐπεχείρουν, set side by side without a conjunction. αὐτῶν in the last genitive absolute is the soldiers. Confidence probable: ἐν λόγοις ἦσαν is taken as 'were in talks'; it may mean 'were of repute', which Lang takes as a relative clause, 'those of any name and esteem in the council', and which would leave ἐπεχείρουν the only main verb.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 28:11-13 (συμβούλιόν τε λαβόντες ἀργύρια ἱκανὰ ἔδωκαν τοῖς στρατιώταις)."
+    ],
+    [
+     "textual",
+     "The plate prints ἄργυρίῳ with a second accent on the first syllable, a misprint for ἀργυρίῳ (n371 flags, word 336)."
+    ]
+   ]
+  },
+  {
+   "number": "053",
+   "patrologia_graeca": "145:733D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὃ δὴ καὶ ἐς δεῦρο,{δεῦρο|adverb|hither, now [ἐς δεῦρο: to this day]} φησὶ,{φημί|verb-present-active-indicative-third-person-singular|he says} παρ᾽ ἐκείνοις διαφημίζεται.{διαφημίζω|verb-present-middle-passive-indicative-third-person-singular|is spread abroad}",
+   "english": "Which to this day also, he says, is spread abroad among them.",
+   "reasoning": "The relative Ὅ takes up the whole report of 052. φησί has Matthew as its subject, as Lang supplies ('evangelista').",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 28:15 (διεφημίσθη ὁ λόγος οὗτος παρὰ Ἰουδαίοις μέχρι τῆς σήμερον), reworded."
+    ],
+    [
+     "textual",
+     "The draft had Ὁ; the plate prints the capital with a breathing only, and the relative Ὃ is given, as the construction needs."
+    ]
+   ]
+  }
+ ]
+}

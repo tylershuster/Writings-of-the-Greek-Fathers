@@ -4,24 +4,20 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-76 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+66 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | Τιβεριάς | 000 |
 | Ναθαναήλ | 000 |
 | ἄγρα | 000 |
-| Ζεβεδαῖος | 001 |
 | ἀναλίσκω | 002 |
 | πονέω | 002 |
 | δίκτυον | 003 |
-| ἐγκελεύομαι | 003 |
-| σαγήνη | 003 |
 | αἰγιαλός | 004 |
 | πλοῦς | 004 |
 | πῆχυς | 005 |
 | διαπλοΐζομαι | 006 |
-| ὀθόνιον | 006 |
 | κύκλος | 006 |
 | διαζώννυμι | 006 |
 | ἀναφυσάω | 006 |
@@ -30,7 +26,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ξηρός | 007 |
 | διελαύνω | 007 |
 | ἀποβαίνω | 008 |
-| ποθέω | 008 |
 | ἔδαφος | 008 |
 | ἀνθρακιά | 008 |
 | ὀψάριον | 008 |
@@ -48,14 +43,11 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | παράκειμαι | 014 |
 | βρῶσις | 014 |
 | ἅπαξ | 015 |
-| δίς | 015 |
-| τρίς | 015 |
 | ἀποπειράομαι | 015 |
 | τρισσός | 015 |
 | τριττός | 015 |
 | ἰάομαι | 015 |
 | ἄρνησις | 015 |
-| ταχύς | 016 |
 | ποιμαίνω | 016 |
 | πρόβατον | 016 |
 | ὑπερίστημι | 018 |
@@ -76,10 +68,8 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ἐμμένω | 021 |
 | ἀκολούθως | 022 |
 | κἀντεῦθεν | 024 |
-| φήμη | 024 |
 | διαπέτομαι | 024 |
 | ὑπόνοια | 025 |
-| διορθόω | 025 |
 | ἐγκαίρως | 025 |
 | ἐπαληθεύω | 025 |
 | ἄφθαρτος | 026 |
@@ -87,7 +77,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 ## New forms
 
-76 forms of lemmas met in an earlier chapter are met here for the first time.
+80 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -101,7 +91,9 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ἐπιστάντος | ἐφίστημι | 003 |
 | χαλᾷν | χαλάω | 003 |
 | δεξιοῖς | δεξιός | 003 |
+| ἐγκελευομένου | ἐγκελεύομαι | 003 |
 | εἵλκετο | ἕλκω | 003 |
+| σαγήνην | σαγήνη | 003 |
 | παραδόξῳ | παράδοξος | 004 |
 | ὅστις | ὅστις | 004 |
 | εἷς | εἰμί | 004 |
@@ -109,6 +101,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | διακοσίοις | διακόσιοι | 005 |
 | ἀφειστήκεισαν | ἀφίστημι | 005 |
 | πόθου | πόθος | 006 |
+| ὀθονίῳ | ὀθόνιον | 006 |
 | εὑρεθέντι | εὑρίσκω | 006 |
 | μηροὺς | μηρός | 006 |
 | ἀναπεμπόμενος | ἀναπέμπω | 006 |
@@ -129,6 +122,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ἡδοναῖς | ἡδονή | 014 |
 | μεταδιδόντος | μεταδίδωμι | 014 |
 | θαυμαστὸν | θαυμαστός | 015 |
+| τρὶς | τρίς | 015 |
 | πλείω | πολύς | 015 |
 | ἐρῴη | ἐράω | 015 |
 | βουλόμενος | βούλομαι | 015 |
@@ -144,7 +138,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ἐθέλειν | ἐθέλω | 019 |
 | ἄγεσθαι | ἄγω | 019 |
 | ἐφημένῃ | ἐφίημι | 019 |
-| εἰρημένων | λέγω | 020 |
 | συνῆκε | συνίημι | 020 |
 | ἑπόμενον | ἕπομαι | 020 |
 | θεασάμενος | θεάομαι | 020 |
@@ -159,13 +152,14 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ἐμοὶ | ἐγώ | 022 |
 | εὐτρεπίζου | εὐτρεπίζω | 022 |
 | μελήσει | μέλω | 023 |
+| φήμη | φήμη | 024 |
 | κατιδεῖν | καθοράω | 024 |
+| διορθούμενος | διορθόω | 025 |
 | εἶπεν | λέγω | 025 |
 | θανεῖται | θνῄσκω | 026 |
 | Θεομήτορι | Θεομήτωρ | 026 |
 | ζήσεταί | ζάω | 026 |
 | ἀναστήσεται | ἀνίστημι | 026 |
-| διδασκάλου | διδάσκαλος | 026 |
 | παρουσίαν | παρουσία | 026 |
 
 ## Constructions met
