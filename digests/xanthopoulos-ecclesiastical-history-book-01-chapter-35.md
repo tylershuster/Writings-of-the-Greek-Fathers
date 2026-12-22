@@ -67,7 +67,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 ## New forms
 
-86 forms of lemmas met in an earlier chapter are met here for the first time.
+85 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -156,7 +156,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ζήσεταί | ζάω | 026 |
 | ἀναστήσεται | ἀνίστημι | 026 |
 | ἀφθάρτῳ | ἄφθαρτος | 026 |
-| παρουσίαν | παρουσία | 026 |
 
 ## Constructions met
 - Genitives absolute for the Lord's actions round a passive main verb: τοῦ Ἰησοῦ ἐπιστάντος ... ἐγκελευομένου, πλῆθος ... εἵλκετο (003), with a result clause ὡς μηδ᾽ ... ἱκανῶς ἔχειν.

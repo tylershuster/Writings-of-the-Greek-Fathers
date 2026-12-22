@@ -4,14 +4,13 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-32 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+30 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | ἐλαία | 000 |
 | βεβαιόω | 002 |
 | φοιτάω | 003 |
-| μυέω | 003 |
 | συντέλεια | 003 |
 | Βηθανία | 004 |
 | πανοπλία | 005 |
@@ -35,7 +34,6 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | ἀπαριθμέω | 012 |
 | προσκαρτερέω | 012 |
 | ὁμοθυμαδόν | 012 |
-| προσευχή | 012 |
 | δέησις | 012 |
 | πεντηκοστός | 013 |
 | ἔγερσις | 013 |
@@ -43,7 +41,7 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 
 ## New forms
 
-47 forms of lemmas met in an earlier chapter are met here for the first time.
+46 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -54,9 +52,9 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | δεξιῶν | δεξιός | 000 |
 | ὑψηλὸν | ὑψηλός | 001 |
 | δεδόσθαι | δίδωμι | 002 |
-| ἀνθρώπινον | ἀνθρώπινος | 002 |
-| ἔθνη | ἔθνος | 003 |
 | προὐτρέπετο | προτρέπω | 003 |
+| μυοῦν | μυέω | 003 |
+| βαπτίζειν | βαπτίζω | 003 |
 | ἁγίου | ἅγιος | 003 |
 | πιστεύοντας | πιστεύω | 003 |
 | ἐντολάς | ἐντολή | 003 |
@@ -68,7 +66,6 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | ἐξαισίας | ἐξαίσιος | 006 |
 | ὑπαγορεύσας | ὑπαγορεύω | 006 |
 | εὐλογίας | εὐλογία | 006 |
-| μεταδοὺς | μεταδίδωμι | 006 |
 | βλεπόντων | βλέπω | 006 |
 | ἀναφέρεται | ἀναφέρω | 006 |
 | φωτοειδοῦς | φωτοειδής | 006 |

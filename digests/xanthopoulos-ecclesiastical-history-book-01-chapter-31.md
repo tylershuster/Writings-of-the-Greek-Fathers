@@ -4,7 +4,7 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-65 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+63 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -55,13 +55,11 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | σκηνή | 013 |
 | ἀρραβών | 014 |
 | ἀπαρχή | 014 |
-| ἑτοιμάζω | 014 |
 | ὀψέ | 014 |
 | μονή | 014 |
 | διαιωνίζω | 014 |
 | ἐξανάστασις | 014 |
 | ἀποχαρίζομαι | 014 |
-| παρασκευή | 015 |
 | προϋποδείκνυμι | 015 |
 | ὄρθρος | 016 |
 | Ἐδέμ | 016 |
@@ -76,7 +74,7 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 
 ## New forms
 
-61 forms of lemmas met in an earlier chapter are met here for the first time.
+62 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -114,7 +112,6 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | ἐχρημάτιζε | χρηματίζω | 010 |
 | λῃστῇ | λῃστής | 010 |
 | χρυσῷ | χρυσοῦς | 011 |
-| γλῶτταν | γλῶσσα | 011 |
 | σως | πως | 012 |
 | κατέχεσθαι | κατέχω | 012 |
 | ἐπαγομένην | ἐπάγω | 012 |
@@ -126,10 +123,12 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | παραδείσου | παράδεισος | 013 |
 | ῥοπῇ | ῥοπή | 013 |
 | οὐρανοῖς | οὐρανός | 014 |
+| ἡτοιμασμένων | ἑτοιμάζω | 014 |
 | ἀξίοις | ἄξιος | 014 |
 | κλήρων | κλῆρος | 014 |
 | γυμνῇ | γυμνός | 015 |
 | γυμναῖς | γυμνός | 015 |
+| Παρασκευῆς | παρασκευή | 015 |
 | ἑσπέραο | ἑσπέρα | 015 |
 | ἀνάστασιθ | ἀνάστασις | 015 |
 | βαθέος | βαθύς | 016 |

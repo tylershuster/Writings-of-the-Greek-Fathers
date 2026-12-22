@@ -1300,3 +1300,13 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Sentences 007 and 008 are one sentence in sense; they are divided at the printed period and the English of 007 ends in a comma.
 - 006–010 are quoted from Josephus, Jewish Antiquities 18.2.2, between the printed « and ».
 - Names: Οὐαλέριος Γρᾶτος, Ἄνανος, Ἰσμάηλος, Φαβί, Ἐλεάζαρος and Κάμεθος are entered. Ἄνανος is the Annas of the Gospels, in the form of the name Josephus uses. Ἰώσηπος at 010 is Joseph Caiaphas and is written Joseph; at 005 it is Josephus.
+
+## 2026-12-21 — n362–n363 (chapter 28, sentences 000–017)
+
+- Chapter 28 opens at 716A at the head of the Greek on n362, fills column 716, the right column of that plate, and ends at 717A in the first two lines of n363. Margin letters, from the gutter fragments of the column crop: B at «θύεσθαι τὸν ἀμνόν· ὅμως», C between «τὴν οἰκείωσιν·» and «ἔτι δὲ καὶ», D between «νίων καὶ μυστικῶν» and «καὶ ἀπόῤῥητα ἐπειπών».
+- Kept as the plate clearly prints them, each with a textual note: ἔν for ἐν and οἰκία for οἰκίᾳ (001), ναὶ for καὶ and ἐκνήσατο for ἐκτήσατο (002), the unclosed bracket before πρῶτον (006), σομβολικῶς for συμβολικῶς (007), εὔχαριστίας (011).
+- The attested form is given where a mark is lost, worn or wrongly set, with a note: ἐν and Ἰουδαίας (002), φρικτῶν (010), αἷμα (011), αὐτῷ (015).
+- The mark after γεγενημένῳ (010) is blotted and looks like a comma. It is given as a period because a capital follows, and the sentence is divided there.
+- Corrected from the plate: σῶμα (007), παρεγγυησάμενος (011), Οὑτωσὶ and ἀκραιφνῆ (012), παρῃτεῖτο (014), βουλητὸν (015), ῥᾴθυμοί (016).
+- King James wording is used at 013 for John 15:26, which is word for word; the other scripture is paraphrased and translated literally. Lang's bracketed 'Filioque' has nothing in the Greek and is recorded in a note.
+- Names: Σιών and Γεθσημανή are entered.

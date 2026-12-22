@@ -4,7 +4,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-69 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+68 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -25,7 +25,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | ζέω | 006 |
 | ὄλισθος | 006 |
 | ὑπερβαλλόντως | 006 |
-| δεῖπνον | 007 |
 | συγκατακλίνω | 007 |
 | κλάσις | 007 |
 | ἐπιγινώσκω | 007 |
@@ -80,7 +79,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 
 ## New forms
 
-131 forms of lemmas met in an earlier chapter are met here for the first time.
+130 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -111,7 +110,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | ὁδὸν | ὁδός | 007 |
 | παριοῦσι | πάρειμι | 007 |
 | γνωρίζεται | γνωρίζω | 007 |
-| ἑσπέραν | ἑσπέρα | 007 |
+| δεῖπνον | δεῖπνον | 007 |
 | κἀν | ἐν | 007 |
 | ἄρτου | ἄρτος | 007 |
 | μέσου | μέσος | 007 |
@@ -149,7 +148,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | ταῦθ᾽ | οὗτος | 017 |
 | ἑωρᾶτο | ὁράω | 017 |
 | χρήσηται | χράομαι | 018 |
-| ὄν | εἰμί | 018 |
 | εἰμὶ | εἰμί | 019 |
 | ὄψεσι | ὄψις | 020 |
 | λάβετε | λαμβάνω | 020 |

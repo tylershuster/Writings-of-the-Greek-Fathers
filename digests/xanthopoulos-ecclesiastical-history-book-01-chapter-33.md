@@ -4,7 +4,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-101 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+97 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -59,7 +59,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | θάμβος | 022 |
 | ἐμφάνεια | 023 |
 | Μᾶρκος | 023 |
-| διαγορεύω | 023 |
 | ἐκτήκω | 025 |
 | τρέχω | 026 |
 | μνημεῖον | 026 |
@@ -85,7 +84,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | διορθόω | 038 |
 | γλυκύς | 039 |
 | περιχάρεια | 039 |
-| παρεγγυάω | 040 |
 | παλινδρομέω | 040 |
 | προσκολλάω | 041 |
 | ἀπολαύω | 041 |
@@ -98,7 +96,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ἔξαλλος | 047 |
 | φωτοειδής | 047 |
 | διαμαρτύρομαι | 048 |
-| μνεία | 049 |
 | διαμηνύω | 049 |
 | ἕνδεκα | 050 |
 | ἀναγγέλλω | 050 |
@@ -107,12 +104,11 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | πτερόν | 052 |
 | ὑφαίνω | 052 |
 | ἀργύριον | 052 |
-| ὕπνος | 052 |
 | διαφημίζω | 053 |
 
 ## New forms
 
-163 forms of lemmas met in an earlier chapter are met here for the first time.
+166 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -160,7 +156,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ἄλλαι | ἄλλος | 013 |
 | πλείους | πολύς | 013 |
 | ἐφείποντο | ἐφέπω | 013 |
-| διακονίαν | διακονία | 013 |
 | δεξιαὶ | δεξιός | 013 |
 | καθορώμεναι | καθοράω | 013 |
 | διδασκάλου | διδάσκαλος | 014 |
@@ -187,14 +182,15 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ἀστραπῇ | ἀστραπή | 020 |
 | ὄψεις | ὄψις | 020 |
 | θᾶττον | ταχύς | 020 |
+| εὐαγγελίσασθαι | εὐαγγελίζω | 020 |
 | ἀνατρεχούσαις | ἀνατρέχω | 021 |
 | Χαίρετε | χαίρω | 021 |
-| ποδῶν | πούς | 021 |
 | ἥκειν | ἥκω | 021 |
 | Γαλιλαίαν | Γαλιλαία | 021 |
 | περισχεθεῖσαι | περιέχω | 022 |
 | ἀπῄεσαν | ἄπειμι | 022 |
 | Μαρίαις | Μαρία | 023 |
+| διαγορεύουσιν | διαγορεύω | 023 |
 | ἀπῆλθον | ἀπέρχομαι | 024 |
 | διαφωνήσασαι | διαφωνέω | 024 |
 | εἰποῦσαι | λέγω | 024 |
@@ -251,6 +247,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ἅπτεσθαι | ἅπτω | 039 |
 | ἅπτεσθαί | ἅπτω | 040 |
 | παχέως | παχύς | 040 |
+| παρεγγυᾷν | παρεγγυάω | 040 |
 | δυνάμενος | δύναμαι | 041 |
 | παραγενομένη | παραγίνομαι | 042 |
 | ἑώρακε | ὁράω | 042 |
@@ -263,6 +260,8 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ζῶντα | ζάω | 047 |
 | τεθνεώτων | θνῄσκω | 047 |
 | ἐγηγέρθαι | ἐγείρω | 048 |
+| μνείᾳ | μνεία | 049 |
+| παρηγγύων | παρεγγυάω | 049 |
 | δῆθ᾽ | δῆτα | 050 |
 | ὑποστρέψασαι | ὑποστρέφω | 050 |
 | θερμοτάτῃ | θερμός | 050 |
@@ -275,9 +274,9 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | διαφθείραντες | διαφθείρω | 052 |
 | πείθειν | πείθω | 052 |
 | ἐπεχείρουν | ἐπιχειρέω | 052 |
-| μαθηταὶ | μαθητής | 052 |
 | συλήσειαν | συλάω | 052 |
 | βαθεῖ | βαθύς | 052 |
+| ὕπνῳ | ὕπνος | 052 |
 | κατεχομένων | κατέχω | 052 |
 
 ## Constructions met

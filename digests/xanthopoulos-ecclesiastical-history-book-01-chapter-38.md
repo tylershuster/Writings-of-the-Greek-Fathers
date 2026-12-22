@@ -4,7 +4,7 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-30 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+29 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -23,7 +23,6 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 | δουλικός | 003 |
 | ἀποκατάστασις | 003 |
 | πρώην | 003 |
-| διεγείρω | 004 |
 | ἄφεσις | 006 |
 | προφέρω | 006 |
 | οὐσιώδης | 007 |
@@ -41,7 +40,7 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 
 ## New forms
 
-44 forms of lemmas met in an earlier chapter are met here for the first time.
+43 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -50,7 +49,6 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 | ῥίζης | ῥίζα | 001 |
 | γεννώσης | γεννάω | 001 |
 | Δημιουργὸς | δημιουργός | 001 |
-| τύπον | τύπος | 002 |
 | παλαιὸν | παλαιός | 003 |
 | γράμμα | γράμμα | 003 |
 | σκιᾷ | σκιά | 003 |
@@ -66,6 +64,7 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 | δεήσει | δεῖ | 003 |
 | ἦλθε | ἔρχομαι | 004 |
 | διαθήσουσα | διατίθημι | 004 |
+| διεγείρουσα | διεγείρω | 004 |
 | ἑβδόμη | ἕβδομος | 006 |
 | κυκλουμένη | κυκλόω | 006 |
 | πεντηκοστῆς | πεντηκοστός | 006 |
@@ -82,7 +81,6 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 | ἑκάστην | ἕκαστος | 009 |
 | ὁμοθέῳ | ὁμόθεος | 009 |
 | προσλήμματι | πρόσλημμα | 009 |
-| γεγενημένῳ | γίνομαι | 009 |
 | καταλλαγῆς | καταλλαγή | 009 |
 | ἡμετέρου | ἡμέτερος | 009 |
 | οἰκοδομήσαντι | οἰκοδομέω | 009 |

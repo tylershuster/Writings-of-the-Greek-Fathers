@@ -4,7 +4,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-113 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+110 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -30,7 +30,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | ἀκόλουθος | 008 |
 | πίστωσις | 008 |
 | ἀναμφίβολος | 008 |
-| ζωοποιός | 009 |
 | κατενώπιον | 009 |
 | ὑπέχω | 009 |
 | τριήμερος | 010 |
@@ -40,7 +39,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | στρεβλότης | 012 |
 | ἀμφίβολος | 012 |
 | ἀποδοκιμάζω | 012 |
-| κτάομαι | 013 |
 | ἀμφιβολία | 013 |
 | ὑποδείκνυμι | 013 |
 | ἔκκριτος | 015 |
@@ -84,7 +82,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | μετακινέω | 024 |
 | ἀψοφητί | 024 |
 | μύρον | 024 |
-| χῶρος | 024 |
 | ἔνθα | 024 |
 | προφανής | 024 |
 | καταδείκνυμι | 024 |
@@ -124,7 +121,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New forms
 
-110 forms of lemmas met in an earlier chapter are met here for the first time.
+114 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -148,15 +145,18 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | δραστικώτερυν | δραστικός | 006 |
 | προσγένοιντο | προσγίνομαι | 006 |
 | ταφὴ | ταφή | 007 |
+| πιστὸν | πιστός | 007 |
 | ἐπισήμοις | ἐπίσημος | 007 |
 | τόποις | τόπος | 007 |
 | ἄρ᾽ | ἄρα | 008 |
 | ἐντελὲς | ἐντελής | 008 |
 | βέβαιον | βέβαιος | 008 |
 | παριστάνουσιν | παρίστημι | 008 |
+| ζωοποιὰ | ζωοποιός | 009 |
 | σωτήρια | σωτήριος | 009 |
 | οὐσίαν | οὐσία | 009 |
 | διελάβομεν | διαλαμβάνω | 009 |
+| ζωοποιὸν | ζωοποιός | 010 |
 | κατιδεῖν | καθοράω | 010 |
 | ὑψηλῆς | ὑψηλός | 012 |
 | βασκάνοις | βάσκανος | 012 |
@@ -170,6 +170,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | ὀρθὴν | ὀρθός | 012 |
 | εὐθέσι | εὐθύς | 013 |
 | καθαρὰν | καθαρός | 013 |
+| κεκτημένοις | κτάομαι | 013 |
 | σαφῆ | σαφής | 013 |
 | ἐπιστώσατο | πιστόω | 013 |
 | λοιπαῖς | λοιπός | 014 |

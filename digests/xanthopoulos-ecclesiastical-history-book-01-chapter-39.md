@@ -20,7 +20,7 @@ Covers sentences 000-010, 190 Greek words. This part is written by `tools/update
 
 ## New forms
 
-24 forms of lemmas met in an earlier chapter are met here for the first time.
+22 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -33,8 +33,6 @@ Covers sentences 000-010, 190 Greek words. This part is written by `tools/update
 | Ἰώσηπον | Ἰώσηπος | 002 |
 | διέξεισιν | διέξειμι | 002 |
 | ἐπιθεῖναι | ἐπιτίθημι | 002 |
-| διεξελθὼν | διεξέρχομαι | 003 |
-| διδάσκαλος | διδάσκαλος | 005 |
 | ἡδονῇ | ἡδονή | 005 |
 | τἀληθῆ | ἀληθής | 005 |
 | δεχομένων | δέχομαι | 005 |
