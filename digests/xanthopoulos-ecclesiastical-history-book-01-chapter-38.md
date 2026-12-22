@@ -4,7 +4,7 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-34 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+31 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -24,13 +24,10 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 | ἀποκατάστασις | 003 |
 | πρώην | 003 |
 | κατάστασις | 004 |
-| σκότος | 004 |
 | διεγείρω | 004 |
 | ἄφεσις | 006 |
 | προφέρω | 006 |
-| ἀνατέλλω | 007 |
 | οὐσιώδης | 007 |
-| θεαρχία | 008 |
 | τριττύς | 008 |
 | τριταῖος | 008 |
 | ἐννεάριθμος | 009 |
@@ -45,7 +42,7 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 
 ## New forms
 
-44 forms of lemmas met in an earlier chapter are met here for the first time.
+45 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -75,6 +72,7 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 | κυκλουμένη | κυκλόω | 006 |
 | πεντηκοστῆς | πεντηκοστός | 006 |
 | τρίτη | τρίτος | 007 |
+| ἀνέτειλεν | ἀνατέλλω | 007 |
 | ἀκόλουθον | ἀκόλουθος | 008 |
 | διεπραγματεύσατο | διαπραγματεύομαι | 008 |
 | μυστικωτέροις | μυστικός | 008 |

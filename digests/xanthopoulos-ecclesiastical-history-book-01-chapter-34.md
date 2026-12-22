@@ -4,14 +4,13 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-74 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+71 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | Κλεόπας | 000 |
 | ὀψία | 000 |
 | Θωμᾶς | 000 |
-| ἐμφανής | 001 |
 | αὐτόπτης | 001 |
 | γοργότης | 001 |
 | μελέτη | 002 |
@@ -56,12 +55,10 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | ἀναφής | 018 |
 | ὅλως | 019 |
 | ἀλλοιόω | 019 |
-| ἀπαρχή | 020 |
 | παράκλητος | 020 |
 | ἐπιπνέω | 020 |
 | δεσμέω | 021 |
 | ἀμπλακίσκω | 021 |
-| ἀκολουθία | 022 |
 | ἀκοή | 023 |
 | γεῦσις | 023 |
 | φάσμα | 023 |
@@ -85,13 +82,14 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 
 ## New forms
 
-139 forms of lemmas met in an earlier chapter are met here for the first time.
+138 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | τίσι | τίς | 000 |
 | ἀποστόλου | ἀπόστολος | 000 |
 | ἐψηλαφήθη | ψηλαφάω | 000 |
+| ἐμφανὴς | ἐμφανής | 001 |
 | ὅσοις | ὅσος | 001 |
 | τέρασι | τέρας | 001 |
 | καταπλήττων | καταπλήσσω | 001 |
@@ -112,7 +110,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | περιπεσόντι | περιπίπτω | 006 |
 | μάλιστα | μάλα | 006 |
 | διαπονουμένῳ | διαπονέω | 006 |
-| ἡμέραν | ἡμέρα | 007 |
 | ὁδὸν | ὁδός | 007 |
 | παριοῦσι | πάρειμι | 007 |
 | γνωρίζεται | γνωρίζω | 007 |
@@ -141,7 +138,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | μέσοις | μέσος | 013 |
 | στὰς | ἵστημι | 013 |
 | γαλήνην | γαλήνη | 013 |
-| ψυχαῖς | ψυχή | 013 |
 | σύνηθες | συνήθης | 014 |
 | χεῖρας | χείρ | 015 |
 | θείαν | θεῖος | 015 |

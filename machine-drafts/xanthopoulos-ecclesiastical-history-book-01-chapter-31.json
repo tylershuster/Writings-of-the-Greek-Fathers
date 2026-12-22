@@ -1,0 +1,328 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 31,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.31",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 31",
+ "description": "Patrologia Graeca 145, columns 724A-725B. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n366-n367). This chapter is complete: it holds the chapter heading and all eighteen sentences, 000-017. The chapter runs to roughly 402 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:724A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τίνα{τίς|pronoun-accusative-neuter-plural|which? [indirect question]} τῶν θείων{θεῖος|adjective-genitive-neuter-plural|divine} παθῶν{πάθος|noun-genitive-neuter-plural|sufferings} ὡς θεανθρώπῳ,{θεάνθρωπος|noun-dative-masculine-singular|God-man} καὶ τίνα{τίς|pronoun-accusative-neuter-plural|which? [indirect question]} ὡς Θεῷ προσήκει{προσήκω|verb-present-active-indicative-third-person-singular|it is fitting [impersonal, with the infinitive]} λογίζεσθαι·{λογίζομαι|infinitive-present-middle|to reckon} καὶ περὶ τῆς ἐν ᾅδου{ᾅδης|noun-genitive-masculine-singular|Hades [ἐν ᾅδου: in the house of Hades]} μετὰ ψυχῆς καθόδου{κάθοδος|noun-genitive-feminine-singular|descent} Χριστοῦ· πότε{πότε|adverb|when?} καὶ πῶς καὶ τοὺς ἐν ᾅδῃ{ᾅδης|noun-dative-masculine-singular|Hades} τῶν δεσμῶν{δεσμός|noun-genitive-masculine-plural|bonds [genitive of separation]} ἠλευθέρωσεν.{ἐλευθερόω|verb-aorist-active-indicative-third-person-singular|he freed}",
+   "english": "Which of the divine sufferings it is fitting to reckon to him as God-man, and which as God; and concerning Christ's descent into Hades with his soul; when and how he also freed those in Hades from their bonds.",
+   "reasoning": "Chapter title. Three indirect questions stand round the phrase with περί. The dative with λογίζεσθαι is Christ, named in the second member.",
+   "notes": [
+    [
+     "textual",
+     "The plate divides δεσμῶν at the end of the line and has lost the ν, δεσμῶ- (n366 flags, word 46); it is given. πότε has a second mark over the ο, and the breathing of ᾅδου and ᾅδῃ is unclear; the attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:724B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὰ μὲν οὖν εἰρημένα{λέγω|participle-perfect-middle-passive-nominative-neuter-plural|said, mentioned [attributive]} πάθη{πάθος|noun-nominative-neuter-plural|sufferings} οὐχ ὡς ἀνθρώπῳ ψιλῷ{ψιλός|adjective-dative-masculine-singular|bare, mere} τῷ Χριστῷ προσεγένοντο,{προσγίνομαι|verb-aorist-middle-indicative-third-person-plural|came upon [with the dative]} ἀλλ᾽ ὡς θεανθρώπῳ{θεάνθρωπος|noun-dative-masculine-singular|God-man} κατὰ τὴν σάρκα·",
+   "english": "The sufferings that have been told, then, came upon Christ not as upon a mere man, but as upon the God-man, according to the flesh;",
+   "reasoning": "The first member of a period that ends with 002; μέν is answered by τά γε μήν there. The sufferings are those told in chapter 30.",
+   "notes": [
+    [
+     "scripture",
+     "1 Peter 4:1 (Χριστοῦ ... παθόντος σαρκί)."
+    ],
+    [
+     "textual",
+     "The plate has a double mark over the α of πάθη and no accent on ἀνθρώπῳ (n366 flags, words 52 and 55); the attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:724B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τά γε μὴν ὑπὲρ φύσιν{φύσις|noun-accusative-feminine-singular|nature} ἀνθρωπίνην{ἀνθρώπινος|adjective-accusative-feminine-singular|human} ὅσα σε{τε|particle|both [misprinted for τε]} πρὸ{πρό|preposition|before [with the genitive]} τοῦ θανεῖν{θνῄσκω|infinitive-aorist-active|dying [articular, after πρό]} καὶ μετὰ τὴν ἀπὸ τοῦ ξύλου{ξύλον|noun-genitive-neuter-singular|wood, tree} καθαίρεσιν{καθαίρεσις|noun-accusative-feminine-singular|taking down} καὶ ταφὴν{ταφή|noun-accusative-feminine-singular|burial} θεοπρεπῶς{θεοπρεπής|adverb|in a manner befitting God} ἐπ᾽ αὐτῷ γεγονότα{γίνομαι|participle-perfect-active-nominative-neuter-plural|having come to pass} ὁμολογουμένως{ὁμολογουμένως|adverb|confessedly, by common consent} τὴν αὐτοῦ ἠκριβωμένως{ἠκριβωμένως|adverb|exactly [from the perfect participle of ἀκριβόω]} ἐμφαίνει{ἐμφαίνω|verb-present-active-indicative-third-person-singular|shows forth [neuter plural subject]} θεότητα.{θεότης|noun-accusative-feminine-singular|godhead}",
+   "english": "but the things above human nature, all that came to pass in him in a manner befitting God both before he died and after the taking down from the wood and the burial, by common consent show forth exactly his godhead.",
+   "reasoning": "τὰ ὑπὲρ φύσιν ἀνθρωπίνην, enlarged by the ὅσα clause, is the subject of the singular ἐμφαίνει. γεγονότα stands in the ὅσα clause without a finite verb.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints ὅσα σε, a misprint for ὅσα τε (n366 flags, word 73), and μετα without its accent (word 78), which is given."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:724B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ταῦτα δὲ τίνα;{τίς|pronoun-nominative-neuter-plural|what?}",
+   "english": "And what <span class=\"supplied\">are</span> these?",
+   "reasoning": "A question to himself, answered from 004 to 009.",
+   "notes": []
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:724B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Σκότος{σκότος|noun-nominative-neuter-singular|darkness} ψηλαφητὸν{ψηλαφητός|adjective-nominative-neuter-singular|that may be felt} ἀπὸ ςʹ{ἕκτος|numeral|sixth [the letter numeral]} ὥρας ἕως θʹ·{ἔνατος|numeral|ninth [the letter numeral]}",
+   "english": "Darkness that may be felt, from the sixth hour until the ninth;",
+   "reasoning": "The first of a list in nominatives with participles and no main verb, answering 003 and running to 009.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 27:45 (ἀπὸ δὲ ἕκτης ὥρας σκότος ἐγένετο ... ἕως ὥρας ἐνάτης); ψηλαφητόν is from the darkness over Egypt, Exodus 10:21."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:724B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἥλιος{ἥλιος|noun-nominative-masculine-singular|sun} οὐκ ἀκολουθίᾳ{ἀκολουθία|noun-dative-feminine-singular|sequence, regular course [dative of cause]} φύσεως{φύσις|noun-genitive-feminine-singular|nature} ἐκλείπων,{ἐκλείπω|participle-present-active-nominative-masculine-singular|failing, being eclipsed} τῷ δὲ κτίσαντι{κτίζω|participle-aorist-active-dative-masculine-singular|he who created [substantive with τῷ]} συμπάσχων{συμπάσχω|participle-present-active-nominative-masculine-singular|suffering with [with the dative]} τε καὶ ἀπὸ{ἀπό|preposition|[the first part of ἀποσβεννύμενος, printed apart]} βεννύμενος,{ἀποσβέννυμι|participle-present-middle-passive-nominative-masculine-singular|being quenched [for ἀποσβεννύμενος]} καὶ αὖθις{αὖθις|adverb|again} ἀναλαμπόμενος·{ἀναλάμπω|participle-present-middle-nominative-masculine-singular|shining out again}",
+   "english": "the sun failing, not by the course of nature, but suffering with him who created <span class=\"supplied\">it</span> and being quenched, and again shining out;",
+   "reasoning": "The second item of the list, with four participles; οὐκ and δέ set the natural cause against the true one.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 23:45 (τοῦ ἡλίου ἐκλιπόντος, a reading beside καὶ ἐσκοτίσθη ὁ ἥλιος)."
+    ],
+    [
+     "textual",
+     "The plate prints ἀπὸ βεννύμενος, divided between two lines without a hyphen, for ἀποσβεννύμενος (n366 flags, words 117-118); Lang has 'exstinctus'. The accent of ἥλιος is lost (word 106) and is given."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:724B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "γῆ σειομένη·{σείω|participle-present-middle-passive-nominative-feminine-singular|being shaken}",
+   "english": "the earth being shaken;",
+   "reasoning": "The third item of the list.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 27:51 (ἡ γῆ ἐσείσθη)."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:724B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "πέτραι{πέτρα|noun-nominative-feminine-plural|rocks} ῥηγνύμεται·{ῥήγνυμι|participle-present-middle-passive-nominative-feminine-plural|being rent [for ῥηγνύμεναι]}",
+   "english": "rocks being rent;",
+   "reasoning": "The fourth item of the list, a participle like the others.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 27:51 (αἱ πέτραι ἐσχίσθησαν)."
+    ],
+    [
+     "textual",
+     "The plate prints ῥηγνύμεται, a misprint for ῥηγνύμεναι, which the second OCR gives (n366 flags, word 125)."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:724B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τὸ τοῦ ναοῦ{ναός|noun-genitive-masculine-singular|temple} σχιζόμενον{σχίζω|participle-present-middle-passive-nominative-neuter-singular|being torn} καταπέτασμα·{καταπέτασμα|noun-nominative-neuter-singular|veil}",
+   "english": "the veil of the temple being torn;",
+   "reasoning": "The fifth item of the list.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 27:51 (τὸ καταπέτασμα τοῦ ναοῦ ἐσχίσθη)."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:724B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "μνήματά{μνῆμα|noun-nominative-neuter-plural|sepulchres} τε διαῤῥηγνύμενα,{διαρρήγνυμι|participle-present-middle-passive-nominative-neuter-plural|being rent open} καὶ νεκροὶ τῶν τάφων{τάφος|noun-genitive-masculine-plural|tombs [genitive of separation]} ἁλλόμενοι,{ἅλλομαι|participle-present-middle-nominative-masculine-plural|leaping} καὶ πολλοῖς τῶν ἀξίων{ἄξιος|adjective-genitive-masculine-plural|worthy [substantive]} γνωστοῖς{γνωστός|adjective-dative-masculine-plural|known, acquaintances} ἑμφανεῖς{ἐμφανής|adjective-nominative-masculine-plural|visible [predicate]} καθιστάμενοι,{καθίστημι|participle-present-middle-nominative-masculine-plural|becoming} καὶ τὴν τοῦ ἀνιστάντος{ἀνίστημι|participle-present-active-genitive-masculine-singular|he who raises [substantive with τοῦ]} αὐτοὺς ἀνάστασιν{ἀνάστασις|noun-accusative-feminine-singular|resurrection} ἀκριβέστατα{ἀκριβής|adverb|most exactly [superlative]} παριστάνοντες.{παρίστημι|participle-present-active-nominative-masculine-plural|presenting, proving [late present παριστάνω]}",
+   "english": "and sepulchres being rent open, and the dead leaping from the tombs, and becoming visible to many of the worthy whom they knew, and proving most exactly the resurrection of him who raises them.",
+   "reasoning": "The last items of the list. γνωστοῖς is taken as those known to the risen, as Lang takes it ('multisque sibi notis').",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 27:52-53 (τὰ μνημεῖα ἀνεῴχθησαν ... καὶ ἐνεφανίσθησαν πολλοῖς)."
+    ],
+    [
+     "textual",
+     "The plate prints ἑμφανεῖς with a rough breathing, for ἐμφανεῖς. The draft had ἀλλόμενοι (n366 flags, word 138); the plate reads ἁλλόμενοι."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:724C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ γὰρ ἥλιος{ἥλιος|noun-nominative-masculine-singular|sun} τῆς δικαιοσύνης{δικαιοσύνη|noun-genitive-feminine-singular|righteousness} Χριστὸς μετὰ ψυχῆς μόνης{μόνος|adjective-genitive-feminine-singular|alone} διαιρεθείσης{διαιρέω|participle-aorist-passive-genitive-feminine-singular|divided, parted} τῷ θανάτῳ{θάνατος|noun-dative-masculine-singular|death [dative of means]} τοῦ σώματος, ἐπιφανεὶς{ἐπιφαίνω|participle-aorist-passive-nominative-masculine-singular|having shone upon, having appeared to [with the dative]} ταῖς ἐν ᾅδου{ᾅδης|noun-genitive-masculine-singular|Hades [ἐν ᾅδου: in the house of Hades]} τῶν δικαίων{δίκαιος|adjective-genitive-masculine-plural|just [substantive]} ψυχαῖς, τῆς πρὸς τὸν παράδεισον{παράδεισος|noun-accusative-masculine-singular|paradise} ὅδοιπορίας{ὁδοιπορία|noun-genitive-feminine-singular|journey} ὁδηγὸς{ὁδηγός|noun-nominative-masculine-singular|guide [predicate]} ἐχρημάτιζε,{χρηματίζω|verb-imperfect-active-indicative-third-person-singular|he served as, was} φωτὸς ἀρχηγὸς{ἀρχηγός|noun-nominative-masculine-singular|author, leader} καὶ ἡγεμὼν{ἡγεμών|noun-nominative-masculine-singular|leader} αὐτοῖς τῆς ὁδοῦ, ὥσπερ{ὥσπερ|conjunction|just as} δὴ καὶ τῷ λῃστῇ{λῃστής|noun-dative-masculine-singular|robber} γεγονώς.{γίνομαι|participle-perfect-active-nominative-masculine-singular|having become}",
+   "english": "For the sun of righteousness, Christ, with his soul alone, parted by death from the body, having appeared to the souls of the just in Hades, was guide of the journey to paradise, the author of light and leader of the way for them, just as indeed he had become for the robber also.",
+   "reasoning": "ἐχρημάτιζε is the main verb with ὁδηγός as predicate; ἀρχηγός and ἡγεμών continue it. τοῦ σώματος is a genitive of separation with διαιρεθείσης. αὐτοῖς is masculine by sense, of the just.",
+   "notes": [
+    [
+     "scripture",
+     "Malachi 4:2 (ἥλιος δικαιοσύνης); Luke 23:43; 1 Peter 3:19."
+    ],
+    [
+     "textual",
+     "The plate prints ὅδοιπορίας with a second mark over the first letter, for ὁδοιπορίας."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:724C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ γὰρ αὐθημερὸν,{αὐθημερόν|adverb|on the same day} μᾶλλον δὲ αὐθωρὸν{αὐθωρόν|adverb|in the same hour} τοῦ ᾅδου{ᾅδης|noun-genitive-masculine-singular|Hades [genitive of separation]} ἀνέθορεν,{ἀναθρῴσκω|verb-aorist-active-indicative-third-person-singular|he leapt up} ὥς τισι καὶ τῷ χρυσῷ{χρυσοῦς|adjective-dative-masculine-singular|golden [of John Chrysostom]} τὴν γλῶτταν{γλῶσσα|noun-accusative-feminine-singular|tongue [accusative of respect; Attic -ττ-]} μάλιστα{μάλιστα|adverb|most of all} διηκρίβωται·{διακριβόω|verb-perfect-middle-passive-indicative-third-person-singular|it has been worked out exactly [impersonal, with a dative of agent]}",
+   "english": "For on the same day, or rather in the same hour, he leapt up from Hades, as has been worked out exactly by some, and most of all by him of the golden tongue;",
+   "reasoning": "The first member of a period that runs to 014. τισι and τῷ χρυσῷ are datives of agent with the perfect passive; τὴν γλῶτταν is an accusative of respect.",
+   "notes": [
+    [
+     "historical",
+     "The 'golden of tongue' is John Chrysostom; Lang has 'is cui aurea lingua nomen indidit'. He does not name the work."
+    ],
+    [
+     "scripture",
+     "Luke 23:43 (σήμερον μετ᾽ ἐμοῦ ἔσῃ ἐν τῷ παραδείσῳ) is the ground of 'the same day'."
+    ],
+    [
+     "textual",
+     "The draft had αὐθημερόν and ὡς τισὶ (n366 flags, words 197, 204 and 205); the plate reads αὐθημερὸν and ὥς τισι."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:724C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οὐ γάρ σως{πως|particle|in any way [misprinted for πως]} ἦν τῶν εὐλόγων,{εὔλογος|adjective-genitive-neuter-plural|reasonable [partitive genitive in the predicate]} καὶ τὴν ἐκείνου ψυχὴν τῷ ᾅδῃ{ᾅδης|noun-dative-masculine-singular|Hades [dative of agent or place]} κατέχεσθαι,{κατέχω|infinitive-present-middle-passive|to be held fast} μηδέν τι τῆς πατρῴας{πατρῷος|adjective-genitive-feminine-singular|ancestral, of the father} ἐπαγομένην{ἐπάγω|participle-present-middle-accusative-feminine-singular|bringing with it} ἀρᾶς·{ἀρά|noun-genitive-feminine-singular|curse}",
+   "english": "for it was not in any way among reasonable things that his soul also should be held fast by Hades, since it brought with it nothing of the ancestral curse;",
+   "reasoning": "The infinitive clause is the subject of ἦν, with τῶν εὐλόγων as a partitive genitive in the predicate. ἐπαγομένην agrees with ψυχήν and gives the reason.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 2:24 and 27 (οὐκ ἦν δυνατὸν κρατεῖσθαι αὐτὸν ὑπ᾽ αὐτοῦ ... οὐκ ἐγκαταλείψεις τὴν ψυχήν μου εἰς ᾅδην). The curse is that of Adam, Genesis 3:17-19; Lang has 'primi parentis maledictione'."
+    ],
+    [
+     "textual",
+     "The plate prints σως, a misprint for πως, which the second OCR gives (n366 flags, word 215)."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:724C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἀθρόον{ἀθρόος|adverb|all at once} δὲ, καὶ οἷον{οἷος|adverb|as it were [οἷον φάναι: so to say]} φάναι{φημί|infinitive-present-active|to say} ἀστραπῆς{ἀστραπή|noun-genitive-feminine-singular|lightning} τάχει,{τάχος|noun-dative-neuter-singular|speed [dative of manner]} τούς γε ἀξίους{ἄξιος|adjective-accusative-masculine-plural|worthy [substantive]} διὰ τοῦ φωτὸς τῆς ὑπεραστραπτούσης{ὑπεραστράπτω|participle-present-active-genitive-feminine-singular|flashing exceedingly} θεότητος{θεότης|noun-genitive-feminine-singular|godhead} καταυγάσας,{καταυγάζω|participle-aorist-active-nominative-masculine-singular|having shone upon} καὶ τῶν ζοφερῶν{ζοφερός|adjective-genitive-masculine-plural|gloomy} ἐκείνων καὶ ἀνηλίων{ἀνήλιος|adjective-genitive-masculine-plural|sunless} κευθμώνων{κευθμών|noun-genitive-masculine-plural|hiding-places [genitive of separation]} ἀπείρῳ{ἄπειρος|adjective-dative-feminine-singular|boundless} δυναστείᾳ{δυναστεία|noun-dative-feminine-singular|power} ἐξαγαγών,{ἐξάγω|participle-aorist-active-nominative-masculine-singular|having led out} ἅτε{ἅτε|conjunction|as [with the participle]} δὴ συντρίψας{συντρίβω|participle-aorist-active-nominative-masculine-singular|having crushed} τοὺς ἐκεῖ πρωτοστάτας{πρωτοστάτης|noun-accusative-masculine-plural|front-rank men, chiefs} τοῦ σκότους{σκότος|noun-genitive-neuter-singular|darkness} καὶ ἀρχηγοὺς{ἀρχηγός|noun-accusative-masculine-plural|leaders} τῶν κακῶν,{κακός|adjective-genitive-neuter-plural|evils [substantive]} ταῖς τῆς θεαρχίας{θεαρχία|noun-genitive-feminine-singular|Godhead, divine source} αὐγαῖς,{αὐγή|noun-dative-feminine-plural|rays} καὶ τῇ στρατιᾷ{στρατιά|noun-dative-feminine-singular|army, host} τῶν ἀγγελικῶν{ἀγγελικός|adjective-genitive-feminine-plural|angelic} παρατάξεων,{παράταξις|noun-genitive-feminine-plural|battle lines, ranks} ἀχρόνως,{ἄχρονος|adverb|without time} ἀκόπως,{ἄκοπος|adverb|without toil} καὶ τὸ ὅλον φάναι{φημί|infinitive-present-active|to say [τὸ ὅλον φάναι: to say all in a word]} θεοπρεπῶς,{θεοπρεπής|adverb|in a manner befitting God} πρὸς τὰς ἱερὰς{ἱερός|adjective-accusative-feminine-plural|sacred} καὶ φωτὶ{φῶς|noun-dative-neuter-singular|light} ἀπλέτῳ{ἄπλετος|adjective-dative-neuter-singular|immense} καταλαμπομένας{καταλάμπω|participle-present-middle-passive-accusative-feminine-plural|lit up} τοῦ παραδείσου{παράδεισος|noun-genitive-masculine-singular|paradise} ἀκαριαίᾳ{ἀκαριαῖος|adjective-dative-feminine-singular|momentary} ῥοπῇ{ῥοπή|noun-dative-feminine-singular|turn of the scale, instant [dative of time or manner]} μετάγει{μετάγω|verb-present-active-indicative-third-person-singular|he brings over [historic present]} σκηνάς·{σκηνή|noun-accusative-feminine-plural|tents, tabernacles}",
+   "english": "but all at once, and so to say with the speed of lightning, having shone upon the worthy through the light of the exceedingly flashing godhead, and having led <span class=\"supplied\">them</span> out of those gloomy and sunless hiding-places by boundless power, as having crushed the chiefs of the darkness there and the leaders of evils by the rays of the Godhead and by the host of the angelic ranks, without time, without toil, and, to say all in a word, in a manner befitting God, he brings <span class=\"supplied\">them</span> over in a momentary instant to the sacred tabernacles of paradise, lit up with immense light;",
+   "reasoning": "μετάγει is the main verb, with τούς γε ἀξίους as its object and that of the first two participles; ἅτε with συντρίψας gives the reason. The three adverbs belong to μετάγει.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 16:9 (εἰς τὰς αἰωνίους σκηνάς); Colossians 2:15; Ephesians 6:12."
+    ],
+    [
+     "lexical",
+     "θεότης is rendered 'godhead' and θεαρχία 'Godhead', as at 1.38.008."
+    ],
+    [
+     "textual",
+     "A second mark stands over the first letter of ἀξίους (n366 flags, word 241); the attested form is given. δυναστείᾳ is divided between plates n366 and n367."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:725A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ταύτας οἱονεί{οἱονεί|adverb|as it were} τινας ἀῤῥαβῶνας{ἀρραβών|noun-accusative-masculine-plural|pledges [predicate]} καὶ ἀπαρχὰς{ἀπαρχή|noun-accusative-feminine-plural|first-fruits [predicate]} τῶν ἐν οὐρανοῖς ἡτοιμασμένων{ἑτοιμάζω|participle-perfect-middle-passive-genitive-feminine-plural|prepared [attributive]} ὀψέ{ὀψέ|adverb|late} ποτε{ποτέ|particle|at some time} τοῖς ἀξίοις{ἄξιος|adjective-dative-masculine-plural|worthy [substantive]} μονῶν{μονή|noun-genitive-feminine-plural|mansions, abodes} τε καὶ διαιωνιζόντων{διαιωνίζω|participle-present-active-genitive-masculine-plural|lasting for ever} κλήρων,{κλῆρος|noun-genitive-masculine-plural|inheritances} μετὰ τὴν τῶν πάντων δηλαδὴ{δηλαδή|adverb|that is} κοινὴν{κοινός|adjective-accusative-feminine-singular|common} ἐξανάστασιν,{ἐξανάστασις|noun-accusative-feminine-singular|rising up, resurrection} καὶ προσῆκον{προσήκω|participle-present-active-accusative-neuter-singular|it being fitting [accusative absolute]} ἀποχαρίζεται.{ἀποχαρίζομαι|verb-present-middle-indicative-third-person-singular|he freely grants}",
+   "english": "and these he freely grants, as is also fitting, as it were as certain pledges and first-fruits of the mansions prepared in the heavens for the worthy at some late time, after the common resurrection of all, that is, and of the everlasting inheritances.",
+   "reasoning": "ταύτας, the tabernacles of 013, is the object of ἀποχαρίζεται, with ἀῤῥαβῶνας and ἀπαρχάς as predicates. ὀψέ ποτε is explained by μετὰ τὴν ... ἐξανάστασιν. προσῆκον is an accusative absolute; Lang has 'ita ut par erat'.",
+   "notes": [
+    [
+     "scripture",
+     "John 14:2 (μοναὶ πολλαί ... ἑτοιμάσαι τόπον ὑμῖν); 2 Corinthians 1:22 and Ephesians 1:14 (ἀρραβών); 1 Corinthians 15:20 (ἀπαρχή); Philippians 3:11 (ἐξανάστασις)."
+    ],
+    [
+     "textual",
+     "The draft had οἶονέι and ὄψέ (n367 flags, words 47 and 56); the plate reads οἱονεί and ὀψέ."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:725A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὥσπερ{ὥσπερ|conjunction|just as} οὖν γυμνῇ{γυμνός|adjective-dative-feminine-singular|naked [predicate; of the soul without the body]} τῇ ψυχῇ,{ψυχή|noun-dative-feminine-singular|soul [dative of manner]} γυμναῖς{γυμνός|adjective-dative-feminine-plural|naked} ταῖς ἐν ᾅδου{ᾅδης|noun-genitive-masculine-singular|Hades [ἐν ᾅδου: in the house of Hades]} ψυχαῖς ἐπιφανεὶς{ἐπιφαίνω|participle-aorist-passive-nominative-masculine-singular|having appeared to [with the dative]} ὁ Σωτὴρ,{Σωτήρ|noun-nominative-masculine-singular|Saviour} ὃν εἴρηται{λέγω|verb-perfect-middle-passive-indicative-third-person-singular|it has been said} τρόπον,{τρόπος|noun-accusative-masculine-singular|manner [ὃν τρόπον: in the manner in which]} κατὰ τὴν τῆς Παρασκευῆς{παρασκευή|noun-genitive-feminine-singular|Preparation, Friday} ἑσπέραο{ἑσπέρα|noun-accusative-feminine-singular|evening [for ἑσπέραν]} προϋπέδειξε{προϋποδείκνυμι|verb-aorist-active-indicative-third-person-singular|he showed beforehand} τὴν ἀνάστασιθ·{ἀνάστασις|noun-accusative-feminine-singular|resurrection [for ἀνάστασιν]}",
+   "english": "Just as, then, the Saviour, having appeared with his soul naked to the naked souls in Hades, in the manner that has been told, showed the resurrection beforehand on the evening of the Preparation;",
+   "reasoning": "The first member of a comparison answered by οὕτως in 016. A soul is called naked when it is without its body.",
+   "notes": [
+    [
+     "scripture",
+     "Mark 15:42 (ἤδη ὀψίας γενομένης, ἐπεὶ ἦν παρασκευή)."
+    ],
+    [
+     "textual",
+     "The plate prints ἑσπέραο, a misprint for ἑσπέραν, and ἀνάστασιθ, a misprint for ἀνάστασιν (n367 flags, word 98). The draft had προῦπέδειξε (word 96); the plate has a diaeresis, προϋπέδειξε."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:725A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οὕτως αὖθις{αὖθις|adverb|again} μετὰ τρίτην ἡμέραν, ὄρθρου{ὄρθρος|noun-genitive-masculine-singular|dawn [genitive of time]} βαθέος{βαθύς|adjective-genitive-masculine-singular|deep [of the dawn: very early]} τῆς τῶν Σαββάτων{σάββατον|noun-genitive-neuter-plural|week [ἡ μία τῶν σαββάτων: the first day of the week]} μιᾶς,{εἷς|numeral|one, first [genitive feminine singular]} ἡλίου{ἥλιος|noun-genitive-masculine-singular|sun [genitive absolute]} μὲν ἄρτι{ἄρτι|adverb|just now} κατὰ τὸν ἐν Ἐδὲμ{Ἐδέμ|noun-dative-feminine-singular|Eden [indeclinable]} παράδεισον{παράδεισος|noun-accusative-masculine-singular|paradise} ἀνατέλλοντος,{ἀνατέλλω|participle-present-active-genitive-masculine-singular|rising} καὶ τὰ μετέωρα{μετέωρος|adjective-accusative-neuter-plural|lofty [substantive with τά]} καὶ ἄκρως{ἄκρος|adverb|to the utmost} ὑψηλότατα{ὑψηλός|adjective-accusative-neuter-plural|highest [superlative; substantive]} τῶν ὀρέων{ὄρος|noun-genitive-neuter-plural|mountains [uncontracted]} καταλαμβάνοντος·{καταλαμβάνω|participle-present-active-genitive-masculine-singular|reaching}",
+   "english": "so again after the third day, at deep dawn of the first <span class=\"supplied\">day</span> of the week, while the sun was just rising over paradise in Eden and reaching the lofty and very highest parts of the mountains,",
+   "reasoning": "The second member of the comparison; its main verb is ἀνίσταται in 017. ἡλίου μέν, a genitive absolute with two participles, is answered by περὶ δέ γε in 017.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 24:1 (τῇ δὲ μιᾷ τῶν σαββάτων ὄρθρου βαθέως); Genesis 2:8 (παράδεισον ἐν Εδεμ κατὰ ἀνατολάς)."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:725B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "περὶ δέ γε τὸν καθ᾽ ἡμᾶς ὁρίζοντα{ὁρίζων|noun-accusative-masculine-singular|horizon} ἑβδόμης,{ἕβδομος|adjective-genitive-feminine-singular|seventh} ὡς εἰπεῖν,{λέγω|infinitive-aorist-active|to say [ὡς εἰπεῖν: so to say]} ἢ καὶ ὀγδόης{ὄγδοος|adjective-genitive-feminine-singular|eighth} ἐπεχούσης{ἐπέχω|participle-present-active-genitive-feminine-singular|holding, prevailing [genitive absolute]} ὥρας νυκτερινῆς,{νυκτερινός|adjective-genitive-feminine-singular|of the night} μετὰ τοῦ ζωαρχικοῦ{ζωαρχικός|adjective-genitive-neuter-singular|that is the source of life} αὐτοῦ καὶ θεοειδοῦς,{θεοειδής|adjective-genitive-neuter-singular|god-like} ἐμψύχου{ἔμψυχος|adjective-genitive-neuter-singular|ensouled, living} τε καὶ νοεροῦ{νοερός|adjective-genitive-neuter-singular|endowed with mind} σώματος ἐκ τοῦ τάφου{τάφος|noun-genitive-masculine-singular|tomb} ἀνίσταται,{ἀνίστημι|verb-present-middle-indicative-third-person-singular|he rises [historic present]} ὥς γε δῆτα{δῆτα|particle|indeed} προεπηγγείλατο.{προεπαγγέλλω|verb-aorist-middle-indicative-third-person-singular|he had promised beforehand}",
+   "english": "but about our own horizon the seventh, so to say, or even the eighth hour of the night prevailed, he rises from the tomb with his body, the source of life and god-like, both ensouled and endowed with mind, as indeed he had promised beforehand.",
+   "reasoning": "The end of the period, with the main verb ἀνίσταται. ἐπεχούσης is a genitive absolute set against that of 016: it is sunrise in Eden, in the far east, while it is still night in Jerusalem.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 16:21 and 20:19, the promise of the third day."
+    ],
+    [
+     "textual",
+     "The plate prints νυκτερινῆσ with a medial σ at the end, and a second mark over the υ of αὐτοῦ; the attested forms are given."
+    ]
+   ]
+  }
+ ]
+}

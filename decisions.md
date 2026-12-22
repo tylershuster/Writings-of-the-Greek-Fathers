@@ -1272,3 +1272,13 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - ἐγγειτόνων (020), printed as one word, is the phrase ἐκ γειτόνων; it takes the lemma γείτων.
 - No scripture is quoted word for word; the allusions are translated literally, with notes.
 - Names: no new rows. θεάνθρωπος takes the lower-case lemma, as in the earlier chapters.
+
+## 2026-12-21 — n366–n367 (chapter 31, sentences 000–017)
+
+- Chapter 31 opens at 724A on n366, runs to the foot of the Greek there, and ends at 725B on n367, above the heading of chapter 32. The Greek stands in the right column of n366 (724) and the left column of n367 (725). Margin letters, from the gutter fragments of the column crops and the first OCR: on n366, B at «Τὰ μὲν οὖν εἰρημένα», C at «Ὁ γὰρ ἥλιος τῆς δικαιοσύνης», D among the footnotes, below the text; on n367, B between «θρου βαθέος» and «ἄρτι κατὰ τὸν ἐν Ἐδὲμ».
+- Kept as the plate clearly prints them, each with a textual note: σε for τε (002), ἀπὸ βεννύμενος for ἀποσβεννύμενος (005), ῥηγνύμεται for ῥηγνύμεναι (007), ἑμφανεῖς (009), ὅδοιπορίας (010), σως for πως (012), ἑσπέραο for ἑσπέραν and ἀνάστασιθ for ἀνάστασιν (015).
+- The attested form is given where a letter or accent is lost or doubled by a blot, with a note: δεσμῶν, πότε, ᾅδου and ᾅδῃ (000), πάθη and ἀνθρώπῳ (001), μετὰ (002), ἥλιος (005), ἀξίους (013), νυκτερινῆς and αὐτοῦ (017).
+- Corrected from the plate: ἁλλόμενοι (009), αὐθημερὸν and ὥς τισι (011), οἱονεί and ὀψέ (014), Ὥσπερ, ἐπιφανεὶς, Σωτὴρ and προϋπέδειξε (015), αὖθις (016), ὥς γε (017). ἐξαγαγών (013) has its acute before the comma on the plate.
+- ὁ χρυσοῦς τὴν γλῶτταν (011) is John Chrysostom, rendered «him of the golden tongue»; Chrysostom is named in the note only.
+- No scripture is quoted word for word; the allusions are translated literally, with notes.
+- Names: Ἐδέμ is entered.

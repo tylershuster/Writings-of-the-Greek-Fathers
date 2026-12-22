@@ -4,7 +4,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-109 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+106 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -27,7 +27,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | θεραπευτής | 008 |
 | Κλωπᾶς | 009 |
 | ἄπαις | 009 |
-| θνῄσκω | 009 |
 | Μαγδαληνή | 010 |
 | Χαναναῖος | 010 |
 | σύζυγος | 011 |
@@ -41,7 +40,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | συστέλλω | 014 |
 | ἡσυχῇ | 014 |
 | καταναγκάζω | 014 |
-| ὀψέ | 015 |
 | μεσονύκτιος | 017 |
 | ἐπιφώσκω | 017 |
 | κυριακή | 017 |
@@ -52,7 +50,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ἀκέομαι | 019 |
 | μακράν | 020 |
 | ὑπερκάθημαι | 020 |
-| ἀστραπή | 020 |
 | ἐκπλήσσω | 020 |
 | ἐγκελεύομαι | 020 |
 | ταχύς | 020 |
@@ -120,7 +117,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 
 ## New forms
 
-162 forms of lemmas met in an earlier chapter are met here for the first time.
+164 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -149,6 +146,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ἄλλῃ | ἄλλος | 009 |
 | Μαρίᾳ | Μαρία | 009 |
 | θυγατρὶ | θυγάτηρ | 009 |
+| τεθνηκότος | θνῄσκω | 009 |
 | γεννηθείσῃ | γεννάω | 009 |
 | συνοῦσα | σύνειμι | 009 |
 | θεραπεύουσα | θεραπεύω | 009 |
@@ -178,7 +176,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | καλεῖν | καλέω | 016 |
 | ἑβδομάδος | ἑβδομάς | 016 |
 | περίοδον | περίοδος | 016 |
-| ὥρας | ὥρα | 017 |
 | ἄλλη | ἄλλος | 017 |
 | Θεοτόκον | Θεοτόκος | 018 |
 | ἱεραὶ | ἱερός | 018 |
@@ -191,6 +188,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ὁρῶσι | ὁράω | 020 |
 | θύρας | θύρα | 020 |
 | διαπεσόντα | διαπίπτω | 020 |
+| ἀστραπῇ | ἀστραπή | 020 |
 | ὄψεις | ὄψις | 020 |
 | ἀνατρεχούσαις | ἀνατρέχω | 021 |
 | Χαίρετε | χαίρω | 021 |
@@ -267,6 +265,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | Σαλώμη | Σαλώμη | 046 |
 | στολαῖς | στολή | 047 |
 | ζῶντα | ζάω | 047 |
+| τεθνεώτων | θνῄσκω | 047 |
 | ἐγηγέρθαι | ἐγείρω | 048 |
 | δῆθ᾽ | δῆτα | 050 |
 | ὑποστρέψασαι | ὑποστρέφω | 050 |
