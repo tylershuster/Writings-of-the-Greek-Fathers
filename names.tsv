@@ -1,6 +1,6 @@
 greek	english	exception	identification	first_occurrence
 Χριστός	Christ	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-000
-Ἡρώδης	Herod	biblical	Herod the Great	xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-000
+Ἡρώδης	Herod	biblical	Herod the Great; Herod Antipas, tetrarch of Galilee, at chapter 30	xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-000
 Ἰησοῦς	Jesus	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-001
 Ναζαρέτ	Nazareth	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-001
 Βηθλεέμ	Bethlehem	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-003
@@ -172,7 +172,7 @@ greek	english	exception	identification	first_occurrence
 Ἕλλην	Greek	english-usage	a Greek	xanthopoulos-ecclesiastical-history-book-01-chapter-04-sentence-027
 Βηθλεεμίτης	Bethlehemite	biblical	an inhabitant of Bethlehem	xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-002
 Ἑβραϊκός	Hebrew	english-usage	adjective, used substantively of the Hebrew records	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-000
-Ἰούδας	Judah	biblical	the son of Jacob and the tribe; written Judas for the son of Joseph, one of the twelve (chapter 33)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-000
+Ἰούδας	Judah	biblical	the son of Jacob and the tribe; written Judas for the son of Joseph, one of the twelve (chapter 33), and for Judas Iscariot (chapter 30)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-000
 Σωτήρ	Saviour	biblical	of Christ	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-001
 Μωυσῆς	Moses	biblical	the lawgiver	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-004
 Ἑβραος	Hebrew	biblical	the people of the Hebrews	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-009
@@ -332,3 +332,8 @@ greek	english	exception	identification	first_occurrence
 Ἰωάννα	Joanna	biblical	one of the women at the tomb (Luke 24:10); here called mother of the sons of Zebedee	xanthopoulos-ecclesiastical-history-book-01-chapter-33-sentence-012
 Μᾶρκος	Mark	biblical	the evangelist	xanthopoulos-ecclesiastical-history-book-01-chapter-33-sentence-023
 Ἐδέμ	Eden	biblical	the place of paradise (Genesis 2:8)	xanthopoulos-ecclesiastical-history-book-01-chapter-31-sentence-016
+Καϊάφας	Caiaphas	biblical	high priest in the year of the Passion	xanthopoulos-ecclesiastical-history-book-01-chapter-30-sentence-001
+Ἰσκαριώτης	Iscariot	biblical	surname of Judas the betrayer	xanthopoulos-ecclesiastical-history-book-01-chapter-30-sentence-001
+Μάλχος	Malchus	biblical	the high priest's servant (John 18:10)	xanthopoulos-ecclesiastical-history-book-01-chapter-30-sentence-008
+Ἄννας	Annas	biblical	high priest, father-in-law of Caiaphas	xanthopoulos-ecclesiastical-history-book-01-chapter-30-sentence-013
+Πρόκλη	Procla		the wife of Pilate, unnamed in the Gospel	xanthopoulos-ecclesiastical-history-book-01-chapter-30-sentence-022

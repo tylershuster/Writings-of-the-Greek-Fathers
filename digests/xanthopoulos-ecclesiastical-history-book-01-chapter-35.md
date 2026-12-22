@@ -4,7 +4,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-60 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+56 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -31,7 +31,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ἄριστον | 008 |
 | ἐξεργάζομαι | 008 |
 | νεαλής | 009 |
-| διακελεύομαι | 009 |
 | ἑστίασις | 009 |
 | νʹ | 012 |
 | ρʹ | 012 |
@@ -39,14 +38,11 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | τηλικοῦτος | 013 |
 | ἅπαξ | 015 |
 | ἀποπειράομαι | 015 |
-| τρισσός | 015 |
 | τριττός | 015 |
-| ἰάομαι | 015 |
 | ἄρνησις | 015 |
 | ποιμαίνω | 016 |
 | πρόβατον | 016 |
 | ὑπερίστημι | 018 |
-| σταυρός | 018 |
 | γηράω | 019 |
 | ζώννυμι | 019 |
 | ἐκτείνω | 019 |
@@ -71,7 +67,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 ## New forms
 
-84 forms of lemmas met in an earlier chapter are met here for the first time.
+86 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -126,6 +122,8 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | βουλόμενος | βούλομαι | 015 |
 | δῆλα | δῆλος | 015 |
 | ὁμολογίᾳ | ὁμολογία | 015 |
+| τρισσῇ | τρισσός | 015 |
+| ἰάσαιτο | ἰάομαι | 015 |
 | ὡμολόγει | ὁμολογέω | 016 |
 | ἤκουεν | ἀκούω | 016 |
 | παριστᾷν | παρίστημι | 016 |

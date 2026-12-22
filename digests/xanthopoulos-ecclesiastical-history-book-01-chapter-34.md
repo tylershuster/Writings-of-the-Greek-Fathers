@@ -4,7 +4,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-71 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+69 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -17,7 +17,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | ἐξαρκέω | 002 |
 | ἀνάξιος | 002 |
 | ὀλιγόπιστος | 002 |
-| παρατίθημι | 002 |
 | κατακρύπτω | 003 |
 | θεηγόρος | 004 |
 | διάλειμμα | 004 |
@@ -32,7 +31,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | ἐπιγινώσκω | 007 |
 | ὑπερῷον | 009 |
 | δεῖπνος | 009 |
-| φονευτής | 009 |
 | καταδύω | 009 |
 | ἡδέως | 009 |
 | καταγγέλλω | 009 |
@@ -82,7 +80,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 
 ## New forms
 
-138 forms of lemmas met in an earlier chapter are met here for the first time.
+132 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -98,6 +96,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | συντετμημένου | συντέμνω | 001 |
 | διδόντος | δίδωμι | 001 |
 | ποιούμενοι | ποιέω | 002 |
+| παραθεῖναι | παρατίθημι | 002 |
 | γινόμενος | γίνομαι | 004 |
 | τεράτων | τέρας | 004 |
 | εὐηγγελίζετο | εὐαγγελίζω | 004 |
@@ -115,6 +114,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | γνωρίζεται | γνωρίζω | 007 |
 | ἑσπέραν | ἑσπέρα | 007 |
 | κἀν | ἐν | 007 |
+| ἄρτου | ἄρτος | 007 |
 | μέσου | μέσος | 007 |
 | λιπόντες | λείπω | 008 |
 | μελλήσαντες | μέλλω | 008 |
@@ -139,13 +139,11 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | στὰς | ἵστημι | 013 |
 | γαλήνην | γαλήνη | 013 |
 | σύνηθες | συνήθης | 014 |
-| χεῖρας | χείρ | 015 |
 | θείαν | θεῖος | 015 |
 | ἀνεὶς | ἀνίημι | 015 |
 | ψηλαφᾷν | ψηλαφάω | 015 |
 | διελύετο | διαλύω | 015 |
 | βεβαίῳ | βέβαιος | 016 |
-| ἥλοις | ἧλος | 016 |
 | πνεῦμά | πνεῦμα | 016 |
 | σαρκὶ | σάρξ | 017 |
 | περικείμενος | περίκειμαι | 017 |
@@ -158,7 +156,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | λάβετε | λαμβάνω | 020 |
 | λέγω | λέγω | 020 |
 | χαρίζομαι | χαρίζομαι | 021 |
-| λύειν | λύω | 021 |
 | ᾧτινι | ὅστις | 021 |
 | γένοιτο | γίνομαι | 021 |
 | Γνῶναι | γινώσκω | 022 |
@@ -176,9 +173,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | τροφὴν | τροφή | 023 |
 | παρίτω | πάρειμι | 023 |
 | προὐτίθεσαν | προτίθημι | 024 |
-| μέλι | μέλι | 024 |
 | ἁπάντων | ἅπας | 025 |
-| χερσὶ | χείρ | 025 |
 | ἁψάμενος | ἅπτω | 025 |
 | ἤσθιε | ἐσθίω | 025 |
 | ἄπεγεύετο | ἀπογεύομαι | 025 |
@@ -201,12 +196,9 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | πόῤῥω | πόρρω | 032 |
 | ἰδίαις | ἴδιος | 032 |
 | ἐπαφώμενος | ἐπαφάω | 032 |
-| πλευρᾶς | πλευρά | 032 |
 | θήσας | τίθημι | 032 |
 | τάσφαλὲς | ἀσφαλής | 032 |
-| σχοίη | ἔχω | 032 |
 | ὀγδόη | ὄγδοος | 033 |
-| ἡμέρα | ἡμέρα | 033 |
 | συνηθροισμένων | συναθροίζω | 033 |
 | παραγίνεται | παραγίνομαι | 033 |
 | πνευματικῷ | πνευματικός | 034 |

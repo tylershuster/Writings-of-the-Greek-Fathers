@@ -4,7 +4,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-117 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+113 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -58,9 +58,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | ὀθνεῖος | 020 |
 | πάμμεγας | 020 |
 | σορός | 020 |
-| ἀπορρέω | 020 |
 | σθένος | 020 |
-| ἐκκυλίω | 020 |
 | κἄν | 021 |
 | διαλυμαίνομαι | 021 |
 | ζωηφόρος | 022 |
@@ -115,8 +113,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | βρῶσις | 029 |
 | κλείω | 029 |
 | συγκατάβασις | 030 |
-| πλευρά | 030 |
-| ἧλος | 030 |
 | τρῆσις | 030 |
 | ψηλαφάω | 030 |
 | ἰχθύς | 030 |
@@ -128,7 +124,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New forms
 
-109 forms of lemmas met in an earlier chapter are met here for the first time.
+110 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -149,9 +145,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | ταφή! | ταφή | 005 |
 | παρειλημμένων | παραλαμβάνω | 006 |
 | νεκρὸν | νεκρός | 006 |
-| δοκεῖν | δοκέω | 006 |
 | δραστικώτερυν | δραστικός | 006 |
-| εἰρημένων | λέγω | 006 |
 | προσγένοιντο | προσγίνομαι | 006 |
 | ταφὴ | ταφή | 007 |
 | ἐπισήμοις | ἐπίσημος | 007 |
@@ -163,7 +157,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | σωτήρια | σωτήριος | 009 |
 | οὐσίαν | οὐσία | 009 |
 | διελάβομεν | διαλαμβάνω | 009 |
-| ἀνῆκε | ἀνίημι | 010 |
 | κατιδεῖν | καθοράω | 010 |
 | ὑψηλῆς | ὑψηλός | 012 |
 | βασκάνοις | βάσκανος | 012 |
@@ -190,7 +183,9 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | οὖσα | εἰμί | 020 |
 | στόματι | στόμα | 020 |
 | ἐπιτεθεὶς | ἐπιτίθημι | 020 |
+| ἀποῤῥυεὶς | ἀπορρέω | 020 |
 | χειρὶ | χείρ | 020 |
+| ἐκκυλισθείς | ἐκκυλίω | 020 |
 | τουτονὶ | οὗτος | 022 |
 | ἄκρῳ | ἄκρος | 022 |
 | χείλους | χεῖλος | 022 |
@@ -206,11 +201,12 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | κινηθῆναι | κινέω | 022 |
 | τέχνης | τέχνη | 022 |
 | ἀνάγκῃ | ἀνάγκη | 022 |
-| πέτρα | πέτρα | 022 |
 | διαῤῥαγείη | διαρρήγνυμι | 022 |
 | ἀκριβῶς | ἀκριβής | 023 |
+| ἀποῤῥυέντος | ἀπορρέω | 024 |
 | μαρτυρουμένου | μαρτυρέω | 024 |
 | κομιζούσαις | κομίζω | 024 |
+| μαθηταῖς | μαθητής | 024 |
 | ἔκειτο | κεῖμαι | 024 |
 | προϊοῦσι | πρόειμι | 024 |
 | τεκμήρια | τεκμήριον | 025 |
@@ -237,6 +233,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | θυρῶν | θύρα | 029 |
 | εἰσιέναι | εἴσειμι | 029 |
 | ὁρώμενος | ὁράω | 030 |
+| ἥλων | ἧλος | 030 |
 | μετεῖχε | μετέχω | 030 |
 | μέλιτος | μέλι | 030 |
 | καινῆς | καινός | 030 |

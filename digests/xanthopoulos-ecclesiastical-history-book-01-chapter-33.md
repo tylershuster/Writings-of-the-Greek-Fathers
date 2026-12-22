@@ -4,19 +4,17 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-106 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+101 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | μυροφόρος | 000 |
 | ὁσάκις | 000 |
-| ἥσσων | 001 |
 | βεβαίωσις | 001 |
 | θῆλυς | 003 |
 | ἐλεύθερος | 003 |
 | παραδεκτέος | 005 |
 | εὐαγγελικός | 005 |
-| ζωγρέω | 005 |
 | σαγήνη | 005 |
 | δευτερεῖα | 005 |
 | χρεία | 006 |
@@ -52,7 +50,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ὑπερκάθημαι | 020 |
 | ἐκπλήσσω | 020 |
 | ἐγκελεύομαι | 020 |
-| ταχύς | 020 |
 | μύστης | 020 |
 | ὄπισθεν | 021 |
 | προσυπαντάω | 021 |
@@ -68,7 +65,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | μνημεῖον | 026 |
 | ὅπη | 026 |
 | ἀφικνέομαι | 027 |
-| ἔνδον | 028 |
 | ἀπόδημος | 030 |
 | φωτοφανής | 031 |
 | παρακάθημαι | 031 |
@@ -109,7 +105,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | λῆρος | 051 |
 | φήμη | 052 |
 | πτερόν | 052 |
-| συνέδριον | 052 |
 | ὑφαίνω | 052 |
 | ἀργύριον | 052 |
 | ὕπνος | 052 |
@@ -117,10 +112,11 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 
 ## New forms
 
-164 forms of lemmas met in an earlier chapter are met here for the first time.
+165 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
+| ἧττον | ἥσσων | 001 |
 | μαρτυρία | μαρτυρία | 001 |
 | Πισταὶ | πιστός | 002 |
 | αὗται | οὗτος | 002 |
@@ -131,6 +127,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ἔδοξαν | δοκέω | 005 |
 | πιστοὶ | πιστός | 005 |
 | κόσμος | κόσμος | 005 |
+| ἐζωγρήθη | ζωγρέω | 005 |
 | πίστιν | πίστις | 005 |
 | φέροντες | φέρω | 005 |
 | γυναῖκες | γυνή | 006 |
@@ -167,7 +164,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | δεξιαὶ | δεξιός | 013 |
 | καθορώμεναι | καθοράω | 013 |
 | διδασκάλου | διδάσκαλος | 014 |
-| φόβῳ | φόβος | 014 |
 | Σάββατον | σάββατον | 014 |
 | δηλοῦν | δηλόω | 015 |
 | Σάββατα | σάββατον | 015 |
@@ -190,9 +186,9 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | διαπεσόντα | διαπίπτω | 020 |
 | ἀστραπῇ | ἀστραπή | 020 |
 | ὄψεις | ὄψις | 020 |
+| θᾶττον | ταχύς | 020 |
 | ἀνατρεχούσαις | ἀνατρέχω | 021 |
 | Χαίρετε | χαίρω | 021 |
-| Πέτρῳ | Πέτρος | 021 |
 | ποδῶν | πούς | 021 |
 | ἥκειν | ἥκω | 021 |
 | Γαλιλαίαν | Γαλιλαία | 021 |
@@ -241,6 +237,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | τοὐπίσω | ὀπίσω | 035 |
 | θεωρεῖ | θεωρέω | 036 |
 | ἑστῶτα | ἵστημι | 036 |
+| ἀφῆκε | ἀφίημι | 037 |
 | φωνὰς | φωνή | 037 |
 | λέγουσα | λέγω | 037 |
 | λέγε | λέγω | 037 |
@@ -271,12 +268,11 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ὑποστρέψασαι | ὑποστρέφω | 050 |
 | θερμοτάτῃ | θερμός | 050 |
 | ὁραθέντα | ὁράω | 050 |
-| λοιποῖς | λοιπός | 050 |
 | ἡγούμενοι | ἡγέομαι | 051 |
 | πιστεύειν | πιστεύω | 051 |
 | διατρεχούσης | διατρέχω | 052 |
 | ἀρχιερεῖς | ἀρχιερεύς | 052 |
-| στρατιωτῶν | στρατιώτης | 052 |
+| συνεδρίου | συνέδριον | 052 |
 | δεξιὰς | δεξιός | 052 |
 | διαφθείραντες | διαφθείρω | 052 |
 | πείθειν | πείθω | 052 |

@@ -1282,3 +1282,12 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - ὁ χρυσοῦς τὴν γλῶτταν (011) is John Chrysostom, rendered «him of the golden tongue»; Chrysostom is named in the note only.
 - No scripture is quoted word for word; the allusions are translated literally, with notes.
 - Names: Ἐδέμ is entered.
+
+## 2026-12-21 — n364–n366 (chapter 30, sentences 000–051)
+
+- Chapter 30 opens at 720A at the head of the Greek on n364, fills the Greek column of n365, 721A–D, and ends at 724A in the first three lines of n366. The Greek stands in the right column of n364 (720) and n366 (724) and the left column of n365 (721). Margin letters, from the gutter fragments of the column crops: on n364, B at «γὰρ, καὶ τὸν χιλίαρχον», C at «πέρας αἴσιον σχοίη», D at «πραΰτητί ἐπεστόμιζε»; on n365, B between «ἐπ᾽ αὐτὸν, εἴ» and «τι καὶ βούλοιντο», C at «σταυρὸς κατεπήγνυτο», D at «τῶν τις στρατιωτῶν».
+- Kept as the plate clearly prints them, each with a textual note: κῷ for τῷ (001), ᾐρημένας (011), ἀλλ᾽ ἄττα (016), προύκάθητο and περιεκύκλοτν for περιεκύκλουν (017), πραΰτητί (018), διάπεμπομένης and πῆ (022), τά (023), προύβρλετο for προὐβάλετο (026), καντεῦθεν (029), πέριστέψαντες (031), βυσιλεὺς for βασιλεὺς (032), τὴι for τὴν and ἐπεκρότοφν for ἐπεκρότουν (033), Προφήνευσον for Προφήτευσον (034), ἀνήρτᾶτο and ἐπείρετὸ (037), ληστῶν beside λῃστὰς (040), φιλούμανος for φιλούμενος (049).
+- The attested form is given where an accent or letter is lost, broken or blotted, with a note: Πιλάτῳ (025), ἀμφιασάμενοι (031), προσάγουσιν (043), παρῆν (049), ἅμα (050).
+- Corrected from the plate: ἁρπαγαῖς (002), συμμαχεῖν (011), ἄν (012), ἠγμένος (013), ὁρκίζεται (014), πρωΐας διαυγαζούσης for πρωΐας δ᾽ αὐγαζούσης (016), ἥλοις (037), λῃστὰς (038), ἅπαντα (042), ἀπῃώρητο (046). A final acute before a comma is the grave on the plate, as elsewhere in Migne.
+- King James wording is used at 032 (Matthew 27:29), 034 (Matthew 26:68) and 042 (John 19:28), which the plate marks by spaced type and which are word for word; the other scripture is paraphrased and translated literally.
+- Names: Καϊάφας, Ἰσκαριώτης, Μάλχος, Ἄννας and Πρόκλη are entered. Herod at 024 is Antipas, and Ἰούδας is Judas Iscariot; both are added to their rows.

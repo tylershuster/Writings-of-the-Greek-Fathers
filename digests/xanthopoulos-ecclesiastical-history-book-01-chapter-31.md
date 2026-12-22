@@ -4,7 +4,7 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-68 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+65 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -24,14 +24,11 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | ἀποσβέννυμι | 005 |
 | ἀναλάμπω | 005 |
 | σείω | 006 |
-| πέτρα | 007 |
-| ῥήγνυμι | 007 |
 | σχίζω | 008 |
 | καταπέτασμα | 008 |
 | διαρρήγνυμι | 009 |
 | ἅλλομαι | 009 |
 | ἐμφανής | 009 |
-| παράδεισος | 010 |
 | ὁδοιπορία | 010 |
 | αὐθημερόν | 011 |
 | αὐθωρόν | 011 |
@@ -79,11 +76,10 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 
 ## New forms
 
-62 forms of lemmas met in an earlier chapter are met here for the first time.
+61 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
-| παθῶν | πάθος | 000 |
 | θεανθρώπῳ | θεάνθρωπος | 000 |
 | προσήκει | προσήκω | 000 |
 | λογίζεσθαι | λογίζομαι | 000 |
@@ -99,6 +95,8 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | ὥρας | ὥρα | 004 |
 | ἥλιος | ἥλιος | 005 |
 | ἐκλείπων | ἐκλείπω | 005 |
+| πέτραι | πέτρα | 007 |
+| ῥηγνύμεται | ῥήγνυμι | 007 |
 | ναοῦ | ναός | 008 |
 | μνήματά | μνῆμα | 009 |
 | νεκροὶ | νεκρός | 009 |
@@ -114,7 +112,6 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | ψυχαῖς | ψυχή | 010 |
 | ὁδηγὸς | ὁδηγός | 010 |
 | ἐχρημάτιζε | χρηματίζω | 010 |
-| ἡγεμὼν | ἡγεμών | 010 |
 | λῃστῇ | λῃστής | 010 |
 | χρυσῷ | χρυσοῦς | 011 |
 | γλῶτταν | γλῶσσα | 011 |
@@ -126,16 +123,15 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | ἀξίους | ἄξιος | 013 |
 | ἐξαγαγών | ἐξάγω | 013 |
 | ἀγγελικῶν | ἀγγελικός | 013 |
+| παραδείσου | παράδεισος | 013 |
 | ῥοπῇ | ῥοπή | 013 |
 | οὐρανοῖς | οὐρανός | 014 |
 | ἀξίοις | ἄξιος | 014 |
 | κλήρων | κλῆρος | 014 |
 | γυμνῇ | γυμνός | 015 |
 | γυμναῖς | γυμνός | 015 |
-| τρόπον | τρόπος | 015 |
 | ἑσπέραο | ἑσπέρα | 015 |
 | ἀνάστασιθ | ἀνάστασις | 015 |
-| ἡμέραν | ἡμέρα | 016 |
 | βαθέος | βαθύς | 016 |
 | μετέωρα | μετέωρος | 016 |
 | ὀρέων | ὄρος | 016 |

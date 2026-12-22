@@ -4,7 +4,7 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-35 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+34 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -42,11 +42,10 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 | ὑπερουράνιος | 007 |
 | ἀχειροποίητος | 007 |
 | φαιδρῶς | 007 |
-| εἰσελαύνω | 007 |
 
 ## New forms
 
-53 forms of lemmas met in an earlier chapter are met here for the first time.
+52 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -65,7 +64,6 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 | ἐπιδημεῖ | ἐπιδημέω | 001 |
 | πεμπόμενον | πέμπω | 001 |
 | ἔτυχε | τυγχάνω | 002 |
-| Σωτῆρι | Σωτήρ | 002 |
 | πεπρᾶχθαι | πράσσω | 002 |
 | ὑπερβαίνῃ | ὑπερβαίνω | 002 |
 | τολμῶντι | τολμάω | 003 |
@@ -85,7 +83,6 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 | φθορᾶς | φθορά | 003 |
 | ἀναλόγῳ | ἀνάλογος | 003 |
 | ᾅδην | ᾅδης | 003 |
-| νεκρώσεως | νέκρωσις | 003 |
 | τῳ | τις | 004 |
 | φίλον | φίλος | 004 |
 | ἐνεργουμένην | ἐνεργέω | 004 |
@@ -102,6 +99,7 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 | ἐχαρίζετο | χαρίζομαι | 006 |
 | πλάσματι | πλάσμα | 007 |
 | ἱερώτερον | ἱερός | 007 |
+| εἰσελαύνων | εἰσελαύνω | 007 |
 | ἀναλαμβάνεται | ἀναλαμβάνω | 007 |
 
 ## Constructions met
