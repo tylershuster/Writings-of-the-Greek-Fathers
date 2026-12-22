@@ -4,7 +4,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-97 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+95 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -43,7 +43,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | κυριακή | 017 |
 | μυρίζω | 019 |
 | ἑωθινός | 019 |
-| δάκρυον | 019 |
 | ἄλγος | 019 |
 | ἀκέομαι | 019 |
 | μακράν | 020 |
@@ -80,7 +79,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | μετατίθημι | 037 |
 | βαστάζω | 037 |
 | ἄνοια | 038 |
-| ἀπιστία | 038 |
 | διορθόω | 038 |
 | γλυκύς | 039 |
 | περιχάρεια | 039 |
@@ -108,7 +106,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 
 ## New forms
 
-166 forms of lemmas met in an earlier chapter are met here for the first time.
+162 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -167,10 +165,8 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | καλεῖν | καλέω | 016 |
 | ἑβδομάδος | ἑβδομάς | 016 |
 | περίοδον | περίοδος | 016 |
-| ἄλλη | ἄλλος | 017 |
 | Θεοτόκον | Θεοτόκος | 018 |
 | ἱεραὶ | ἱερός | 018 |
-| ἐκδεδώκασιν | ἐκδίδωμι | 018 |
 | θερμότεραι | θερμός | 019 |
 | περιπαθέστεραι | περιπαθής | 019 |
 | εὐτρεπίσασαι | εὐτρεπίζω | 019 |
@@ -182,7 +178,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ἀστραπῇ | ἀστραπή | 020 |
 | ὄψεις | ὄψις | 020 |
 | θᾶττον | ταχύς | 020 |
-| εὐαγγελίσασθαι | εὐαγγελίζω | 020 |
 | ἀνατρεχούσαις | ἀνατρέχω | 021 |
 | Χαίρετε | χαίρω | 021 |
 | ἥκειν | ἥκω | 021 |
@@ -210,7 +205,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | κείμενα | κεῖμαι | 028 |
 | ὀθόνια | ὀθόνιον | 028 |
 | κατιδόντας | καθοράω | 028 |
-| πιστεῦσαι | πιστεύω | 028 |
 | ἀναστάντος | ἀνίστημι | 028 |
 | φωνῶν | φωνή | 028 |
 | φόβον | φόβος | 029 |
@@ -221,7 +215,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ἄγγελοι | ἄγγελος | 031 |
 | ἅτερος | ἕτερος | 031 |
 | ὅτου | ὅστις | 031 |
-| ἐκείνῃ | ἐκεῖνος | 031 |
 | διεπυνθάνοντο | διαπυνθάνομαι | 031 |
 | τέθειται | τίθημι | 032 |
 | προβαλέσθαι | προβάλλω | 032 |
@@ -237,6 +230,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | λέγουσα | λέγω | 037 |
 | λέγε | λέγω | 037 |
 | ἀρῶ | αἴρω | 037 |
+| ἀπιστίαν | ἀπιστία | 038 |
 | συνήθους | συνήθης | 039 |
 | αἰσθήσει | αἴσθησις | 039 |
 | γεγενημήνην | γίνομαι | 039 |

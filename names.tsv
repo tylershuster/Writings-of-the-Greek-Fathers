@@ -209,7 +209,7 @@ greek	english	exception	identification	first_occurrence
 Ῥώμη	Rome		the city	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-029
 Ἰωνάθης	Jonathan		the brother and successor of Judas	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
 Τρύφων	Tryphon		the governor and usurper	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
-Σίμων	Simon		the son of Mattathias, called Thasi; Simon Peter the apostle (chapters 34 and 35); Simon the high priest, son of Camethus (chapter 29)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
+Σίμων	Simon		the son of Mattathias, called Thasi; Simon Peter the apostle (chapters 34 and 35); Simon the high priest, son of Camethus (chapter 29); Simon the leper of Bethany (chapter 27)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
 Κενδεβαῖος	Cendebeus		the general of the king	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
 Ὑρκανός	Hyrcanus		the name of John Hyrcanus; the plate prints Ὑρκαν- with kappa, the older spelling Ὑρχαν- also occurs	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-036
 Ἀριστόβουλος	Aristobulus		Aristobulus; the elder son, the first to put on the diadem	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-040
@@ -263,11 +263,11 @@ greek	english	exception	identification	first_occurrence
 Ἀραδία	Aradia		the place in S094; the other printing has the attested Ἀραβία (n329 flag 206); the plate prints Ἀραδίας	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-094
 Ἰώσηπος	Josephus	english-usage	Flavius Josephus, the Jewish historian; the Greek form is shared with Joseph, the brother of Herod (chapter 6)	xanthopoulos-ecclesiastical-history-book-01-chapter-39-sentence-000
 Πιλᾶτος	Pilate	biblical	Pontius Pilate, prefect of Judaea	xanthopoulos-ecclesiastical-history-book-01-chapter-39-sentence-008
-Λάζαρος	Lazarus	biblical	Lazarus of Bethany, raised on the fourth day (John 11)	xanthopoulos-ecclesiastical-history-book-01-chapter-37-sentence-005
+Λάζαρος	Lazarus	biblical	Lazarus of Bethany, raised on the fourth day (John 11)	xanthopoulos-ecclesiastical-history-book-01-chapter-27-sentence-008
 Ματθαῖος	Matthew	biblical	the evangelist	xanthopoulos-ecclesiastical-history-book-01-chapter-36-sentence-001
-Βηθανία	Bethany	biblical	the village on the Mount of Olives	xanthopoulos-ecclesiastical-history-book-01-chapter-36-sentence-004
+Βηθανία	Bethany	biblical	the village on the Mount of Olives	xanthopoulos-ecclesiastical-history-book-01-chapter-27-sentence-000
 Λουκᾶς	Luke	biblical	the evangelist	xanthopoulos-ecclesiastical-history-book-01-chapter-36-sentence-011
-Μαρία	Mary	biblical	the mother of Jesus; the Semitic form Μαριάμ in 7-005; Mary Magdalene, Mary the daughter of Joseph and Mary the mother of James and Joses (chapter 33)	xanthopoulos-ecclesiastical-history-book-01-chapter-07-sentence-001
+Μαρία	Mary	biblical	the mother of Jesus; the Semitic form Μαριάμ in 7-005; Mary Magdalene, Mary the daughter of Joseph and Mary the mother of James and Joses (chapter 33); Mary the sister of Lazarus (chapter 27)	xanthopoulos-ecclesiastical-history-book-01-chapter-07-sentence-001
 Θωμᾶς	Thomas	biblical	the apostle, called Didymus	xanthopoulos-ecclesiastical-history-book-01-chapter-35-sentence-000
 Ναθαναήλ	Nathanael	biblical	the disciple of Cana (John 21:2)	xanthopoulos-ecclesiastical-history-book-01-chapter-35-sentence-000
 Τιβεριάς	Tiberias	biblical	the sea of Tiberias, the lake of Galilee	xanthopoulos-ecclesiastical-history-book-01-chapter-35-sentence-000
@@ -344,5 +344,6 @@ greek	english	exception	identification	first_occurrence
 Φαβί	Phabi		father of the high priest Ishmael; indeclinable	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-006
 Ἐλεάζαρος	Eleazar		high priest, son of Ananus	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-008
 Κάμεθος	Camethus		father of the high priest Simon	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-009
-Σιών	Zion	biblical	the hill of Jerusalem, where John the Evangelist is said to have had his house	xanthopoulos-ecclesiastical-history-book-01-chapter-28-sentence-002
+Σιών	Zion	biblical	the hill of Jerusalem, where John the Evangelist is said to have had his house	xanthopoulos-ecclesiastical-history-book-01-chapter-27-sentence-005
 Γεθσημανή	Gethsemane	biblical	the place of the prayer before the Passion	xanthopoulos-ecclesiastical-history-book-01-chapter-28-sentence-013
+Σατανᾶς	Satan	biblical	the devil	xanthopoulos-ecclesiastical-history-book-01-chapter-27-sentence-004

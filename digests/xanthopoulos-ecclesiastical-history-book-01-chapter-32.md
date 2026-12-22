@@ -4,7 +4,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-110 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+108 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -81,8 +81,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | ἐπαφίημι | 023 |
 | μετακινέω | 024 |
 | ἀψοφητί | 024 |
-| μύρον | 024 |
-| ἔνθα | 024 |
 | προφανής | 024 |
 | καταδείκνυμι | 024 |
 | ἔκδηλος | 025 |
@@ -121,7 +119,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New forms
 
-114 forms of lemmas met in an earlier chapter are met here for the first time.
+115 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -155,6 +153,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | ζωοποιὰ | ζωοποιός | 009 |
 | σωτήρια | σωτήριος | 009 |
 | οὐσίαν | οὐσία | 009 |
+| ἁμαρτίας | ἁμαρτία | 009 |
 | διελάβομεν | διαλαμβάνω | 009 |
 | ζωοποιὸν | ζωοποιός | 010 |
 | κατιδεῖν | καθοράω | 010 |
@@ -206,8 +205,8 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | ἀκριβῶς | ἀκριβής | 023 |
 | ἀποῤῥυέντος | ἀπορρέω | 024 |
 | μαρτυρουμένου | μαρτυρέω | 024 |
+| μύρα | μύρον | 024 |
 | κομιζούσαις | κομίζω | 024 |
-| μαθηταῖς | μαθητής | 024 |
 | ἔκειτο | κεῖμαι | 024 |
 | προϊοῦσι | πρόειμι | 024 |
 | τεκμήρια | τεκμήριον | 025 |

@@ -4,7 +4,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-151 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+142 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -51,8 +51,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | λεγεών | 011 |
 | οὗ | 011 |
 | ἀναβάλλω | 012 |
-| διορίζω | 012 |
-| αἴσιος | 012 |
 | ἱεραρχέω | 013 |
 | ὁρκίζω | 014 |
 | ῥήγνυμι | 015 |
@@ -62,7 +60,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ῥάπισμα | 016 |
 | ἐμπτυσμός | 016 |
 | ἐμπαροινέω | 016 |
-| πρωΐα | 016 |
 | διαυγάζω | 016 |
 | πεδάω | 016 |
 | προκάθημαι | 017 |
@@ -74,7 +71,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | πικρός | 019 |
 | ἀπάνθρωπος | 019 |
 | ὑλακή | 019 |
-| αἴτιος | 019 |
 | ἀπόκρισις | 020 |
 | κραυγή | 021 |
 | ἐξακούω | 021 |
@@ -94,7 +90,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | φιλαρχέω | 029 |
 | ἀρεστός | 029 |
 | ἥσσων | 029 |
-| φραγγέλλιον | 029 |
 | τράχηλος | 029 |
 | ἐξάπτω | 029 |
 | πραιτώριον | 030 |
@@ -113,14 +108,12 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | κλίνω | 032 |
 | διατωθάζω | 032 |
 | παίω | 033 |
-| ἐπικροτέω | 033 |
 | ῥαπίζω | 034 |
 | σιαγών | 034 |
 | γέλως | 034 |
 | μυκτήρ | 034 |
 | ὦμος | 035 |
 | διακελεύομαι | 035 |
-| πύλη | 036 |
 | κρανίον | 037 |
 | ἀναρτάω | 037 |
 | ἧλος | 037 |
@@ -131,9 +124,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | καταδίκη | 039 |
 | τρισσός | 039 |
 | κατάδικος | 040 |
-| παράδεισος | 040 |
 | ἔνδον | 040 |
-| εἰσελαύνω | 040 |
 | διψάω | 042 |
 | ἐπιλέγω | 042 |
 | ταχύς | 043 |
@@ -162,7 +153,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 
 ## New forms
 
-145 forms of lemmas met in an earlier chapter are met here for the first time.
+146 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -184,7 +175,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | χαῖρον | χαίρω | 002 |
 | ἁπτόμενοι | ἅπτω | 003 |
 | χερσί | χείρ | 003 |
-| ἀπηλλάττετο | ἀπαλλάσσω | 004 |
 | σχεθεὶς | ἔχω | 005 |
 | ἤγετο | ἄγω | 005 |
 | δυσχεραίνων | δυσχεραίνω | 005 |
@@ -198,7 +188,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | θέλοι | θέλω | 011 |
 | συμμαχεῖν | συμμαχέω | 011 |
 | ᾐρημένας | αἱρέω | 011 |
-| Γραφαῖς | γραφή | 012 |
 | σχοίη | ἔχω | 012 |
 | ἠγμένος | ἄγω | 013 |
 | λαχόντα | λαγχάνω | 013 |
@@ -215,6 +204,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | πρόσωπον | πρόσωπον | 016 |
 | ἀλλ᾽ | ἄλλος | 016 |
 | ἄττα | τις | 016 |
+| πρωΐας | πρωΐα | 016 |
 | χεῖρας | χείρ | 016 |
 | ἄγουσιν | ἄγω | 016 |
 | ἡμέρα | ἡμέρα | 017 |
@@ -252,8 +242,10 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | καντεῦθεν | ἐντεῦθεν | 029 |
 | ἡγεμονίας | ἡγεμονία | 029 |
 | δοκεῖν | δοκέω | 029 |
+| φραγγέλλιον | φραγγέλλιον | 029 |
 | μιαιφόνοις | μιαιφόνος | 029 |
 | ἀνῆκε | ἀνίημι | 029 |
+| ὄχλου | ὄχλος | 030 |
 | βούλοιντο | βούλομαι | 030 |
 | δρᾷν | δράω | 030 |
 | εἰληφότος | λαμβάνω | 030 |
@@ -263,16 +255,16 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ἀφωσίουν | ἀφοσιόω | 032 |
 | βυσιλεὺς | βασιλεύς | 032 |
 | τὴι | ὁ | 033 |
-| Εἰσὶ | εἰμί | 034 |
+| ἐπεκρότοφν | ἐπικροτέω | 033 |
 | παραζευγνύοντες | παραζεύγνυμι | 034 |
 | ἐπυνθάνοντο | πυνθάνομαι | 034 |
 | Προφήνευσον | προφητεύω | 034 |
 | Χριστὲ | Χριστός | 034 |
 | τίς | τίς | 034 |
-| ἰδίοις | ἴδιος | 035 |
 | ἱματίοις | ἱμάτιον | 035 |
 | σταυρὸν | σταυρός | 035 |
 | αἴρειν | αἴρω | 035 |
+| πύλης | πύλη | 036 |
 | ἐξήγετο | ἐξάγω | 036 |
 | μιαιφόνοι | μιαιφόνος | 037 |
 | κατέλαβον | καταλαμβάνω | 037 |

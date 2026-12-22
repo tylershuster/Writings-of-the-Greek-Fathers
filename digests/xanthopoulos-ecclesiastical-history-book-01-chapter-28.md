@@ -4,7 +4,7 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-58 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+57 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -14,7 +14,6 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | κτῆσις | 002 |
 | ἀπεμπολάω | 002 |
 | Ἄννας | 002 |
-| Σιών | 002 |
 | κτάομαι | 002 |
 | δεῖνα | 003 |
 | ἄζυμος | 003 |
@@ -69,7 +68,7 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 
 ## New forms
 
-74 forms of lemmas met in an earlier chapter are met here for the first time.
+73 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -86,8 +85,8 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | λογίοις | λόγιον | 002 |
 | παρίστησιν | παρίστημι | 002 |
 | περιοχῇ | περιοχή | 002 |
+| μαθηταὶ | μαθητής | 003 |
 | πρὶν | πρίν | 003 |
-| ἡμέραν | ἡμέρα | 003 |
 | ὥριστο | ὁρίζω | 003 |
 | δέον | δεῖ | 004 |
 | ὂν | εἰμί | 004 |
@@ -102,20 +101,19 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | γλῶτταν | γλῶσσα | 006 |
 | πιστούμενος | πιστόω | 006 |
 | ἄλογον | ἄλογος | 006 |
-| πάντως | πᾶς | 006 |
+| μαθητῶν | μαθητής | 006 |
 | φαγεῖν | ἐσθίω | 006 |
 | μυστικῷ | μυστικός | 007 |
 | ἀνακλιθέντα | ἀνακλίνω | 007 |
 | διαλιπόντα | διαλείπω | 007 |
 | οἷάπερ | οἷος | 007 |
-| ἴσως | ἴσος | 007 |
 | διακονίαν | διακονία | 007 |
 | καθεστηκότα | καθίστημι | 007 |
 | ἐκκαθαίρειν | ἐκκαθαίρω | 007 |
 | σομβολικῶς | συμβολικός | 007 |
 | ἔθνη | ἔθνος | 008 |
 | ὑπαινισσόμενον | ὑπαινίσσομαι | 009 |
-| ποδῶν | πούς | 009 |
+| εὐαγγελιζομένων | εὐαγγελίζω | 009 |
 | εἶτ᾽ | εἶτα | 010 |
 | μυστικὴν | μυστικός | 010 |
 | παραδοῦναι | παραδίδωμι | 010 |

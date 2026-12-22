@@ -4,17 +4,15 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-63 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+59 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
-| ᾅδης | 000 |
 | πότε | 000 |
 | θνῄσκω | 002 |
 | ξύλον | 002 |
 | ὁμολογουμένως | 002 |
 | ἠκριβωμένως | 002 |
-| θεότης | 002 |
 | σκότος | 004 |
 | ψηλαφητός | 004 |
 | ἔνατος | 004 |
@@ -22,7 +20,6 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | κτίζω | 005 |
 | συμπάσχω | 005 |
 | ἀποσβέννυμι | 005 |
-| ἀναλάμπω | 005 |
 | σείω | 006 |
 | σχίζω | 008 |
 | καταπέτασμα | 008 |
@@ -43,7 +40,6 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | κευθμών | 013 |
 | συντρίβω | 013 |
 | πρωτοστάτης | 013 |
-| θεαρχία | 013 |
 | αὐγή | 013 |
 | παράταξις | 013 |
 | ἄχρονος | 013 |
@@ -74,13 +70,14 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 
 ## New forms
 
-62 forms of lemmas met in an earlier chapter are met here for the first time.
+66 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | θεανθρώπῳ | θεάνθρωπος | 000 |
 | προσήκει | προσήκω | 000 |
 | λογίζεσθαι | λογίζομαι | 000 |
+| ᾅδῃ | ᾅδης | 000 |
 | ἠλευθέρωσεν | ἐλευθερόω | 000 |
 | πάθη | πάθος | 001 |
 | ἀνθρώπῳ | ἄνθρωπος | 001 |
@@ -89,10 +86,12 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | σε | τε | 002 |
 | καθαίρεσιν | καθαίρεσις | 002 |
 | γεγονότα | γίνομαι | 002 |
+| θεότητα | θεότης | 002 |
 | ςʹ | ἕκτος | 004 |
 | ὥρας | ὥρα | 004 |
 | ἥλιος | ἥλιος | 005 |
 | ἐκλείπων | ἐκλείπω | 005 |
+| ἀναλαμπόμενος | ἀναλάμπω | 005 |
 | πέτραι | πέτρα | 007 |
 | ῥηγνύμεται | ῥήγνυμι | 007 |
 | ναοῦ | ναός | 008 |
@@ -110,6 +109,7 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | ψυχαῖς | ψυχή | 010 |
 | ὁδηγὸς | ὁδηγός | 010 |
 | ἐχρημάτιζε | χρηματίζω | 010 |
+| φωτὸς | φῶς | 010 |
 | λῃστῇ | λῃστής | 010 |
 | χρυσῷ | χρυσοῦς | 011 |
 | σως | πως | 012 |
@@ -117,9 +117,9 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | ἐπαγομένην | ἐπάγω | 012 |
 | φάναι | φημί | 013 |
 | τάχει | τάχος | 013 |
-| ἀξίους | ἄξιος | 013 |
 | ἐξαγαγών | ἐξάγω | 013 |
 | ἀγγελικῶν | ἀγγελικός | 013 |
+| φωτὶ | φῶς | 013 |
 | παραδείσου | παράδεισος | 013 |
 | ῥοπῇ | ῥοπή | 013 |
 | οὐρανοῖς | οὐρανός | 014 |

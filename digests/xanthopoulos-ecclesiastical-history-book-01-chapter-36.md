@@ -4,15 +4,13 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-30 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+27 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
-| ἐλαία | 000 |
 | βεβαιόω | 002 |
 | φοιτάω | 003 |
 | συντέλεια | 003 |
-| Βηθανία | 004 |
 | πανοπλία | 005 |
 | ἀποστολή | 006 |
 | ἀνέρχομαι | 007 |
@@ -29,7 +27,6 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | οὕτω | 009 |
 | λαμπρότης | 009 |
 | ἄσμενος | 010 |
-| εὐχή | 011 |
 | κατάλογος | 012 |
 | ἀπαριθμέω | 012 |
 | προσκαρτερέω | 012 |
@@ -41,7 +38,7 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 
 ## New forms
 
-46 forms of lemmas met in an earlier chapter are met here for the first time.
+47 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -60,12 +57,12 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | ἐντολάς | ἐντολή | 003 |
 | φυλάττειν | φυλάσσω | 003 |
 | πάσας | πᾶς | 003 |
+| Βηθανίας | Βηθανία | 004 |
 | ὄρος | ὄρος | 004 |
 | ὑπισχνεῖται | ὑπισχνέομαι | 005 |
 | ἐνδύσωνται | ἐνδύω | 005 |
 | ἐξαισίας | ἐξαίσιος | 006 |
 | ὑπαγορεύσας | ὑπαγορεύω | 006 |
-| εὐλογίας | εὐλογία | 006 |
 | βλεπόντων | βλέπω | 006 |
 | ἀναφέρεται | ἀναφέρω | 006 |
 | φωτοειδοῦς | φωτοειδής | 006 |
@@ -80,6 +77,7 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | περιφανοῦς | περιφανής | 009 |
 | ὑπερῴῳ | ὑπερῷον | 010 |
 | ἐκδεχόμενοι | ἐκδέχομαι | 010 |
+| Εὐχὴ | εὐχή | 011 |
 | διατριβὴ | διατριβή | 011 |
 | Λουκᾷ | Λουκᾶς | 011 |
 | ἐπάγει | ἐπάγω | 012 |

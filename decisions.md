@@ -1310,3 +1310,14 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Corrected from the plate: σῶμα (007), παρεγγυησάμενος (011), Οὑτωσὶ and ἀκραιφνῆ (012), παρῃτεῖτο (014), βουλητὸν (015), ῥᾴθυμοί (016).
 - King James wording is used at 013 for John 15:26, which is word for word; the other scripture is paraphrased and translated literally. Lang's bracketed 'Filioque' has nothing in the Greek and is recorded in a note.
 - Names: Σιών and Γεθσημανή are entered.
+
+## 2026-12-21 — n360–n361 (chapter 27, sentences 000–035)
+
+- Chapter 27 opens at 712A in the right column of n360, below the last words of chapter 26, and ends at 713D in the left column of n361. The Greek column of n361 is followed by the end of Lang's Latin across the page. Margin letters, from the gutter fragments of the column crops: on n360, B at the third line of the heading, C between «κηρῦξαι τὴν ἄφεσιν» and «τὸν νοῦν», D at «κηρύγματος, καὶ αὖθις»; on n361, B between «κατ᾽ αὐτοῦ φθόνον» and «καὶ τὴν λυσσώδη», C at «ἐν τῷ αὐτῷ ἑωρᾶτο». D is not in the crop; it falls within sentence 035.
+- Kept as the plate clearly prints them, each with a textual note: πόρτης for πόρνης (000), τχοφῆς for τροφῆς (009), παλινζωΐα for παλινζωΐᾳ (010), κλάγους for κλάδους (018), θέλησίς (029).
+- The attested form is given where a mark is lost, broken, stray or wrongly set, with a note: τῶν (000), θανάτῳ (003), τοῦτο (004), ἁπτόμενος (009), τοὺς (023), Ἐπεὶ and δὲ (026).
+- The mark after αὖθις (025) looks like a period. A comma is given, because a small letter follows and the sentence runs on. The marks over ἣ (013) are run together and are read from the sense.
+- Corrected from the plate: Διά (004), τοῦ for τῷ (011), ἁλύσεως (013), ἐξᾴδουσα (016), ὑπέῤῥιπτον (018), ποιούμενοι (022), παρῆν and γενομένῃ (026), ἁπάσης and διατακείσης (027), Ὃ (028), ᾘνίττετο and συκῆ (034).
+- King James wording is used at 020 and 021 for Matthew 21:9 and Brenton's at 021 for Psalm 117:27 (118:27); the plate marks them by spaced type and they are word for word. Isaiah 61:2-3 at 005 is fitted into the sentence and is translated literally.
+- ἐνέργεια is rendered 'operation', θέλησις 'will', ὑπόστασις 'hypostasis' and ἀνθρωπότης 'humanity' (025, 029–033).
+- Names: Σατανᾶς is entered. Σίμων at 008 is Simon the leper and Μαρία at 010 is the sister of Lazarus; both are added to their rows.

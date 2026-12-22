@@ -4,7 +4,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-68 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+67 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -23,7 +23,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | ἄνευ | 004 |
 | οἷόσπερ | 005 |
 | ζέω | 006 |
-| ὄλισθος | 006 |
 | ὑπερβαλλόντως | 006 |
 | συγκατακλίνω | 007 |
 | κλάσις | 007 |
@@ -79,7 +78,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 
 ## New forms
 
-130 forms of lemmas met in an earlier chapter are met here for the first time.
+127 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -94,7 +93,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | θεοπρεποῦς | θεοπρεπής | 001 |
 | συντετμημένου | συντέμνω | 001 |
 | διδόντος | δίδωμι | 001 |
-| ποιούμενοι | ποιέω | 002 |
 | παραθεῖναι | παρατίθημι | 002 |
 | γινόμενος | γίνομαι | 004 |
 | τεράτων | τέρας | 004 |
@@ -103,6 +101,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | ἐκκαιομέναις | ἐκκαίω | 005 |
 | ὀπτάνεται | ὀπτάνομαι | 005 |
 | διδάσκαλον | διδάσκαλος | 006 |
+| ὀλίσθῳ | ὄλισθος | 006 |
 | γλώττης | γλῶσσα | 006 |
 | περιπεσόντι | περιπίπτω | 006 |
 | μάλιστα | μάλα | 006 |
@@ -146,7 +145,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | σαρκὶ | σάρξ | 017 |
 | περικείμενος | περίκειμαι | 017 |
 | ταῦθ᾽ | οὗτος | 017 |
-| ἑωρᾶτο | ὁράω | 017 |
 | χρήσηται | χράομαι | 018 |
 | εἰμὶ | εἰμί | 019 |
 | ὄψεσι | ὄψις | 020 |
@@ -160,7 +158,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | εἰρημένον | λέγω | 022 |
 | ἔδει | δεῖ | 022 |
 | παθεῖν | πάσχω | 022 |
-| γράμματος | γράμμα | 022 |
 | χωρῆσαι | χωρέω | 022 |
 | ὄψει | ὄψις | 023 |
 | σχοίητε | ἔχω | 023 |
@@ -190,7 +187,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | λέγουσιν | λέγω | 030 |
 | ἄνθρώπος | ἄνθρωπος | 031 |
 | λέγουσι | λέγω | 032 |
-| πόῤῥω | πόρρω | 032 |
 | ἰδίαις | ἴδιος | 032 |
 | ἐπαφώμενος | ἐπαφάω | 032 |
 | θήσας | τίθημι | 032 |
