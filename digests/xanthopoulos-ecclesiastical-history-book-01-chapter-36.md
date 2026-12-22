@@ -4,12 +4,11 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-34 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+32 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | ἐλαία | 000 |
-| ὑψηλός | 001 |
 | βεβαιόω | 002 |
 | φοιτάω | 003 |
 | μυέω | 003 |
@@ -39,13 +38,12 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | προσευχή | 012 |
 | δέησις | 012 |
 | πεντηκοστός | 013 |
-| τριήμερος | 013 |
 | ἔγερσις | 013 |
 | οὐσιωδῶς | 013 |
 
 ## New forms
 
-45 forms of lemmas met in an earlier chapter are met here for the first time.
+47 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -54,6 +52,7 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | οὐρανοὺς | οὐρανός | 000 |
 | ἐκάθισεν | καθίζω | 000 |
 | δεξιῶν | δεξιός | 000 |
+| ὑψηλὸν | ὑψηλός | 001 |
 | δεδόσθαι | δίδωμι | 002 |
 | ἀνθρώπινον | ἀνθρώπινος | 002 |
 | ἔθνη | ἔθνος | 003 |
@@ -92,6 +91,7 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | Παράκλητον | παράκλητος | 013 |
 | δεκάτην | δέκατος | 013 |
 | ἀναλήψεως | ἀνάληψις | 013 |
+| τριημέρου | τριήμερος | 013 |
 | κατιόντα | κάτειμι | 013 |
 | ἐδέξαντο | δέχομαι | 013 |
 

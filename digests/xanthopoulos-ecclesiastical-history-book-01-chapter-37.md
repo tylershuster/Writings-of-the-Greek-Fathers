@@ -4,7 +4,7 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-38 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+36 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -15,13 +15,11 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 | ἀθεώρητος | 002 |
 | ἁρμονία | 002 |
 | διεξάγω | 002 |
-| κἄν | 002 |
 | ἀκατάληπτος | 002 |
 | διαπραγματεύομαι | 003 |
 | τριπλοῦς | 003 |
 | μεταλαμβάνω | 003 |
 | ἐγκαινίζω | 003 |
-| ἐπισφραγίζω | 003 |
 | ᾅδης | 003 |
 | κατάβασις | 003 |
 | παραμονή | 003 |
@@ -81,10 +79,10 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 | σωτηρίας | σωτηρία | 003 |
 | θανεῖν | ἀποθνῄσκω | 003 |
 | ἑλόμενον | αἱρέω | 003 |
-| τριήμερον | τριήμερος | 003 |
 | ἑκάστῃ | ἕκαστος | 003 |
 | μοίρᾳ | μοῖρα | 003 |
 | ἐλευθερίαν | ἐλευθερία | 003 |
+| ἐπισφραγίζοντα | ἐπισφραγίζω | 003 |
 | φθορᾶς | φθορά | 003 |
 | ἀναλόγῳ | ἀνάλογος | 003 |
 | νεκρώσεως | νέκρωσις | 003 |

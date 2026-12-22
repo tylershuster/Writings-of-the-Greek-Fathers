@@ -1262,3 +1262,13 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - King James wording is used at 021 (Matthew 28:9), 036 (John 20:14) and the last clause of 037 (John 20:15), which are word for word; the other scripture is paraphrased and translated literally.
 - «The other Mary» is a daughter of Joseph at 009 and the Theotokos at 018; both are left as he has them, with a note.
 - Names: Μάγδαλα, Κλωπᾶς, Χαναναῖος, Ἰάκωβος, Ἰωσῆς, Ἰωάννα and Μᾶρκος are entered; Ἰούδας is Judas here, against Judah for the son of Jacob, and the other Marys are added to the row of Μαρία.
+
+## 2026-12-21 — n367–n369 (chapter 32, sentences 000–030)
+
+- Chapter 32 opens at 725B on n367, fills the Greek column of n368, 728A–D, and ends at 729B on n369, above the heading of chapter 33. The Greek stands in the left column of n367 (725) and n369 (729) and the right column of n368 (728). Margin letters, from the gutter fragments of the column crops and the first OCR: on n367, C at the second line of the heading, «ὑπερφυῶν σημείων», D at «ἐξισχυόντων συνέχειν»; on n368, B at «νος· λόγοις τε ξενίζουσι», C at «τίζοντα τουτονὶ λίθον», D at «λου σφόδρα εἶναι»; on n369, B at «πλευρὰν καὶ τὰς τῶν ἥλων».
+- Kept as the plate clearly prints them, each with a textual note: κατείργασθαι for κατειργάσθαι (001), δραστικώτερυν for δραστικώτερον (006), παριστάνουσιν for παριστάνουσαν (008), ἀπτανόμενος for ὀπτανόμενος (015), τθιήμερος for τριήμερος and βρώσεις for βρώσεως (029).
+- The attested form is given where the accent or letter is missing, worn or blotted, with a note: γεγενημένων (000), Οἷα (005), ὀρθὴν (012), ὑπέδειξέ (013), τέχνης (022), ὑφ᾽ (028), θαῤῥῶ (029).
+- Corrected from the plate: ἤ τινι (001), μετεωρισθεὶς and τελευτὴν (002), σινδόνων, ἓν and ἁπάσης (006), Ὥσπερ (007), αὖθις (008), Τήν (010), οὖσα (020), διαλυμηνάμενος (021), μή τινι and διαῤῥαγείη (022), τοίνυν (024), οἱονεὶ and ἓν (027), ἥλων (030).
+- ἐγγειτόνων (020), printed as one word, is the phrase ἐκ γειτόνων; it takes the lemma γείτων.
+- No scripture is quoted word for word; the allusions are translated literally, with notes.
+- Names: no new rows. θεάνθρωπος takes the lower-case lemma, as in the earlier chapters.

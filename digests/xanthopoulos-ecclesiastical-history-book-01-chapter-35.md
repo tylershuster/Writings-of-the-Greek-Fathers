@@ -4,14 +4,13 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-66 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+60 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | Τιβεριάς | 000 |
 | Ναθαναήλ | 000 |
 | ἄγρα | 000 |
-| ἀναλίσκω | 002 |
 | πονέω | 002 |
 | δίκτυον | 003 |
 | αἰγιαλός | 004 |
@@ -38,10 +37,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ρʹ | 012 |
 | θαυμάσιος | 013 |
 | τηλικοῦτος | 013 |
-| διαρρήγνυμι | 013 |
-| τεράστιος | 014 |
-| παράκειμαι | 014 |
-| βρῶσις | 014 |
 | ἅπαξ | 015 |
 | ἀποπειράομαι | 015 |
 | τρισσός | 015 |
@@ -72,12 +67,11 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ὑπόνοια | 025 |
 | ἐγκαίρως | 025 |
 | ἐπαληθεύω | 025 |
-| ἄφθαρτος | 026 |
 | ἐκδέχομαι | 026 |
 
 ## New forms
 
-80 forms of lemmas met in an earlier chapter are met here for the first time.
+84 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -87,6 +81,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | μετέσχεν | μετέχω | 000 |
 | Νὺξ | νύξ | 002 |
 | ὅλη | ὅλος | 002 |
+| ἀνηλίσκετο | ἀναλίσκω | 002 |
 | ἠλπισμένων | ἐλπίζω | 002 |
 | ἐπιστάντος | ἐφίστημι | 003 |
 | χαλᾷν | χαλάω | 003 |
@@ -117,9 +112,12 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ἀριθμῷ | ἀριθμός | 011 |
 | πλείστων | πολύς | 011 |
 | διεπέραινον | διαπεραίνω | 012 |
+| διεῤῥωγὸς | διαρρήγνυμι | 013 |
 | τἀσφαλὲς | ἀσφαλής | 014 |
 | ἐσχηκότων | ἔχω | 014 |
+| τεραστίῳ | τεράστιος | 014 |
 | ἡδοναῖς | ἡδονή | 014 |
+| βρῶσιν | βρῶσις | 014 |
 | μεταδιδόντος | μεταδίδωμι | 014 |
 | θαυμαστὸν | θαυμαστός | 015 |
 | τρὶς | τρίς | 015 |
@@ -153,13 +151,13 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | εὐτρεπίζου | εὐτρεπίζω | 022 |
 | μελήσει | μέλω | 023 |
 | φήμη | φήμη | 024 |
-| κατιδεῖν | καθοράω | 024 |
 | διορθούμενος | διορθόω | 025 |
 | εἶπεν | λέγω | 025 |
 | θανεῖται | θνῄσκω | 026 |
 | Θεομήτορι | Θεομήτωρ | 026 |
 | ζήσεταί | ζάω | 026 |
 | ἀναστήσεται | ἀνίστημι | 026 |
+| ἀφθάρτῳ | ἄφθαρτος | 026 |
 | παρουσίαν | παρουσία | 026 |
 
 ## Constructions met
