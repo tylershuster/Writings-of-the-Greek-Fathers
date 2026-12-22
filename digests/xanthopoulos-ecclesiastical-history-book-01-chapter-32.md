@@ -4,7 +4,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-103 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+101 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -60,7 +60,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | λατόμος | 022 |
 | διατετραίνω | 022 |
 | σίδηρος | 022 |
-| παχύς | 022 |
 | χαλκεύς | 022 |
 | τρῆμα | 022 |
 | κρίκος | 022 |
@@ -105,7 +104,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | συγκατάβασις | 030 |
 | τρῆσις | 030 |
 | ψηλαφάω | 030 |
-| ἰχθύς | 030 |
 | ἀπογεύομαι | 030 |
 | πεινάω | 030 |
 | φαντασία | 030 |
@@ -114,7 +112,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New forms
 
-115 forms of lemmas met in an earlier chapter are met here for the first time.
+117 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -123,7 +121,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | θάνατος | θάνατος | 001 |
 | γωνίᾳ | γωνία | 001 |
 | ἀποκρύφῳ | ἀπόκρυφος | 001 |
-| τρόπῳ | τρόπος | 001 |
 | ὁρώντων | ὁράω | 002 |
 | τόπῳ | τόπος | 002 |
 | ἐπισήμῳ | ἐπίσημος | 002 |
@@ -186,6 +183,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | κάτωθεν | κάτωθεν | 022 |
 | ἐγγίζουσαν | ἐγγίζω | 022 |
 | πέτραν | πέτρα | 022 |
+| παχὺν | παχύς | 022 |
 | προσγενόμενον | προσγίνομαι | 022 |
 | ἀμφοῖν | ἄμφω | 022 |
 | ἐλάσαντες | ἐλαύνω | 022 |
@@ -220,6 +218,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | λεπτοῦ | λεπτός | 029 |
 | κούφου | κοῦφος | 029 |
 | θνητοῦ | θνητός | 029 |
+| παχέος | παχύς | 029 |
 | θειοτέρου | θεῖος | 029 |
 | θαῤῥῶ | θαρρέω | 029 |
 | κατάληψίν | κατάληψις | 029 |
@@ -230,6 +229,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | ὁρώμενος | ὁράω | 030 |
 | ἥλων | ἧλος | 030 |
 | μετεῖχε | μετέχω | 030 |
+| ἰχθύος | ἰχθύς | 030 |
 | μέλιτος | μέλι | 030 |
 | καινῆς | καινός | 030 |
 | ἀῤῥήτοις | ἄρρητος | 030 |

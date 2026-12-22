@@ -4,16 +4,14 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-61 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+59 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | μεταμόρφωσις | 000 |
 | Λάζαρος | 000 |
 | κράτιστος | 001 |
-| θεότης | 001 |
 | πίστωσις | 001 |
-| θεοσημία | 001 |
 | ἄνοδος | 001 |
 | ἀλλαγή | 001 |
 | αὐτόπτης | 002 |
@@ -72,13 +70,14 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 
 ## New forms
 
-55 forms of lemmas met in an earlier chapter are met here for the first time.
+56 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | φίλον | φίλος | 000 |
 | θαύματος | θαῦμα | 000 |
 | ἄριστον | ἄριστος | 001 |
+| θεότητος | θεότης | 001 |
 | ἐναργέστατον | ἐναργής | 001 |
 | ὄρος | ὄρος | 001 |
 | θεοειδὲς | θεοειδής | 001 |
@@ -108,6 +107,7 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | ἀμύνειν | ἀμύνω | 010 |
 | εἶναί | εἰμί | 011 |
 | διωμιλεῖτο | διομιλέω | 011 |
+| μαθηταῖς | μαθητής | 011 |
 | φάναι | φημί | 012 |
 | χαίρειν | χαίρω | 012 |
 | τάφῳ | τάφος | 013 |
@@ -130,7 +130,6 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | ποιουμένων | ποιέω | 019 |
 | καλεῖται | καλέω | 020 |
 | ξένων | ξένος | 021 |
-| ὑπερφυῶν | ὑπερφυής | 021 |
 
 ## Constructions met
 - Neuter superlatives as predicate to feminine subjects, the verb 'to be' understood (001).

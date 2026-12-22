@@ -120,7 +120,7 @@ greek	english	exception	identification	first_occurrence
 Βασίλισκος	Basiliskos		Basiliskos, usurper	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
 Δίκορος	Dikoros		epithet of the emperor Anastasios I	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
 Ἀναστάσιος	Anastasios		Anastasios I at sentence 072; Anastasios II at 077	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
-Πέτρος	Peter	biblical	Peter the Fuller and Peter Mongos at sentence 073; another Peter at 077; Peter the apostle (chapters 25, 33, 34 and 35)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
+Πέτρος	Peter	biblical	Peter the Fuller and Peter Mongos at sentence 073; another Peter at 077; Peter the apostle (chapters 24, 25, 33, 34 and 35)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Κναφεύς	Knapheus		Peter the Fuller, patriarch of Antioch	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Μόγγος	Mongos		Peter Mongos, patriarch of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Τιμόθεος	Timothy	english-usage	Timothy Ailouros, patriarch of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
@@ -351,3 +351,6 @@ greek	english	exception	identification	first_occurrence
 Ἠλίας	Elijah	biblical	the prophet	xanthopoulos-ecclesiastical-history-book-01-chapter-25-sentence-005
 Μάρθα	Martha	biblical	the sister of Lazarus	xanthopoulos-ecclesiastical-history-book-01-chapter-25-sentence-009
 Ἐφραίμ	Ephraim	biblical	the town near the wilderness (John 11:54); printed Ἐσφραῒμ	xanthopoulos-ecclesiastical-history-book-01-chapter-25-sentence-020
+Κανᾶ	Cana	biblical	Cana of Galilee	xanthopoulos-ecclesiastical-history-book-01-chapter-24-sentence-008
+Ἰάειρος	Jairus	biblical	the ruler of the synagogue whose daughter was raised	xanthopoulos-ecclesiastical-history-book-01-chapter-24-sentence-022
+Ναΐν	Nain	biblical	the city of the widow (Luke 7)	xanthopoulos-ecclesiastical-history-book-01-chapter-24-sentence-029

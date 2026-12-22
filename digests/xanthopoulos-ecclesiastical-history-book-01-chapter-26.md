@@ -4,7 +4,7 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-105 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+103 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -33,7 +33,6 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | ἀσπαλιεύς | 009 |
 | σαγήνη | 009 |
 | πρόβατον | 010 |
-| ἀγέλη | 010 |
 | ἀνασῴζω | 010 |
 | μύριοι | 011 |
 | χρεωφειλέτης | 011 |
@@ -105,7 +104,6 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | ταπεινόω | 040 |
 | φρόνημα | 040 |
 | τῦφος | 041 |
-| χαμαί | 041 |
 | μνᾶ | 042 |
 | μερισμός | 042 |
 | αἰνιγματώδης | 044 |
@@ -116,7 +114,7 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 
 ## New forms
 
-88 forms of lemmas met in an earlier chapter are met here for the first time.
+89 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -134,6 +132,7 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | χρυσοῦ | χρυσός | 007 |
 | κέρδει | κέρδος | 008 |
 | περικλειόμενον | περικλείω | 009 |
+| ἀγέλη | ἀγέλη | 010 |
 | πόῤῥω | πόρρω | 010 |
 | γεγονὸς | γίνομαι | 010 |
 | καλῷ | καλός | 010 |
@@ -168,7 +167,6 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | ποιλά | πολύς | 027 |
 | παθὼν | πάσχω | 027 |
 | ἀφεθεὶς | ἀφίημι | 027 |
-| πλείω | πολύς | 028 |
 | φιλεῖν | φιλέω | 028 |
 | περιπεσὼν | περιπίπτω | 029 |
 | λῃσταῖς | λῃστής | 029 |
@@ -176,6 +174,7 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | λαμβάνων | λαμβάνω | 030 |
 | πονηρὰ | πονηρός | 031 |
 | εὑρὸν | εὑρίσκω | 032 |
+| ζʹ | ἑπτά | 032 |
 | χείρονα | κακός | 032 |
 | προτέρων | πρότερος | 032 |
 | διαπραττόμενον | διαπράσσω | 032 |

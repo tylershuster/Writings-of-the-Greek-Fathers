@@ -4,7 +4,7 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-52 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+49 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -33,14 +33,12 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | ταπείνωσις | 007 |
 | παραφαίνω | 007 |
 | παραδηλόω | 007 |
-| κάθαρσις | 007 |
 | εὔθετος | 008 |
 | ὡραῖος | 009 |
 | ἀναπίπτω | 010 |
 | φρικτός | 010 |
 | ζωοποιός | 010 |
 | ἔνζυμος | 010 |
-| οἶνος | 010 |
 | ἄμπελος | 010 |
 | εὐχαριστία | 011 |
 | ἁγιασμός | 011 |
@@ -58,12 +56,11 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | ἀμηγέπη | 016 |
 | καταπίπτω | 016 |
 | ἐπαγγέλλω | 017 |
-| κίνδυνος | 017 |
 | ἐγκαρτερέω | 017 |
 
 ## New forms
 
-73 forms of lemmas met in an earlier chapter are met here for the first time.
+76 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -105,6 +102,7 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | καθεστηκότα | καθίστημι | 007 |
 | ἐκκαθαίρειν | ἐκκαθαίρω | 007 |
 | σομβολικῶς | συμβολικός | 007 |
+| καθάρσεως | κάθαρσις | 007 |
 | ἔθνη | ἔθνος | 008 |
 | ὑπαινισσόμενον | ὑπαινίσσομαι | 009 |
 | εὐαγγελιζομένων | εὐαγγελίζω | 009 |
@@ -112,6 +110,8 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | μυστικὴν | μυστικός | 010 |
 | παραδοῦναι | παραδίδωμι | 010 |
 | μυστηρίων | μυστήριον | 010 |
+| ἄρτῳ | ἄρτος | 010 |
+| οἴνῳ | οἶνος | 010 |
 | γεγενημένῳ | γίνομαι | 010 |
 | εὐλογήσας | εὐλογέω | 011 |
 | μεταδοὺς | μεταδίδωμι | 011 |
@@ -133,13 +133,13 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | προσευξόμενος | προσεύχομαι | 013 |
 | ἀνθρώπινον | ἀνθρώπινος | 014 |
 | εἴγε | εἰ | 015 |
-| θανάτου | θάνατος | 015 |
 | παρελθεῖν | παρέρχομαι | 015 |
 | κάρῳ | κάρος | 016 |
 | τύχοι | τυγχάνω | 016 |
 | διδάσκαλος | διδάσκαλος | 017 |
 | Πέτρῳ | Πέτρος | 017 |
 | θερμοτέρῳ | θερμός | 017 |
+| κινδύνοις | κίνδυνος | 017 |
 
 ## Constructions met
 - δεῖπνος masculine beside the neuter δεῖπνον (000, 001).

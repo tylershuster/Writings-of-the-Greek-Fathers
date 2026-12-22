@@ -4,7 +4,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-54 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+53 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -24,7 +24,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ἀκάτιον | 007 |
 | διελαύνω | 007 |
 | ἀποβαίνω | 008 |
-| ἔδαφος | 008 |
 | ἀνθρακιά | 008 |
 | ὀψάριον | 008 |
 | ἄριστον | 008 |
@@ -65,7 +64,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 ## New forms
 
-84 forms of lemmas met in an earlier chapter are met here for the first time.
+82 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -104,7 +103,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | Ἔμπλεων | ἔμπλεως | 011 |
 | μεγέθει | μέγεθος | 011 |
 | ἀριθμῷ | ἀριθμός | 011 |
-| πλείστων | πολύς | 011 |
 | διεπέραινον | διαπεραίνω | 012 |
 | διεῤῥωγὸς | διαρρήγνυμι | 013 |
 | τἀσφαλὲς | ἀσφαλής | 014 |
@@ -136,7 +134,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | θεασάμενος | θεάομαι | 020 |
 | μαθητὴν | μαθητής | 020 |
 | ἐθέλοντα | ἐθέλω | 021 |
-| Ἐὰν | ἐάν | 021 |
 | θέλω | θέλω | 021 |
 | ζωῇ | ζωή | 021 |
 | ἔρχομαι | ἔρχομαι | 021 |

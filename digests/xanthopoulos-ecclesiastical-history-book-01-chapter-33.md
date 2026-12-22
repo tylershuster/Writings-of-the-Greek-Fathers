@@ -4,7 +4,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-87 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+86 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -32,7 +32,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ἔνδυμα | 013 |
 | φλέγω | 014 |
 | διώκτης | 014 |
-| συστέλλω | 014 |
 | ἡσυχῇ | 014 |
 | καταναγκάζω | 014 |
 | μεσονύκτιος | 017 |
@@ -98,7 +97,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 
 ## New forms
 
-165 forms of lemmas met in an earlier chapter are met here for the first time.
+166 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -122,7 +121,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | διακονοῦσαι | διακονέω | 006 |
 | ἐπισημοτάτη | ἐπίσημος | 007 |
 | ὥρμητο | ὁρμάω | 007 |
-| ἑπτὰ | ἑπτά | 008 |
 | πνεύμασι | πνεῦμα | 008 |
 | ἀπαλλαγεῖσα | ἀπαλλάσσω | 008 |
 | συνεῖναι | σύνειμι | 008 |
@@ -150,6 +148,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | δεξιαὶ | δεξιός | 013 |
 | καθορώμεναι | καθοράω | 013 |
 | διδασκάλου | διδάσκαλος | 014 |
+| συστελλόμεναι | συστέλλω | 014 |
 | Σάββατον | σάββατον | 014 |
 | δηλοῦν | δηλόω | 015 |
 | Σάββατα | σάββατον | 015 |
@@ -203,6 +202,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ἀναστάντος | ἀνίστημι | 028 |
 | φωνῶν | φωνή | 028 |
 | φόβον | φόβος | 029 |
+| συσταλῆναι | συστέλλω | 029 |
 | ἑστῶσαν | ἵστημι | 030 |
 | μνήματος | μνῆμα | 030 |
 | κλαίειν | κλαίω | 030 |

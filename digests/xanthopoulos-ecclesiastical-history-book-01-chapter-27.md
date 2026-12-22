@@ -4,7 +4,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-94 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+92 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -31,7 +31,6 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | Σιών | 005 |
 | διέχω | 007 |
 | στάδιον | 007 |
-| λεπρός | 008 |
 | ξενία | 008 |
 | ἔνθα | 009 |
 | συνεσθίω | 009 |
@@ -90,7 +89,6 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | παράβασις | 026 |
 | ὑγρότης | 027 |
 | διατήκω | 027 |
-| ξηρός | 027 |
 | θέλησις | 029 |
 | ἐνέργεια | 029 |
 | κοινωνία | 030 |
@@ -105,7 +103,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 
 ## New forms
 
-115 forms of lemmas met in an earlier chapter are met here for the first time.
+117 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -135,6 +133,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | μυσταγωγηθέντας | μυσταγωγέω | 006 |
 | ἐγγίζει | ἐγγίζω | 006 |
 | κώμην | κώμη | 006 |
+| λεπρὸς | λεπρός | 008 |
 | ἐκάλει | καλέω | 008 |
 | ἀπόκρυφοι | ἀπόκρυφος | 008 |
 | Λαζάρου | Λάζαρος | 008 |
@@ -190,6 +189,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | ἔσχατα | ἔσχατος | 026 |
 | ἀρχηγῷ | ἀρχηγός | 026 |
 | γενομένῃ | γίνομαι | 026 |
+| ξηρὰ | ξηρός | 027 |
 | καθεωρᾶτο | καθοράω | 027 |
 | πάντως | πᾶς | 028 |
 | ἀριδηλότατον | ἀρίδηλος | 028 |

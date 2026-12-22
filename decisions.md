@@ -1344,3 +1344,14 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Corrected from the plate: ἴχνεσιν (002), Μωϋσῆς (005), Ὃ (007), ὃ and αἳ (009), ἐγγίζοντος (010), εἵπετο (016), ὃς (020).
 - King James wording is used at 015 for John 11:43, which is word for word.
 - Names: Ἠλίας, Μάρθα and Ἐφραίμ are entered. Πέτρος and Μαρία are extended to this chapter.
+
+## 2026-12-22 — n356–n357 (chapter 24, sentences 000–030)
+
+- Chapter 24 opens at 704D near the foot of the right column of n356, below the end of chapter 23, and ends at 705D in the left column of n357. The contents list gave 703–708; 703 and 706 are Lang's Latin, 708 belongs to chapter 25, and the row is corrected. Margin letters, from the gutter fragments of the column crops: on n356, D beside the heading; on n357, A at the first line, B beside «γάμῳ λόγῳ μόνῳ μεταβληθέν», C beside «του λυτρούμενον· παντοίων», D beside «πάσης καὶ παντοίας», inside sentence 030.
+- Kept as the plate clearly prints them, each with a textual note: Κυρίον for Κυρίου and the comma before θεότητα (000), Τὰς for Τὰ (001), ἀκεῖνας for ἀκτῖνας (003), ἐν for ἐκ (019).
+- The attested form is given where a letter or mark is lost, broken or wrongly set, with a note: Ὕδωρ (008), χειρῶν (016), ἀνόρθωσις (017), παθόντων and κάθαρσις (019), ἁφῇ (020), ἑπτὰ (025).
+- Corrected from the plate: εὐπαράδεκτα and ῥᾴδιά (004), ᾑρημένοι (006), ἴασις (009), ἀποπνιγομένῃ (023).
+- John 21:25 at 005 differs from the standard text in two words and is translated literally.
+- The letter numeral ληʹ (015) is lemmatised as the number words and translated in words.
+- κόφινος is rendered 'basket' (024) and σπυρίς 'hamper' (025), to keep apart the two words of the Gospels.
+- Names: Κανᾶ, Ἰάειρος and Ναΐν are entered. Πέτρος is extended to this chapter.
