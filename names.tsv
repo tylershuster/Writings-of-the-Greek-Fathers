@@ -71,7 +71,7 @@ greek	english	exception	identification	first_occurrence
 Σύρος	Syrian	english-usage	a Syrian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Ζώσιμος	Zosimos		Zosimos, historian; printed Ζωσιμου	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Πρίσκος	Priskos		Priskos of Panion, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
-Ἰωάννης	John	english-usage	John of Epiphaneia here; John of Damascus at sentence 079; John the apostle and evangelist (chapters 35 and 39); John the Baptist (chapters 8 and 14)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
+Ἰωάννης	John	english-usage	John of Epiphaneia here; John of Damascus at sentence 079; John the apostle and evangelist (chapters 34, 35 and 39); John the Baptist (chapters 8 and 14)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Προκόπιος	Prokopios		Prokopios of Caesarea, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Καισάρεια	Caesarea	english-usage	Caesarea in Palestine	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Ἀγαθίας	Agathias		Agathias, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
@@ -120,7 +120,7 @@ greek	english	exception	identification	first_occurrence
 Βασίλισκος	Basiliskos		Basiliskos, usurper	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
 Δίκορος	Dikoros		epithet of the emperor Anastasios I	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
 Ἀναστάσιος	Anastasios		Anastasios I at sentence 072; Anastasios II at 077	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
-Πέτρος	Peter	biblical	Peter the Fuller and Peter Mongos at sentence 073; another Peter at 077; Peter the apostle (chapter 35)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
+Πέτρος	Peter	biblical	Peter the Fuller and Peter Mongos at sentence 073; another Peter at 077; Peter the apostle (chapters 34 and 35)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Κναφεύς	Knapheus		Peter the Fuller, patriarch of Antioch	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Μόγγος	Mongos		Peter Mongos, patriarch of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Τιμόθεος	Timothy	english-usage	Timothy Ailouros, patriarch of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
@@ -209,7 +209,7 @@ greek	english	exception	identification	first_occurrence
 Ῥώμη	Rome		the city	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-029
 Ἰωνάθης	Jonathan		the brother and successor of Judas	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
 Τρύφων	Tryphon		the governor and usurper	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
-Σίμων	Simon		the son of Mattathias, called Thasi; Simon Peter the apostle (chapter 35, sentence 015)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
+Σίμων	Simon		the son of Mattathias, called Thasi; Simon Peter the apostle (chapters 34 and 35)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
 Κενδεβαῖος	Cendebeus		the general of the king	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
 Ὑρκανός	Hyrcanus		the name of John Hyrcanus; the plate prints Ὑρκαν- with kappa, the older spelling Ὑρχαν- also occurs	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-036
 Ἀριστόβουλος	Aristobulus		Aristobulus; the elder son, the first to put on the diadem	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-040
@@ -321,3 +321,6 @@ greek	english	exception	identification	first_occurrence
 Ἀβιληνή	Abilene		region given by Herod to Lysanias; the tetrarchy	xanthopoulos-ecclesiastical-history-book-01-chapter-15-sentence-001
 Ἀλέξας	Alexas		Alexas, the husband of Salome (Herod's sister), summoned to hear Herod's last order; Lang: Alexa viro ejus	xanthopoulos-ecclesiastical-history-book-01-chapter-15-sentence-014
 Πόντιος	Pontius	biblical	the praenomen of Pilate, prefect of Judaea; chapter 16	xanthopoulos-ecclesiastical-history-book-01-chapter-16-sentence-000
+Κλεόπας	Cleopas	biblical	the disciple on the road to Emmaus (Luke 24:18)	xanthopoulos-ecclesiastical-history-book-01-chapter-34-sentence-000
+Μαγδαληνή	Magdalene	biblical	Mary Magdalene	xanthopoulos-ecclesiastical-history-book-01-chapter-34-sentence-010
+Δίδυμος	Didymus	biblical	the surname of Thomas the apostle	xanthopoulos-ecclesiastical-history-book-01-chapter-34-sentence-028

@@ -4,7 +4,7 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-38 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+35 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -32,11 +32,8 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | οὕτω | 009 |
 | λαμπρότης | 009 |
 | ἄσμενος | 010 |
-| ὑπερῷον | 010 |
-| παράκλητος | 010 |
 | εὐχή | 011 |
 | κατάλογος | 012 |
-| ἕνδεκα | 012 |
 | ἀπαριθμέω | 012 |
 | προσκαρτερέω | 012 |
 | ὁμοθυμαδόν | 012 |
@@ -49,7 +46,7 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 
 ## New forms
 
-48 forms of lemmas met in an earlier chapter are met here for the first time.
+47 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -68,7 +65,6 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | ἐντολάς | ἐντολή | 003 |
 | φυλάττειν | φυλάσσω | 003 |
 | πάσας | πᾶς | 003 |
-| ἡμέρας | ἡμέρα | 003 |
 | ὄρος | ὄρος | 004 |
 | ὑπισχνεῖται | ὑπισχνέομαι | 005 |
 | ἐνδύσωνται | ἐνδύω | 005 |
@@ -84,11 +80,11 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | ἐμέλησε | μέλω | 008 |
 | καλῷ | καλός | 008 |
 | ποιμένι | ποιμήν | 008 |
-| ἀγγέλους | ἄγγελος | 009 |
 | διττοὺς | διττός | 009 |
 | θαυμαστῆς | θαυμαστός | 009 |
 | ἥκειν | ἥκω | 009 |
 | περιφανοῦς | περιφανής | 009 |
+| ὑπερῴῳ | ὑπερῷον | 010 |
 | ἐκδεχόμενοι | ἐκδέχομαι | 010 |
 | διατριβὴ | διατριβή | 011 |
 | Λουκᾷ | Λουκᾶς | 011 |
@@ -96,8 +92,8 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | γυναιξὶ | γυνή | 012 |
 | Μαρίᾳ | Μαρία | 012 |
 | Ἰήσοῦ | Ἰησοῦς | 012 |
+| Παράκλητον | παράκλητος | 013 |
 | δεκάτην | δέκατος | 013 |
-| ἡμέραν | ἡμέρα | 013 |
 | ἀναλήψεως | ἀνάληψις | 013 |
 | κατιόντα | κάτειμι | 013 |
 | ἐδέξαντο | δέχομαι | 013 |

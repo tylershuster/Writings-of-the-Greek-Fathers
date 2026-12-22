@@ -52,14 +52,13 @@ Covers sentences 000-014, 261 Greek words. This part is written by `tools/update
 
 ## New forms
 
-20 forms of lemmas met in an earlier chapter are met here for the first time.
+19 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | μορφῆς | μορφή | 000 |
 | παρειλήφαμεν | παραλαμβάνω | 001 |
 | τύπῳ | τύπος | 001 |
-| ὄψιν | ὄψις | 002 |
 | τελείων | τέλειος | 002 |
 | τρίχα | θρίξ | 002 |
 | ἀποκλίνουσαν | ἀποκλίνω | 002 |
