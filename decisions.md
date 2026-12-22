@@ -1321,3 +1321,16 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - King James wording is used at 020 and 021 for Matthew 21:9 and Brenton's at 021 for Psalm 117:27 (118:27); the plate marks them by spaced type and they are word for word. Isaiah 61:2-3 at 005 is fitted into the sentence and is translated literally.
 - ἐνέργεια is rendered 'operation', θέλησις 'will', ὑπόστασις 'hypostasis' and ἀνθρωπότης 'humanity' (025, 029–033).
 - Names: Σατανᾶς is entered. Σίμων at 008 is Simon the leper and Μαρία at 010 is the sister of Lazarus; both are added to their rows.
+
+## 2026-12-21 — n358–n360 (chapter 26, sentences 000–045)
+
+- Chapter 26 opens at 708D near the foot of the right column of n358, below the end of chapter 25, fills the Greek column 709 of n359, and ends at 712A in the first five lines of n360. The contents list gave 707 as its first column; 707 is Lang's Latin, and the row is corrected. Margin letters, from the gutter fragments of the column crops: on n358, D beside «ηὐλίζετο» in the last lines of chapter 25; on n359, A at the first line, B between «φόνον τῷ υἱῷ τοῦ δεσπό-» and «του ἐγκερασάμενοι», C beside «ψάμμου πήγνυσι», D beside «ἐγγειτόνων καλοῦσα»; on n360, A at the first line.
+- Kept as the plate clearly prints them, each with a textual note: πρώτῃ for πρώτη (002), κόκκυς and ὑψούμενυς for κόκκος and ὑψούμενος (005), ἐκαπᾷν for ἐκσπᾷν (021), ποιλά for πολλά (027), στρήσει for στερήσει (034), τὸ for τῷ (041), and the comma in οἰκονόμος, τε (038).
+- ἐγγειτόνων (036) is not a misprint. It is ἐκ γειτόνων written as one word, and its lemma is γείτων.
+- γάμους (015) is supplied from «γα ους», where the μ and the accent have dropped out.
+- The attested form is given where a mark is lost, broken or wrongly set, with a note: ἥ (006, 012), ἰσότητι (012), παῖδες (013), τῶν (021), ταύτας (025), καταξιούμενος (037), μύσται and τελεώτερα (045). ζ is given where the plate's ζ is worn to the look of ξ (004, 032).
+- The mark after προσδεχόμενον (033) stands low like a period. A raised point is given, because a small letter follows.
+- Corrected from the plate: ὥς and ἐνὸν (001), λʹ (003), ἓν (010), τέχνῃ and ἐπιστήμῃ (017), ὅ (029), ἀκαιρίᾳ (030), ἕλκεσι (039).
+- The letter numerals λʹ, ξʹ, δʹ and ζʹ are lemmatised as the number words and translated in words.
+- Names: Σαμαρείτης is entered. Λάζαρος at 039 is the beggar of the parable, and is added to the row of Lazarus.
+- No scripture is quoted word for word; every parable has a scripture note with its place.

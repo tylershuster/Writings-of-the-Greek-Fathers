@@ -4,12 +4,11 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-59 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+57 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | πότε | 000 |
-| θνῄσκω | 002 |
 | ξύλον | 002 |
 | ὁμολογουμένως | 002 |
 | ἠκριβωμένως | 002 |
@@ -19,7 +18,6 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | ἀκολουθία | 005 |
 | κτίζω | 005 |
 | συμπάσχω | 005 |
-| ἀποσβέννυμι | 005 |
 | σείω | 006 |
 | σχίζω | 008 |
 | καταπέτασμα | 008 |
@@ -70,7 +68,7 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 
 ## New forms
 
-66 forms of lemmas met in an earlier chapter are met here for the first time.
+68 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -84,6 +82,7 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | προσεγένοντο | προσγίνομαι | 001 |
 | ἀνθρωπίνην | ἀνθρώπινος | 002 |
 | σε | τε | 002 |
+| θανεῖν | θνῄσκω | 002 |
 | καθαίρεσιν | καθαίρεσις | 002 |
 | γεγονότα | γίνομαι | 002 |
 | θεότητα | θεότης | 002 |
@@ -91,6 +90,7 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | ὥρας | ὥρα | 004 |
 | ἥλιος | ἥλιος | 005 |
 | ἐκλείπων | ἐκλείπω | 005 |
+| βεννύμενος | ἀποσβέννυμι | 005 |
 | ἀναλαμπόμενος | ἀναλάμπω | 005 |
 | πέτραι | πέτρα | 007 |
 | ῥηγνύμεται | ῥήγνυμι | 007 |

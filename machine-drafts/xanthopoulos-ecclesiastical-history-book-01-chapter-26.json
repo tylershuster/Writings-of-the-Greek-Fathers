@@ -1,0 +1,787 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 26,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.26",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 26",
+ "description": "Patrologia Graeca 145, columns 708D-712A. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n358-n360). This chapter is complete: it holds the chapter heading and all forty-six sentences, 000-045. The chapter runs to roughly 502 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:708D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ πασῶν τῶν παραβολῶν{παραβολή|noun-genitive-feminine-plural|parables} τοῦ Σωτῆρος{Σωτήρ|noun-genitive-masculine-singular|Saviour} ἐπιδρομή.{ἐπιδρομή|noun-nominative-feminine-singular|a running over, cursory survey}",
+   "english": "A brief survey of all the parables of the Saviour.",
+   "reasoning": "Chapter title: a noun in the nominative with a phrase with περί.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'Parabolarum omnium Servatoris commemoratio'."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:708D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὐκ ἄκαιρον{ἄκαιρος|adjective-nominative-neuter-singular|untimely [predicate; the verb 'to be' understood]} δὲ ἴσως{ἴσος|adverb|perhaps} συντόμῳ{σύντομος|adjective-dative-masculine-singular|short} λόγῳ καὶ περὶ τῶν παραβολικῶς{παραβολικός|adverb|in parables} αὐτῷ εἰρημένων,{λέγω|participle-perfect-middle-passive-genitive-neuter-plural|said [substantive with τῶν]} ὥς{ὡς|conjunction|as [accented before the enclitic]} γ᾽ ἐνὸν,{ἔνειμι|participle-present-active-nominative-neuter-singular|being possible [ὥς γ᾽ ἐνόν: as far as may be]} σαφηνείας{σαφήνεια|noun-genitive-feminine-singular|clearness} χάριν{χάρις|preposition|for the sake of [with the genitive]} διεξελθεῖν.{διεξέρχομαι|infinitive-aorist-active|to go through}",
+   "english": "And it is perhaps not untimely to go through in a short account, as far as may be, for the sake of clearness, the things also that were said by him in parables.",
+   "reasoning": "An impersonal phrase with the infinitive διεξελθεῖν. αὐτῷ is a dative of agent with εἰρημένων.",
+   "notes": [
+    [
+     "textual",
+     "The draft had ἑνὸν (n358 flags, word 364); the plate reads ἐνὸν."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:708D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Παρὰ μὲν οὖν τῷ Ματθαίῳ{Ματθαῖος|noun-dative-masculine-singular|Matthew} πρώτῃ{πρῶτος|adjective-nominative-feminine-singular|first [for πρώτη; παραβολή understood]} ὁ πεσὼν{πίπτω|participle-aorist-active-nominative-masculine-singular|having fallen} ἐκ τοῦ παρήκοντος{παρήκω|participle-present-active-genitive-neuter-singular|coming alongside [ἐκ τοῦ παρήκοντος: in passing, as it chanced]} σπόρος{σπόρος|noun-nominative-masculine-singular|seed} εἰς γῆν·{γῆ|noun-accusative-feminine-singular|earth}",
+   "english": "In Matthew, then, the first is the seed that fell, as it chanced, into the earth;",
+   "reasoning": "The first of a list of parables, each named by its chief figure in the nominative, 002-017. Confidence probable: ἐκ τοῦ παρήκοντος is taken as 'in passing', of the seed scattered at random; Lang takes it as 'fittingly', 'pro eo atque decebat'.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 13:3-9."
+    ],
+    [
+     "textual",
+     "The plate prints πρώτῃ with an iota subscript (n358 flags, word 373); the nominative is meant, and Lang has 'prima apud Matthæum parabola est'."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:709A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὁ ἐν λʹ{τριάκοντα|numeral|thirty [the letter numeral]} βλαστήσας,{βλαστάνω|participle-aorist-active-nominative-masculine-singular|having sprouted} ξʹ{ἑξήκοντα|numeral|sixty [the letter numeral]} τε καὶ ἑκατόν.{ἑκατόν|numeral|a hundred}",
+   "english": "that which sprouted at thirty, and sixty, and a hundred.",
+   "reasoning": "Goes on with the seed of 002.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 13:8; the preposition and the rising order are those of Mark 4:8."
+    ],
+    [
+     "textual",
+     "The ν of ἐν is broken on the plate, and the numeral mark after λ is misshapen; the draft had a capital Λʹ."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:709A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Δεύτερος{δεύτερος|adjective-nominative-masculine-singular|second} ὁ ζιζανίοις{ζιζάνιον|noun-dative-neuter-plural|tares [with ἀναφυείς]} ἀναφυεὶς,{ἀναφύω|participle-aorist-passive-nominative-masculine-singular|having grown up} καὶ διὰ τοῦτο φειδοῦς{φειδώ|noun-genitive-feminine-singular|sparing} ἀξιούμενος.{ἀξιόω|participle-present-middle-passive-nominative-masculine-singular|being thought worthy of [with the genitive]}",
+   "english": "Second is that which grew up with tares, and on account of this is thought worthy of being spared.",
+   "reasoning": "σπόρος is understood from 002.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 13:24-30."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:709A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ ὁ τοῦ νάπυος{νᾶπυ|noun-genitive-neuter-singular|mustard} κόκκυς{κόκκος|noun-nominative-masculine-singular|grain [for κόκκος]} εἰς δένδρον{δένδρον|noun-accusative-neuter-singular|tree} μέγα ὑψούμενυς·{ὑψόω|participle-present-middle-passive-nominative-masculine-singular|being raised up [for ὑψούμενος]}",
+   "english": "And the grain of mustard that is raised up into a great tree;",
+   "reasoning": "The next in the list.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 13:31-32."
+    ],
+    [
+     "textual",
+     "The plate prints κόκκυς and ὑψούμενυς, with υ for ο in both words of the one line (n359 flags, words 30 and 34); κόκκος and ὑψούμενος are meant, as the second OCR reads."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:709A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἥ{ὁ|article-nominative-feminine-singular|the [accented before the enclitic]} τε ἀλεύρου{ἄλευρον|noun-genitive-neuter-singular|meal} ζύμη{ζύμη|noun-nominative-feminine-singular|leaven} παραβυομένη{παραβύω|participle-present-middle-passive-nominative-feminine-singular|being stuffed in, hidden in} τρισίν·{τρεῖς|numeral|three [a word for 'measures' understood]}",
+   "english": "and the leaven hidden in three <span class=\"supplied\">measures</span> of meal;",
+   "reasoning": "The next in the list, joined by τε. ἀλεύρου goes with τρισίν.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 13:33 (εἰς ἀλεύρου σάτα τρία)."
+    ],
+    [
+     "textual",
+     "The marks over ἥ are blotted, and look like a smooth breathing and a grave; the draft had ἢ (n359 flags, word 35). The article is meant."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:709A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἀγρός{ἀγρός|noun-nominative-masculine-singular|field} τε πολλῷ χρυσίῳ{χρυσίον|noun-dative-neuter-singular|gold [dative of price]} ἐωνημένος{ὠνέομαι|participle-perfect-middle-passive-nominative-masculine-singular|bought} τοῦ ἐκεῖσέ{ἐκεῖσε|adverb|there} πη{πη|adverb|somewhere [enclitic]} χάριν{χάρις|preposition|for the sake of [with the genitive]} κατορωρυγμένου{κατορύσσω|participle-perfect-middle-passive-genitive-masculine-singular|buried} χρυσοῦ·{χρυσός|noun-genitive-masculine-singular|gold}",
+   "english": "and a field bought with much gold for the sake of the gold buried somewhere there;",
+   "reasoning": "The next in the list. τοῦ ... κατορωρυγμένου χρυσοῦ depends on χάριν.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 13:44."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:709A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ὁ πολύτιμος{πολύτιμος|adjective-nominative-masculine-singular|very precious} μαργαρίτης,{μαργαρίτης|noun-nominative-masculine-singular|pearl} ὃν ἐπὶ κέρδει{κέρδος|noun-dative-neuter-singular|gain [ἐπὶ κέρδει: for gain]} ὠνήσατο{ὠνέομαι|verb-aorist-middle-indicative-third-person-singular|bought} ἔμπορος·{ἔμπορος|noun-nominative-masculine-singular|merchant}",
+   "english": "and the very precious pearl, which a merchant bought for gain;",
+   "reasoning": "The next in the list, with a relative clause.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 13:45-46."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:709A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "πάναγρόν{πάναγρος|adjective-nominative-neuter-singular|catching all [substantive: a whole catch]} τε ἀσπαλιέως{ἀσπαλιεύς|noun-genitive-masculine-singular|fisherman} σαγήνῃ{σαγήνη|noun-dative-feminine-singular|dragnet} περικλειόμενον·{περικλείω|participle-present-middle-passive-nominative-neuter-singular|being shut in}",
+   "english": "and a fisherman's catch of every kind, shut in by a dragnet;",
+   "reasoning": "The next in the list, a neuter adjective used as a noun.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 13:47-48."
+    ],
+    [
+     "latin",
+     "Lang: 'omne genus piscium, sagena piscatoris conclusum'."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:709A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "εἶτα{εἶτα|adverb|then} ἡ τῶν ἑκατὸν{ἑκατόν|numeral|a hundred} προβάτων{πρόβατον|noun-genitive-neuter-plural|sheep} ἀγέλη,{ἀγέλη|noun-nominative-feminine-singular|flock} καὶ τὸ ἐκεῖθεν{ἐκεῖθεν|adverb|from there} πόῤῥω{πόρρω|adverb|far} γεγονὸς{γίνομαι|participle-perfect-active-nominative-neuter-singular|having come to be} ἓν καὶ τῷ καλῷ ποιμένι{ποιμήν|noun-dative-masculine-singular|shepherd [dative of agent]} ἀνασωθέν·{ἀνασῴζω|participle-aorist-passive-nominative-neuter-singular|brought back safe}",
+   "english": "then the flock of the hundred sheep, and the one that had come to be far from there and was brought back safe by the good shepherd;",
+   "reasoning": "Two participles, γεγονός and ἀνασωθέν, go with τὸ ... ἕν.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 18:12-14; Luke 15:4-7; the good shepherd is from John 10:11."
+    ],
+    [
+     "textual",
+     "The draft had ἐν; the plate has a double mark over the ε, and ἓν is read, as Lang has 'ovis una'."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:709A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὁ τῶν μυρίων{μύριοι|adjective-genitive-neuter-plural|ten thousand} χρεωφειλέτης{χρεωφειλέτης|noun-nominative-masculine-singular|debtor} ταλάντων·{τάλαντον|noun-genitive-neuter-plural|talents}",
+   "english": "the debtor of the ten thousand talents;",
+   "reasoning": "The next in the list.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 18:23-35."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:709A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἥ{ὁ|article-nominative-feminine-singular|the [accented before the enclitic]} γε τῶν ἐργατῶν{ἐργάτης|noun-genitive-masculine-plural|workmen} μισθαρνία,{μισθαρνία|noun-nominative-feminine-singular|working for hire} ἐν ἀνίσῳ{ἄνισος|adjective-dative-feminine-singular|unequal} ἰσότητι{ἰσότης|noun-dative-feminine-singular|equality} δικαιοῦσα{δικαιόω|participle-present-active-nominative-feminine-singular|making just, justifying} τὸ δοκοῦν{δοκέω|participle-present-active-accusative-neuter-singular|seeming [substantive with τό]} ἄδικον.{ἄδικος|adjective-accusative-neuter-singular|unjust [predicate]}",
+   "english": "the hiring of the workmen, which by an unequal equality makes just what seems unjust.",
+   "reasoning": "The next in the list. The participle agrees with μισθαρνία.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 20:1-16."
+    ],
+    [
+     "textual",
+     "The plate prints ἢ (n359 flags, word 88), and a rough breathing on ἰσότητι (word 95); the article and the attested form are given."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:709A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οἱ διττοί{δισσός|adjective-nominative-masculine-plural|two, twofold [Attic -ττ-]} τε παῖδες{παῖς|noun-nominative-masculine-plural|sons} ἐνηλλαγμένως{ἐναλλάσσω|adverb|contrariwise [from the perfect participle]} διαπραξάμενοι,{διαπράσσω|participle-aorist-middle-nominative-masculine-plural|having acted} τοῦ πατρὸς κεκληκότος{καλέω|participle-perfect-active-genitive-masculine-singular|having called [genitive absolute]} ἐπὶ τὸν ἴδιον{ἴδιος|adjective-accusative-masculine-singular|own} ἀμπελῶνα.{ἀμπελών|noun-accusative-masculine-singular|vineyard}",
+   "english": "And the two sons, who acted contrariwise when their father had called them to his own vineyard.",
+   "reasoning": "The next in the list, with a genitive absolute.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 21:28-32."
+    ],
+    [
+     "textual",
+     "The plate prints παίδες with an acute; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:709A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπὶ τούτοις οἱ κάκιστοι{κακός|adjective-nominative-masculine-plural|very wicked [superlative]} γεωργοὶ,{γεωργός|noun-nominative-masculine-plural|husbandmen} φόνον{φόνος|noun-accusative-masculine-singular|murder} τῷ υἱῷ τοῦ δεσπότου{δεσπότης|noun-genitive-masculine-singular|master} ἐγκερασάμενοι·{ἐγκεράννυμι|participle-aorist-middle-nominative-masculine-plural|having mixed, having contrived}",
+   "english": "Upon these, the very wicked husbandmen, who mixed murder for the son of the master;",
+   "reasoning": "The next in the list. The verb is one for mixing a cup.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 21:33-41."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:709B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ βασιλεὺς γάμους{γάμος|noun-accusative-masculine-plural|marriage feast} τῷ υἱῷ πολυτελεῖς{πολυτελής|adjective-accusative-masculine-plural|costly} ἐνεργῶν,{ἐνεργέω|participle-present-active-nominative-masculine-singular|bringing about, making} καὶ δαιτυμόσιν{δαιτυμών|noun-dative-masculine-plural|guests} ἐκ τοῦ σχεδὸν{σχεδόν|adverb|near [ἐκ τοῦ σχεδόν: from close by, offhand]} παρευρεθεῖσι{παρευρίσκω|participle-aorist-passive-dative-masculine-plural|found by the way} συνεστιώμενος·{συνεστιάω|participle-present-middle-nominative-masculine-singular|feasting together with [with the dative]}",
+   "english": "and a king making a costly marriage feast for his son, and feasting together with guests who were found offhand;",
+   "reasoning": "The next in the list, with two participles.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 22:1-14."
+    ],
+    [
+     "textual",
+     "The plate prints γα ους, the μ and the accent having dropped out (n359 flags, words 126 and 127); γάμους is given. Lang has 'magnificas filio nuptias struens'."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:709B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "αἵ{ὁ|article-nominative-feminine-plural|the [accented before the enclitic]} τε πενταδικαὶ{πενταδικός|adjective-nominative-feminine-plural|of the number five, in fives} τῶν φρονίμων{φρόνιμος|adjective-genitive-feminine-plural|wise} καὶ μωρῶν{μωρός|adjective-genitive-feminine-plural|foolish} παρθένων{παρθένος|noun-genitive-feminine-plural|virgins} λαμπάδες,{λαμπάς|noun-nominative-feminine-plural|lamps} ἡμμέναι{ἅπτω|participle-perfect-middle-passive-nominative-feminine-plural|kindled} τε καὶ ἀποσβεννύμεναι·{ἀποσβέννυμι|participle-present-middle-passive-nominative-feminine-plural|being quenched}",
+   "english": "and the lamps, five and five, of the wise and foolish virgins, kindled and going out;",
+   "reasoning": "The next in the list. The two participles answer to the wise and the foolish.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 25:1-13."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:709B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "δεσπότης{δεσπότης|noun-nominative-masculine-singular|master} τέχνῃ{τέχνη|noun-dative-feminine-singular|skill [dative of manner]} νέμων{νέμω|participle-present-active-nominative-masculine-singular|dealing out} τοῖς σφετέροις{σφέτερος|adjective-dative-masculine-plural|his own} δούλοις{δοῦλος|noun-dative-masculine-plural|servants} τὰ τάλαντα,{τάλαντον|noun-accusative-neuter-plural|talents} καὶ ποιμὴν{ποιμήν|noun-nominative-masculine-singular|shepherd} διαιρῶν{διαιρέω|participle-present-active-nominative-masculine-singular|dividing} ἐπιστήμῃ{ἐπιστήμη|noun-dative-feminine-singular|knowledge [dative of manner]} τὰ πρόβατα{πρόβατον|noun-accusative-neuter-plural|sheep} ἐκ δεξιῶν{δεξιός|adjective-genitive-neuter-plural|right [substantive]} τε καὶ ἐξ εὐωνύμων.{εὐώνυμος|adjective-genitive-neuter-plural|left [substantive]}",
+   "english": "a master dealing out the talents with skill to his own servants, and a shepherd dividing the sheep with knowledge on the right hand and on the left.",
+   "reasoning": "The last two of Matthew's parables, side by side.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 25:14-30; Matthew 25:31-33."
+    ],
+    [
+     "textual",
+     "The draft had τέχνη and ἐπιστήμη (n359 flags, words 153 and 163); the plate reads τέχνῃ and ἐπιστήμῃ."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:709B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ταύτας μὲν ὁ Ματθαῖος·{Ματθαῖος|noun-nominative-masculine-singular|Matthew}",
+   "english": "These Matthew <span class=\"supplied\">tells</span>;",
+   "reasoning": "A verb of telling is understood. μέν is answered by Μάρκῳ δέ in 019.",
+   "notes": []
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:709B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Μάρκῳ{Μᾶρκος|noun-dative-masculine-singular|Mark [with ἐπῆλθεν]} δὲ δʹ{τέσσαρες|numeral|four [the letter numeral]} μόνα{μόνος|adjective-accusative-neuter-plural|only} ἐκ τούτων ἐπῆλθεν{ἐπέρχομαι|verb-aorist-active-indicative-third-person-singular|it came to, it occurred to [impersonal, with the dative]} εἰπεῖν·{λέγω|infinitive-aorist-active|to tell}",
+   "english": "but to Mark it came to tell only four out of these:",
+   "reasoning": "An impersonal verb with the dative and the infinitive.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'Marco vero quatuor tantum ex his referre in mentem venit'."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:709B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "διττῶν{δισσός|adjective-genitive-masculine-plural|two, twofold [Attic -ττ-]} σπόρων{σπόρος|noun-genitive-masculine-plural|sowings, seeds} τὴν ἄνισον{ἄνισος|adjective-accusative-feminine-singular|unequal} δόσιν{δόσις|noun-accusative-feminine-singular|giving} τῆς εἰσφορᾶς·{εἰσφορά|noun-genitive-feminine-singular|contribution, yield}",
+   "english": "the unequal giving of the yield of two sowings;",
+   "reasoning": "An accusative in apposition to δʹ μόνα in 019, the first of the four.",
+   "notes": [
+    [
+     "scripture",
+     "Mark 4:3-9 and, for the second sowing, Mark 4:26-29."
+    ],
+    [
+     "latin",
+     "Lang: 'Inæqualem scilicet reditum duplicis seminis'."
+    ]
+   ]
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:709B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "καὶ τῶν ἐκαπᾷν{ἐκσπάω|infinitive-present-active|to pluck out [for ἐκσπᾷν; Migne's -ᾷν]} τὰ ζιζάνια{ζιζάνιον|noun-accusative-neuter-plural|tares} τὸν δεσπότην{δεσπότης|noun-accusative-masculine-singular|master} ἐκδυσωπούντων·{ἐκδυσωπέω|participle-present-active-genitive-masculine-plural|importuning [substantive with τῶν]}",
+   "english": "and <span class=\"supplied\">that</span> of those who importune the master to pluck out the tares;",
+   "reasoning": "Confidence probable: the genitive has no noun of its own, and 'the parable' is understood; it could also hang on δόσιν in 020.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 13:27-30. The tares are not in Mark."
+    ],
+    [
+     "textual",
+     "The plate prints ἐκαπᾷν, a misprint for ἐκσπᾷν, which the second OCR gives (n359 flags, word 193). The accent of τῶν is broken and is given."
+    ]
+   ]
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:709B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τό{ὁ|article-accusative-neuter-singular|the [accented before the enclitic]} τε τοῦ νάπυος{νᾶπυ|noun-genitive-neuter-singular|mustard} δένδρον·{δένδρον|noun-accusative-neuter-singular|tree}",
+   "english": "and the tree of the mustard;",
+   "reasoning": "The third of the four.",
+   "notes": [
+    [
+     "scripture",
+     "Mark 4:30-32."
+    ]
+   ]
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:709B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ᾧ{ὅς|pronoun-dative-masculine-singular|to whom [dative of possession]} ἦν ἀμπελὼν{ἀμπελών|noun-nominative-masculine-singular|vineyard} κληρονόμος{κληρονόμος|noun-nominative-masculine-singular|heir} κακῶς{κακός|adverb|evilly} παρὰ τῶν δούλων{δοῦλος|noun-genitive-masculine-plural|servants} θανών.{θνῄσκω|participle-aorist-active-nominative-masculine-singular|having died [with παρά, put to death by]}",
+   "english": "and the heir whose the vineyard was, who was evilly put to death by the servants.",
+   "reasoning": "The last of the four. The construction goes back to the nominative of the first list.",
+   "notes": [
+    [
+     "scripture",
+     "Mark 12:1-9, where they are husbandmen, not servants."
+    ]
+   ]
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:709B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ δ᾽ αὖ{αὖ|adverb|again, in turn} θεῖος{θεῖος|adjective-nominative-masculine-singular|divine} Λουκᾶς{Λουκᾶς|noun-nominative-masculine-singular|Luke} πλείστας{πολύς|adjective-accusative-feminine-plural|very many [superlative]} μὲν συγγράφει·{συγγράφω|verb-present-active-indicative-third-person-singular|he writes down}",
+   "english": "And the divine Luke in turn writes down very many;",
+   "reasoning": "παραβολάς is understood with πλείστας.",
+   "notes": []
+  },
+  {
+   "number": "025",
+   "patrologia_graeca": "145:709B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "σὺν{σύν|preposition|with [with the dative]} ἄλλαις{ἄλλος|adjective-dative-feminine-plural|others} δὲ καὶ ταύτας ἐκτίθησι.{ἐκτίθημι|verb-present-active-indicative-third-person-singular|he sets forth}",
+   "english": "and along with others he sets forth these also.",
+   "reasoning": "The second member, answering μέν in 024.",
+   "notes": [
+    [
+     "textual",
+     "The accent of ταύτας looks like a circumflex on the plate; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "026",
+   "patrologia_graeca": "145:709B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Πρῶτον, ὃς{ὅς|pronoun-nominative-masculine-singular|who [he who]} οἶκον{οἶκος|noun-accusative-masculine-singular|house} ἐπὶ πέτρας{πέτρα|noun-genitive-feminine-singular|rock} ἐρείδει,{ἐρείδω|verb-present-active-indicative-third-person-singular|he plants firmly} καὶ οὐκ ἐπὶ ψάμμου{ψάμμος|noun-genitive-feminine-singular|sand} πήγνυσι{πήγνυμι|verb-present-active-indicative-third-person-singular|he fixes} τὰ θεμέλια·{θεμέλιον|noun-accusative-neuter-plural|foundations}",
+   "english": "First, he who plants a house firmly upon rock, and does not fix the foundations upon sand;",
+   "reasoning": "A relative clause stands for the figure of the parable. A new list in the nominative runs from here to 032.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 6:47-49; the sand is from Matthew 7:26."
+    ]
+   ]
+  },
+  {
+   "number": "027",
+   "patrologia_graeca": "145:709C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὁ ποιλά{πολύς|adjective-accusative-neuter-plural|many [for πολλά; adverbial with παθὼν εὖ]} τε παθὼν{πάσχω|participle-aorist-active-nominative-masculine-singular|having been treated} εὖ,{εὖ|adverb|well} καὶ ἀφεθεὶς{ἀφίημι|participle-aorist-passive-nominative-masculine-singular|forgiven} μείζονα{μέγας|adjective-accusative-neuter-plural|greater things [comparative; retained accusative]} τῷ δεσπότῃ·{δεσπότης|noun-dative-masculine-singular|master [dative of agent]}",
+   "english": "he who both was well treated in many things and was forgiven greater things by the master;",
+   "reasoning": "The next in the list, with two participles.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 7:41-42."
+    ],
+    [
+     "textual",
+     "The plate prints ποιλά, a misprint for πολλά (n359 flags, word 242)."
+    ]
+   ]
+  },
+  {
+   "number": "028",
+   "patrologia_graeca": "145:709C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἔνθεν{ἔνθεν|adverb|hence} καὶ ὀφείλων{ὀφείλω|participle-present-active-nominative-masculine-singular|owing, being bound} πλείω{πολύς|adjective-accusative-neuter-plural|more [comparative; adverbial]} φιλεῖν·{φιλέω|infinitive-present-active|to love}",
+   "english": "and hence bound also to love the more;",
+   "reasoning": "The participle still goes with the debtor of 027.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 7:42-43 and 47."
+    ]
+   ]
+  },
+  {
+   "number": "029",
+   "patrologia_graeca": "145:709C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὅ{ὁ|article-nominative-masculine-singular|the [accented before the enclitic]} τε περιπεσὼν{περιπίπτω|participle-aorist-active-nominative-masculine-singular|having fallen among [with the dative]} τοῖς λῃσταῖς{λῃστής|noun-dative-masculine-plural|robbers} ὁδίτης,{ὁδίτης|noun-nominative-masculine-singular|wayfarer} καὶ τῷ Σαμαρείτῃ{Σαμαρείτης|noun-dative-masculine-singular|Samaritan [dative of agent]} τὰ τῆς ἐπιμελείας{ἐπιμέλεια|noun-genitive-feminine-singular|care} κτησάμενος.{κτάομαι|participle-aorist-middle-nominative-masculine-singular|having obtained}",
+   "english": "and the wayfarer who fell among the robbers, and obtained care through the Samaritan.",
+   "reasoning": "The next in the list. τὰ τῆς ἐπιμελείας is 'what belongs to care'.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 10:30-35."
+    ],
+    [
+     "textual",
+     "The draft had ὁ (n359 flags, word 256); the plate has the accent, ὅ τε."
+    ]
+   ]
+  },
+  {
+   "number": "030",
+   "patrologia_graeca": "145:709C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Πρὸς{πρός|adverb|besides [πρὸς δέ]} δὲ ὁ ἀκαιρίᾳ{ἀκαιρία|noun-dative-feminine-singular|untimeliness, unseasonable hour [dative of time]} μὲν νυκτὸς προσιὼν,{πρόσειμι|participle-present-active-nominative-masculine-singular|coming to} καὶ τῇ βίᾳ{βία|noun-dative-feminine-singular|force} λαμβάνων·{λαμβάνω|participle-present-active-nominative-masculine-singular|receiving}",
+   "english": "And besides, he who comes at an unseasonable hour of the night, and receives by force;",
+   "reasoning": "The next in the list, with two participles under one article.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 11:5-8."
+    ],
+    [
+     "textual",
+     "The draft had ἀκαιρία (n359 flags, word 272); the plate reads ἀκαιρίᾳ."
+    ]
+   ]
+  },
+  {
+   "number": "031",
+   "patrologia_graeca": "145:709C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "πατήρ τε βιαζομένῳ{βιάζω|participle-present-middle-dative-masculine-singular|constraining, pressing} παιδὶ{παῖς|noun-dative-masculine-singular|child} μὴ πονηρὰ{πονηρός|adjective-accusative-neuter-plural|evil things [substantive]} νέμων,{νέμω|participle-present-active-nominative-masculine-singular|dealing out} λίθον δηλαδὴ{δηλαδή|adverb|that is to say} καὶ σκορπίον·{σκορπίος|noun-accusative-masculine-singular|scorpion}",
+   "english": "and a father who does not deal out evil things to a child that presses him, a stone, that is to say, and a scorpion;",
+   "reasoning": "The next in the list. λίθον and σκορπίον are in apposition to πονηρά.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 11:11-13."
+    ]
+   ]
+  },
+  {
+   "number": "032",
+   "patrologia_graeca": "145:709C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "πονηρόν{πονηρός|adjective-nominative-neuter-singular|evil} τε πνεῦμα τὸ σεσαρωμένην{σαρόω|participle-perfect-middle-passive-accusative-feminine-singular|swept [predicate]} τὴν οἰκίαν εὑρὸν,{εὑρίσκω|participle-aorist-active-nominative-neuter-singular|having found} καὶ μεθ᾽{μετά|preposition|with [with the genitive]} ἑτέρων{ἕτερος|adjective-genitive-neuter-plural|others} ζʹ{ἑπτά|numeral|seven [the letter numeral]} ἐπεισοικιζόμενον,{ἐπεισοικίζω|participle-present-middle-nominative-neuter-singular|settling in besides} καὶ χείρονα{κακός|adjective-accusative-neuter-plural|worse things [comparative]} τῶν προτέρων{πρότερος|adjective-genitive-neuter-plural|former [genitive of comparison]} διαπραττόμενον.{διαπράσσω|participle-present-middle-nominative-neuter-singular|accomplishing [Attic -ττ-]}",
+   "english": "and the evil spirit that found the house swept, and settles in besides with seven others, and accomplishes things worse than the former.",
+   "reasoning": "The last in the nominative before the construction changes at 033.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 11:24-26; Matthew 12:43-45."
+    ]
+   ]
+  },
+  {
+   "number": "033",
+   "patrologia_graeca": "145:709C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Σκόπει{σκοπέω|verb-present-active-imperative-second-person-singular|look at, consider} δὲ καὶ τὸν δοῦλον{δοῦλος|noun-accusative-masculine-singular|servant} ἐκ γάμου{γάμος|noun-genitive-masculine-singular|marriage feast} τὸν δεσπότην{δεσπότης|noun-accusative-masculine-singular|master} ἐπανήκοντα{ἐπανήκω|participle-present-active-accusative-masculine-singular|coming back} προσδεχόμενον·{προσδέχομαι|participle-present-middle-accusative-masculine-singular|awaiting}",
+   "english": "And look also at the servant who awaits his master coming back from a marriage feast;",
+   "reasoning": "The author turns to the reader, and the figures of 033-035 stand in the accusative after σκόπει.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 12:35-38."
+    ],
+    [
+     "textual",
+     "The mark after προσδεχόμενον stands low, like a period, and apart from the word; a raised point is given, for a small letter follows."
+    ]
+   ]
+  },
+  {
+   "number": "034",
+   "patrologia_graeca": "145:709C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ συκῆν{συκῆ|noun-accusative-feminine-singular|fig tree} κόπρον{κόπρος|noun-accusative-feminine-singular|dung} προσιεμένην{προσίημι|participle-present-middle-accusative-feminine-singular|admitting, receiving} ἐς τρίτον ἔτος,{ἔτος|noun-accusative-neuter-singular|year} καρποῦ{καρπός|noun-genitive-masculine-singular|fruit} δὲ στρήσει{στέρησις|noun-dative-feminine-singular|lack [dative of cause; for στερήσει]} ἐκκοπτομένην{ἐκκόπτω|participle-present-middle-passive-accusative-feminine-singular|being cut down} τῷ γεωργῷ.{γεωργός|noun-dative-masculine-singular|husbandman [dative of agent]}",
+   "english": "and at a fig tree receiving dung until the third year, but cut down by the husbandman for lack of fruit.",
+   "reasoning": "Still under σκόπει in 033, with two participles.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 13:6-9, where the cutting down is threatened, not done, and the dung is for the year after the third."
+    ],
+    [
+     "textual",
+     "The plate prints στρήσει, a misprint for στερήσει, which the second OCR gives (n359 flags, word 329)."
+    ]
+   ]
+  },
+  {
+   "number": "035",
+   "patrologia_graeca": "145:709C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἄλλην αὖθις{αὖθις|adverb|again} συκῆν{συκῆ|noun-accusative-feminine-singular|fig tree} ἀκαρπίᾳ{ἀκαρπία|noun-dative-feminine-singular|fruitlessness [dative of cause]} ξηραινομένην.{ξηραίνω|participle-present-middle-passive-accusative-feminine-singular|being dried up}",
+   "english": "Again, another fig tree, dried up for its fruitlessness.",
+   "reasoning": "Still in the accusative after σκόπει in 033.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 21:18-19; Mark 11:12-14 and 20. It is not in Luke; the author tells of it at 27.025-027."
+    ]
+   ]
+  },
+  {
+   "number": "036",
+   "patrologia_graeca": "145:709C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Σαροῦσά{σαρόω|participle-present-active-nominative-feminine-singular|sweeping} τε τὴν οἰκίαν γυνὴ,{γυνή|noun-nominative-feminine-singular|woman} καὶ τῇ τῆς δραχμῆς{δραχμή|noun-genitive-feminine-singular|drachma} εὑρέσει,{εὕρεσις|noun-dative-feminine-singular|finding [dative of cause]} τὰς ἐγγειτόνων{γείτων|noun-genitive-feminine-plural|neighbours [ἐγγειτόνων = ἐκ γειτόνων, from the neighbourhood]} καλοῦσα,{καλέω|participle-present-active-nominative-feminine-singular|calling} καὶ ὑπερφυῶς{ὑπερφυής|adverb|exceedingly} χαίρουσα.{χαίρω|participle-present-active-nominative-feminine-singular|rejoicing}",
+   "english": "And a woman sweeping her house, and at the finding of the drachma calling the women of the neighbourhood, and rejoicing exceedingly.",
+   "reasoning": "The list goes back to the nominative.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 15:8-9."
+    ],
+    [
+     "lexical",
+     "ἐγγειτόνων is ἐκ γειτόνων written as one word, with κ made like the γ that follows; τὰς ἐκ γειτόνων are the women who live near."
+    ]
+   ]
+  },
+  {
+   "number": "037",
+   "patrologia_graeca": "145:709D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἄσωτός{ἄσωτος|adjective-nominative-masculine-singular|prodigal [substantive]} τε πατρὶ{πατήρ|noun-dative-masculine-singular|father} συμπαθεῖ{συμπαθής|adjective-dative-masculine-singular|compassionate} προσιὼν,{πρόσειμι|participle-present-active-nominative-masculine-singular|coming to [with the dative]} καὶ τῆς πατρικῆς{πατρικός|adjective-genitive-feminine-singular|of a father} υἱοθεσίας{υἱοθεσία|noun-genitive-feminine-singular|adoption as a son} παρὰ δόξαν{δόξα|noun-accusative-feminine-singular|expectation [παρὰ δόξαν: beyond expectation]} καταξιούμενος·{καταξιόω|participle-present-middle-passive-nominative-masculine-singular|being thought worthy of [with the genitive]}",
+   "english": "And a prodigal coming to a compassionate father, and beyond expectation thought worthy of his father's adoption;",
+   "reasoning": "The next in the list, with two participles.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 15:11-32."
+    ],
+    [
+     "textual",
+     "The plate prints a second accent, καταξιούμένος; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "038",
+   "patrologia_graeca": "145:709D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "οἰκονόμος,{οἰκονόμος|noun-nominative-masculine-singular|steward} τε τῆς καλῆς{καλός|adjective-genitive-feminine-singular|good} ἀδικίας{ἀδικία|noun-genitive-feminine-singular|injustice} ἐκ προμηθείας{προμήθεια|noun-genitive-feminine-singular|forethought} ἄλλην χάριν ἐκ τῶν χρεῶν{χρέος|noun-genitive-neuter-plural|debts} ὑφαιρούμενος·{ὑφαιρέω|participle-present-middle-nominative-masculine-singular|drawing off by stealth for himself}",
+   "english": "and the steward of the good injustice, out of forethought drawing off for himself by stealth another favour from the debts;",
+   "reasoning": "The next in the list. Confidence probable: τῆς καλῆς ἀδικίας is taken with οἰκονόμος, as Lang takes it; it could depend on προμηθείας, 'out of the forethought of the good injustice'.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 16:1-8 (τὸν οἰκονόμον τῆς ἀδικίας)."
+    ],
+    [
+     "textual",
+     "The comma between οἰκονόμος and τε is on the plate."
+    ]
+   ]
+  },
+  {
+   "number": "039",
+   "patrologia_graeca": "145:709D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ πένης{πένης|noun-nominative-masculine-singular|poor man} Λάζαρος{Λάζαρος|noun-nominative-masculine-singular|Lazarus} ἕλκεσι{ἕλκος|noun-dative-neuter-plural|sores} βρύων,{βρύω|participle-present-active-nominative-masculine-singular|teeming with [with the dative]} καὶ ἀσυμπαθὴς{ἀσυμπαθής|adjective-nominative-masculine-singular|without compassion} πλούσιος{πλούσιος|adjective-nominative-masculine-singular|rich [substantive]} ἐν μέσῃ{μέσος|adjective-dative-feminine-singular|middle} φλογὶ{φλόξ|noun-dative-feminine-singular|flame} τῆς καμίνου{κάμινος|noun-genitive-feminine-singular|furnace} δρόσον{δρόσος|noun-accusative-feminine-singular|dew} αἰτῶν.{αἰτέω|participle-present-active-nominative-masculine-singular|asking for}",
+   "english": "and poor Lazarus teeming with sores, and a rich man without compassion asking for dew in the midst of the flame of the furnace.",
+   "reasoning": "The next in the list, two figures set side by side.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 16:19-24. This Lazarus is the beggar of the parable, not the brother of Mary and Martha."
+    ],
+    [
+     "lexical",
+     "The dew in the furnace recalls the three youths, Daniel 3:50 in the Septuagint; Luke has water."
+    ]
+   ]
+  },
+  {
+   "number": "040",
+   "patrologia_graeca": "145:709D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπὶ τούτοις καὶ τελώνης,{τελώνης|noun-nominative-masculine-singular|publican} τύπτων{τύπτω|participle-present-active-nominative-masculine-singular|striking} μὲν τὸ στῆθος{στῆθος|noun-accusative-neuter-singular|breast} τεταπεινωμένῳ{ταπεινόω|participle-perfect-middle-passive-dative-neuter-singular|humbled} φρονήματι,{φρόνημα|noun-dative-neuter-singular|mind [dative of manner]} καὶ οὐρανοὺς ἀνοίγων·{ἀνοίγω|participle-present-active-nominative-masculine-singular|opening}",
+   "english": "Upon these, a publican also, striking his breast with humbled mind, and opening the heavens;",
+   "reasoning": "The next in the list, answered by the Pharisee in 041.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 18:13-14."
+    ]
+   ]
+  },
+  {
+   "number": "041",
+   "patrologia_graeca": "145:709D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Φαρισαῖος{Φαρισαῖος|noun-nominative-masculine-singular|Pharisee} δὲ τὸ{ὁ|article-dative-masculine-singular|the [for τῷ]} τύφῳ{τῦφος|noun-dative-masculine-singular|conceit, vanity [dative of cause]} κενῷ{κενός|adjective-dative-masculine-singular|empty} τῷ ὑψοῦσθαι{ὑψόω|infinitive-present-middle-passive|to be lifted up [articular, dative of means]} πίπτων{πίπτω|participle-present-active-nominative-masculine-singular|falling} χαμαί·{χαμαί|adverb|to the ground}",
+   "english": "but a Pharisee, through his empty conceit, by being lifted up falling to the ground;",
+   "reasoning": "The contrast to 040. Confidence probable: the accusative τὸ has nothing to go with, and is taken as a misprint for τῷ, with τύφῳ; it may be only a slip, to be left out.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 18:10-14 (πᾶς ὁ ὑψῶν ἑαυτὸν ταπεινωθήσεται)."
+    ],
+    [
+     "latin",
+     "Lang: 'Pharisæus e diverso, vano tumore sublatus, humi decidens'."
+    ]
+   ]
+  },
+  {
+   "number": "042",
+   "patrologia_graeca": "145:709D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ὁ τῶν μνῶν{μνᾶ|noun-genitive-feminine-plural|pounds, minas} μερισμὸς,{μερισμός|noun-nominative-masculine-singular|dividing} τοῖς δέκα{δέκα|numeral|ten} δούλοις{δοῦλος|noun-dative-masculine-plural|servants} διανεμόμενος.{διανέμω|participle-present-middle-passive-nominative-masculine-singular|being distributed}",
+   "english": "and the dividing of the pounds, distributed to the ten servants.",
+   "reasoning": "The last in the list.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 19:12-27."
+    ]
+   ]
+  },
+  {
+   "number": "043",
+   "patrologia_graeca": "145:709D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀλλ᾽ ἐν τούτοις μὲν καὶ αἱ παραβολαί·{παραβολή|noun-nominative-feminine-plural|parables}",
+   "english": "But in these, then, are the parables;",
+   "reasoning": "The verb 'to be' is understood. The sentence closes the list.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'Atque in his quidem parabolæ consistunt'."
+    ]
+   ]
+  },
+  {
+   "number": "044",
+   "patrologia_graeca": "145:709D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "μεθ᾽{μετά|preposition|with [with the genitive]} ὧν καὶ τινα ἕτερα{ἕτερος|adjective-accusative-neuter-plural|other} αἰνιγματωδῶς{αἰνιγματώδης|adverb|in the manner of a riddle} παρέπλεξε,{παραπλέκω|verb-aorist-active-indicative-third-person-singular|he wove in} τήν{ὁ|article-accusative-feminine-singular|the [accented before the enclitic]} τε παλαιὰν{παλαιός|adjective-accusative-feminine-singular|old} καὶ τὴν νέαν{νέος|adjective-accusative-feminine-singular|new} Διαθήκην{διαθήκη|noun-accusative-feminine-singular|Testament, covenant} ἐμφαίνων,{ἐμφαίνω|participle-present-active-nominative-masculine-singular|shewing} καὶ τῆς ἐσομένης{εἰμί|participle-future-middle-genitive-feminine-singular|about to be} βασιλείας τὸ ἐντελὲς,{ἐντελής|adjective-accusative-neuter-singular|complete [substantive with τό]} καὶ τὸ τῆς ἐπιδόσεως{ἐπίδοσις|noun-genitive-feminine-singular|increase [with τό, the matter of]} τοῦ κηρύγματος,{κήρυγμα|noun-genitive-neuter-singular|preaching} ἀρίστως{ἄριστος|adverb|excellently} διὰ τούτων ὑπαινιξάμενος·{ὑπαινίσσομαι|participle-aorist-middle-nominative-masculine-singular|having hinted at}",
+   "english": "with which he wove in some other things also in the manner of riddles, shewing both the old and the new Testament, and having excellently hinted through these at the completeness of the kingdom that is to be and at the increase of the preaching;",
+   "reasoning": "The relative clause goes on from 043 with a verb of its own, and two participles follow. ὑπαινιξάμενος has two objects, τὸ ἐντελές and τὸ τῆς ἐπιδόσεως.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 13:52 for things new and old; Matthew 13:34-35."
+    ],
+    [
+     "textual",
+     "The sentence passes from plate n359 to n360, and from 709D to 712A, between καὶ and τὴν νέαν."
+    ]
+   ]
+  },
+  {
+   "number": "045",
+   "patrologia_graeca": "145:712A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἕως{ἕως|preposition|until, so long as [ἕως οὗ]} οὗ{ὅς|pronoun-genitive-masculine-singular|which [time]} ἀτελεῖς{ἀτελής|adjective-nominative-masculine-plural|imperfect, uninitiated} ἦσαν οἱ μύσται{μύστης|noun-nominative-masculine-plural|initiates [the disciples]} μήπω{μήπω|adverb|not yet} μυηθέντες{μυέω|participle-aorist-passive-nominative-masculine-plural|initiated into [with the accusative]} τὰ τελεώτερα.{τέλειος|adjective-accusative-neuter-plural|more perfect things [comparative, substantive]}",
+   "english": "so long as the initiates were imperfect, not yet having been initiated into the more perfect things.",
+   "reasoning": "A clause of time on παρέπλεξε in 044. ἀτελεῖς and τελεώτερα are words of the mysteries, for those not yet, and those fully, admitted.",
+   "notes": [
+    [
+     "scripture",
+     "Mark 4:33-34; John 16:12."
+    ],
+    [
+     "textual",
+     "The plate prints μῦσται with a circumflex (n360 flags, word 26), and τελεωτερα, divided at the end of a line, without an accent (word 30; the draft had τελεωτέρα); the attested forms are given."
+    ]
+   ]
+  }
+ ]
+}

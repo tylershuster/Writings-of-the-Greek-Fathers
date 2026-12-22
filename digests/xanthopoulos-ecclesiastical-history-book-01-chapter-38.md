@@ -39,7 +39,7 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 
 ## New forms
 
-44 forms of lemmas met in an earlier chapter are met here for the first time.
+43 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -85,7 +85,6 @@ Covers sentences 000-012, 343 Greek words. This part is written by `tools/update
 | ἡμετέρου | ἡμέτερος | 009 |
 | οἰκοδομήσαντι | οἰκοδομέω | 009 |
 | πέμπει | πέμπω | 010 |
-| ἐπῆλθεν | ἐπέρχομαι | 011 |
 | εἰδεῖεν | οἶδα | 012 |
 
 ## Constructions met

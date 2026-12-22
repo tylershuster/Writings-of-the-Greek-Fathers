@@ -4,7 +4,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-108 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+105 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -12,7 +12,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | κατεργάζομαι | 001 |
 | μετεωρίζω | 002 |
 | ἐπισπάω | 002 |
-| πλούσιος | 004 |
 | λατομέω | 004 |
 | κηδεία | 005 |
 | ἀλόη | 006 |
@@ -44,13 +43,11 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | ἔκκριτος | 015 |
 | ὀπτάνομαι | 015 |
 | ξενίζω | 016 |
-| ἔνειμι | 016 |
 | παρακολουθέω | 017 |
 | τεράστιος | 017 |
 | σφραγίς | 019 |
 | ἀθιγής | 019 |
 | κουστωδία | 020 |
-| γείτων | 020 |
 | παραφυλάσσω | 020 |
 | στρατιωτικός | 020 |
 | ὀθνεῖος | 020 |
@@ -119,7 +116,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New forms
 
-115 forms of lemmas met in an earlier chapter are met here for the first time.
+117 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -136,6 +133,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | ἐπισήμῳ | ἐπίσημος | 002 |
 | τάφος | τάφος | 003 |
 | ἐπίσημος | ἐπίσημος | 003 |
+| πλουσίου | πλούσιος | 004 |
 | καινὸς | καινός | 004 |
 | ταφή! | ταφή | 005 |
 | παρειλημμένων | παραλαμβάνω | 006 |
@@ -147,7 +145,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | ἐπισήμοις | ἐπίσημος | 007 |
 | τόποις | τόπος | 007 |
 | ἄρ᾽ | ἄρα | 008 |
-| ἐντελὲς | ἐντελής | 008 |
 | βέβαιον | βέβαιος | 008 |
 | παριστάνουσιν | παρίστημι | 008 |
 | ζωοποιὰ | ζωοποιός | 009 |
@@ -181,6 +178,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | τάφῳ | τάφος | 017 |
 | διαμεμενηκυῖα | διαμένω | 019 |
 | οὖσα | εἰμί | 020 |
+| λίθος | λίθος | 020 |
 | στόματι | στόμα | 020 |
 | ἐπιτεθεὶς | ἐπιτίθημι | 020 |
 | ἀποῤῥυεὶς | ἀπορρέω | 020 |
@@ -203,6 +201,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | ἀνάγκῃ | ἀνάγκη | 022 |
 | διαῤῥαγείη | διαρρήγνυμι | 022 |
 | ἀκριβῶς | ἀκριβής | 023 |
+| λίθου | λίθος | 024 |
 | ἀποῤῥυέντος | ἀπορρέω | 024 |
 | μαρτυρουμένου | μαρτυρέω | 024 |
 | μύρα | μύρον | 024 |

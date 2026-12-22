@@ -4,7 +4,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-95 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+92 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -15,7 +15,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ἐλεύθερος | 003 |
 | παραδεκτέος | 005 |
 | εὐαγγελικός | 005 |
-| σαγήνη | 005 |
 | δευτερεῖα | 005 |
 | χρεία | 006 |
 | διακονέω | 006 |
@@ -49,7 +48,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ὑπερκάθημαι | 020 |
 | ἐκπλήσσω | 020 |
 | ἐγκελεύομαι | 020 |
-| μύστης | 020 |
 | ὄπισθεν | 021 |
 | προσυπαντάω | 021 |
 | προσφθέγγομαι | 021 |
@@ -57,7 +55,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ποθέω | 021 |
 | θάμβος | 022 |
 | ἐμφάνεια | 023 |
-| Μᾶρκος | 023 |
 | ἐκτήκω | 025 |
 | τρέχω | 026 |
 | μνημεῖον | 026 |
@@ -106,7 +103,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 
 ## New forms
 
-162 forms of lemmas met in an earlier chapter are met here for the first time.
+165 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -130,6 +127,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | πιστεύσασαι | πιστεύω | 006 |
 | ἐπισημοτάτη | ἐπίσημος | 007 |
 | ὥρμητο | ὁρμάω | 007 |
+| ἑπτὰ | ἑπτά | 008 |
 | πνεύμασι | πνεῦμα | 008 |
 | ἀπαλλαγεῖσα | ἀπαλλάσσω | 008 |
 | συνεῖναι | σύνειμι | 008 |
@@ -178,6 +176,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ἀστραπῇ | ἀστραπή | 020 |
 | ὄψεις | ὄψις | 020 |
 | θᾶττον | ταχύς | 020 |
+| μύσταις | μύστης | 020 |
 | ἀνατρεχούσαις | ἀνατρέχω | 021 |
 | Χαίρετε | χαίρω | 021 |
 | ἥκειν | ἥκω | 021 |
@@ -185,6 +184,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | περισχεθεῖσαι | περιέχω | 022 |
 | ἀπῄεσαν | ἄπειμι | 022 |
 | Μαρίαις | Μαρία | 023 |
+| Μάρκος | Μᾶρκος | 023 |
 | διαγορεύουσιν | διαγορεύω | 023 |
 | ἀπῆλθον | ἀπέρχομαι | 024 |
 | διαφωνήσασαι | διαφωνέω | 024 |

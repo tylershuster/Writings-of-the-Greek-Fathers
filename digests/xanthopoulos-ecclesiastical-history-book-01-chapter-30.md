@@ -4,7 +4,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-142 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+138 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -29,7 +29,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ἁρπαγή | 002 |
 | προσεπάγω | 002 |
 | φανός | 003 |
-| λαμπάς | 003 |
 | ῥόπαλον | 003 |
 | φίλημα | 004 |
 | καταπροδίδωμι | 004 |
@@ -40,7 +39,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ἐπισύστασις | 005 |
 | ἥσυχος | 006 |
 | ἀτάραχος | 006 |
-| φρόνημα | 006 |
 | ἐπιτιμάω | 007 |
 | μάχαιρα | 007 |
 | οὖς | 008 |
@@ -75,7 +73,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | κραυγή | 021 |
 | ἐξακούω | 021 |
 | σταυρόω | 021 |
-| ἐκδυσωπέω | 021 |
 | πῇ | 022 |
 | Πρόκλη | 022 |
 | ἐρεθίζω | 022 |
@@ -134,7 +131,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | προσάγω | 043 |
 | ἄνυδρος | 044 |
 | ῥέω | 044 |
-| πέτρα | 044 |
 | πηγάζω | 044 |
 | θηλάζω | 045 |
 | ἀνακράζω | 046 |
@@ -184,7 +180,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | πεπληγὸς | πλήσσω | 008 |
 | ἀναστρέφειν | ἀναστρέφω | 009 |
 | κελεύει | κελεύω | 009 |
-| πλείστας | πολύς | 011 |
 | θέλοι | θέλω | 011 |
 | συμμαχεῖν | συμμαχέω | 011 |
 | ᾐρημένας | αἱρέω | 011 |
@@ -199,7 +194,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ὁμολογήσαντος | ὁμολογέω | 015 |
 | καλέσας | καλέω | 015 |
 | ἀποφήνας | ἀποφαίνω | 015 |
-| εἰρημένων | λέγω | 016 |
 | προσετρίβοντο | προστρίβω | 016 |
 | πρόσωπον | πρόσωπον | 016 |
 | ἀλλ᾽ | ἄλλος | 016 |
@@ -282,7 +276,9 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ὑπερώφθη | ὑπεροράω | 041 |
 | ἅπαντα | ἅπας | 042 |
 | ὕδωρ | ὕδωρ | 044 |
+| πέτρα | πέτρα | 044 |
 | μέλι | μέλι | 045 |
+| ἀφίει | ἀφίημι | 046 |
 | ἱκανοῦ | ἱκανός | 046 |
 | στρατιωτῶν | στρατιώτης | 047 |
 | χαριζόμενος | χαρίζομαι | 047 |

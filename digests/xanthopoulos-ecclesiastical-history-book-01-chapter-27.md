@@ -4,7 +4,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-107 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+100 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -12,15 +12,12 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | Βηθανία | 000 |
 | πόρνη | 000 |
 | βάϊον | 000 |
-| ξηραίνω | 000 |
-| συκῆ | 000 |
 | τριετής | 001 |
 | προκαταβολή | 002 |
 | διορίζω | 002 |
 | ᾅδης | 003 |
 | ζωόω | 003 |
 | παράδεισος | 003 |
-| ἀνασῴζω | 003 |
 | αἴτιος | 003 |
 | θεαρχικός | 004 |
 | ἐγγύς | 004 |
@@ -39,15 +36,12 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | στάδιον | 007 |
 | λεπρός | 008 |
 | ξενία | 008 |
-| Λάζαρος | 008 |
 | ἔνθα | 009 |
 | συνεσθίω | 009 |
 | δεξιόομαι | 010 |
 | παλινζωΐα | 010 |
 | μύρον | 010 |
-| πολύτιμος | 010 |
 | καταδιαίνω | 010 |
-| κήρυγμα | 011 |
 | πορνεία | 011 |
 | συζάω | 011 |
 | ἐκτός | 011 |
@@ -111,17 +105,18 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | ἀσθένημα | 033 |
 | ἀντιδίδωμι | 033 |
 | ἕνωσις | 033 |
-| ἀκαρπία | 034 |
 | φύλλον | 035 |
 | κομάω | 035 |
 | ἐκλογίζομαι | 035 |
 
 ## New forms
 
-101 forms of lemmas met in an earlier chapter are met here for the first time.
+109 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
+| ξηρανθείσης | ξηραίνω | 000 |
+| συκῆς | συκῆ | 000 |
 | διατριβῆς | διατριβή | 001 |
 | διδασκαλίᾳ | διδασκαλία | 001 |
 | Γραφαῖς | γραφή | 002 |
@@ -133,6 +128,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | ἀξίους | ἄξιος | 003 |
 | πιστεῦσαι | πιστεύω | 003 |
 | ἠνέσχοντο | ἀνέχω | 003 |
+| ἀνασῶσαι | ἀνασῴζω | 003 |
 | Λόγον | Λόγος | 004 |
 | ἰδίοις | ἴδιος | 004 |
 | κηρῦξαι | κηρύσσω | 004 |
@@ -145,10 +141,13 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | κώμην | κώμη | 006 |
 | ἐκάλει | καλέω | 008 |
 | ἀπόκρυφοι | ἀπόκρυφος | 008 |
+| Λαζάρου | Λάζαρος | 008 |
 | ἐκδεδώκασιν | ἐκδίδωμι | 008 |
 | τχοφῆς | τροφή | 009 |
 | ἁπτόμενος | ἅπτω | 009 |
+| Λάζαρον | Λάζαρος | 009 |
 | ἀδελφὴ | ἀδελφή | 010 |
+| πολυτίμῳ | πολύτιμος | 010 |
 | ἄλλη | ἄλλος | 011 |
 | μέσα | μέσος | 011 |
 | ποδῶν | πούς | 011 |
@@ -211,7 +210,9 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | φυσικὰ | φυσικός | 033 |
 | Λόγῳ | Λόγος | 033 |
 | ᾘνίττετο | αἰνίσσομαι | 034 |
-| ἴσως | ἴσος | 034 |
+| συκῆ | συκῆ | 034 |
+| ξηρανθεῖσα | ξηραίνω | 034 |
+| ἀκαρπίαν | ἀκαρπία | 034 |
 | ψυχὴ | ψυχή | 035 |
 | λογικὴ | λογικός | 035 |
 | κεκρατημένη | κρατέω | 035 |
@@ -221,8 +222,8 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | τρέφεται | τρέφω | 035 |
 | διαπίπτουσα | διαπίπτω | 035 |
 | εὐλογίας | εὐλογία | 035 |
-| πόῤῥω | πόρρω | 035 |
 | γινομένη | γίνομαι | 035 |
+| ξηραίνεται | ξηραίνω | 035 |
 
 ## Constructions met
 - ὡς with the indicative in a title: Ὡς ... ὁ Σωτὴρ ἥκει (000).

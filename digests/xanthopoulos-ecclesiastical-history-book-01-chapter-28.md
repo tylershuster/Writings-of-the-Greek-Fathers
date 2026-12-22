@@ -4,7 +4,7 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-57 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+55 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -14,7 +14,6 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | κτῆσις | 002 |
 | ἀπεμπολάω | 002 |
 | Ἄννας | 002 |
-| κτάομαι | 002 |
 | δεῖνα | 003 |
 | ἄζυμος | 003 |
 | ἑτοιμάζω | 003 |
@@ -49,7 +48,6 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | ἁγιασμός | 011 |
 | παρεγγυάω | 011 |
 | μνεία | 012 |
-| μυέω | 013 |
 | ἐπεῖπον | 013 |
 | ἐκπορεύομαι | 013 |
 | κατεγγυάω | 013 |
@@ -68,7 +66,7 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 
 ## New forms
 
-73 forms of lemmas met in an earlier chapter are met here for the first time.
+74 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -85,6 +83,7 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | λογίοις | λόγιον | 002 |
 | παρίστησιν | παρίστημι | 002 |
 | περιοχῇ | περιοχή | 002 |
+| ἐκνήσατο | κτάομαι | 002 |
 | μαθηταὶ | μαθητής | 003 |
 | πρὶν | πρίν | 003 |
 | ὥριστο | ὁρίζω | 003 |
@@ -129,10 +128,10 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | ἀκραιφνῆ | ἀκραιφνής | 012 |
 | μυστικῶν | μυστικός | 013 |
 | θιασώτας | θιασώτης | 013 |
+| μυήσας | μυέω | 013 |
 | ἀπόῤῥητα | ἀπόρρητος | 013 |
 | παρουσίαν | παρουσία | 013 |
 | καινήν | καινός | 013 |
-| διαθήκην | διαθήκη | 013 |
 | διεξελθὼν | διεξέρχομαι | 013 |
 | ἅμ᾽ | ἅμα | 013 |
 | ἐξέρχεται | ἐξέρχομαι | 013 |
