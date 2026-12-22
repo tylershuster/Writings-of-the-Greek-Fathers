@@ -1291,3 +1291,12 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Corrected from the plate: ἁρπαγαῖς (002), συμμαχεῖν (011), ἄν (012), ἠγμένος (013), ὁρκίζεται (014), πρωΐας διαυγαζούσης for πρωΐας δ᾽ αὐγαζούσης (016), ἥλοις (037), λῃστὰς (038), ἅπαντα (042), ἀπῃώρητο (046). A final acute before a comma is the grave on the plate, as elsewhere in Migne.
 - King James wording is used at 032 (Matthew 27:29), 034 (Matthew 26:68) and 042 (John 19:28), which the plate marks by spaced type and which are word for word; the other scripture is paraphrased and translated literally.
 - Names: Καϊάφας, Ἰσκαριώτης, Μάλχος, Ἄννας and Πρόκλη are entered. Herod at 024 is Antipas, and Ἰούδας is Judas Iscariot; both are added to their rows.
+
+## 2026-12-21 — n363 (chapter 29, sentences 000–013)
+
+- Chapter 29 stands wholly in column 717, the left column of n363, where the last words of chapter 28 fill the first two lines. The heading is at 717A and the text closes at the foot of the column, 717D. Column 718 is Lang's Latin. Margin letters, from the gutter fragments of the column crop: B between «χρόνος, ἀρξάμε-» and «νος μὲν», C at «ἱερᾶσθαι Ἄνανον», D at «σύμφωνος τῆς προκειμένης».
+- Kept as the plate clearly prints them, each with a textual note: κατᾶ for κατὰ and Καΐφα beside Καϊάφα (001), καναλυομένων for καταλυομένων (003), λειπουργίαν for λειτουργίαν (004), κατὰ τῆς Ἀρχαιολογίας γραφὴν without τήν (005), the period after μεταστήσας (007), ἐπὶ τοῦ Καϊάφα κατάστασιν without τήν (011).
+- Corrected from the plate: θεσμῶν for θεσιμῶν and ἠρέμα for ῥῆμα (003), τῆς for τὴν and οὑτωσὶ for οὕτωσι (005), Καΐφας, with a broken φ, for Καΐρας (010).
+- Sentences 007 and 008 are one sentence in sense; they are divided at the printed period and the English of 007 ends in a comma.
+- 006–010 are quoted from Josephus, Jewish Antiquities 18.2.2, between the printed « and ».
+- Names: Οὐαλέριος Γρᾶτος, Ἄνανος, Ἰσμάηλος, Φαβί, Ἐλεάζαρος and Κάμεθος are entered. Ἄνανος is the Annas of the Gospels, in the form of the name Josephus uses. Ἰώσηπος at 010 is Joseph Caiaphas and is written Joseph; at 005 it is Josephus.

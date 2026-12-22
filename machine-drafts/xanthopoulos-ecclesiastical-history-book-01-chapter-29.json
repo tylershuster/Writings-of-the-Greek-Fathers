@@ -1,0 +1,253 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 29,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.29",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 29",
+ "description": "Patrologia Graeca 145, column 717A-D. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, page n363). This chapter is complete: it holds the chapter heading and all fourteen sentences, 000-013. The chapter runs to roughly 276 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:717A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ τῶν ἀρχιερέων{ἀρχιερεύς|noun-genitive-masculine-plural|high priests} Ἄννα{Ἄννας|noun-genitive-masculine-singular|Annas} καὶ Καϊάφα·{Καϊάφας|noun-genitive-masculine-singular|Caiaphas} καὶ περὶ τοῦ χρόνου τῆς τοῦ Σωτῆρος{Σωτήρ|noun-genitive-masculine-singular|Saviour} διδασκαλίας.{διδασκαλία|noun-genitive-feminine-singular|teaching}",
+   "english": "Concerning the high priests Annas and Caiaphas; and concerning the time of the Saviour's teaching.",
+   "reasoning": "Chapter title, two phrases with περί.",
+   "notes": [
+    [
+     "source",
+     "The chapter follows Eusebius, Ecclesiastical History 1.10, as Lang's first footnote says."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:717A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εἰδέναι{οἶδα|infinitive-perfect-active|to know [with χρεών]} μέντοι{μέντοι|particle|however} χρεὼν,{χρεών|noun-nominative-neuter-singular|what is needful [ἐστί understood; indeclinable]} ὡς ἡ θεία{θεῖος|adjective-nominative-feminine-singular|divine} Γραφὴ{γραφή|noun-nominative-feminine-singular|Scripture} τὸν πάντα τῆς διδασκαλίας{διδασκαλία|noun-genitive-feminine-singular|teaching} χρόνον τελέσαι{τελέω|infinitive-aorist-active|to complete} τὸν Σωτῆρα{Σωτήρ|noun-accusative-masculine-singular|Saviour [subject of τελέσαι]} λέγει ἐπὶ ἀρχιερέως{ἀρχιερεύς|noun-genitive-masculine-singular|high priest [singular, with each of the two names]} Ἄννα{Ἄννας|noun-genitive-masculine-singular|Annas} καὶ Καΐφα,{Καϊάφας|noun-genitive-masculine-singular|Caiaphas [in the form Καΐφας]} ἐπείπερ{ἐπείπερ|conjunction|since indeed} ἐν τοῖς μεταξὺ{μεταξύ|adverb|between [attributive; with the genitive]} τούτων ἔτεσι{ἔτος|noun-dative-neuter-plural|years} τῆς λειτουργίας{λειτουργία|noun-genitive-feminine-singular|service} ὁ τῆς Ἰησοῦ διδασκαλίας{διδασκαλία|noun-genitive-feminine-singular|teaching} σύμπας{σύμπας|adjective-nominative-masculine-singular|whole, all together} διεπεραιώθη{διαπεραιόω|verb-aorist-passive-indicative-third-person-singular|was carried through} χρόνος,{χρόνος|noun-nominative-masculine-singular|time} ἀρξάμενος{ἄρχω|participle-aorist-middle-nominative-masculine-singular|having begun} μὲν κατᾶ{κατά|preposition|in the time of [for κατά]} τὴν τοῦ Ἄννα{Ἄννας|noun-genitive-masculine-singular|Annas} ἀρχιερωσύνην,{ἀρχιερωσύνη|noun-accusative-feminine-singular|high priesthood} συντελεσθεὶς{συντελέω|participle-aorist-passive-nominative-masculine-singular|having been finished} δὲ ἄχρι{ἄχρι|preposition|as far as [with the genitive]} δὴ καὶ τῆς τοῦ Καΐφα{Καϊάφας|noun-genitive-masculine-singular|Caiaphas [in the form Καΐφας]} ἀρχῆς.",
+   "english": "It is needful, however, to know that the divine Scripture says that the Saviour completed the whole time of his teaching under Annas and Caiaphas as high priest, since the whole time of the teaching of Jesus was carried through in the years of the service between these, having begun in the high priesthood of Annas, and having been finished as far as the rule of Caiaphas.",
+   "reasoning": "χρεών with ἐστί understood is the main clause; ὡς brings in what one must know, with the accusative and infinitive after λέγει. The two participles agree with χρόνος.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 3:2 (ἐπὶ ἀρχιερέως Ἄννα καὶ Καϊάφα)."
+    ],
+    [
+     "textual",
+     "The plate prints κατᾶ with a circumflex, for κατὰ. It prints Καΐφα here, twice, and Καϊάφα in the title; both forms of the name are kept (n363 flags, words 49 and 79)."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:717B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ δὲ πᾶς χρόνος{χρόνος|noun-nominative-masculine-singular|time} τῆς τοῦ Σωτῆρος{Σωτήρ|noun-genitive-masculine-singular|Saviour} διδασκαλίας{διδασκαλία|noun-genitive-feminine-singular|teaching} οὐδὲ τετραετὴς{τετραετής|adjective-nominative-masculine-singular|of four years [predicate]} περιίσταται.{περιίστημι|verb-present-middle-indicative-third-person-singular|comes round, turns out}",
+   "english": "And the whole time of the Saviour's teaching does not come round even to four years.",
+   "reasoning": "τετραετής is the predicate of περιίσταται. The proof follows in 003-010.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'non totum explevit quadriennium'."
+    ],
+    [
+     "historical",
+     "Lang's first footnote says that this count does not agree with chapter 18 of this book or with Luke 3, and that Gratus governed Judea before Pilate was sent there."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:717B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Τῶν γὰρ νομικῶν{νομικός|adjective-genitive-masculine-plural|of the law} θεσμῶν{θεσμός|noun-genitive-masculine-plural|ordinances} ἠρέμα{ἠρέμα|adverb|gently, little by little} πως{πως|particle|somehow [enclitic]} καναλυομένων,{καταλύω|participle-present-middle-passive-genitive-masculine-plural|being dissolved [genitive absolute; for καταλυομένων]} λέλυτο{λύω|verb-pluperfect-middle-passive-indicative-third-person-singular|had been undone [without the augment]} πρὸς τοῖς ἄλλοις καὶ ᾧ{ὅς|pronoun-dative-masculine-singular|by which [antecedent θεσμός understood]} διὰ βίου{βίος|noun-genitive-masculine-singular|life} κἀκ{ἐκ|preposition|and from [κἀκ = καὶ + ἐκ by crasis]} τῆς τῶν προγόνων{πρόγονος|noun-genitive-masculine-plural|forefathers} διαδοχῆς{διαδοχή|noun-genitive-feminine-singular|succession} διέφερεν{διαφέρω|verb-imperfect-active-indicative-third-person-singular|belonged} ἡ τοῦ Θεοῦ θεραπεία{θεραπεία|noun-nominative-feminine-singular|worship} καὶ λειτουργία.{λειτουργία|noun-nominative-feminine-singular|service}",
+   "english": "For as the ordinances of the law were being dissolved somehow little by little, there had been undone, besides the others, also that by which the worship and service of God belonged <span class=\"supplied\">to a man</span> for life and from the succession of his forefathers.",
+   "reasoning": "A genitive absolute, then the main verb λέλυτο, whose subject is the unexpressed antecedent of ᾧ. Confidence probable: ᾧ is taken as 'the ordinance by which'; it may be the person, 'him to whom the worship and service of God belonged', and Lang takes the clause of the person, 'is qui ex majorum successione'.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints καναλυομένων, a misprint for καταλυομένων, which the second OCR gives (n363 flags, word 98). The draft had θεσιμῶν and ῥῆμα (words 95 and 96); the plate reads θεσμῶν, with a broken μ, and ἠρέμα."
+    ],
+    [
+     "historical",
+     "By the law the high priest held office for life and by descent: Numbers 35:25; Exodus 29:29-30."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:717B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὑπὸ γὰρ τῶν κατὰ καιροὺς{καιρός|noun-accusative-masculine-plural|times, seasons} πεμπομένων{πέμπω|participle-present-middle-passive-genitive-masculine-plural|being sent} ἡγεμόνων{ἡγεμών|noun-genitive-masculine-plural|governors} ἐκ Ῥώμης{Ῥώμη|noun-genitive-feminine-singular|Rome} ἄλλοτε{ἄλλοτε|adverb|at another time [ἄλλοτε ἄλλοι: now some, now others]} ἄλλοι{ἄλλος|adjective-nominative-masculine-plural|others} τὴν λειπουργίαν{λειτουργία|noun-accusative-feminine-singular|service [for λειτουργίαν]} χρήμασιν{χρῆμα|noun-dative-neuter-plural|money [dative of price]} ἐξωνούμενοι,{ἐξωνέομαι|participle-present-middle-nominative-masculine-plural|buying} οὐ πλεῖον{πολύς|adverb|more [comparative; with the genitive]} ἔτους{ἔτος|noun-genitive-neuter-singular|year} ἑνὸς ἐπ᾽ αὐτὴν διετέλουν.{διατελέω|verb-imperfect-active-indicative-third-person-plural|they were continuing}",
+   "english": "For now some, now others, buying the service for money from the governors sent at various times from Rome, were continuing in it not more than one year.",
+   "reasoning": "Ὑπό with the genitive names those at whose hands the office was bought. πλεῖον takes the genitive of comparison.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints λειπουργίαν, a misprint for λειτουργίαν (n363 flags, word 131)."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:717B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὅτι δ᾽ ἀληθὲς{ἀληθής|adjective-nominative-neuter-singular|true [predicate; ἐστί understood]} τὸ λεγόμενον,{λέγω|participle-present-middle-passive-nominative-neuter-singular|what is said [substantive with τό]} Ἰωσήπῳ{Ἰώσηπος|noun-dative-masculine-singular|Josephus} μάρτυρι{μάρτυς|noun-dative-masculine-singular|witness [predicate]} χρήσομαι,{χράομαι|verb-future-middle-indicative-first-person-singular|I shall use [with the dative]} μετὰ τὸν Ἄνναν{Ἄννας|noun-accusative-masculine-singular|Annas} τέσσαρας{τέσσαρες|numeral|four} κατὰ διαδοχὴν{διαδοχή|noun-accusative-feminine-singular|succession} ἐπὶ Καϊάφαν{Καϊάφας|noun-accusative-masculine-singular|Caiaphas} ἀρχιερεῖς{ἀρχιερεύς|noun-accusative-masculine-plural|high priests [subject of διαγενέσθαι]} διαγενέσθαι,{διαγίγνομαι|infinitive-aorist-middle|to come between, to pass} κατὰ τῆς{ὁ|article-genitive-feminine-singular|the [τήν is wanting before it]} Ἀρχαιολογίας{Ἀρχαιολογία|noun-genitive-feminine-singular|Antiquities [title]} γραφὴν{γραφή|noun-accusative-feminine-singular|writing} ἱστοροῦντι,{ἱστορέω|participle-present-active-dative-masculine-singular|relating} καὶ οὑτωσὶ{οὕτως|adverb|thus [with the deictic -ί]} κατὰ λέξιν{λέξις|noun-accusative-feminine-singular|word, wording [κατὰ λέξιν: word for word]} διεξιόντι·{διέξειμι|participle-present-active-dative-masculine-singular|going through, recounting}",
+   "english": "And that what is said is true, I shall use as witness Josephus, who relates, according to the writing of the Antiquities, that after Annas four high priests came in succession down to Caiaphas, and recounts it thus word for word:",
+   "reasoning": "The two dative participles agree with Ἰωσήπῳ; ἱστοροῦντι governs the accusative and infinitive that stands before it. Caiaphas is himself the fourth.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Jewish Antiquities 18.2.2, quoted in 006-010."
+    ],
+    [
+     "textual",
+     "The plate prints κατὰ τῆς Ἀρχαιολογίας γραφὴν, where κατὰ τὴν τῆς is expected; the draft had τὴν (n363 flags, word 160). It reads οὑτωσὶ, where the draft had οὕτωσι (word 165)."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:717B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "« Οὐαλέριος{Οὐαλέριος|noun-nominative-masculine-singular|Valerius} Γρᾶτος,{Γρᾶτος|noun-nominative-masculine-singular|Gratus} παύσας{παύω|participle-aorist-active-nominative-masculine-singular|having stopped [with accusative and infinitive]} ἱερᾶσθαι{ἱεράομαι|infinitive-present-middle|to serve as priest} Ἄνανον,{Ἄνανος|noun-accusative-masculine-singular|Ananus} Ἰσμάηλον{Ἰσμάηλος|noun-accusative-masculine-singular|Ishmael} ἀρχιερέα{ἀρχιερεύς|noun-accusative-masculine-singular|high priest [predicate]} ἀποφαίνει{ἀποφαίνω|verb-present-active-indicative-third-person-singular|he declares} τὸν{ὁ|article-accusative-masculine-singular|the [son, with the genitive]} τοῦ Φαβί.{Φαβί|noun-genitive-masculine-singular|Phabi [indeclinable]}",
+   "english": "'Valerius Gratus, having stopped Ananus from serving as priest, declares Ishmael the <span class=\"supplied\">son</span> of Phabi high priest.",
+   "reasoning": "The first of five sentences quoted from Josephus. ἀρχιερέα is the predicate of Ἰσμάηλον.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Jewish Antiquities 18.2.2."
+    ],
+    [
+     "historical",
+     "Ananus is the Annas of the Gospels. Valerius Gratus was governor of Judea under Tiberius, before Pilate."
+    ],
+    [
+     "textual",
+     "The plate prints Φαϐί, with the β of the middle of a word. Lang's third footnote records another reading of the name."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:717C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ τοῦτον δὲ μετ᾽ οὐ πολὺ{πολύς|adjective-accusative-neuter-singular|much [μετ᾽ οὐ πολύ: not long after]} μεταστήσας.{μεθίστημι|participle-aorist-active-nominative-masculine-singular|having removed}",
+   "english": "And having removed this man also not long after,",
+   "reasoning": "A participle without a main verb, which stands in 008: the two make one sentence, parted by a period on the plate.",
+   "notes": [
+    [
+     "textual",
+     "The period after μεταστήσας is clear on the plate, where a comma is wanted; Lang joins the two, 'Sed et huic cum paulo post dignitatem eam ademisset, Eleazarum ... designat'."
+    ],
+    [
+     "source",
+     "Josephus, Jewish Antiquities 18.2.2."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:717C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐλεάζαρον{Ἐλεάζαρος|noun-accusative-masculine-singular|Eleazar} τὸν Ἀνάνου{Ἄνανος|noun-genitive-masculine-singular|Ananus} τοῦ ἀρχιερέως{ἀρχιερεύς|noun-genitive-masculine-singular|high priest} υἱὸν ἀποδείκνυσιν{ἀποδείκνυμι|verb-present-active-indicative-third-person-singular|he appoints} ἀρχιερέα.{ἀρχιερεύς|noun-accusative-masculine-singular|high priest [predicate]}",
+   "english": "he appoints Eleazar, the son of Ananus the high priest, high priest.",
+   "reasoning": "The main clause of the sentence begun at 007, with Gratus still the subject.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Jewish Antiquities 18.2.2."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:717C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐνιαυτοῦ{ἐνιαυτός|noun-genitive-masculine-singular|year} δὲ διαγενομένου{διαγίγνομαι|participle-aorist-middle-genitive-masculine-singular|having passed [genitive absolute]} καὶ τόνδε{ὅδε|pronoun-accusative-masculine-singular|this man} παύσας,{παύω|participle-aorist-active-nominative-masculine-singular|having stopped, having deposed} Σίμωνι{Σίμων|noun-dative-masculine-singular|Simon} τῷ{ὁ|article-dative-masculine-singular|the [son, with the genitive]} Καμέθου{Κάμεθος|noun-genitive-masculine-singular|Camethus} τὴν ἀρχιερωσύνην{ἀρχιερωσύνη|noun-accusative-feminine-singular|high priesthood} παραδίδωσιν.{παραδίδωμι|verb-present-active-indicative-third-person-singular|he hands over}",
+   "english": "And a year having passed, having deposed this man also, he hands over the high priesthood to Simon the <span class=\"supplied\">son</span> of Camethus.",
+   "reasoning": "A genitive absolute and a participle before the main verb.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Jewish Antiquities 18.2.2."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:717C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὐ πλέον{πολύς|adverb|more [comparative; with the genitive]} δὲ καὶ τῷδε{ὅδε|pronoun-dative-masculine-singular|this man} ἐνιαυτοῦ{ἐνιαυτός|noun-genitive-masculine-singular|year} τὴν τιμὴν{τιμή|noun-accusative-feminine-singular|honour, office} ἔχοντι{ἔχω|participle-present-active-dative-masculine-singular|holding} διεγένετο{διαγίγνομαι|verb-aorist-middle-indicative-third-person-singular|passed} χρόνος,{χρόνος|noun-nominative-masculine-singular|time} καὶ Ἰώσηπος,{Ἰώσηπος|noun-nominative-masculine-singular|Joseph [Caiaphas]} ὁ καὶ Καΐφας,{Καϊάφας|noun-nominative-masculine-singular|Caiaphas [in the form Καΐφας; ὁ καί: also called]} διάδοχος{διάδοχος|noun-nominative-masculine-singular|successor [predicate]} ἦν αὐτῷ. »",
+   "english": "And for this man too, holding the honour, no more time than a year passed, and Joseph, who is also <span class=\"supplied\">called</span> Caiaphas, was his successor.'",
+   "reasoning": "The datives τῷδε ἔχοντι go with διεγένετο, and αὐτῷ with διάδοχος. The quotation from Josephus ends here.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Jewish Antiquities 18.2.2."
+    ],
+    [
+     "textual",
+     "The φ of Καΐφας is broken and looks like a ρ, which the draft gave (n363 flags, word 222); Lang has 'Caiphas'."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:717C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Συνάγεται{συνάγω|verb-present-middle-passive-indicative-third-person-singular|it is gathered} τοίνυν{τοίνυν|conjunction|then, so} ἐκ τούτων μηδ᾽ ὅλος{ὅλος|adjective-nominative-masculine-singular|whole [predicate]} τετραετὴς{τετραετής|adjective-nominative-masculine-singular|of four years [predicate]} εἶναι τῆς διδασκαλίας{διδασκαλία|noun-genitive-feminine-singular|teaching} τοῦ Σωτῆρος{Σωτήρ|noun-genitive-masculine-singular|Saviour} ὁ χρόνος,{χρόνος|noun-nominative-masculine-singular|time} τεσσάρων{τέσσαρες|numeral|four} ἐπὶ τέσσαρσιν{τέσσαρες|numeral|four} ἔτεσιν{ἔτος|noun-dative-neuter-plural|years} ἀρχιερέων{ἀρχιερεύς|noun-genitive-masculine-plural|high priests [genitive absolute]} ἀπὸ τοῦ Ἄννα{Ἄννας|noun-genitive-masculine-singular|Annas} καὶ ἐπὶ τοῦ Καϊάφα{Καϊάφας|noun-genitive-masculine-singular|Caiaphas} κατάστασιν{κατάστασις|noun-accusative-feminine-singular|appointment [with ἐπί; its article is wanting]} ἐνιαύσιον{ἐνιαύσιος|adjective-accusative-feminine-singular|yearly} λειτουργίαν{λειτουργία|noun-accusative-feminine-singular|service} διατετελεκότων.{διατελέω|participle-perfect-active-genitive-masculine-plural|having completed [genitive absolute]}",
+   "english": "It is gathered then from these things that the time of the Saviour's teaching is not even a whole four years, four high priests in four years, from Annas even to the appointment of Caiaphas, having completed a yearly service.",
+   "reasoning": "The subject of εἶναι stands in the nominative, ὁ χρόνος, as the subject of the passive συνάγεται also. The genitive absolute gives the ground.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints ἐπὶ τοῦ Καϊάφα κατάστασιν, where ἐπὶ τὴν τοῦ is expected. The last letters of ὅλος and Σωτῆρος are blotted."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:717C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τόν γε μὴν Καϊάφαν,{Καϊάφας|noun-accusative-masculine-singular|Caiaphas} ἀρχιερέα{ἀρχιερεύς|noun-accusative-masculine-singular|high priest [predicate]} τοῦ ἐνιαυτοῦ{ἐνιαυτός|noun-genitive-masculine-singular|year} καθ᾽ ὃν τὰ τοῦ σωτηρίου{σωτήριος|adjective-genitive-neuter-singular|saving} ἐτελεῖτο{τελέω|verb-imperfect-middle-passive-indicative-third-person-singular|were being accomplished [neuter plural subject]} πάθους,{πάθος|noun-genitive-neuter-singular|suffering, passion} ἡ τῶν Εὐαγγελίων γραφὴ{γραφή|noun-nominative-feminine-singular|writing} παριστᾷ·{παριστάω|verb-present-active-indicative-third-person-singular|sets forth}",
+   "english": "Caiaphas indeed the writing of the Gospels sets forth as high priest of the year in which the things of the saving passion were being accomplished;",
+   "reasoning": "The object stands first, with its predicate ἀρχιερέα, and the subject ἡ γραφή near the end.",
+   "notes": [
+    [
+     "scripture",
+     "John 11:49 and 51, and 18:13 (ἀρχιερεὺς ὢν τοῦ ἐνιαυτοῦ ἐκείνου); Matthew 26:3 and 57."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:717C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐξ ἧς{ὅς|pronoun-genitive-feminine-singular|which} καὶ αὐτὸς σύμφωνος{σύμφωνος|adjective-nominative-masculine-singular|agreeing [predicate; with the genitive]} τῆς προκειμένης{πρόκειμαι|participle-present-middle-genitive-feminine-singular|set before us, proposed} ἐπιτηρήσεως{ἐπιτήρησις|noun-genitive-feminine-singular|observation} ὁ τῆς τοῦ Χριστοῦ διδασκαλίας{διδασκαλία|noun-genitive-feminine-singular|teaching} χρόνος{χρόνος|noun-nominative-masculine-singular|time} σαφῶς{σαφής|adverb|clearly} ἀποδείκνυται.{ἀποδείκνυμι|verb-present-middle-passive-indicative-third-person-singular|is shown, is proved}",
+   "english": "from which the time also of Christ's teaching is itself clearly shown to agree with the observation set before us.",
+   "reasoning": "The antecedent of ἧς is ἡ γραφή in 012. σύμφωνος is the predicate of ἀποδείκνυται.",
+   "notes": [
+    [
+     "latin",
+     "Lang makes the observation the subject: 'consona esse observatio, liquido ostenditur'."
+    ]
+   ]
+  }
+ ]
+}

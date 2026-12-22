@@ -209,7 +209,7 @@ greek	english	exception	identification	first_occurrence
 Ῥώμη	Rome		the city	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-029
 Ἰωνάθης	Jonathan		the brother and successor of Judas	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
 Τρύφων	Tryphon		the governor and usurper	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
-Σίμων	Simon		the son of Mattathias, called Thasi; Simon Peter the apostle (chapters 34 and 35)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
+Σίμων	Simon		the son of Mattathias, called Thasi; Simon Peter the apostle (chapters 34 and 35); Simon the high priest, son of Camethus (chapter 29)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
 Κενδεβαῖος	Cendebeus		the general of the king	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
 Ὑρκανός	Hyrcanus		the name of John Hyrcanus; the plate prints Ὑρκαν- with kappa, the older spelling Ὑρχαν- also occurs	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-036
 Ἀριστόβουλος	Aristobulus		Aristobulus; the elder son, the first to put on the diadem	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-040
@@ -237,7 +237,7 @@ greek	english	exception	identification	first_occurrence
 Ἀραβία	Arabia		Arabia; the region from which Antipater took his wife	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-071
 Κύπρις	Cypros		Cypros; the wife of Antipater and mother of Herod; the plate prints the accusative Κύπριν in S071	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-071
 Φασάηλος	Phasael		Phasael; the brother of Herod the Great; the plate prints the acute on the alpha	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-071
-Ἰώσηπος	Joseph		Joseph; the brother of Herod the Great	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-071
+Ἰώσηπος	Joseph		Joseph; the brother of Herod the Great; also the first name of the high priest Caiaphas (chapter 29)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-071
 Φερώρας	Pheroras		Pheroras; the brother of Herod the Great	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-071
 Ἀντώνιος	Antony	english-usage	Mark Antony; the genitive Ἀντωνίου in S074	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-074
 Ἰόνιος	Ionian		the Ionian (sea); the plate prints the masculine accusative τὸν Ἰόνιον in S074	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-074
@@ -332,8 +332,15 @@ greek	english	exception	identification	first_occurrence
 Ἰωάννα	Joanna	biblical	one of the women at the tomb (Luke 24:10); here called mother of the sons of Zebedee	xanthopoulos-ecclesiastical-history-book-01-chapter-33-sentence-012
 Μᾶρκος	Mark	biblical	the evangelist	xanthopoulos-ecclesiastical-history-book-01-chapter-33-sentence-023
 Ἐδέμ	Eden	biblical	the place of paradise (Genesis 2:8)	xanthopoulos-ecclesiastical-history-book-01-chapter-31-sentence-016
-Καϊάφας	Caiaphas	biblical	high priest in the year of the Passion	xanthopoulos-ecclesiastical-history-book-01-chapter-30-sentence-001
+Καϊάφας	Caiaphas	biblical	high priest in the year of the Passion	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-000
 Ἰσκαριώτης	Iscariot	biblical	surname of Judas the betrayer	xanthopoulos-ecclesiastical-history-book-01-chapter-30-sentence-001
 Μάλχος	Malchus	biblical	the high priest's servant (John 18:10)	xanthopoulos-ecclesiastical-history-book-01-chapter-30-sentence-008
-Ἄννας	Annas	biblical	high priest, father-in-law of Caiaphas	xanthopoulos-ecclesiastical-history-book-01-chapter-30-sentence-013
+Ἄννας	Annas	biblical	high priest, father-in-law of Caiaphas	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-000
 Πρόκλη	Procla		the wife of Pilate, unnamed in the Gospel	xanthopoulos-ecclesiastical-history-book-01-chapter-30-sentence-022
+Οὐαλέριος	Valerius		Valerius Gratus, governor of Judea under Tiberius before Pilate	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-006
+Γρᾶτος	Gratus		Valerius Gratus, governor of Judea under Tiberius before Pilate	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-006
+Ἄνανος	Ananus		high priest, the Annas of the Gospels, in the form of the name Josephus uses	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-006
+Ἰσμάηλος	Ishmael		high priest, son of Phabi	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-006
+Φαβί	Phabi		father of the high priest Ishmael; indeclinable	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-006
+Ἐλεάζαρος	Eleazar		high priest, son of Ananus	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-008
+Κάμεθος	Camethus		father of the high priest Simon	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-009

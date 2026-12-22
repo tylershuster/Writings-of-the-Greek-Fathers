@@ -4,13 +4,12 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-156 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+153 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | προδοσία | 000 |
 | σταυρός | 000 |
-| Καϊάφας | 001 |
 | συνέδριον | 001 |
 | Ἰσκαριώτης | 001 |
 | φιλαργυρία | 001 |
@@ -56,13 +55,11 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ἀναβάλλω | 012 |
 | διορίζω | 012 |
 | αἴσιος | 012 |
-| Ἄννας | 013 |
 | ἱεραρχέω | 013 |
 | ὁρκίζω | 014 |
 | ῥήγνυμι | 015 |
 | ἀναβολή | 015 |
 | βλάσφημος | 015 |
-| ἀποφαίνω | 015 |
 | κόρση | 016 |
 | ῥάπισμα | 016 |
 | ἐμπτυσμός | 016 |
@@ -167,11 +164,12 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 
 ## New forms
 
-142 forms of lemmas met in an earlier chapter are met here for the first time.
+144 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | παθῶν | πάθος | 000 |
+| Καϊάφᾳ | Καϊάφας | 001 |
 | κῷ | ὁ | 001 |
 | πονηρῷ | πονηρός | 001 |
 | ἀῤῥήτων | ἄρρητος | 001 |
@@ -214,6 +212,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ὁμολογήσαντος | ὁμολογέω | 015 |
 | καλέσας | καλέω | 015 |
 | θανάτου | θάνατος | 015 |
+| ἀποφήνας | ἀποφαίνω | 015 |
 | εἰρημένων | λέγω | 016 |
 | προσετρίβοντο | προστρίβω | 016 |
 | πρόσωπον | πρόσωπον | 016 |

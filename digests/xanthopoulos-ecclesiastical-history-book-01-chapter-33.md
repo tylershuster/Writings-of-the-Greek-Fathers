@@ -112,7 +112,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 
 ## New forms
 
-165 forms of lemmas met in an earlier chapter are met here for the first time.
+163 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -227,7 +227,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ὅτου | ὅστις | 031 |
 | ἐκείνῃ | ἐκεῖνος | 031 |
 | διεπυνθάνοντο | διαπυνθάνομαι | 031 |
-| εἰδέναι | οἶδα | 032 |
 | τέθειται | τίθημι | 032 |
 | προβαλέσθαι | προβάλλω | 032 |
 | ἐφίσταται | ἐφίστημι | 033 |
@@ -271,7 +270,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ἡγούμενοι | ἡγέομαι | 051 |
 | πιστεύειν | πιστεύω | 051 |
 | διατρεχούσης | διατρέχω | 052 |
-| ἀρχιερεῖς | ἀρχιερεύς | 052 |
 | συνεδρίου | συνέδριον | 052 |
 | δεξιὰς | δεξιός | 052 |
 | διαφθείραντες | διαφθείρω | 052 |

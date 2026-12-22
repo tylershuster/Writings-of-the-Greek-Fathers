@@ -80,7 +80,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 
 ## New forms
 
-132 forms of lemmas met in an earlier chapter are met here for the first time.
+131 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -103,7 +103,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | θερμοτέραις | θερμός | 005 |
 | ἐκκαιομέναις | ἐκκαίω | 005 |
 | ὀπτάνεται | ὀπτάνομαι | 005 |
-| Σίμωνι | Σίμων | 006 |
 | διδάσκαλον | διδάσκαλος | 006 |
 | γλώττης | γλῶσσα | 006 |
 | περιπεσόντι | περιπίπτω | 006 |
