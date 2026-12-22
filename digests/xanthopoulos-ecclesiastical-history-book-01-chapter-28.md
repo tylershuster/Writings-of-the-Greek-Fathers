@@ -4,7 +4,7 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-55 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+52 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -21,7 +21,6 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | διαγορεύω | 004 |
 | ἀμνός | 004 |
 | ἀληθινός | 005 |
-| σταυρός | 005 |
 | προφθάνω | 005 |
 | χρύσεος | 006 |
 | διεγείρω | 007 |
@@ -36,7 +35,6 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | παραδηλόω | 007 |
 | κάθαρσις | 007 |
 | εὔθετος | 008 |
-| πορεία | 008 |
 | ὡραῖος | 009 |
 | ἀναπίπτω | 010 |
 | φρικτός | 010 |
@@ -52,7 +50,6 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | ἐκπορεύομαι | 013 |
 | κατεγγυάω | 013 |
 | Γεθσημανή | 013 |
-| χῶρος | 013 |
 | παραιτέομαι | 014 |
 | βουλητός | 015 |
 | ποτήριον | 015 |
@@ -66,7 +63,7 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 
 ## New forms
 
-74 forms of lemmas met in an earlier chapter are met here for the first time.
+73 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -100,12 +97,10 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | γλῶτταν | γλῶσσα | 006 |
 | πιστούμενος | πιστόω | 006 |
 | ἄλογον | ἄλογος | 006 |
-| μαθητῶν | μαθητής | 006 |
 | φαγεῖν | ἐσθίω | 006 |
 | μυστικῷ | μυστικός | 007 |
 | ἀνακλιθέντα | ἀνακλίνω | 007 |
 | διαλιπόντα | διαλείπω | 007 |
-| οἷάπερ | οἷος | 007 |
 | διακονίαν | διακονία | 007 |
 | καθεστηκότα | καθίστημι | 007 |
 | ἐκκαθαίρειν | ἐκκαθαίρω | 007 |
@@ -135,6 +130,7 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | διεξελθὼν | διεξέρχομαι | 013 |
 | ἅμ᾽ | ἅμα | 013 |
 | ἐξέρχεται | ἐξέρχομαι | 013 |
+| προσευξόμενος | προσεύχομαι | 013 |
 | ἀνθρώπινον | ἀνθρώπινος | 014 |
 | εἴγε | εἰ | 015 |
 | θανάτου | θάνατος | 015 |

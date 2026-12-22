@@ -1,0 +1,397 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 25,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.25",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 25",
+ "description": "Patrologia Graeca 145, column 708A-D. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, page n358). This chapter is complete: it holds the chapter heading and all twenty-two sentences, 000-021. The chapter runs to roughly 341 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:708A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ τῆς θείας{θεῖος|adjective-genitive-feminine-singular|divine} μεταμορφώσεως{μεταμόρφωσις|noun-genitive-feminine-singular|transfiguration} τοῦ Σωτῆρος,{Σωτήρ|noun-genitive-masculine-singular|Saviour} καὶ τοῦ κατὰ τὸν φίλον{φίλος|noun-accusative-masculine-singular|friend} αὐτοῦ Λάζαρον{Λάζαρος|noun-accusative-masculine-singular|Lazarus} ὑπερφυοῦς{ὑπερφυής|adjective-genitive-neuter-singular|above nature, marvellous} θαύματος.{θαῦμα|noun-genitive-neuter-singular|wonder}",
+   "english": "Concerning the divine transfiguration of the Saviour, and the marvellous wonder upon his friend Lazarus.",
+   "reasoning": "Chapter title: περί with two genitives.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'De divina transfiguratione Servatoris, et de mirifico miraculo in amico Lazaro exhibito'."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:708A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ τὸ πάντων κράτιστόν{κράτιστος|adjective-nominative-neuter-singular|mightiest [superlative]} τε καὶ ἄριστον{ἄριστος|adjective-nominative-neuter-singular|best [superlative]} πρὸς τὴν τῆς θεότητος{θεότης|noun-genitive-feminine-singular|godhead} πίστωσιν{πίστωσις|noun-accusative-feminine-singular|confirmation} ἐναργέστατον{ἐναργής|adjective-nominative-neuter-singular|most evident [superlative]} τῶν θεοσημιῶν{θεοσημία|noun-genitive-feminine-plural|signs from God} ἡ πρὸς τὸ ὄρος μετὰ τῶν μαθητῶν ἄνοδος,{ἄνοδος|noun-nominative-feminine-singular|ascent} καὶ πρὸς τὸ θεοειδὲς{θεοειδής|adjective-accusative-neuter-singular|godlike [substantive with τό]} τῆς μορφῆς{μορφή|noun-genitive-feminine-singular|form} τοῦ σώματος ἀλλαγή·{ἀλλαγή|noun-nominative-feminine-singular|change}",
+   "english": "And the mightiest and best of all, the most evident of the signs from God for the confirmation of his godhead, <span class=\"supplied\">is</span> the ascent to the mountain with the disciples, and the change of the form of his body to the godlike;",
+   "reasoning": "The verb 'to be' is understood. The neuter superlatives are the predicate, and ἄνοδος and ἀλλαγή the subjects.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 17:1-2; Mark 9:2; Luke 9:28-29."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:708A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἧς{ὅς|pronoun-genitive-feminine-singular|of which} αὐτόπται{αὐτόπτης|noun-nominative-masculine-plural|eyewitnesses [predicate]} ἀμυδροῖς{ἀμυδρός|adjective-dative-neuter-plural|faint} ἴχνεσιν{ἴχνος|noun-dative-neuter-plural|traces [dative of manner]} οἱ τῶν μαθητῶν πρῶτοι{πρῶτος|adjective-nominative-masculine-plural|first} κατηξιώθησαν,{καταξιόω|verb-aorist-passive-indicative-third-person-plural|they were thought worthy} Πέτρος{Πέτρος|noun-nominative-masculine-singular|Peter} καὶ οἱ τοῦ Ζεβεδαίου{Ζεβεδαῖος|noun-genitive-masculine-singular|Zebedee} υἱοί.{υἱός|noun-nominative-masculine-plural|sons}",
+   "english": "of which the first of the disciples were thought worthy to be eyewitnesses in faint traces, Peter and the sons of Zebedee.",
+   "reasoning": "A relative clause on ἀλλαγή in 001. αὐτόπται is predicate with κατηξιώθησαν.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 17:1; 2 Peter 1:16 (ἐπόπται γενηθέντες τῆς ἐκείνου μεγαλειότητος)."
+    ],
+    [
+     "textual",
+     "The draft had ἵχνεσιν (n358 flags, word 51); the plate reads ἴχνεσιν."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:708A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Προσευχομένου{προσεύχομαι|participle-present-middle-genitive-masculine-singular|praying [genitive absolute]} μὲν γὰρ αὐτοῦ, εἰς εἶδος{εἶδος|noun-accusative-neuter-singular|appearance} ἡλίου{ἥλιος|noun-genitive-masculine-singular|sun} καὶ πολλῷ{πολύς|adjective-dative-neuter-singular|much [dative of measure]} μεῖζον{μέγας|adjective-accusative-neuter-singular|greater [comparative; adverbial]} τὸ πρόσωπον{πρόσωπον|noun-nominative-neuter-singular|face} αὐτοῦ ἀνέλαμψε·{ἀναλάμπω|verb-aorist-active-indicative-third-person-singular|shone forth}",
+   "english": "For as he was praying, his face shone forth into the appearance of the sun, and much more;",
+   "reasoning": "A genitive absolute, though the same person is meant in the main clause.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 17:2 (ἔλαμψεν τὸ πρόσωπον αὐτοῦ ὡς ὁ ἥλιος); the prayer is from Luke 9:29."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:708A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τὰ δὲ ἱμάτια{ἱμάτιον|noun-nominative-neuter-plural|garments} αὐτοῦ οἷάπερ{οἷος|adverb|just as [with -περ]} φῶς{φῶς|noun-nominative-neuter-singular|light} περιηύγαζον.{περιαυγάζω|verb-imperfect-active-indicative-third-person-plural|were shining about}",
+   "english": "and his garments were shining about just as light.",
+   "reasoning": "A neuter plural subject with a plural verb.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 17:2 (τὰ δὲ ἱμάτια αὐτοῦ ἐγένετο λευκὰ ὡς τὸ φῶς)."
+    ],
+    [
+     "textual",
+     "The plate prints οἱάπερ without the circumflex (n358 flags, word 81); the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:708A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐκ τῶν τοῦ ᾅδου{ᾅδης|noun-genitive-masculine-singular|Hades} δὲ πυθμένων{πυθμήν|noun-genitive-masculine-plural|depths, bottom} καὶ ὁ τοῦ νόμου χορηγὸς{χορηγός|noun-nominative-masculine-singular|supplier} ἀνέτρεχε{ἀνατρέχω|verb-imperfect-active-indicative-third-person-singular|was running up} Μωϋσῆς,{Μωυσῆς|noun-nominative-masculine-singular|Moses} καὶ Ἡλίας{Ἠλίας|noun-nominative-masculine-singular|Elijah} τῆς ἀποκρυβῆς{ἀποκρυβή|noun-genitive-feminine-singular|hiding, concealment} ἀποστὰς,{ἀφίστημι|participle-aorist-active-nominative-masculine-singular|having departed from [with the genitive]} ἐμφανὴς{ἐμφανής|adjective-nominative-masculine-singular|manifest [predicate]} ἀνεδείκνυτο·{ἀναδείκνυμι|verb-imperfect-middle-passive-indicative-third-person-singular|was being shewn}",
+   "english": "And out of the depths of Hades the supplier of the law also was running up, Moses, and Elijah, having departed from his hiding, was being shewn manifest;",
+   "reasoning": "Two clauses with a verb each. Moses comes from among the dead, and Elijah, who did not die, from the place where he was hidden.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 17:3; Luke 9:30; for Moses as the giver of the law, John 1:17; for the taking up of Elijah, 4 Kings 2:11 (2 Kings 2:11)."
+    ],
+    [
+     "textual",
+     "The plate prints Ἡλίας with a rough breathing, and it is kept (n358 flags, word 98). The υ of ἀποκρυβῆς is filled in, and looks like ο (word 100)."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:708B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ἄμφω{ἄμφω|adjective-nominative-masculine-plural|both [dual form]} δὲ συμπαρῆσαν{συμπάρειμι|verb-imperfect-active-indicative-third-person-plural|were present together} διομιλούμενοι{διομιλέω|participle-present-middle-nominative-masculine-plural|conversing} περὶ τῆς κατ᾽ αὐτὸν πορείας{πορεία|noun-genitive-feminine-singular|going, journey} διὰ σταυροῦ,{σταυρός|noun-genitive-masculine-singular|cross} ἣν ἔμελλε{μέλλω|verb-imperfect-active-indicative-third-person-singular|he was about to} μετ᾽ ἀλίγον{ὀλίγος|adjective-accusative-neuter-singular|a little [for ὀλίγον; substantive]} περαίνειν{περαίνω|infinitive-present-active|to accomplish} Ἱερουσαλήμ.{Ἱερουσαλήμ|noun-dative-feminine-singular|Jerusalem [indeclinable; dative of place]}",
+   "english": "and both were present together, conversing about his going by way of the cross, which after a little he was about to accomplish at Jerusalem.",
+   "reasoning": "κατ᾽ αὐτόν stands for a possessive. The participle gives what they were doing.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 9:31 (ἔλεγον τὴν ἔξοδον αὐτοῦ ἣν ἤμελλεν πληροῦν ἐν Ἰερουσαλήμ)."
+    ],
+    [
+     "textual",
+     "The plate prints ἀλίγον, a misprint for ὀλίγον, which the second OCR gives (n358 flags, word 119). It prints Ἰερουσαλήμ with a smooth breathing (word 121); the rough breathing used elsewhere is given."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:708B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὃ δὴ τότε μὲν οἱ μύσται{μύστης|noun-nominative-masculine-plural|initiates [the disciples]} καταπλαγέντες,{καταπλήσσω|participle-aorist-passive-nominative-masculine-plural|astounded} τέως{τέως|adverb|for the while} εἶχον σιγῇ,{σιγή|noun-dative-feminine-singular|silence [dative of manner]} ὑπερφυὲς{ὑπερφυής|adjective-accusative-neuter-singular|above nature [predicate]} λογιζόμενοι·{λογίζομαι|participle-present-middle-nominative-masculine-plural|reckoning}",
+   "english": "Which thing then the initiates, astounded, were keeping in silence for the while, reckoning it above nature;",
+   "reasoning": "The relative takes up the whole of 001-006, and is the object of εἶχον. τότε μέν is answered by ὅτε γε μήν in 008.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 9:36 (καὶ αὐτοὶ ἐσίγησαν); Matthew 17:6 and 9."
+    ],
+    [
+     "textual",
+     "The draft had Ὁ (n358 flags, word 122); the plate has a double mark, and Ὃ is read. The plate prints μῦσται with a circumflex (word 127); the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:708B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὅτε γε μὴν{μήν|particle|however [γε μήν]} τὸ μεῖζον{μέγας|adjective-accusative-neuter-singular|greater [comparative, substantive]} τὴν ἐκ νεκρῶν{νεκρός|adjective-genitive-masculine-plural|dead [substantive]} ἀνάστασιν{ἀνάστασις|noun-accusative-feminine-singular|resurrection [in apposition]} ἐθεάσαννο,{θεάομαι|verb-aorist-middle-indicative-third-person-plural|they beheld [for ἐθεάσαντο]} τηνικάδε{τηνικάδε|adverb|then, at that time} καὶ τοῦτο πρὸς{πρός|preposition|besides [with the dative]} τοῖς ἄλλοις εἰς πίστιν τρανότερον{τρανός|adverb|more clearly [comparative]} ἅπασι{ἅπας|adjective-dative-masculine-plural|all} διεκήρυξαν.{διακηρύσσω|verb-aorist-active-indicative-third-person-plural|they proclaimed abroad}",
+   "english": "when, however, they beheld the greater thing, the resurrection from the dead, then they proclaimed this also abroad to all, besides the others, more clearly unto faith.",
+   "reasoning": "The clause with ὅτε is taken up by τηνικάδε.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 17:9 (ἕως οὗ ὁ υἱὸς τοῦ ἀνθρώπου ἐκ νεκρῶν ἐγερθῇ); 2 Peter 1:16-18."
+    ],
+    [
+     "textual",
+     "The plate prints ἐθεάσαννο, a misprint for ἐθεάσαντο, which the second OCR gives (n358 flags, word 143)."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:708B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Καὶ πρό{πρό|preposition|before [with the genitive]} γε τούτου, ὃ δὴ πρὸς τὸν φίλον{φίλος|noun-accusative-masculine-singular|friend} αὐτῷ ἐνήργησε{ἐνεργέω|verb-aorist-active-indicative-third-person-singular|he wrought} Λάζαρον,{Λάζαρος|noun-accusative-masculine-singular|Lazarus} ἀπὸ Βηθανίας{Βηθανία|noun-genitive-feminine-singular|Bethany} τῆς κώμης{κώμη|noun-genitive-feminine-singular|village} ὁρμώμενον,{ὁρμάω|participle-present-middle-accusative-masculine-singular|setting out from, coming from} κασίγνητόν{κασίγνητος|noun-accusative-masculine-singular|brother [a word of the poets]} γε μὴν{μήν|particle|moreover [γε μήν]} ὄντα{εἰμί|participle-present-active-accusative-masculine-singular|being} Μάρθας{Μάρθα|noun-genitive-feminine-singular|Martha} καὶ Μαρίας{Μαρία|noun-genitive-feminine-singular|Mary} αἳ{ὅς|pronoun-nominative-feminine-plural|who} διηκόνουν{διακονέω|verb-imperfect-active-indicative-third-person-plural|they were ministering} αὐτῷ.",
+   "english": "And before this <span class=\"supplied\">is</span> that which he wrought upon Lazarus his friend, who came from the village of Bethany, and was moreover the brother of Martha and Mary, who were ministering to him.",
+   "reasoning": "The main verb is understood. Confidence probable: πρὸ τούτου is taken of time, before the resurrection named in 008; Lang takes it of rank, 'Præcellit porro et illud', 'this too surpasses'.",
+   "notes": [
+    [
+     "scripture",
+     "John 11:1-5; Luke 10:38-40; John 12:2 (ἡ Μάρθα διηκόνει)."
+    ],
+    [
+     "textual",
+     "The draft had ὅ and αἱ (n358 flags, word 159 for the first); the plate has double marks over both, and the relatives are read."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:708B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τούτου{οὗτος|pronoun-genitive-masculine-singular|this man [genitive absolute]} θανεῖν{θνῄσκω|infinitive-aorist-active|to die} ἐγγίζοντος,{ἐγγίζω|participle-present-active-genitive-masculine-singular|drawing near} αἱ σύγγονοι{σύγγονος|noun-nominative-feminine-plural|sisters} πέμψασαι{πέμπω|participle-aorist-active-nominative-feminine-plural|having sent} ὑπεσήμαινον,{ὑποσημαίνω|verb-imperfect-active-indicative-third-person-plural|they were making known} καὶ ἀμύνειν{ἀμύνω|infinitive-present-active|to help [with the dative]} ἐκείνῳ ἱκέτευον.{ἱκετεύω|verb-imperfect-active-indicative-third-person-plural|they were beseeching}",
+   "english": "As this man was drawing near to death, his sisters sent and were making it known, and were beseeching <span class=\"supplied\">him</span> to help their brother.",
+   "reasoning": "A genitive absolute, then two main verbs. ἐκείνῳ is Lazarus, and is rendered by 'their brother' to keep the persons apart.",
+   "notes": [
+    [
+     "scripture",
+     "John 11:3."
+    ],
+    [
+     "textual",
+     "The draft had ἐγγιζόντος (n358 flags, word 184); the plate reads ἐγγίζοντος. The mark after ἱκέτευον looks like a comma; a period is given, for a capital follows."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:708B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ δὲ, πρὸς δόξαν εἶναί οἱ{οὗ|pronoun-dative-masculine-singular|to him [enclitic; with αὐτῷ, to himself]} αὐτῷ, διωμιλεῖτο{διομιλέω|verb-imperfect-middle-indicative-third-person-singular|he was conversing} τοῖς μαθηταῖς·",
+   "english": "But he was conversing with his disciples, that it was for glory to himself;",
+   "reasoning": "The infinitive εἶναι gives what was said, and depends on διωμιλεῖτο.",
+   "notes": [
+    [
+     "scripture",
+     "John 11:4 (αὕτη ἡ ἀσθένεια οὐκ ἔστιν πρὸς θάνατον ἀλλ᾽ ὑπὲρ τῆς δόξης τοῦ θεοῦ)."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:708B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "μετ᾽ ὀλίγον{ὀλίγος|adjective-accusative-neuter-singular|a little [substantive]} δὲ φάναι{φημί|infinitive-present-active|to say [he said]} κεκοιμῆσθαι{κοιμάω|infinitive-perfect-middle-passive|to have fallen asleep} τὸν Λάζαρον,{Λάζαρος|noun-accusative-masculine-singular|Lazarus} καὶ χαίρειν{χαίρω|infinitive-present-active|to rejoice} ἐκείνων χάριν{χάρις|preposition|for the sake of [with the genitive]} τῷ μὴ παρεῖναι.{πάρειμι|infinitive-present-active|to be present [articular, dative of cause]}",
+   "english": "and after a little <span class=\"supplied\">it is told</span> that he said that Lazarus had fallen asleep, and that he rejoiced for their sake at not being present.",
+   "reasoning": "φάναι is an infinitive of report without a verb to govern it. κεκοιμῆσθαι and χαίρειν depend on it.",
+   "notes": [
+    [
+     "scripture",
+     "John 11:11 and 14-15 (χαίρω δι᾽ ὑμᾶς, ἵνα πιστεύσητε, ὅτι οὐκ ἤμην ἐκεῖ)."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:708B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὡς δ᾽ ἐκεῖνος θανὼν{θνῄσκω|participle-aorist-active-nominative-masculine-singular|having died} τῷ τάφῳ{τάφος|noun-dative-masculine-singular|tomb} τεταρταῖος{τεταρταῖος|adjective-nominative-masculine-singular|on the fourth day [predicate]} περιεκλείετο,{περικλείω|verb-imperfect-middle-passive-indicative-third-person-singular|was being shut in} ἐφίσταται{ἐφίστημι|verb-present-middle-indicative-third-person-singular|comes up} μὲν ὁ Σωτὴρ,{Σωτήρ|noun-nominative-masculine-singular|Saviour} καὶ πολλὰ{πολύς|adjective-accusative-neuter-plural|many} τῶν συγγόνων{σύγγονος|noun-genitive-feminine-plural|sisters} ἐλεεινὰ{ἐλεεινός|adjective-accusative-neuter-plural|pitiful [substantive]} σὺν{σύν|preposition|with [with the dative]} δάκρυσιν{δάκρυον|noun-dative-neuter-plural|tears} ἐπιλεγουσῶν,{ἐπιλέγω|participle-present-active-genitive-feminine-plural|saying besides [genitive absolute]} τέλος{τέλος|adverb|at last [adverbial accusative]} ἐπὶ τὸν τάφον{τάφος|noun-accusative-masculine-singular|tomb} ἐφίστατο,{ἐφίστημι|verb-imperfect-middle-indicative-third-person-singular|he came up to} καὶ τὸν λίθον αἴρειν{αἴρω|infinitive-present-active|to take away} διεκελεύετο.{διακελεύομαι|verb-imperfect-middle-indicative-third-person-singular|he was bidding}",
+   "english": "And when that man, having died, was on the fourth day shut in the tomb, the Saviour comes, and, as the sisters were saying many pitiful things with tears, at last he came up to the tomb, and was bidding them take away the stone.",
+   "reasoning": "A clause with ὡς, a historic present, a genitive absolute, and two imperfects.",
+   "notes": [
+    [
+     "scripture",
+     "John 11:17-39 (τεταρταῖος γάρ ἐστιν; ἄρατε τὸν λίθον)."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:708C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ δὲ μυδῶν{μυδάω|participle-present-active-nominative-masculine-singular|decaying [periphrastic with ἦν]} ἦν καὶ ὄζων{ὄζω|participle-present-active-nominative-masculine-singular|smelling} δεινὸν,{δεινός|adjective-accusative-neuter-singular|terribly [adverbial]} ἤδη τῶν τόνων{τόνος|noun-genitive-masculine-plural|cords, sinews} τῆς σωματικῆς{σωματικός|adjective-genitive-feminine-singular|bodily} ἀποῤῥυέντων{ἀπορρέω|participle-aorist-passive-genitive-masculine-plural|having flowed away [genitive absolute]} συμπήξεως.{σύμπηξις|noun-genitive-feminine-singular|joining together, frame}",
+   "english": "And he was decaying and smelling terribly, the cords of the bodily frame having already flowed away.",
+   "reasoning": "A periphrastic imperfect, then a genitive absolute.",
+   "notes": [
+    [
+     "scripture",
+     "John 11:39 (κύριε, ἤδη ὄζει)."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:708C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εὐχῇ{εὐχή|noun-dative-feminine-singular|prayer} δὲ δοὺς{δίδωμι|participle-aorist-active-nominative-masculine-singular|having given} ἑαυτὸν, ἐμβριμησάμενός{ἐμβριμάομαι|participle-aorist-middle-nominative-masculine-singular|having groaned, having been deeply moved} τε καὶ ἄνωθεν{ἄνωθεν|adverb|from above} τὴν πατρικὴν{πατρικός|adjective-accusative-feminine-singular|of the Father} βοήθειαν{βοήθεια|noun-accusative-feminine-singular|help} ἐπικαλεσάμενος,{ἐπικαλέω|participle-aorist-middle-nominative-masculine-singular|having called upon} Λάζαρε,{Λάζαρος|noun-vocative-masculine-singular|Lazarus} δεῦρο{δεῦρο|adverb|hither, come} ἔξω,{ἔξω|adverb|out, forth} βοᾷ·{βοάω|verb-present-active-indicative-third-person-singular|he cries}",
+   "english": "And having given himself to prayer, and having groaned and called upon the Father's help from above, he cries, <q class=\"scripture\" data-reference=\"John 11:43\">Lazarus, come forth;</q>",
+   "reasoning": "Three participles before the main verb, a historic present that stands after the words cried.",
+   "notes": [
+    [
+     "scripture",
+     "John 11:43, word for word; the King James wording is used. For the groaning and the prayer, John 11:33, 38 and 41-42."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:708C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ὁ τεθνηκὼς,{θνῄσκω|participle-perfect-active-nominative-masculine-singular|dead [substantive]} ὥσπερ{ὥσπερ|conjunction|as if} ζῶν{ζάω|participle-present-active-nominative-masculine-singular|living} τῷ φίλῳ{φίλος|noun-dative-masculine-singular|friend [with εἵπετο]} καὶ ἀεὶ{ἀεί|adverb|always} συμπαρὼν{συμπάρειμι|participle-present-active-nominative-masculine-singular|being present with} εἵπετο·{ἕπομαι|verb-imperfect-middle-indicative-third-person-singular|was following [with the dative]}",
+   "english": "and the dead man, as if living and always present with him, was following his friend;",
+   "reasoning": "τῷ φίλῳ goes with εἵπετο and is understood with συμπαρών.",
+   "notes": [
+    [
+     "scripture",
+     "John 11:44; John 11:11 (Λάζαρος ὁ φίλος ἡμῶν)."
+    ],
+    [
+     "textual",
+     "The draft had εἶπετο (n358 flags, word 287); the plate reads εἵπετο."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:708C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "κειρίαις{κειρία|noun-dative-feminine-plural|graveclothes, bands} τε ἐσφιγμένος{σφίγγω|participle-perfect-middle-passive-nominative-masculine-singular|bound tight} προῄει,{πρόειμι|verb-imperfect-active-indicative-third-person-singular|he was coming forward} πᾶσιν ἐξάκουστου{ἐξάκουστος|adjective-nominative-neuter-singular|heard of abroad, renowned [for ἐξάκουστον]} γινόμενος{γίνομαι|participle-present-middle-nominative-masculine-singular|becoming} θέαμα·{θέαμα|noun-nominative-neuter-singular|sight [predicate]}",
+   "english": "and bound tight in graveclothes he was coming forward, becoming to all a sight renowned abroad;",
+   "reasoning": "The participle takes a neuter predicate, θέαμα with its adjective.",
+   "notes": [
+    [
+     "scripture",
+     "John 11:44 (δεδεμένος τοὺς πόδας καὶ τὰς χεῖρας κειρίαις)."
+    ],
+    [
+     "textual",
+     "The plate prints ἐξάκουστου, a misprint for ἐξάκουστον, which the second OCR gives (n358 flags, word 293)."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:708C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ λυθεὶς{λύω|participle-aorist-passive-nominative-masculine-singular|loosed from [with the genitive]} τῶν σπαργάνων,{σπάργανον|noun-genitive-neuter-plural|swaddling bands} οἴκαδε{οἴκαδε|adverb|homeward} ἵετο·{ἵημι|verb-imperfect-middle-indicative-third-person-singular|was hastening}",
+   "english": "and loosed from the swaddling bands, he was hastening homeward;",
+   "reasoning": "One participle and the main verb.",
+   "notes": [
+    [
+     "scripture",
+     "John 11:44 (λύσατε αὐτὸν καὶ ἄφετε αὐτὸν ὑπάγειν)."
+    ],
+    [
+     "textual",
+     "The plate prints οἴκ. δὲ, the α having dropped out and left a point (n358 flags, words 300 and 301); οἴκαδε is given. Lang has 'domum vadit'."
+    ]
+   ]
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:708C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τῶν γε μὴν{μήν|particle|however [γε μήν]} ὄχλων{ὄχλος|noun-genitive-masculine-plural|crowds} ταραττομένων,{ταράσσω|participle-present-middle-passive-genitive-masculine-plural|being troubled [genitive absolute; Attic -ττ-]} καὶ τῶν ἀρχιερέων{ἀρχιερεύς|noun-genitive-masculine-plural|chief priests} αὐτόν τε καὶ τὸν Λάζαρον{Λάζαρος|noun-accusative-masculine-singular|Lazarus} κτεῖναι{κτείνω|infinitive-aorist-active|to kill} ποιουμένων{ποιέω|participle-present-middle-genitive-masculine-plural|making [genitive absolute]} μελέτην,{μελέτη|noun-accusative-feminine-singular|study, care} αὖθις{αὖθις|adverb|again} τὴν Ἱερουσαλὴμ{Ἱερουσαλήμ|noun-accusative-feminine-singular|Jerusalem [indeclinable]} ἀφεὶς,{ἀφίημι|participle-aorist-active-nominative-masculine-singular|having left} ἐκεῖθεν{ἐκεῖθεν|adverb|from there} ἐχώρει·{χωρέω|verb-imperfect-active-indicative-third-person-singular|he was withdrawing}",
+   "english": "but as the crowds were troubled, and the chief priests were making it their study to kill both him and Lazarus, he left Jerusalem again, and was withdrawing from there;",
+   "reasoning": "Two genitives absolute, then the main clause, in which the subject is again the Saviour.",
+   "notes": [
+    [
+     "scripture",
+     "John 11:47-54; John 12:10 for the plan against Lazarus."
+    ],
+    [
+     "textual",
+     "The ζ of Λάζαρον is worn to the look of ξ (n358 flags, word 315)."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:708C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ περὶ χῶρον{χῶρος|noun-accusative-masculine-singular|place, country} ὃς Ἐσφραῒμ{Ἐφραίμ|noun-nominative-masculine-singular|Ephraim [for Ἐφραὶμ; indeclinable]} καλεῖται,{καλέω|verb-present-middle-passive-indicative-third-person-singular|is called} ηὐλίζετο.{αὐλίζομαι|verb-imperfect-middle-indicative-third-person-singular|he was lodging}",
+   "english": "and he was lodging about a place which is called Ephraim.",
+   "reasoning": "A relative clause within the main clause.",
+   "notes": [
+    [
+     "scripture",
+     "John 11:54 (εἰς Ἐφραὶμ λεγομένην πόλιν)."
+    ],
+    [
+     "textual",
+     "The plate prints the name with a σ, Ἐσφραῒμ, and the marks over its ι are run together (n358 flags, word 329). The draft had Ἐσφραὶμ. Lang has 'Ephrem'."
+    ]
+   ]
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:708D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ τὰ μὲν τῶν ξένων{ξένος|adjective-genitive-neuter-plural|strange} καὶ ὑπερφυῶν{ὑπερφυής|adjective-genitive-neuter-plural|above nature, marvellous} τεραστίων{τεράστιος|adjective-genitive-neuter-plural|prodigies [substantive]} ἐν τούτοις ἦσαν.",
+   "english": "And the matters of the strange and marvellous prodigies were in these things.",
+   "reasoning": "τά with a genitive, 'the matters of'. μέν is answered by the opening of chapter 26, Οὐκ ἄκαιρον δέ.",
+   "notes": [
+    [
+     "textual",
+     "The accent of ὑπερφυῶν is lost on the plate; the draft had ὑπερφύων (n358 flags, word 338), and the attested form is given."
+    ],
+    [
+     "latin",
+     "Lang: 'Ac nova quidem et supra naturam omnem posita miracula sic se habent'."
+    ]
+   ]
+  }
+ ]
+}

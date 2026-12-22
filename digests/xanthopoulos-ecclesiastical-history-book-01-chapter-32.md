@@ -4,7 +4,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-105 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+103 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -27,7 +27,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | ἀλείφω | 006 |
 | ἀναντίρρητος | 007 |
 | ἀκόλουθος | 008 |
-| πίστωσις | 008 |
 | ἀναμφίβολος | 008 |
 | κατενώπιον | 009 |
 | ὑπέχω | 009 |
@@ -44,7 +43,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | ὀπτάνομαι | 015 |
 | ξενίζω | 016 |
 | παρακολουθέω | 017 |
-| τεράστιος | 017 |
 | σφραγίς | 019 |
 | ἀθιγής | 019 |
 | κουστωδία | 020 |
@@ -116,14 +114,12 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New forms
 
-117 forms of lemmas met in an earlier chapter are met here for the first time.
+115 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | γεγενημένων | γίνομαι | 000 |
-| ὑπερφυῶν | ὑπερφυής | 000 |
 | σημείων | σημεῖον | 000 |
-| νεκρῶν | νεκρός | 000 |
 | θάνατος | θάνατος | 001 |
 | γωνίᾳ | γωνία | 001 |
 | ἀποκρύφῳ | ἀπόκρυφος | 001 |
@@ -175,7 +171,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | ἐξαίρων | ἐξαίρω | 016 |
 | διαλύων | διαλύω | 016 |
 | ἐπιστοῦτο | πιστόω | 017 |
-| τάφῳ | τάφος | 017 |
+| τεραστίοις | τεράστιος | 017 |
 | διαμεμενηκυῖα | διαμένω | 019 |
 | οὖσα | εἰμί | 020 |
 | λίθος | λίθος | 020 |

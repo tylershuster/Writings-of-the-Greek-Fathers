@@ -65,7 +65,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 ## New forms
 
-85 forms of lemmas met in an earlier chapter are met here for the first time.
+84 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -94,7 +94,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | εὑρεθέντι | εὑρίσκω | 006 |
 | μηροὺς | μηρός | 006 |
 | ἀναπεμπόμενος | ἀναπέμπω | 006 |
-| ἵετο | ἵημι | 006 |
 | ξηρὸν | ξηρός | 007 |
 | ἠσπάζοντο | ἀσπάζομαι | 008 |
 | ὁρῶσιν | ὁράω | 008 |

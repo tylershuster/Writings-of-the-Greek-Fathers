@@ -4,7 +4,7 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-26 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+25 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -18,7 +18,6 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | θεόω | 007 |
 | ἐμβάλλω | 008 |
 | ἐπιπέμπω | 009 |
-| ἄνοδος | 009 |
 | ὑπεμφαίνω | 009 |
 | ἐμπίπλημι | 009 |
 | χαρμονή | 009 |
@@ -37,7 +36,7 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 
 ## New forms
 
-44 forms of lemmas met in an earlier chapter are met here for the first time.
+43 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -54,8 +53,6 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | ἐντολάς | ἐντολή | 003 |
 | φυλάττειν | φυλάσσω | 003 |
 | πάσας | πᾶς | 003 |
-| Βηθανίας | Βηθανία | 004 |
-| ὄρος | ὄρος | 004 |
 | ὑπισχνεῖται | ὑπισχνέομαι | 005 |
 | ἐνδύσωνται | ἐνδύω | 005 |
 | ἐξαισίας | ἐξαίσιος | 006 |
@@ -69,6 +66,7 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | στέρησιν | στέρησις | 008 |
 | ἐμέλησε | μέλω | 008 |
 | διττοὺς | διττός | 009 |
+| ἄνοδον | ἄνοδος | 009 |
 | θαυμαστῆς | θαυμαστός | 009 |
 | περιφανοῦς | περιφανής | 009 |
 | ὑπερῴῳ | ὑπερῷον | 010 |

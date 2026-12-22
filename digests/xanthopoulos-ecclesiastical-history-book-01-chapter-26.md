@@ -4,7 +4,7 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-109 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+105 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -32,7 +32,6 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | πάναγρος | 009 |
 | ἀσπαλιεύς | 009 |
 | σαγήνη | 009 |
-| περικλείω | 009 |
 | πρόβατον | 010 |
 | ἀγέλη | 010 |
 | ἀνασῴζω | 010 |
@@ -61,7 +60,6 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | δόσις | 020 |
 | ἐκσπάω | 021 |
 | ἐκδυσωπέω | 021 |
-| θνῄσκω | 023 |
 | πέτρα | 026 |
 | ἐρείδω | 026 |
 | ψάμμος | 026 |
@@ -95,7 +93,6 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | χρέος | 038 |
 | ὑφαιρέω | 038 |
 | πένης | 039 |
-| Λάζαρος | 039 |
 | ἕλκος | 039 |
 | βρύω | 039 |
 | ἀσυμπαθής | 039 |
@@ -115,12 +112,11 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | παραπλέκω | 044 |
 | κήρυγμα | 044 |
 | ἀτελής | 045 |
-| μύστης | 045 |
 | μυέω | 045 |
 
 ## New forms
 
-85 forms of lemmas met in an earlier chapter are met here for the first time.
+88 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -137,6 +133,7 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | ἐκεῖσέ | ἐκεῖσε | 007 |
 | χρυσοῦ | χρυσός | 007 |
 | κέρδει | κέρδος | 008 |
+| περικλειόμενον | περικλείω | 009 |
 | πόῤῥω | πόρρω | 010 |
 | γεγονὸς | γίνομαι | 010 |
 | καλῷ | καλός | 010 |
@@ -170,6 +167,7 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | ἐκτίθησι | ἐκτίθημι | 025 |
 | ποιλά | πολύς | 027 |
 | παθὼν | πάσχω | 027 |
+| ἀφεθεὶς | ἀφίημι | 027 |
 | πλείω | πολύς | 028 |
 | φιλεῖν | φιλέω | 028 |
 | περιπεσὼν | περιπίπτω | 029 |
@@ -191,6 +189,7 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | χαίρουσα | χαίρω | 036 |
 | καταξιούμενος | καταξιόω | 037 |
 | καλῆς | καλός | 038 |
+| Λάζαρος | Λάζαρος | 039 |
 | μέσῃ | μέσος | 039 |
 | φλογὶ | φλόξ | 039 |
 | αἰτῶν | αἰτέω | 039 |

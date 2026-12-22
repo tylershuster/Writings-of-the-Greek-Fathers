@@ -4,7 +4,7 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-57 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+56 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -23,7 +23,6 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | καταπέτασμα | 008 |
 | διαρρήγνυμι | 009 |
 | ἅλλομαι | 009 |
-| ἐμφανής | 009 |
 | ὁδοιπορία | 010 |
 | αὐθημερόν | 011 |
 | αὐθωρόν | 011 |
@@ -68,7 +67,7 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 
 ## New forms
 
-68 forms of lemmas met in an earlier chapter are met here for the first time.
+67 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -82,7 +81,6 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | προσεγένοντο | προσγίνομαι | 001 |
 | ἀνθρωπίνην | ἀνθρώπινος | 002 |
 | σε | τε | 002 |
-| θανεῖν | θνῄσκω | 002 |
 | καθαίρεσιν | καθαίρεσις | 002 |
 | γεγονότα | γίνομαι | 002 |
 | θεότητα | θεότης | 002 |
@@ -100,6 +98,7 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | τάφων | τάφος | 009 |
 | ἀξίων | ἄξιος | 009 |
 | γνωστοῖς | γνωστός | 009 |
+| ἑμφανεῖς | ἐμφανής | 009 |
 | καθιστάμενοι | καθίστημι | 009 |
 | ἀνιστάντος | ἀνίστημι | 009 |
 | ἀκριβέστατα | ἀκριβής | 009 |
@@ -115,7 +114,6 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | σως | πως | 012 |
 | κατέχεσθαι | κατέχω | 012 |
 | ἐπαγομένην | ἐπάγω | 012 |
-| φάναι | φημί | 013 |
 | τάχει | τάχος | 013 |
 | ἐξαγαγών | ἐξάγω | 013 |
 | ἀγγελικῶν | ἀγγελικός | 013 |

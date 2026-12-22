@@ -4,7 +4,7 @@ Covers sentences 000-014, 261 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-39 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+38 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -46,7 +46,6 @@ Covers sentences 000-014, 261 Greek words. This part is written by `tools/update
 | λʹ | 012 |
 | λήγω | 012 |
 | ͵εφλθʹ | 014 |
-| περαίνω | 014 |
 
 ## New forms
 
@@ -54,7 +53,6 @@ Covers sentences 000-014, 261 Greek words. This part is written by `tools/update
 
 | Form | Lemma | First at |
 |---|---|---|
-| μορφῆς | μορφή | 000 |
 | παρειλήφαμεν | παραλαμβάνω | 001 |
 | τύπῳ | τύπος | 001 |
 | Ὡραῖος | ὡραῖος | 002 |
@@ -75,6 +73,7 @@ Covers sentences 000-014, 261 Greek words. This part is written by `tools/update
 | καταλήξασα | καταλήγω | 013 |
 | ἐννεακαιδεκάτου | ἐννεακαιδέκατος | 013 |
 | καταρχομένου | κατάρχω | 013 |
+| ἐπεραίνετο | περαίνω | 014 |
 
 ## Constructions met
 - Accusatives of respect in the portrait: Ὡραῖος ... τὴν ὄψιν (002), τὴν γε μὴν ἡλικίαν (002), ἐπικλινὴς τὸν αὐχένα (008); and the genitive of measure ἑπτὰ σπιθαμῶν ἦν τελείων (002).

@@ -4,7 +4,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-138 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+134 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -47,7 +47,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | θήκη | 009 |
 | ἀδυναμία | 010 |
 | λεγεών | 011 |
-| οὗ | 011 |
 | ἀναβάλλω | 012 |
 | ἱεραρχέω | 013 |
 | ὁρκίζω | 014 |
@@ -110,7 +109,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | γέλως | 034 |
 | μυκτήρ | 034 |
 | ὦμος | 035 |
-| διακελεύομαι | 035 |
 | κρανίον | 037 |
 | ἀναρτάω | 037 |
 | ἧλος | 037 |
@@ -123,7 +121,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | κατάδικος | 040 |
 | ἔνδον | 040 |
 | διψάω | 042 |
-| ἐπιλέγω | 042 |
 | ταχύς | 043 |
 | ὄξος | 043 |
 | χολή | 043 |
@@ -143,13 +140,12 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ἐκβλύζω | 048 |
 | ἐκποδών | 049 |
 | φονευτής | 049 |
-| ἀπορρέω | 050 |
 | εὐλαβής | 050 |
 | φιλόστοργος | 051 |
 
 ## New forms
 
-146 forms of lemmas met in an earlier chapter are met here for the first time.
+147 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -195,7 +191,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | καλέσας | καλέω | 015 |
 | ἀποφήνας | ἀποφαίνω | 015 |
 | προσετρίβοντο | προστρίβω | 016 |
-| πρόσωπον | πρόσωπον | 016 |
 | ἀλλ᾽ | ἄλλος | 016 |
 | ἄττα | τις | 016 |
 | πρωΐας | πρωΐα | 016 |
@@ -257,7 +252,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | τίς | τίς | 034 |
 | ἱματίοις | ἱμάτιον | 035 |
 | σταυρὸν | σταυρός | 035 |
-| αἴρειν | αἴρω | 035 |
+| διεκελεύοντο | διακελεύομαι | 035 |
 | πύλης | πύλη | 036 |
 | ἐξήγετο | ἐξάγω | 036 |
 | μιαιφόνοι | μιαιφόνος | 037 |
@@ -275,6 +270,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ἐσύλα | συλάω | 040 |
 | ὑπερώφθη | ὑπεροράω | 041 |
 | ἅπαντα | ἅπας | 042 |
+| ἐπιλέγει | ἐπιλέγω | 042 |
 | ὕδωρ | ὕδωρ | 044 |
 | πέτρα | πέτρα | 044 |
 | μέλι | μέλι | 045 |
@@ -291,6 +287,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | θεωροῦντες | θεωρέω | 049 |
 | ζῶντος | ζάω | 050 |
 | καινῶς | καινός | 050 |
+| ἀποῤῥέοντα | ἀπορρέω | 050 |
 | φιλοτίμως | φιλότιμος | 050 |
 | σκεύει | σκεῦος | 050 |
 | ἀρύονται | ἀρύω | 050 |

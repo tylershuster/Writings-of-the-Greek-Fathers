@@ -1334,3 +1334,13 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - The letter numerals λʹ, ξʹ, δʹ and ζʹ are lemmatised as the number words and translated in words.
 - Names: Σαμαρείτης is entered. Λάζαρος at 039 is the beggar of the parable, and is added to the row of Lazarus.
 - No scripture is quoted word for word; every parable has a scripture note with its place.
+
+## 2026-12-22 — n358 (chapter 25, sentences 000–021)
+
+- Chapter 25 lies wholly in column 708, the right column of n358: its heading is at 708A at the top of the plate, and it ends at 708D above the heading of chapter 26. The contents list gave 707 as its first column; 707 is Lang's Latin, and the row is corrected. Margin letters, from the gutter fragments of the column crop: A beside the heading, B beside «φανὴς ἀνεδείκνυτο», C between «ριν τῷ μὴ παρεῖναι» and «τεταρταῖος περιεκλείετο», D beside «ηὐλίζετο».
+- Kept as the plate clearly prints them, each with a textual note: Ἡλίας (005), ἀλίγον for ὀλίγον (006), ἐθεάσαννο for ἐθεάσαντο (008), ἐξάκουστου for ἐξάκουστον (017), Ἐσφραῒμ for Ἐφραὶμ (020).
+- οἴκαδε (018) is supplied from «οἴκ. δὲ», where the α has dropped out.
+- The attested form is given where a mark is lost, broken or wrongly set, with a note: οἷάπερ (004), ἀποκρυβῆς (005), Ἱερουσαλήμ (006), μύσται (007), Λάζαρον (019), ὑπερφυῶν (021). A period is given after ἱκέτευον (010), where the mark looks like a comma and a capital follows.
+- Corrected from the plate: ἴχνεσιν (002), Μωϋσῆς (005), Ὃ (007), ὃ and αἳ (009), ἐγγίζοντος (010), εἵπετο (016), ὃς (020).
+- King James wording is used at 015 for John 11:43, which is word for word.
+- Names: Ἠλίας, Μάρθα and Ἐφραίμ are entered. Πέτρος and Μαρία are extended to this chapter.

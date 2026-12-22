@@ -44,13 +44,12 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 
 ## New forms
 
-46 forms of lemmas met in an earlier chapter are met here for the first time.
+44 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | τριήμερος | τριήμερος | 000 |
 | ἀνάστασις | ἀνάστασις | 000 |
-| ἄνοδος | ἄνοδος | 000 |
 | ἐγεγόνει | γίνομαι | 000 |
 | ἠρημένων | αἱρέω | 001 |
 | τοιούτοι | τοιοῦτος | 001 |
@@ -79,7 +78,6 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 | ἀναλόγῳ | ἀνάλογος | 003 |
 | ᾅδην | ᾅδης | 003 |
 | τῳ | τις | 004 |
-| φίλον | φίλος | 004 |
 | ἐνεργουμένην | ἐνεργέω | 004 |
 | καταλελύσθαι | καταλύω | 004 |
 | κοσμικῆς | κοσμικός | 005 |

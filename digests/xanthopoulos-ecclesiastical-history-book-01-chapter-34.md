@@ -4,16 +4,14 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-67 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+65 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | Κλεόπας | 000 |
 | ὀψία | 000 |
 | Θωμᾶς | 000 |
-| αὐτόπτης | 001 |
 | γοργότης | 001 |
-| μελέτη | 002 |
 | ἐξαρκέω | 002 |
 | ἀνάξιος | 002 |
 | ὀλιγόπιστος | 002 |
@@ -78,23 +76,22 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 
 ## New forms
 
-125 forms of lemmas met in an earlier chapter are met here for the first time.
+124 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | τίσι | τίς | 000 |
 | ἀποστόλου | ἀπόστολος | 000 |
 | ἐψηλαφήθη | ψηλαφάω | 000 |
-| ἐμφανὴς | ἐμφανής | 001 |
 | ὅσοις | ὅσος | 001 |
 | τέρασι | τέρας | 001 |
 | καταπλήττων | καταπλήσσω | 001 |
+| αὐτόπταις | αὐτόπτης | 001 |
 | ἀναγράψασθαι | ἀναγράφω | 001 |
 | θεοπρεποῦς | θεοπρεπής | 001 |
 | συντετμημένου | συντέμνω | 001 |
 | διδόντος | δίδωμι | 001 |
 | παραθεῖναι | παρατίθημι | 002 |
-| γινόμενος | γίνομαι | 004 |
 | τεράτων | τέρας | 004 |
 | εὐηγγελίζετο | εὐαγγελίζω | 004 |
 | θερμοτέραις | θερμός | 005 |

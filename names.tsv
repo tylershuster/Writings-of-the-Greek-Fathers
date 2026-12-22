@@ -120,7 +120,7 @@ greek	english	exception	identification	first_occurrence
 Βασίλισκος	Basiliskos		Basiliskos, usurper	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
 Δίκορος	Dikoros		epithet of the emperor Anastasios I	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
 Ἀναστάσιος	Anastasios		Anastasios I at sentence 072; Anastasios II at 077	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
-Πέτρος	Peter	biblical	Peter the Fuller and Peter Mongos at sentence 073; another Peter at 077; Peter the apostle (chapters 33, 34 and 35)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
+Πέτρος	Peter	biblical	Peter the Fuller and Peter Mongos at sentence 073; another Peter at 077; Peter the apostle (chapters 25, 33, 34 and 35)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Κναφεύς	Knapheus		Peter the Fuller, patriarch of Antioch	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Μόγγος	Mongos		Peter Mongos, patriarch of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Τιμόθεος	Timothy	english-usage	Timothy Ailouros, patriarch of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
@@ -263,15 +263,15 @@ greek	english	exception	identification	first_occurrence
 Ἀραδία	Aradia		the place in S094; the other printing has the attested Ἀραβία (n329 flag 206); the plate prints Ἀραδίας	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-094
 Ἰώσηπος	Josephus	english-usage	Flavius Josephus, the Jewish historian; the Greek form is shared with Joseph, the brother of Herod (chapter 6)	xanthopoulos-ecclesiastical-history-book-01-chapter-39-sentence-000
 Πιλᾶτος	Pilate	biblical	Pontius Pilate, prefect of Judaea	xanthopoulos-ecclesiastical-history-book-01-chapter-39-sentence-008
-Λάζαρος	Lazarus	biblical	Lazarus of Bethany, raised on the fourth day (John 11); the beggar of the parable (chapter 26)	xanthopoulos-ecclesiastical-history-book-01-chapter-26-sentence-039
+Λάζαρος	Lazarus	biblical	Lazarus of Bethany, raised on the fourth day (John 11); the beggar of the parable (chapter 26)	xanthopoulos-ecclesiastical-history-book-01-chapter-25-sentence-000
 Ματθαῖος	Matthew	biblical	the evangelist	xanthopoulos-ecclesiastical-history-book-01-chapter-26-sentence-002
-Βηθανία	Bethany	biblical	the village on the Mount of Olives	xanthopoulos-ecclesiastical-history-book-01-chapter-27-sentence-000
+Βηθανία	Bethany	biblical	the village on the Mount of Olives	xanthopoulos-ecclesiastical-history-book-01-chapter-25-sentence-009
 Λουκᾶς	Luke	biblical	the evangelist	xanthopoulos-ecclesiastical-history-book-01-chapter-26-sentence-024
-Μαρία	Mary	biblical	the mother of Jesus; the Semitic form Μαριάμ in 7-005; Mary Magdalene, Mary the daughter of Joseph and Mary the mother of James and Joses (chapter 33); Mary the sister of Lazarus (chapter 27)	xanthopoulos-ecclesiastical-history-book-01-chapter-07-sentence-001
+Μαρία	Mary	biblical	the mother of Jesus; the Semitic form Μαριάμ in 7-005; Mary Magdalene, Mary the daughter of Joseph and Mary the mother of James and Joses (chapter 33); Mary the sister of Lazarus (chapters 25 and 27)	xanthopoulos-ecclesiastical-history-book-01-chapter-07-sentence-001
 Θωμᾶς	Thomas	biblical	the apostle, called Didymus	xanthopoulos-ecclesiastical-history-book-01-chapter-35-sentence-000
 Ναθαναήλ	Nathanael	biblical	the disciple of Cana (John 21:2)	xanthopoulos-ecclesiastical-history-book-01-chapter-35-sentence-000
 Τιβεριάς	Tiberias	biblical	the sea of Tiberias, the lake of Galilee	xanthopoulos-ecclesiastical-history-book-01-chapter-35-sentence-000
-Ζεβεδαῖος	Zebedee	biblical	the father of James and John	xanthopoulos-ecclesiastical-history-book-01-chapter-35-sentence-001
+Ζεβεδαῖος	Zebedee	biblical	the father of James and John	xanthopoulos-ecclesiastical-history-book-01-chapter-25-sentence-002
 Ἰωακείμ	Joachim	biblical	the father of Mary, husband of Anna	xanthopoulos-ecclesiastical-history-book-01-chapter-07-sentence-000
 Ἄννα	Anna	biblical	the mother of Mary, wife of Joachim	xanthopoulos-ecclesiastical-history-book-01-chapter-07-sentence-000
 Ἐλισάβετ	Elizabeth	biblical	the mother of John the Baptist	xanthopoulos-ecclesiastical-history-book-01-chapter-08-sentence-000
@@ -348,3 +348,6 @@ greek	english	exception	identification	first_occurrence
 Γεθσημανή	Gethsemane	biblical	the place of the prayer before the Passion	xanthopoulos-ecclesiastical-history-book-01-chapter-28-sentence-013
 Σατανᾶς	Satan	biblical	the devil	xanthopoulos-ecclesiastical-history-book-01-chapter-27-sentence-004
 Σαμαρείτης	Samaritan	biblical	the Samaritan of the parable (Luke 10)	xanthopoulos-ecclesiastical-history-book-01-chapter-26-sentence-029
+Ἠλίας	Elijah	biblical	the prophet	xanthopoulos-ecclesiastical-history-book-01-chapter-25-sentence-005
+Μάρθα	Martha	biblical	the sister of Lazarus	xanthopoulos-ecclesiastical-history-book-01-chapter-25-sentence-009
+Ἐφραίμ	Ephraim	biblical	the town near the wilderness (John 11:54); printed Ἐσφραῒμ	xanthopoulos-ecclesiastical-history-book-01-chapter-25-sentence-020
