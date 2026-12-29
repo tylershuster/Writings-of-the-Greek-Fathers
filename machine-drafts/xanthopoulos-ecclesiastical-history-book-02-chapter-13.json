@@ -1,0 +1,643 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 2,
+ "chapter": 13,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 2.13",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 2, Chapter 13",
+ "description": "Patrologia Graeca 145, columns 785B-788C. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n397-n398). This chapter is complete: it holds the chapter heading and all thirty-six sentences, 000-035. The chapter runs to roughly 458 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:785B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὡς Ἀγρίππας,{Ἀγρίππας|noun-nominative-masculine-singular|Agrippa} ά{ὁ|article-nominative-masculine-singular|the [for ὁ]} καὶ Ἡρώδης,{Ἡρώδης|noun-nominative-masculine-singular|Herod} τοὺς ἀποστόλους{ἀπόστολος|noun-accusative-masculine-plural|apostles} ἐλάσας,{ἐλαύνω|participle-aorist-active-nominative-masculine-singular|having driven, persecuted} θείας{θεῖος|adjective-genitive-feminine-singular|divine} δίκης{δίκη|noun-genitive-feminine-singular|justice} αὐτίκα{αὐτίκα|adverb|at once} πεπείραται.{πειράω|verb-perfect-middle-passive-indicative-third-person-singular|has made trial of [with the genitive]}",
+   "english": "How Agrippa, who is also Herod, having persecuted the apostles, has at once made trial of divine justice.",
+   "reasoning": "The chapter heading. πειράομαι takes the genitive.",
+   "notes": [
+    [
+     "source",
+     "The chapter follows Eusebios, Ecclesiastical History 2.10.1-10, and gives Josephus, Jewish Antiquities 19.8.2 (343-351) in its words from 006 to 034."
+    ],
+    [
+     "lexical",
+     "ἐλαύνω, to drive, is here to persecute, as Lang takes it."
+    ],
+    [
+     "textual",
+     "The plate prints ά for ὁ, the form of the other printing, and ἀπόστόλους with two accents; the attested form of the second is given."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:785B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπεὶ{ἐπεί|conjunction|when} γὰρ μετὰ τὴν κατὰ τῶν ἀποστόλων{ἀπόστολος|noun-genitive-masculine-plural|apostles} ἐπιχείρησιν{ἐπιχείρησις|noun-accusative-feminine-singular|attempt} εἰς Καισάρειαν{Καισάρεια|noun-accusative-feminine-singular|Caesarea} ὥρμησεν,{ὁρμάω|verb-aorist-active-indicative-third-person-singular|set out} ἐν ἡμέρᾳ τῶν ἐπισήμων{ἐπίσημος|adjective-genitive-feminine-plural|notable} ἐσθῆτι{ἐσθής|noun-dative-feminine-singular|clothing} περιφανεῖ{περιφανής|adjective-dative-feminine-singular|conspicuous} κοσμησάμενον,{κοσμέω|participle-aorist-middle-accusative-masculine-singular|having adorned himself} διάτορόν{διάτορος|adjective-accusative-neuter-singular|piercing [as an adverb]} τε καὶ λαμπρὸν{λαμπρός|adjective-accusative-neuter-singular|splendid [as an adverb]} πρὸ{πρό|preposition|before} τοῦ δικαστικοῦ{δικαστικός|adjective-genitive-neuter-singular|judicial} βήματος{βῆμα|noun-genitive-neuter-singular|judgment seat} δημηγοροῦντα,{δημηγορέω|participle-present-active-accusative-masculine-singular|speaking to the people} καὶ ταύτῃ δὴ τοῦ δήμου{δῆμος|noun-genitive-masculine-singular|people} ἐπιβοῶντος,{ἐπιβοάω|participle-present-active-genitive-masculine-singular|crying out} Θεοῦ φωνὴ{φωνή|noun-nominative-feminine-singular|voice} καὶ οὐκ ἀνθρώπου·",
+   "english": "For when, after the attempt against the apostles, he set out to Caesarea, him, having adorned himself on one of the notable days with conspicuous clothing, and speaking to the people piercingly and splendidly before the judgment seat, and the people indeed crying out at this, <q class=\"scripture\" data-reference=\"Acts 12:22\">It is the voice of a god, and not of a man</q>;",
+   "reasoning": "The accusatives κοσμησάμενον and δημηγοροῦντα hang on πατάξαι in 002, where τοῦτον takes them up. τοῦ δήμου ἐπιβοῶντος is a genitive absolute. ταύτῃ is taken as an adverb, at this.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.10.1."
+    ],
+    [
+     "scripture",
+     "Acts 12:19-22. The cry of the people is word for word; the King James Version is given."
+    ],
+    [
+     "textual",
+     "The mark after ὥρμησεν looks like a period on the plate. A comma is given, with the other printing, because a small letter follows and the sentence runs on."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:785C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "αὐτίκα,{αὐτίκα|adverb|at once} τὸ ἱερόν{ἱερός|adjective-nominative-neuter-singular|holy} φησι{φημί|verb-present-active-indicative-third-person-singular|says} λόγιον,{λόγιον|noun-nominative-neuter-singular|oracle} ἄγγελον τοῦτον ἀοράτῳ{ἀόρατος|adjective-dative-feminine-singular|unseen} πληγῇ{πληγή|noun-dative-feminine-singular|blow} πατάξαι·{πατάσσω|infinitive-aorist-active|to have struck}",
+   "english": "at once, the holy oracle says, an angel struck this man with an unseen blow;",
+   "reasoning": "An accusative with the infinitive after φησι: ἄγγελον is the subject and τοῦτον the object.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.10.1: «παραχρῆμα τὸ λόγιον πατάξαι αὐτὸν ἄγγελον κυρίου ἱστορεῖ»."
+    ],
+    [
+     "scripture",
+     "Acts 12:23, in the author’s own words. The unseen blow is his."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:785C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "κἀντεῦθεν{ἐντεῦθεν|adverb|and from this [καὶ ἐντεῦθεν, by crasis]} ἀποψύξαι{ἀποψύχω|infinitive-aorist-active|to have breathed out his life} γενόμενον{γίνομαι|participle-aorist-middle-accusative-masculine-singular|having become} σκωληκόβρωτον.{σκωληκόβρωτος|adjective-accusative-masculine-singular|eaten of worms}",
+   "english": "and from this he breathed out his life, having become eaten of worms.",
+   "reasoning": "The infinitive still hangs on φησι in 002.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.10.1: «γενόμενόν τε σκωληκόβρωτον ἐκψῦξαι»."
+    ],
+    [
+     "scripture",
+     "Acts 12:23."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:785C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ δὴ σὺν ἄλλοις καὶ τοῦτο θαυμάζειν{θαυμάζω|infinitive-present-active|to wonder at} μοι ἔπεισιν,{ἔπειμι|verb-present-active-indicative-third-person-singular|it comes to} ὅπως ὁ παρ᾽ Ἑβραίοις{Ἑβραῖος|noun-dative-masculine-plural|Hebrews} Ἰώσηπος{Ἰώσηπος|noun-nominative-masculine-singular|Josephus} καθάπαν{καθάπαν|adverb|altogether} συνᾴδειν{συνᾴδω|infinitive-present-active|to agree with} ἔοικε{ἔοικα|verb-perfect-active-indicative-third-person-singular|seems} τῇ θείᾳ{θεῖος|adjective-dative-feminine-singular|divine} Γραφῇ·{γραφή|noun-dative-feminine-singular|Scripture}",
+   "english": "And indeed with other things it comes to me to wonder at this also, how Josephus among the Hebrews seems to agree altogether with the divine Scripture;",
+   "reasoning": "ἔπεισιν is impersonal, with μοι and the infinitive.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.10.2, where the wonder is at the agreement in this strange event."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:785C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οἷα γὰρ καὶ περὶ τῆς τελευτῆς{τελευτή|noun-genitive-feminine-singular|death} Ἡρώδου{Ἡρώδης|noun-genitive-masculine-singular|Herod} ἐν τῷ ιθʹ{ἐννεακαιδέκατος|numeral|nineteenth [the letter numeral]} τῆς Ἀρχαιολογίας{Ἀρχαιολογία|noun-genitive-feminine-singular|Antiquities} διέξεισιν,{διέξειμι|verb-present-active-indicative-third-person-singular|goes through} αὐταῖς λέξεσι{λέξις|noun-dative-feminine-plural|words} παραθήσομαι.{παρατίθημι|verb-future-middle-indicative-first-person-singular|I will set beside}",
+   "english": "for the things that he goes through also about the death of Herod in the nineteenth <span class=\"supplied\">book</span> of the Antiquities, I will set beside in his very words.",
+   "reasoning": "βιβλίῳ is understood with the numeral.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.10.2: «ἐν τόμῳ τῆς Ἀρχαιολογίας ἐννεακαιδεκάτῳ, ἔνθα αὐτοῖς γράμμασιν ὧδέ πως τὸ θαῦμα διηγεῖται»."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:785C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τρίτον, φησὶν, ἔτος{ἔτος|noun-nominative-neuter-singular|year} αὐτῷ τῆς ὅλης Ἰουδαίας{Ἰουδαία|noun-genitive-feminine-singular|Judaea} βασιλεύοντι{βασιλεύω|participle-present-active-dative-masculine-singular|reigning over [with the genitive]} πεπλήρωτο·{πληρόω|verb-pluperfect-middle-passive-indicative-third-person-singular|had been completed}",
+   "english": "The third year, he says, of his reigning over the whole of Judaea had been completed;",
+   "reasoning": "The words of Josephus begin here and go on to 034. The dative αὐτῷ is of the person for whom the year was completed.",
+   "notes": [
+    [
+     "source",
+     "Almost word for word from Josephus, Jewish Antiquities 19.8.2, also in Eusebios, Ecclesiastical History 2.10.3."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:785C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ παρῆν{πάρειμι|verb-imperfect-active-indicative-third-person-singular|he came} εἰς πόλιν Καισάρειαν,{Καισάρεια|noun-accusative-feminine-singular|Caesarea} ἣ τὸ πρότερον{πρότερον|adverb|before} Στράτωνος{Στράτων|noun-genitive-masculine-singular|Strato} πύργος{πύργος|noun-nominative-masculine-singular|tower} ἐκαλεῖτο.{καλέω|verb-imperfect-middle-passive-indicative-third-person-singular|was called}",
+   "english": "and he came to the city of Caesarea, which before was called Strato's Tower.",
+   "reasoning": "πάρειμι with εἰς has the sense of coming and being there.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Josephus, Jewish Antiquities 19.8.2."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:785C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Συνετέλει{συντελέω|verb-imperfect-active-indicative-third-person-singular|was celebrating} δ᾽ ἐνταῦθα{ἐνταῦθα|adverb|there} θεωρίας{θεωρία|noun-accusative-feminine-plural|spectacles} εἰς τὴν Καίσαρος{Καῖσαρ|noun-genitive-masculine-singular|Caesar} τιμὴν,{τιμή|noun-accusative-feminine-singular|honour} ὑπὲρ τῆς ἐκείνου σωτηρίας{σωτηρία|noun-genitive-feminine-singular|safety} ἑορτήν{ἑορτή|noun-accusative-feminine-singular|feast} τινα ταύτην ἐπιστάμενος·{ἐπίσταμαι|participle-present-middle-passive-nominative-masculine-singular|knowing}",
+   "english": "And there he was celebrating spectacles in honour of Caesar, knowing this to be a certain feast for that man's safety;",
+   "reasoning": "ταύτην is the object of ἐπιστάμενος and ἑορτήν τινα its predicate, with εἶναι understood.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Josephus, Jewish Antiquities 19.8.2."
+    ],
+    [
+     "lexical",
+     "θεωρία is elsewhere contemplation; here it is a public show. σωτηρία is the safety of the emperor, not salvation."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:785D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ παρ᾽ αὐτὴν ἤθροιστο{ἀθροίζω|verb-pluperfect-middle-passive-indicative-third-person-singular|had been gathered} κατὰ τὴν ἐπαρχίαν{ἐπαρχία|noun-accusative-feminine-singular|province} ἐν τέλει{τέλος|noun-dative-neuter-singular|office} καὶ προβεβηκότων{προβαίνω|participle-perfect-active-genitive-masculine-plural|having advanced} εἰς ἀξίαν{ἀξία|noun-accusative-feminine-singular|rank} πλῆθος.{πλῆθος|noun-nominative-neuter-singular|multitude}",
+   "english": "and at it a multitude had been gathered <span class=\"supplied\">of those</span> in office in the province and advanced to rank.",
+   "reasoning": "αὐτὴν is the feast. The genitive προβεβηκότων hangs on πλῆθος.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Jewish Antiquities 19.8.2 and Eusebios, Ecclesiastical History 2.10.3: «τῶν κατὰ τὴν ἐπαρχίαν ἐν τέλει καὶ προβεβηκότων»."
+    ],
+    [
+     "textual",
+     "Both printings lack the article τῶν before κατὰ τὴν ἐπαρχίαν, which Josephus and Eusebios have."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:785D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Δευτέρᾳ{δεύτερος|adjective-dative-feminine-singular|second} δὲ τῶν θεωριῶν{θεωρία|noun-genitive-feminine-plural|spectacles} ἡμέρᾳ στολὴν{στολή|noun-accusative-feminine-singular|robe} ἐνδυσάμενος{ἐνδύω|participle-aorist-middle-nominative-masculine-singular|having put on} ἐξ ἀργύρου{ἄργυρος|noun-genitive-masculine-singular|silver} πεποιημένην{ποιέω|participle-perfect-middle-passive-accusative-feminine-singular|made} πᾶσαν, ὡς θαυμάσιον{θαυμάσιος|adjective-accusative-feminine-singular|wonderful} ὑφὴν{ὑφή|noun-accusative-feminine-singular|weaving} εἶναι, παρῆλθεν{παρέρχομαι|verb-aorist-active-indicative-third-person-singular|came forward} εἰς τὸ θέατρον{θέατρον|noun-accusative-neuter-singular|theatre} ἀρχομένης{ἄρχω|participle-present-middle-passive-genitive-feminine-singular|beginning} ἡμέρας.",
+   "english": "And on the second day of the spectacles, having put on a robe made wholly of silver, so that it was wonderful in its weaving, he came forward into the theatre as the day was beginning.",
+   "reasoning": "ὡς with the infinitive gives a result; ὑφήν is an accusative of respect. ἀρχομένης ἡμέρας is a genitive absolute.",
+   "notes": [
+    [
+     "source",
+     "Almost word for word from Josephus, Jewish Antiquities 19.8.2."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:785D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἔνθα{ἔνθα|adverb|there} ταῖς πρώταις{πρῶτος|adjective-dative-feminine-plural|first} τῶν ἡλιακῶν{ἡλιακός|adjective-genitive-feminine-plural|of the sun} ἀκτίνων{ἀκτίς|noun-genitive-feminine-plural|rays} ἐπιβολαῖς{ἐπιβολή|noun-dative-feminine-plural|strikings upon} ὁ ἄργυρος{ἄργυρος|noun-nominative-masculine-singular|silver} καταυγασθεὶς,{καταυγάζω|participle-aorist-passive-nominative-masculine-singular|having been illumined} θαυμασίως{θαυμασίως|adverb|wonderfully} ἀπέστιλβε·{ἀποστίλβω|verb-imperfect-active-indicative-third-person-singular|was gleaming}",
+   "english": "There the silver, having been illumined by the first strikings of the sun's rays, was gleaming wonderfully;",
+   "reasoning": "The dative ἐπιβολαῖς is of means.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Josephus, Jewish Antiquities 19.8.2."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:785D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "μαρμαίρων{μαρμαίρω|participle-present-active-nominative-masculine-singular|flashing} τι φοβερὸν{φοβερός|adjective-accusative-neuter-singular|fearful} καὶ τοῖς εἰς αὐτὸν ἀτενίζουσι{ἀτενίζω|participle-present-active-dative-masculine-plural|gazing} φρικῶδες.{φρικώδης|adjective-accusative-neuter-singular|causing a shudder}",
+   "english": "flashing something fearful, and causing a shudder in those gazing at it.",
+   "reasoning": "μαρμαίρων agrees with ὁ ἄργυρος in 011, and αὐτόν is taken as the silver too. The alternative is that αὐτόν is the king: in those gazing at him.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Josephus, Jewish Antiquities 19.8.2."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:785D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εὐθὺς δὲ οἱ κόλακες{κόλαξ|noun-nominative-masculine-plural|flatterers} τὰς οὐδ᾽ ἐκείνῳ πρὸς ἀγαθοῦ{ἀγαθός|adjective-genitive-neuter-singular|good} ἄλλος ἄλλοθεν{ἄλλοθεν|adverb|from another side} φωνὰς ἀνεβόων,{ἀναβοάω|verb-imperfect-active-indicative-third-person-plural|were crying out} Θεὸν προσαγορεύοντες·{προσαγορεύω|participle-present-active-nominative-masculine-plural|addressing}",
+   "english": "And straightway the flatterers, one from one side and another from another, were crying out the words that were not even for his good, addressing him as God;",
+   "reasoning": "πρὸς ἀγαθοῦ εἶναι is an idiom: to be for someone’s good.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Josephus, Jewish Antiquities 19.8.2; Eusebios, Ecclesiastical History 2.10.5 has «οὐδὲν» for οὐδ᾽."
+    ],
+    [
+     "textual",
+     "The plate prints ἀνεβόών with two accents; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:785D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εὐμενὴς{εὐμενής|adjective-nominative-masculine-singular|gracious} εἴης,{εἰμί|verb-present-active-optative-second-person-singular|may you be} ἐπιλέγοντες.{ἐπιλέγω|participle-present-active-nominative-masculine-plural|saying besides}",
+   "english": "saying besides, May you be gracious;",
+   "reasoning": "An optative of wish. The participle still belongs to the flatterers of 013.",
+   "notes": [
+    [
+     "source",
+     "Almost word for word from Josephus, Jewish Antiquities 19.8.2."
+    ],
+    [
+     "textual",
+     "The plate has a period after ἐπιλέγοντες, at the foot of the column, where the other printing has a raised point. The words of the flatterers go on in 015."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:788A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "εἰ καὶ μέχρι{μέχρι|preposition|until} νῦν ὡς ἄνθρωπον{ἄνθρωπος|noun-accusative-masculine-singular|man} ἐφοβήθημεν·{φοβέομαι|verb-aorist-passive-indicative-first-person-plural|we feared}",
+   "english": "even if until now we feared <span class=\"supplied\">you</span> as a man;",
+   "reasoning": "The object, the king, is understood.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Josephus, Jewish Antiquities 19.8.2."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:788A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἀλλὰ τοὐντεῦθεν{ἐντεῦθεν|adverb|from now on [τὸ ἐντεῦθεν, by crasis]} θνητῆς{θνητός|adjective-genitive-feminine-singular|mortal} φύσεως{φύσις|noun-genitive-feminine-singular|nature} κρείσσονά{κρείσσων|adjective-accusative-masculine-singular|better than [with the genitive]} γε ὁμολογοῦμεν.{ὁμολογέω|verb-present-active-indicative-first-person-plural|we confess}",
+   "english": "yet from now on we confess <span class=\"supplied\">you</span> to be better than mortal nature.",
+   "reasoning": "ἀλλά takes up the clause with εἰ καὶ: yet.",
+   "notes": [
+    [
+     "source",
+     "Almost word for word from Josephus, Jewish Antiquities 19.8.2, which has «κρείττονά σε»."
+    ],
+    [
+     "textual",
+     "Both printings have γε where Josephus and Eusebios have σε. The plate sets τοὐντεῦθεν with a wrong mark on its first syllable; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:788A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὐκ ἐπέπληξε{ἐπιπλήσσω|verb-aorist-active-indicative-third-person-singular|rebuked [with the dative]} τούτοις ὁ βασιλεὺς, οὐδὲ τὴν κολακείαν{κολακεία|noun-accusative-feminine-singular|flattery} ἀσεβοῦσαν{ἀσεβέω|participle-present-active-accusative-feminine-singular|being impious} ἀπετρίψατο.{ἀποτρίβω|verb-aorist-middle-indicative-third-person-singular|rubbed off, rejected}",
+   "english": "The king did not rebuke these men, nor did he reject the flattery, impious as it was.",
+   "reasoning": "ἀποτρίβομαι is literally to rub off from oneself.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Josephus, Jewish Antiquities 19.8.2."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:788A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀνακύψας{ἀνακύπτω|participle-aorist-active-nominative-masculine-singular|having lifted up his head} δ᾽ οὖν μετ᾽ ὀλίγον{ὀλίγος|adjective-accusative-neuter-singular|a little} τὸν βουβῶνα{βουβών|noun-accusative-masculine-singular|owl} τῆς ἑαυτοῦ κεφαλῆς ὑπερκαθεζόμενον{ὑπερκαθέζομαι|participle-present-middle-passive-accusative-masculine-singular|sitting above [with the genitive]} εἶδεν{ὁράω|verb-aorist-active-indicative-third-person-singular|saw} ἐπὶ σχοινίου{σχοινίον|noun-genitive-neuter-singular|rope} τινὸς,{τις|pronoun-genitive-neuter-singular|a certain} ἄγγελον τοῦτον εὐθὺς ἐνόησε{νοέω|verb-aorist-active-indicative-third-person-singular|perceived} κακῶν{κακός|adjective-genitive-neuter-plural|evils} εἶναι, τὸν καί ποτε{ποτέ|adverb|once} τῶν ἀγαθῶν{ἀγαθός|adjective-genitive-neuter-plural|good things} γενόμενον.{γίνομαι|participle-aorist-middle-accusative-masculine-singular|having become}",
+   "english": "Having lifted up his head, then, after a little, he saw the owl sitting above his own head upon a certain rope; he perceived at once that this was a messenger of evils, which had once also been <span class=\"supplied\">a messenger</span> of the good things.",
+   "reasoning": "ἄγγελος is taken as messenger, since it is said of the bird.",
+   "notes": [
+    [
+     "source",
+     "Almost word for word from Josephus, Jewish Antiquities 19.8.2. Eusebios, Ecclesiastical History 2.10.6 has no owl and no rope: «τῆς ἑαυτοῦ κεφαλῆς ὑπερκαθεζόμενον εἶδεν ἄγγελον». The author has this from Josephus himself."
+    ],
+    [
+     "historical",
+     "Josephus tells in Jewish Antiquities 18.6.7 (195-200) that an owl sat on the tree against which Agrippa leaned in bonds under Tiberius, and that a German prisoner told him it meant his release, and that when he saw it again he had five days to live."
+    ],
+    [
+     "lexical",
+     "βουβών is properly the groin. Josephus gives it as the Roman word for this bird, the Latin bubo, a horned owl."
+    ],
+    [
+     "latin",
+     "Lang: 'bubonem'."
+    ],
+    [
+     "textual",
+     "The plate sets Ἀνακύψας with a rough breathing; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:788A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ διακάρδιον{διακάρδιος|adjective-accusative-feminine-singular|through the heart} ἔσχεν ὀδύνην·{ὀδύνη|noun-accusative-feminine-singular|pain}",
+   "english": "And he had a pain through the heart;",
+   "reasoning": "διακάρδιος has the same form for the feminine.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Josephus, Jewish Antiquities 19.8.2."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:788A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἀθρόον{ἀθρόος|adjective-nominative-neuter-singular|all at once} δ᾽ αὐτῷ τῆς κοιλίας{κοιλία|noun-genitive-feminine-singular|belly} προσέφυσεν{προσφύω|verb-aorist-active-indicative-third-person-singular|grew upon} ἄλγημα{ἄλγημα|noun-nominative-neuter-singular|ache} μετὰ αφοδρότητος{σφοδρότης|noun-genitive-feminine-singular|violence [for σφοδρότητος]} ἀρξάμενον.{ἄρχω|participle-aorist-middle-nominative-neuter-singular|having begun}",
+   "english": "and all at once an ache of the belly grew upon him, having begun with violence.",
+   "reasoning": "ἄλγημα is the subject, and προσέφυσεν has an intransitive sense.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Josephus, Jewish Antiquities 19.8.2."
+    ],
+    [
+     "textual",
+     "The plate prints αφοδρότητος, a misprint for σφοδρότητος, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:788A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀναθεωρῶν{ἀναθεωρέω|participle-present-active-nominative-masculine-singular|looking up} οὖν πρὸς τοὺς φίλους,{φίλος|noun-accusative-masculine-plural|friends} Ὁ θεὸς ὑμῖν ἐγὼ, φησὶν, ἤδη καταστρέφειν{καταστρέφω|infinitive-present-active|to end} ἐπιτάττομαι{ἐπιτάσσω|verb-present-middle-passive-indicative-first-person-singular|I am commanded} τὸν βίον,{βίος|noun-accusative-masculine-singular|life} παραχρῆμα{παραχρῆμα|adverb|immediately} τῆς εἱμαρμένης{εἱμαρμένη|noun-genitive-feminine-singular|fate} τὰς ἄρτι{ἄρτι|adverb|just now} μου κατεψευσμένας{καταψεύδομαι|participle-perfect-middle-passive-accusative-feminine-plural|falsely said of [with the genitive]} φωνὰς ἐλεγχούσης·{ἐλέγχω|participle-present-active-genitive-feminine-singular|refuting}",
+   "english": "Looking up, then, toward his friends, I, your god, he says, am already commanded to end my life, fate immediately refuting the words just now falsely said of me;",
+   "reasoning": "τῆς εἱμαρμένης ἐλεγχούσης is a genitive absolute. The dative ὑμῖν: a god to you.",
+   "notes": [
+    [
+     "source",
+     "Almost word for word from Josephus, Jewish Antiquities 19.8.2."
+    ],
+    [
+     "textual",
+     "The mark after φίλους is worn to a point on the plate; the comma of the other printing is given."
+    ]
+   ]
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:788A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ὁ κληθεὶς{καλέω|participle-aorist-passive-nominative-masculine-singular|called} ἀθάνατος{ἀθάνατος|adjective-nominative-masculine-singular|immortal} ὑφ᾽ ὑμῶν{σύ|pronoun-genitive-masculine-plural|you} ἤδη θανεῖν{θνῄσκω|infinitive-aorist-active|to die} ἀπάγομαι.{ἀπάγω|verb-present-middle-passive-indicative-first-person-singular|I am led away}",
+   "english": "and I, who was called immortal by you, am already led away to die.",
+   "reasoning": "The infinitive θανεῖν is of purpose.",
+   "notes": [
+    [
+     "source",
+     "Almost word for word from Josephus, Jewish Antiquities 19.8.2."
+    ]
+   ]
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:788A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Δεκτέον{δεκτέος|adjective-nominative-neuter-singular|to be accepted} δὲ τὴν πεπρωμένην,{πεπρωμένη|noun-accusative-feminine-singular|destiny} ᾗ{ᾗ|adverb|in the way in which} Θεὸς βεβούληται·{βούλομαι|verb-perfect-middle-passive-indicative-third-person-singular|has willed}",
+   "english": "But destiny must be accepted, in the way in which God has willed;",
+   "reasoning": "The impersonal verbal adjective in -τέον takes an object in the accusative.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Josephus, Jewish Antiquities 19.8.2."
+    ]
+   ]
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:788A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ γὰρ βεβιώκαμεν{βιόω|verb-perfect-active-indicative-first-person-plural|we have lived} οὐδαμῆ{οὐδαμῇ|adverb|in no way} φαύλως,{φαύλως|adverb|meanly} ἀλλ᾽ ἐπὶ τῆς μακαριζομένης{μακαρίζω|participle-present-middle-passive-genitive-feminine-singular|called blessed} λαμπρότητος.{λαμπρότης|noun-genitive-feminine-singular|splendour}",
+   "english": "for indeed we have lived in no way meanly, but in the splendour that is called blessed.",
+   "reasoning": "The king speaks of himself in the plural.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Josephus, Jewish Antiquities 19.8.2. Eusebios, Ecclesiastical History 2.10.7 has «μακρότητος», length of life, for λαμπρότητος."
+    ]
+   ]
+  },
+  {
+   "number": "025",
+   "patrologia_graeca": "145:788B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ταῦθ᾽ ἅμα{ἅμα|adverb|at the same time} λέγων,{λέγω|participle-present-active-nominative-masculine-singular|saying} ἐπιτάσει{ἐπίτασις|noun-dative-feminine-singular|increase} τῆς ὀδύνης{ὀδύνη|noun-genitive-feminine-singular|pain} κατεπονεῖτο.{καταπονέω|verb-imperfect-middle-passive-indicative-third-person-singular|was being worn down}",
+   "english": "While saying these things, he was being worn down by the increase of the pain.",
+   "reasoning": "ἅμα with a participle: while. The dative ἐπιτάσει is of means.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Josephus, Jewish Antiquities 19.8.2."
+    ]
+   ]
+  },
+  {
+   "number": "026",
+   "patrologia_graeca": "145:788B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Μετὰ σπουδῆς{σπουδή|noun-genitive-feminine-singular|haste} οὖν εἰς τὸ βασίλειον{βασίλειον|noun-accusative-neuter-singular|palace} ἐκομίσθη.{κομίζω|verb-aorist-passive-indicative-third-person-singular|was carried}",
+   "english": "With haste, then, he was carried into the palace.",
+   "reasoning": "μετὰ σπουδῆς is an idiom.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Josephus, Jewish Antiquities 19.8.2."
+    ],
+    [
+     "lexical",
+     "σπουδή is elsewhere earnest effort; here it is haste."
+    ]
+   ]
+  },
+  {
+   "number": "027",
+   "patrologia_graeca": "145:788B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ διῇξε{διαΐσσω|verb-aorist-active-indicative-third-person-singular|rushed through} λόγος εἰς πάντας,{πᾶς|adjective-accusative-masculine-plural|all} ὡς ἔχοι{ἔχω|verb-present-active-optative-third-person-singular|was in a state} τοῦ τεθνάναι{θνῄσκω|infinitive-perfect-active|to be dead} παντάπασι{παντάπασι|adverb|altogether} μετ᾽ ὀλίγον.{ὀλίγος|adjective-accusative-neuter-singular|a little}",
+   "english": "And word rushed through to all, that after a little he would be altogether dead.",
+   "reasoning": "ἔχω with a genitive tells the state one is in. The optative is of reported speech.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Josephus, Jewish Antiquities 19.8.2."
+    ],
+    [
+     "latin",
+     "Lang: 'paulo post eum omnino moriturum esse'."
+    ]
+   ]
+  },
+  {
+   "number": "028",
+   "patrologia_graeca": "145:788B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἡ πληθὺς{πληθύς|noun-nominative-feminine-singular|multitude} δ᾽ αὐτίκα{αὐτίκα|adverb|at once} πᾶσα{πᾶς|adjective-nominative-feminine-singular|all} σὺν γυναιξὶ καὶ παισὶν{παῖς|noun-dative-masculine-plural|children} ἐπὶ σάκκου{σάκκος|noun-genitive-masculine-singular|sackcloth} καθεσθεῖσα{καθέζομαι|participle-aorist-passive-nominative-feminine-singular|having sat down} τῷ πατρίῳ{πάτριος|adjective-dative-masculine-singular|of the fathers} νόμῳ, τὸν Θεὸν ἱκέτευον{ἱκετεύω|verb-imperfect-active-indicative-third-person-plural|were beseeching} ὑπὲρ τοῦ βασιλέως.",
+   "english": "And at once the whole multitude, with women and children, having sat down upon sackcloth by the law of the fathers, were beseeching God for the king.",
+   "reasoning": "A collective singular subject with a plural verb.",
+   "notes": [
+    [
+     "source",
+     "Almost word for word from Josephus, Jewish Antiquities 19.8.2, which has «ἱκέτευεν»; the plural is in Eusebios, Ecclesiastical History 2.10.8."
+    ]
+   ]
+  },
+  {
+   "number": "029",
+   "patrologia_graeca": "145:788B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οἰμωγῆς{οἰμωγή|noun-genitive-feminine-singular|wailing} τε πάντα ἦν ἀνάπλεω{ἀνάπλεως|adjective-nominative-neuter-plural|full of [with the genitive]} καὶ θρήνων.{θρῆνος|noun-genitive-masculine-plural|lamentations}",
+   "english": "And all things were full of wailing and lamentations.",
+   "reasoning": "A neuter plural subject with a singular verb.",
+   "notes": [
+    [
+     "source",
+     "Almost word for word from Josephus, Jewish Antiquities 19.8.2."
+    ],
+    [
+     "textual",
+     "Both printings have ἀνάπλεω, where Josephus and Eusebios have ἀνάπλεα."
+    ]
+   ]
+  },
+  {
+   "number": "030",
+   "patrologia_graeca": "145:788B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐν ὑψηλῷ{ὑψηλός|adjective-dative-neuter-singular|lofty} δὲ βασιλεὺς δωματίῳ{δωμάτιον|noun-dative-neuter-singular|chamber} κατακείμενος,{κατάκειμαι|participle-present-middle-passive-nominative-masculine-singular|lying} καὶ κάτω{κάτω|adverb|below} βλέπων{βλέπω|participle-present-active-nominative-masculine-singular|seeing} αὐτοὺς πρηνεῖς{πρηνής|adjective-accusative-masculine-plural|face down} προσπίπτοντας,{προσπίπτω|participle-present-active-accusative-masculine-plural|falling down} ἄδακρυς{ἄδακρυς|adjective-nominative-masculine-singular|without tears} οὐδ᾽ αὐτὸς ἔμενε.{μένω|verb-imperfect-active-indicative-third-person-singular|was remaining}",
+   "english": "And the king, lying in a lofty chamber, and seeing them below falling down upon their faces, did not himself remain without tears either.",
+   "reasoning": "αὐτοὺς, the people, agrees with the sense of πληθύς in 028.",
+   "notes": [
+    [
+     "source",
+     "Almost word for word from Josephus, Jewish Antiquities 19.8.2."
+    ]
+   ]
+  },
+  {
+   "number": "031",
+   "patrologia_graeca": "145:788B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Συνεχῶς{συνεχῶς|adverb|continuously} δ᾽ ἐφ᾽ ἡμέρας πέντε{πέντε|numeral|five} τῷ τῆς γαστρὸς{γαστήρ|noun-genitive-feminine-singular|stomach} ἀλγήματι{ἄλγημα|noun-dative-neuter-singular|ache} διεργασθεὶς,{διεργάζομαι|participle-aorist-passive-nominative-masculine-singular|having been worn out} τὸν βίον{βίος|noun-accusative-masculine-singular|life} κατέστρεψεν,{καταστρέφω|verb-aorist-active-indicative-third-person-singular|ended} ἀπὸ γενέσεως{γένεσις|noun-genitive-feminine-singular|birth} ἄγων{ἄγω|participle-present-active-nominative-masculine-singular|passing [of years]} πεντηκοστὸν{πεντηκοστός|adjective-accusative-neuter-singular|fiftieth} ἔτος{ἔτος|noun-accusative-neuter-singular|year} καὶ τέταρτον,{τέταρτος|adjective-accusative-neuter-singular|fourth} τῆς δὲ βασιλείας ἕβδομον.{ἕβδομος|adjective-accusative-neuter-singular|seventh}",
+   "english": "And having been worn out continuously for five days by the ache of the stomach, he ended his life, being in the fifty-fourth year from his birth, and the seventh of his kingdom.",
+   "reasoning": "ἄγω with ἔτος tells the year of age one is in.",
+   "notes": [
+    [
+     "source",
+     "Almost word for word from Josephus, Jewish Antiquities 19.8.2, which has «συνεχεῖς», with the days, for Συνεχῶς."
+    ],
+    [
+     "textual",
+     "The plate sets ἕβδομον with a smooth breathing; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "032",
+   "patrologia_graeca": "145:788B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τέσσαρας{τέσσαρες|numeral|four} μὲν οὖν ἐπὶ Γαΐου{Γάϊος|noun-genitive-masculine-singular|Gaius} Καίσαρος{Καῖσαρ|noun-genitive-masculine-singular|Caesar} ἐκασίλευσεν{βασιλεύω|verb-aorist-active-indicative-third-person-singular|reigned [for ἐβασίλευσεν]} ἐνιαυτοὺς,{ἐνιαυτός|noun-accusative-masculine-plural|years} τῆς Φιλίππου{Φίλιππος|noun-genitive-masculine-singular|Philip} μὲν τετραρχίας{τετραρχία|noun-genitive-feminine-singular|tetrarchy} εἰς τριετίαν{τριετία|noun-accusative-feminine-singular|space of three years} ἄρξας·{ἄρχω|participle-aorist-active-nominative-masculine-singular|having ruled [with the genitive]}",
+   "english": "For four years, then, he reigned under Gaius Caesar, having ruled the tetrarchy of Philip for three years;",
+   "reasoning": "The accusative ἐνιαυτοὺς is of extent of time.",
+   "notes": [
+    [
+     "source",
+     "Almost word for word from Josephus, Jewish Antiquities 19.8.2."
+    ],
+    [
+     "textual",
+     "The plate prints ἐκασίλευσεν, a misprint for ἐβασίλευσεν, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "033",
+   "patrologia_graeca": "145:788C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τῷ τετάρτῳ{τέταρτος|adjective-dative-masculine-singular|fourth} δὲ καὶ τὴν Ἡρώδου{Ἡρώδης|noun-genitive-masculine-singular|Herod} προσειληφώς·{προσλαμβάνω|participle-perfect-active-nominative-masculine-singular|having received besides}",
+   "english": "and in the fourth having received besides that of Herod also;",
+   "reasoning": "τετραρχίαν is understood with τὴν.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Josephus, Jewish Antiquities 19.8.2."
+    ],
+    [
+     "historical",
+     "This Herod is Antipas, whose exile and loss of his tetrarchy are told in chapter 9."
+    ]
+   ]
+  },
+  {
+   "number": "034",
+   "patrologia_graeca": "145:788C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τρεῖς{τρεῖς|numeral|three} δ᾽ ἐπιλαβὼν{ἐπιλαμβάνω|participle-aorist-active-nominative-masculine-singular|having taken in addition} τῆς Κλαυδίου{Κλαύδιος|noun-genitive-masculine-singular|Claudius} Καίσαρος{Καῖσαρ|noun-genitive-masculine-singular|Caesar} αὐτοκρατορίας.{αὐτοκρατορία|noun-genitive-feminine-singular|imperial rule}",
+   "english": "and having taken in addition three <span class=\"supplied\">years</span> of the imperial rule of Claudius Caesar.",
+   "reasoning": "ἐνιαυτοὺς is understood with τρεῖς. The words of Josephus end here.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Josephus, Jewish Antiquities 19.8.2."
+    ]
+   ]
+  },
+  {
+   "number": "035",
+   "patrologia_graeca": "145:788C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Θαύματος{θαῦμα|noun-genitive-neuter-singular|wonder} οὖν ἄξιος{ἄξιος|adjective-nominative-masculine-singular|worthy} καὶ Ἰώσηπος,{Ἰώσηπος|noun-nominative-masculine-singular|Josephus} οὕτω ταῖς θείαις{θεῖος|adjective-dative-feminine-plural|divine} συνᾴδων{συνᾴδω|participle-present-active-nominative-masculine-singular|agreeing with} Γραφαῖς.{γραφή|noun-dative-feminine-plural|Scriptures}",
+   "english": "Worthy of wonder, then, is Josephus also, agreeing in this way with the divine Scriptures.",
+   "reasoning": "The verb is understood.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.10.10: «ταῖς θείαις συναληθεύοντα γραφαῖς ἀποθαυμάζω». Eusebios goes on to the two names of the king, which the author has spoken of at 2.12.002."
+    ]
+   ]
+  }
+ ]
+}

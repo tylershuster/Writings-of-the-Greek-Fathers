@@ -1625,3 +1625,17 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - The words of Clement are marked by the plate as ending at 006; in Eusebios they go on to the end of 010.
 - Renderings: μαρτύριον 'martyrdom'; ὁ στρωματεύς 'the compiler', as at 2.03.003; οἰκονομία 'dispensation'; δίκη 'justice' (015), the sentence being close to 1.20.008; ἀναβολή 'delay' (015), where at 1.30.015 it is a mantle.
 - Names: none added. Identifications extended: Ἡρώδης, Ἰάκωβος, Ἰωάννης, Πέτρος.
+
+## 2026-12-29 — n397–n398 (Book 2, chapter 13, sentences 000–035)
+
+- Chapter 13 opens at 785B in the middle of n397, below the end of chapter 12, and ends at 788C on n398, above the heading of chapter 14. The columns of the contents list, 785–788, stand. Margin letters: on n397, C at the second line of the body, «χείρησιν εἰς Καισάρειαν», D between «Συνετέλει δ᾽ ἐνταῦθα» and «μὴν, ὑπὲρ τῆς», taken with the second; on n398, A at the first line, B between «Θεὸς βεβούληται» and «λως, ἀλλ᾽ ἐπὶ», taken with the second, C at «Φιλίππου μὲν τετραρχίας».
+- There is no page draft of these plates. The Greek was read on enlarged images of the plates and compared word by word with the Open Greek and Latin OCR of both pages and the Cornell copy (coo.31924054870500, pages 400–401).
+- Misprints of the plate kept in the text, with a note: ά for ὁ (000), αφοδρότητος for σφοδρότητος (020), ἐκασίλευσεν for ἐβασίλευσεν (032). The other printing has the right form of each.
+- The attested form is given where a mark is wrongly set: ἀποστόλους (000), ἀνεβόων (013), τοὐντεῦθεν (016), Ἀνακύψας (018), ἕβδομον (031).
+- Stops: a comma is given after ὥρμησεν (001), where the plate has a period before a small letter, and after φίλους (021), where the mark is worn to a point. The period after ἐπιλέγοντες (014) is kept; the other printing has a raised point there, so 014 and 015 are divided.
+- Sources: 000–005 and 035 follow Eusebios, Ecclesiastical History 2.10. 006–034 are Josephus, Jewish Antiquities 19.8.2 (343–351), compared in the Perseus editions of both. The author has the owl on the rope (018) and the λαμπρότητος of 024, which are in Josephus and not in Eusebios, so he had the text of Josephus and not only the excerpt.
+- Readings of both printings kept against Josephus and Eusebios, with a note: no τῶν before κατὰ τὴν ἐπαρχίαν (009), γε for σε (016), ἀνάπλεω for ἀνάπλεα (029).
+- Scripture: the cry of the people in 001 is Acts 12:22, in spaced type on the plate, and is given in the King James Version. 002 and 003 follow Acts 12:23 in the author's own words.
+- 012 is marked probable: τοῖς εἰς αὐτὸν ἀτενίζουσι is taken of the silver, and may be said of the king.
+- Renderings: βουβών 'owl' (018), Josephus's Roman word for the bird; ἄγγελος 'messenger' of the owl (018), 'angel' at 002; θεωρία 'spectacle' (008, 010), elsewhere 'contemplation'; σωτηρία 'safety' (008); σπουδή 'haste' (026); εἱμαρμένη 'fate' and πεπρωμένη 'destiny' (021, 023); ὀδύνη 'pain' and ἄλγημα 'ache'; αὐτοκρατορία 'imperial rule'.
+- Names: Στράτων is entered. Identifications extended: Ἡρώδης, of Agrippa the first (000, 005) and Antipas (033).
