@@ -1675,3 +1675,16 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - 040 is marked probable: the ancient writings are taken as the subject, and the Gospels and epistles as what the author thinks they are. 043 is marked probable: the doubter is taken as the subject of πειθέτω, with a reflexive supplied, as in Lang.
 - Renderings: θεραπευταί and θεραπευτίδες are left as Therapeutai and Therapeutides, and σεμνεῖον as semneion, with notes, since the author explains the names from the Greek; θεραπεία 'service', θεραπεύω 'heal' (006); σεμνός 'revered'; ἐπιστήμη 'knowledge' here, 'science' at 1.22.011; ἄσκησις 'ascetic exercise'; ἀσιτία 'abstinence from food'; δέησις 'entreaty', apart from προσευχή 'prayer'; ᾆσμα 'chant', ᾠδή 'song', ὕμνος 'hymn'; μονάστρια 'nun'; θεοφιλής 'dear to God'.
 - Names: no new entries. Identifications extended: Παῦλος, Ἑλλάς.
+
+## 2026-12-29 — n403–n404 (Book 2, chapter 17, sentences 000–036)
+
+- Chapter 17 opens at 797B on n403, below the last lines of Lang's Latin of chapter 16, and ends at 800A on n404, above the heading of chapter 18. The contents list gave 797–800, which agrees. Margin letters: on n403, B at the heading, C between «ὅ τε Περὶ συγχύ-» and «σεως τῶν διαλέκτων» and taken with the second line, D at «καὶ τὸ Περὶ τῆς σκηνῆς»; on n404, A at the first line. The Greek columns run 797, 800.
+- There is no page draft of these plates. The Greek was read on enlarged images of the plates and compared with the Open Greek and Latin OCR of the two pages and the Cornell copy (coo.31924054870500, pages 406–407).
+- Misprints of the plates kept in the text, with a note: πολιτός for πολιτικός (029), ἐπίγραψεο for ἐπέγραψεν (035). The Cornell copy has neither.
+- Readings of both printings kept, with a note: Περὶ φυγῆς καὶ αἱρέσεως and Περὶ φύσεως καὶ εὑρέσεως as two books (010, 011), where Eusebios has one, Περὶ φυγῆς καὶ εὑρέσεως; ἐπιθυμιῶν (027), where he has ἐπιτιμίων; Κατὰ Ἰουδαίων (029), where he has Περὶ Ἰουδαίων.
+- τίνα (026) is kept from the plate, against the τινα of the Cornell copy; Eusebios has the question word.
+- The attested form or point is given where a mark is lost or wrongly set, with a note: the point after ἠξιωμένα (007), ἐναντία and τομῆς (013), the point after ζῶα (030). There is no stop after ἐπέγραψε (003), and the sentence is not divided there.
+- Sources: the chapter follows Eusebios, Ecclesiastical History 2.18.1–8, compared in the Perseus edition. Philo's own books were not compared.
+- 027 is marked probable: ἐπιθυμιῶν is translated as it stands, 'desires'; the alternative is a slip for ἐπιτιμίων, 'penalties'.
+- Renderings: the titles of Philo's books are translated literally and not given their usual English or Latin names; αἵρεσις 'choice' beside flight (010), 'heresy' elsewhere; σύνοδος 'coming together' (012), 'council' elsewhere; ἦθος 'feeling' of a way of speaking (035), 'character' elsewhere; σπουδαῖος 'good' and φαῦλος 'base' (031, 032); λόγια 'oracles' and λόγοι 'words' of the ten commandments (023, 024).
+- Names: Γένεσις and Ἔξοδος are entered. Identification extended: Ἀλέξανδρος.

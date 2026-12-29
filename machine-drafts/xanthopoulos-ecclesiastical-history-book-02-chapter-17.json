@@ -1,0 +1,626 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 2,
+ "chapter": 17,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 2.17",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 2, Chapter 17",
+ "description": "Patrologia Graeca 145, columns 797B-800A. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n403-n404). This chapter is complete: it holds the chapter heading and all thirty-seven sentences, 000-036. The chapter runs to roughly 407 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:797B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ τῶν συγγραμμάτων{σύγγραμμα|noun-genitive-neuter-plural|writings} τοῦ Φίλωνος·{Φίλων|noun-genitive-masculine-singular|Philo} καὶ οἷος{οἷος|adjective-nominative-masculine-singular|what sort of} ἦν τὸν τρόπον.{τρόπος|noun-accusative-masculine-singular|character}",
+   "english": "On the writings of Philo; and what sort of man he was in his character.",
+   "reasoning": "The chapter heading. τὸν τρόπον is an accusative of respect.",
+   "notes": [
+    [
+     "source",
+     "The chapter follows Eusebios, Ecclesiastical History 2.18.1-8."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:797B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ δὲ Φίλων{Φίλων|noun-nominative-masculine-singular|Philo} πολύς{πολύς|adjective-nominative-masculine-singular|abundant} ἐστι τῷ λόγῳ καὶ πλατὺς{πλατύς|adjective-nominative-masculine-singular|broad} ῥέων{ῥέω|participle-present-active-nominative-masculine-singular|flowing} ταῖς διανοίαις·{διάνοια|noun-dative-feminine-plural|thoughts}",
+   "english": "And Philo is abundant in his speech, and flows broad in his thoughts;",
+   "reasoning": "The datives are of respect.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.1: «Πολύς γε μὴν τῷ λόγῳ καὶ πλατὺς ταῖς διανοίαις»."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:797B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "μετέωρος{μετέωρος|adjective-nominative-masculine-singular|uplifted} δέ τις καὶ ὑψηλὸς{ὑψηλός|adjective-nominative-masculine-singular|lofty} ἐν ταῖς τῆς θείας{θεῖος|adjective-genitive-feminine-singular|divine} Γραφῆς{γραφή|noun-genitive-feminine-singular|Scripture} θεωρίαις,{θεωρία|noun-dative-feminine-plural|contemplations} ποικίλην{ποικίλος|adjective-accusative-feminine-singular|varied} τινὰ καὶ πολύτροπον{πολύτροπος|adjective-accusative-feminine-singular|of many turns} τῶν ἱερῶν{ἱερός|adjective-genitive-masculine-plural|sacred} Λόγων{λόγος|noun-genitive-masculine-plural|words} ποιούμενος{ποιέω|participle-present-middle-passive-nominative-masculine-singular|making} τὴν ὑφήγησιν·{ὑφήγησις|noun-accusative-feminine-singular|instruction}",
+   "english": "and he is uplifted and lofty in the contemplations of the divine Scripture, making his instruction in the sacred Words varied and of many turns;",
+   "reasoning": "The verb to be is understood from 001. τις with an adjective is not translated.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.1: «ποικίλην καὶ πολύτροπον τῶν ἱερῶν λόγων πεποίηται τὴν ὑφήγησιν»."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:797B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ δείκνυσι{δείκνυμι|verb-present-active-indicative-third-person-singular|shows} τοῦτο μὲν ἐν ταῖς εἰς τὴν Γένεσιν{Γένεσις|noun-accusative-feminine-singular|Genesis} πραγματείαις{πραγματεία|noun-dative-feminine-plural|treatises} αὐτοῦ, ἃς{ὅς|pronoun-accusative-feminine-plural|which} Ἱερῶν{ἱερός|adjective-genitive-masculine-plural|sacred} νόμων Ἀλληγορίας{ἀλληγορία|noun-accusative-feminine-plural|allegories} ἐπέγραψε{ἐπιγράφω|verb-aorist-active-indicative-third-person-singular|entitled} τοῦτο δὲ καὶ ἐν οἷς διαστολὰς{διαστολή|noun-accusative-feminine-plural|distinctions} τῶν ἐν ταῖς Γραφαῖς{γραφή|noun-dative-feminine-plural|Scriptures} ζητουμένων{ζητέω|participle-present-middle-passive-genitive-neuter-plural|inquired into} λύσεις{λύσις|noun-accusative-feminine-plural|solutions} τε καὶ ἀπορίας{ἀπορία|noun-accusative-feminine-plural|difficulties} κεφαλαιωδῶς{κεφαλαιωδῶς|adverb|under heads} εἰσάγει.{εἰσάγω|verb-present-active-indicative-third-person-singular|brings in}",
+   "english": "and he shows <span class=\"supplied\">this</span> partly in his treatises on Genesis, which he entitled Allegories of the Sacred Laws, and partly also in those in which he brings in, under heads, distinctions, solutions, and difficulties of the things inquired into in the Scriptures.",
+   "reasoning": "τοῦτο μὲν … τοῦτο δὲ: partly … partly.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.1, where the first title is «Νόμων ἱερῶν ἀλληγορίας» and the second work is the Questions and Solutions on Genesis and Exodus."
+    ],
+    [
+     "textual",
+     "The plate has no stop after ἐπέγραψε, and the sentence runs on."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:797B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εἰσὶ δὲ αὐτῷ καὶ ἕτερα{ἕτερος|adjective-nominative-neuter-plural|other} ἰδίως{ἰδίως|adverb|separately} πεποιημένα{ποιέω|participle-perfect-middle-passive-nominative-neuter-plural|made} σπουδάσματα.{σπούδασμα|noun-nominative-neuter-plural|studies}",
+   "english": "And there are also other studies of his, made separately.",
+   "reasoning": "A neuter plural subject with a plural verb.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.2: «προβλημάτων τινῶν ἰδίως πεπονημένα σπουδάσματα»."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:797B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὰ Περὶ γεωργίας{γεωργία|noun-genitive-feminine-singular|husbandry} δύο·",
+   "english": "Those On Husbandry, two;",
+   "reasoning": "A title in the list; the verb to be is left out here and in the sentences that follow.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.2."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:797B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τὰ Περὶ μέθης{μέθη|noun-genitive-feminine-singular|drunkenness} τοσαῦτα·{τοσοῦτος|adjective-nominative-neuter-plural|as many}",
+   "english": "and those On Drunkenness, as many;",
+   "reasoning": "A title in the list.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.2: «καὶ τὰ Περὶ μέθης τοσαῦτα»."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:797B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ἄλλα διαφόρων{διάφορος|adjective-genitive-feminine-plural|various} ἐπιγραφῶν{ἐπιγραφή|noun-genitive-feminine-plural|titles} ἠξιωμένα·{ἀξιόω|participle-perfect-middle-passive-nominative-neuter-plural|held worthy of [with the genitive]}",
+   "english": "and others held worthy of various titles;",
+   "reasoning": "The participle takes a genitive.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.2: «καὶ ἄλλα ἄττα διαφόρου καὶ οἰκείας ἐπιγραφῆς ἠξιωμένα»."
+    ],
+    [
+     "textual",
+     "The plate has a wrong mark for the raised point after ἠξιωμένα; the raised point is given."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:797B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οἷον, Ὁ Περὶ ὧν νήψας{νήφω|participle-aorist-active-nominative-masculine-singular|having become sober} ὁ νοῦς,{νοῦς|noun-nominative-masculine-singular|mind} εὔχεται{εὔχομαι|verb-present-middle-passive-indicative-third-person-singular|prays for} καὶ καταρᾶται·{καταράομαι|verb-present-middle-passive-indicative-third-person-singular|curses}",
+   "english": "as, that On the Things which the Mind, Having Become Sober, Prays For and Curses;",
+   "reasoning": "With ὁ here and below, λόγος, book, is understood.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.2: «ὁ Περὶ ὧν νήψας ὁ νοῦς εὔχεται καὶ καταρᾶται»."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:797B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὅ{ὁ|article-nominative-masculine-singular|the} τε Περὶ συγχύσεως{σύγχυσις|noun-genitive-feminine-singular|confusion} τῶν διαλέκτων·{διάλεκτος|noun-genitive-feminine-plural|languages}",
+   "english": "and that On the Confusion of Languages;",
+   "reasoning": "A title in the list. ὅ is the article, with an accent from τε.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.2: «Περὶ συγχύσεως τῶν διαλέκτων»."
+    ],
+    [
+     "scripture",
+     "Genesis 11:1-9, the tower of Babel, is the subject of the book."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:797C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ὁ Περὶ φυγῆς{φυγή|noun-genitive-feminine-singular|flight} καὶ αἱρέσεως·{αἵρεσις|noun-genitive-feminine-singular|choice}",
+   "english": "and that On Flight and Choice;",
+   "reasoning": "A title in the list.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.2 has «ὁ Περὶ φυγῆς καὶ εὑρέσεως», On Flight and Finding, and no book On Nature and Finding. The author has two titles where Eusebios has one."
+    ],
+    [
+     "lexical",
+     "αἵρεσις is heresy elsewhere in this work; beside flight it is choice."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:797C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἔτι τε ὁ Περὶ φύσεως{φύσις|noun-genitive-feminine-singular|nature} καὶ εὑρέσεως·{εὕρεσις|noun-genitive-feminine-singular|finding}",
+   "english": "and further that On Nature and Finding;",
+   "reasoning": "A title in the list.",
+   "notes": [
+    [
+     "source",
+     "Not in Eusebios, Ecclesiastical History 2.18.2; see the note on 010."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:797C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ὁ Περὶ τῆς περὶ τὰ παιδεύματα{παίδευμα|noun-accusative-neuter-plural|branches of learning} συνόδου·{σύνοδος|noun-genitive-feminine-singular|coming together}",
+   "english": "and that On the Coming Together about the Branches of Learning;",
+   "reasoning": "A title in the list.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.2: «ὁ Περὶ τῆς πρὸς τὰ παιδεύματα συνόδου»."
+    ],
+    [
+     "lexical",
+     "σύνοδος is a council or assembly elsewhere; here it is coming together, of the mind with learning."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:797C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ἄλλος αὐτῷ πεπόνηται,{πονέω|verb-perfect-middle-passive-indicative-third-person-singular|has been laboured at} Τίς ὁ τῶν θείων{θεῖος|adjective-genitive-neuter-plural|divine} ἐστὶ κληρονόμος,{κληρονόμος|noun-nominative-masculine-singular|heir} ἢ περὶ τῆς εἰς τὰ ἴσα{ἴσος|adjective-accusative-neuter-plural|equal} καὶ ἐναντία{ἐναντίος|adjective-accusative-neuter-plural|opposite} τομῆς·{τομή|noun-genitive-feminine-singular|division}",
+   "english": "and another has been laboured at by him, Who is the Heir of the Divine Things, or On the Division into Equals and Opposites;",
+   "reasoning": "αὐτῷ is a dative of agent with the perfect passive.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.2."
+    ],
+    [
+     "textual",
+     "The plate has no accent on ἐναντία and a stray mark on the first syllable of τομῆς; the attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:797C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ὁ Περὶ τῶν τριῶν ἀρετῶν·{ἀρετή|noun-genitive-feminine-plural|virtues}",
+   "english": "and that On the Three Virtues;",
+   "reasoning": "A title in the list.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.2, which adds that Moses wrote of them with others: «ἃς σὺν ἄλλαις ἀνέγραψεν Μωυσῆς»."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:797C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ἄλλος ὁ Τῶν μετονομαζομένων,{μετονομάζω|participle-present-middle-passive-genitive-masculine-plural|renamed} καὶ ὧν ἕνεκα{ἕνεκα|preposition|for the sake of} μετονομάζονται·{μετονομάζω|verb-present-middle-passive-indicative-third-person-plural|are renamed}",
+   "english": "and another, that Of Those who are Renamed, and For What Reasons They are Renamed;",
+   "reasoning": "The preposition περί is left out before the title.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.3: «ὁ Περὶ τῶν μετονομαζομένων καὶ ὧν ἕνεκα μετονομάζονται»."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:797C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐν ᾧ καὶ Περὶ Διαθηκῶν{διαθήκη|noun-genitive-feminine-plural|covenants} λέγει συντεταχέναι{συντάσσω|infinitive-perfect-active|to have composed} πρῶτον καὶ δεύτερον·{δεύτερος|adjective-accusative-masculine-singular|second}",
+   "english": "in which he says that he has composed also On Covenants, a first <span class=\"supplied\">book</span> and a second;",
+   "reasoning": "An infinitive after λέγει, with the same subject.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.3: «ἐν ᾧ φησι συντεταχέναι καὶ Περὶ διαθηκῶν»."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:797C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ Περὶ ἀποικίας{ἀποικία|noun-genitive-feminine-singular|migration} δὲ αὐτῷ καὶ βίου{βίος|noun-genitive-masculine-singular|life} σοφοῦ{σοφός|adjective-genitive-masculine-singular|wise} ἕτερος{ἕτερος|adjective-nominative-masculine-singular|another} ἐσπουδάσθη{σπουδάζω|verb-aorist-passive-indicative-third-person-singular|was earnestly worked at} λόγος·",
+   "english": "and another book also was earnestly worked at by him, On Migration and the Life of a Wise Man;",
+   "reasoning": "αὐτῷ is a dative of agent.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.4, which names more of the title: «βίου σοφοῦ τοῦ κατὰ δικαιοσύνην τελειωθέντος ἢ νόμων ἀγράφων»."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:797C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ Περὶ γιγάντων{γίγας|noun-genitive-masculine-plural|giants} ἄλλος·",
+   "english": "and another On Giants;",
+   "reasoning": "A title in the list.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.4: «Περὶ γιγάντων ἢ περὶ τοῦ μὴ τρέπεσθαι τὸ θεῖον»."
+    ],
+    [
+     "scripture",
+     "Genesis 6:1-4, the giants, is the subject of the book."
+    ]
+   ]
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:797C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περί τε τοῦ κατὰ Μωσέα{Μωσῆς|noun-accusative-masculine-singular|Moses} θεοπέμπτους{θεόπεμπτος|adjective-accusative-masculine-plural|sent from God} εἶναι τοὺς ὀνείρους{ὄνειρος|noun-accusative-masculine-plural|dreams} πρῶτος, δεύτερος,{δεύτερος|adjective-nominative-masculine-singular|second} τρίτος,{τρίτος|adjective-nominative-masculine-singular|third} τέταρτος,{τέταρτος|adjective-nominative-masculine-singular|fourth} πέμπτος.{πέμπτος|adjective-nominative-masculine-singular|fifth}",
+   "english": "and On Dreams Being Sent from God, According to Moses, a first <span class=\"supplied\">book</span>, a second, a third, a fourth, a fifth.",
+   "reasoning": "An infinitive with the article after περί.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.4: «τοῦ κατὰ Μωυσέα θεοπέμπτους εἶναι τοὺς ὀνείρους»."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:797C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ τῶν μὲν εἰς τὴν Γένεσιν{Γένεσις|noun-accusative-feminine-singular|Genesis} εἰς ἡμᾶς ἐλθόντων{ἔρχομαι|participle-aorist-active-genitive-neuter-plural|having come} τοσαῦτα·{τοσοῦτος|adjective-nominative-neuter-plural|so many}",
+   "english": "And of those on Genesis that have come to us, so many;",
+   "reasoning": "A partitive genitive with τοσαῦτα.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.4: «ταῦτα μὲν τὰ εἰς ἡμᾶς ἐλθόντα τῶν εἰς τὴν Γένεσιν»."
+    ]
+   ]
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:797C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "εἰς δὲ τὴν Ἔξοδον{Ἔξοδος|noun-accusative-feminine-singular|Exodus} ζητημάτων{ζήτημα|noun-genitive-neuter-plural|questions} καὶ λύσεων{λύσις|noun-genitive-feminine-plural|solutions} πέντε{πέντε|numeral|five} ἔγνωμεν·{γινώσκω|verb-aorist-active-indicative-first-person-plural|we know}",
+   "english": "but on Exodus we know of five <span class=\"supplied\">books</span> of Questions and Solutions;",
+   "reasoning": "The aorist is translated as a present: we have come to know.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.5: «εἰς δὲ τὴν Ἔξοδον ἔγνωμεν αὐτοῦ Ζητημάτων καὶ λύσεων»."
+    ]
+   ]
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:797D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τὸ Περὶ τῆς σκηνῆς·{σκηνή|noun-genitive-feminine-singular|tabernacle}",
+   "english": "and that On the Tabernacle;",
+   "reasoning": "A title in the list.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.5."
+    ]
+   ]
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:797D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τὸ Περὶ τῶν δέκα{δέκα|numeral|ten} λογίων·{λόγιον|noun-genitive-neuter-plural|oracles}",
+   "english": "that On the Ten Oracles;",
+   "reasoning": "A title in the list.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.5: «τό τε Περὶ τῶν δέκα λογίων». The ten oracles are the ten commandments, Exodus 20:1-17."
+    ]
+   ]
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:797D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τὰ Περὶ τῶν ἀναφερομένων{ἀναφέρω|participle-present-middle-passive-genitive-masculine-plural|referred} ἐν εἴδει{εἶδος|noun-dative-neuter-singular|kind} νόμων εἰς τὰ συντείνοντα{συντείνω|participle-present-active-accusative-neuter-plural|bearing on [them]} κεφάλαια{κεφάλαιον|noun-accusative-neuter-plural|heads} τῶν δέκα{δέκα|numeral|ten} λόγων,{λόγος|noun-genitive-masculine-plural|words} αʹ,{εἷς|numeral|one} βʹ,{δύο|numeral|two} γʹ,{τρεῖς|numeral|three} δʹ·{τέσσαρες|numeral|four}",
+   "english": "and those On the Laws Referred in Kind to the Heads of the Ten Words which Bear on Them, 1, 2, 3, 4;",
+   "reasoning": "The four figures number the books.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Eusebios, Ecclesiastical History 2.18.5. The ten words are the ten commandments; the laws in kind are the particular laws set under each."
+    ]
+   ]
+  },
+  {
+   "number": "025",
+   "patrologia_graeca": "145:797D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τὸ Εἰς τὰς ἱερουργίας{ἱερουργία|noun-accusative-feminine-plural|sacred rites} τῶν ζώων·{ζῷον|noun-genitive-neuter-plural|animals}",
+   "english": "and that On the Sacred Rites of the Animals;",
+   "reasoning": "A title in the list.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.5: «τὸ Περὶ τῶν εἰς τὰς ἱερουργίας ζῴων καὶ τίνα τὰ τῶν θυσιῶν εἴδη», on the animals for the sacred rites. The author’s order gives the rites in which animals are offered."
+    ]
+   ]
+  },
+  {
+   "number": "026",
+   "patrologia_graeca": "145:797D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τίνα{τίς|pronoun-nominative-neuter-plural|what} εἴδη{εἶδος|noun-nominative-neuter-plural|kinds} τῶν θυσιῶν.{θυσία|noun-genitive-feminine-plural|sacrifices}",
+   "english": "and What are the Kinds of the Sacrifices.",
+   "reasoning": "An indirect question, the second part of the title in 025.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.5: «καὶ τίνα τὰ τῶν θυσιῶν εἴδη»."
+    ],
+    [
+     "textual",
+     "The other printing has τινα without an accent, which would be certain kinds of the sacrifices; the question word of the plate is that of Eusebios."
+    ]
+   ]
+  },
+  {
+   "number": "027",
+   "patrologia_graeca": "145:797D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Καὶ Περὶ τῶν προκειμένων{πρόκειμαι|participle-present-middle-passive-genitive-neuter-plural|set forth} ἐν τῷ νόμῳ ἄθλων,{ἆθλον|noun-genitive-neuter-plural|prizes} καὶ ἐπιθυμιῶν{ἐπιθυμία|noun-genitive-feminine-plural|desires} καὶ ἀρῶν.{ἀρά|noun-genitive-feminine-plural|curses}",
+   "english": "And On the Prizes Set Forth in the Law, and Desires and Curses.",
+   "reasoning": "ἐπιθυμιῶν is translated as it stands in both printings. The alternative is that it is a slip for ἐπιτιμίων, the word of Eusebios: penalties and curses.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.5: «τοῖς μὲν ἀγαθοῖς ἄθλων, τοῖς δὲ πονηροῖς ἐπιτιμίων καὶ ἀρῶν», prizes for the good, and penalties and curses for the evil."
+    ]
+   ]
+  },
+  {
+   "number": "028",
+   "patrologia_graeca": "145:797D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εὕρηται{εὑρίσκω|verb-perfect-middle-passive-indicative-third-person-singular|have been found} δὲ αὐτοῦ καὶ μονόβιβλα·{μονόβιβλος|adjective-nominative-neuter-plural|works of one book}",
+   "english": "And there have been found also works of his of one book;",
+   "reasoning": "A neuter plural subject with a singular verb.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.6: «πρὸς τούτοις ἅπασιν καὶ μονόβιβλα αὐτοῦ φέρεται»."
+    ]
+   ]
+  },
+  {
+   "number": "029",
+   "patrologia_graeca": "145:797D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οἷος{οἷος|adjective-nominative-masculine-singular|such as} ὁ Περὶ Προνοίας,{πρόνοια|noun-genitive-feminine-singular|providence} ὁ Κατὰ Ἰουδαίων, καὶ Ὁ πολιτός·{πολιτικός|adjective-nominative-masculine-singular|statesman [for πολιτικός]}",
+   "english": "such as that On Providence, that Against the Jews, and The Statesman;",
+   "reasoning": "Titles in the list.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.6 has «ὁ Περὶ Ἰουδαίων», On the Jews, not against them."
+    ],
+    [
+     "textual",
+     "The plate prints πολιτός, a misprint for πολιτικός, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "030",
+   "patrologia_graeca": "145:797D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἔτι δὲ Ὁ Ἀλέξανδρος,{Ἀλέξανδρος|noun-nominative-masculine-singular|Alexander} ἢ Περὶ τοῦ λόγον ἔχειν τὰ ἄλογα{ἄλογος|adjective-accusative-neuter-plural|irrational} ζῶα·{ζῷον|noun-accusative-neuter-plural|animals}",
+   "english": "and further the Alexander, or On Irrational Animals Having Reason;",
+   "reasoning": "An infinitive with the article after περί.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.6: «ὁ Ἀλέξανδρος ἢ περὶ τοῦ λόγον ἔχειν τὰ ἄλογα ζῷα»."
+    ],
+    [
+     "lexical",
+     "ἄλογος is without λόγος, which is both reason and speech; the title plays on it."
+    ],
+    [
+     "textual",
+     "The plate sets the point after ζῶα low, like a full stop, before a small letter; the raised point of the other printing is given."
+    ]
+   ]
+  },
+  {
+   "number": "031",
+   "patrologia_graeca": "145:797D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "πρὸς τούτοις ὁ Περὶ τοῦ δοῦλον{δοῦλος|noun-accusative-masculine-singular|slave} εἶναι πάντα φαῦλον·{φαῦλος|adjective-accusative-masculine-singular|base}",
+   "english": "besides these, that On Every Base Man Being a Slave;",
+   "reasoning": "An infinitive with the article after περί.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.6: «ὁ Περὶ τοῦ δοῦλον εἶναι πάντα φαῦλον»."
+    ],
+    [
+     "textual",
+     "The sentence passes from plate n403 to n404, and from 797D to 800A, before δοῦλον."
+    ]
+   ]
+  },
+  {
+   "number": "032",
+   "patrologia_graeca": "145:800A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ᾧ ἑξῆς{ἑξῆς|adverb|next to [with the dative]} καὶ ὁ Περὶ τοῦ πάντα σπουδαῖον{σπουδαῖος|adjective-accusative-masculine-singular|good} εἶναι ἐλεύθερον.{ἐλεύθερος|adjective-accusative-masculine-singular|free}",
+   "english": "next to which is also that On Every Good Man Being Free.",
+   "reasoning": "ἑξῆς with the dative.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.6."
+    ]
+   ]
+  },
+  {
+   "number": "033",
+   "patrologia_graeca": "145:800A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Μεθ᾽ οὓς ὁ Περὶ βίου{βίος|noun-genitive-masculine-singular|life} θεωρητικοῦ{θεωρητικός|adjective-genitive-masculine-singular|contemplative} ἢ ἱκετῶν{ἱκέτης|noun-genitive-masculine-plural|suppliants} συντέτακται,{συντάσσω|verb-perfect-middle-passive-indicative-third-person-singular|has been composed} ἐξ οὗ τά τε περὶ τῶν ἀποστόλων,{ἀπόστολος|noun-genitive-masculine-plural|apostles} καὶ τὰ περὶ τῆς τῶν Χριστιανῶν{Χριστιανός|noun-genitive-masculine-plural|Christians} πολιτείας{πολιτεία|noun-genitive-feminine-singular|way of life} ἀρχῆθεν{ἀρχῆθεν|adverb|from the beginning} διεληλύθαμεν.{διέρχομαι|verb-perfect-active-indicative-first-person-plural|we have gone through}",
+   "english": "After which has been composed that On the Contemplative Life or On Suppliants, from which we have gone through both the things about the apostles, and those about the way of life of the Christians from the beginning.",
+   "reasoning": "The relative ἐξ οὗ refers to the book.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.7: «ἐξ οὖ τὰ περὶ τοῦ βίου τῶν ἀποστολικῶν ἀνδρῶν διεληλύθαμεν». The author went through the book in chapter 16."
+    ]
+   ]
+  },
+  {
+   "number": "034",
+   "patrologia_graeca": "145:800A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ τῶν ἐν νόμῳ δὲ καὶ προφήταις Ἑβραϊκῶν{Ἑβραϊκός|adjective-genitive-neuter-plural|Hebrew} ὀνομάτων{ὄνομα|noun-genitive-neuter-plural|names} ἑρμηνεῖαι{ἑρμηνεία|noun-nominative-feminine-plural|interpretations} τοῦ αὐτοῦ εἶναι λέγονται.{λέγω|verb-present-middle-passive-indicative-third-person-plural|are said}",
+   "english": "And interpretations of the Hebrew names in the law and the prophets also are said to be of the same man.",
+   "reasoning": "A genitive of the author with εἶναι.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.7: «Ἑβραϊκῶν ὀνομάτων αἱ ἑρμηνεῖαι τοῦ αὐτοῦ σπουδὴ εἶναι λέγονται»."
+    ]
+   ]
+  },
+  {
+   "number": "035",
+   "patrologia_graeca": "145:800A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὗτος οὖν Γαΐου{Γάϊος|noun-genitive-masculine-singular|Gaius} κρατοῦντος{κρατέω|participle-present-active-genitive-masculine-singular|ruling} τῇ Ῥώμῃ{Ῥώμη|noun-dative-feminine-singular|Rome} ἐπιφοιτήσας,{ἐπιφοιτάω|participle-aorist-active-nominative-masculine-singular|having come to [with the dative]} τὰ περὶ τῆς Γαΐου{Γάϊος|noun-genitive-masculine-singular|Gaius} φρενοβλαβείας,{φρενοβλάβεια|noun-genitive-feminine-singular|derangement} ἃ μετὰ ἤθους{ἦθος|noun-genitive-neuter-singular|feeling} καὶ εἰρωνείας{εἰρωνεία|noun-genitive-feminine-singular|irony} Περὶ ἀρετῶν{ἀρετή|noun-genitive-feminine-plural|virtues} ἐπίγραψεο,{ἐπιγράφω|verb-aorist-active-indicative-third-person-singular|entitled [for ἐπέγραψεν]} ἐπὶ τῆς Ῥωμαίων{Ῥωμαῖος|noun-genitive-masculine-plural|Romans} συγκλήτου{σύγκλητος|noun-genitive-feminine-singular|senate} κατὰ τοὺς χρόνους{χρόνος|noun-accusative-masculine-plural|times} Κλαυδίου{Κλαύδιος|noun-genitive-masculine-singular|Claudius} διῆλθε.{διέρχομαι|verb-aorist-active-indicative-third-person-singular|went through}",
+   "english": "This man, then, having come to Rome while Gaius was ruling, went through before the senate of the Romans, in the times of Claudius, the things about the derangement of Gaius, which with feeling and irony he entitled On Virtues.",
+   "reasoning": "A genitive absolute, Γαΐου κρατοῦντος. τῇ Ῥώμῃ goes with ἐπιφοιτήσας, as in Eusebios.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.8: «ἃ μετὰ ἤθους καὶ εἰρωνείας Περὶ ἀρετῶν ἐπέγραψεν». For the derangement of Gaius Eusebios has «θεοστυγίας»."
+    ],
+    [
+     "lexical",
+     "ἦθος is character elsewhere; of a way of speaking it is a pointed manner, one thing said and another felt."
+    ],
+    [
+     "latin",
+     "Lang: 'per urbanitatem et ironiam'."
+    ],
+    [
+     "textual",
+     "The plate prints ἐπίγραψεο, a misprint for ἐπέγραψεν, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "036",
+   "patrologia_graeca": "145:800A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τοσοῦτον{τοσοῦτος|adjective-accusative-neuter-singular|so greatly} δὲ θαυμασθῆναι{θαυμάζω|infinitive-aorist-passive|to have been admired} τοὺς λόγους αὐτῷ, ὡς καὶ τῆς παρ᾽ ἐκείνοις βιβλιοθήκης{βιβλιοθήκη|noun-genitive-feminine-singular|library} ἀξιωθῆναι.{ἀξιόω|infinitive-aorist-passive|to be held worthy of [with the genitive]}",
+   "english": "And <span class=\"supplied\">it is said that</span> his books were so greatly admired, as to be held worthy even of the library among them.",
+   "reasoning": "An accusative with the infinitive has no verb; λέγεται is understood, as in Eusebios.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.18.8: «ὡς καὶ τῆς ἐν βιβλιοθήκαις ἀναθέσεως θαυμασθέντας αὐτοῦ καταξιωθῆναι τοὺς λόγους»."
+    ]
+   ]
+  }
+ ]
+}
