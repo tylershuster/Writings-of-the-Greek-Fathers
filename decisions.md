@@ -1532,3 +1532,4 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Probable: 005, whether τῆς νόσου goes with ἰόν; 018, whether διομιλουμένῳ is of Cornelius or of Peter; 030, whether ἁπανταχοῦ goes with the sending or with the famine.
 - λουτρόν is 'washing' (016, 020), kept apart from βάπτισμα, 'baptism' (004, 009). οἰκονομία is 'dispensation' (008), as at 1.18.023. γοητεία is 'enchantment' and μαγεία 'sorcery' (002, 003). δυνάστης is 'potentate'. ὄργια is 'sacred rites' (009).
 - Names: thirteen are added, in the King James form where it has one: Aeneas, Saron, Joppa, Tabitha. Identifications extended: Στέφανος, Φίλιππος, Σίμων, Πέτρος, Παῦλος.
+- Chapter 5 follows Eusebios, Ecclesiastical History 2.1.8 at 008–009 and 2.1.14 at 013, which was not seen when it was checked; source notes are added there at 004, 008 and 013. The Greek and the English of chapter 5 are unchanged.
