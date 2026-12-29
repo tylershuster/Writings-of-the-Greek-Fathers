@@ -1572,3 +1572,16 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Probable: 026, whether τῇ πρεσβείᾳ is the embassy or the book of that name; 036, whether δυνάμει is in effect or by force.
 - 'King' stays for βασιλεύς where the emperor is meant (029). στάσις is 'strife' (016), as at 1.06.023. προσευχή is 'house of prayer' (035). ἐπιφανής is 'Illustrious' in the title of Zeus (038). θέσμιος is 'ordinance' (030), as θεσμός is at 2.08.020.
 - Names: Gaius, Agrippa, Plato, Pythagoras, Alexandrian, Apion and Sejanus are added. Πλάτων has a second row, 'Plato' for the philosopher, beside 'Platon' of Sakkoudion. Identifications extended: Τιβέριος, Ἡρώδης, Λυσανίας, Ἀλέξανδρος.
+
+## 2026-12-29 — n394–n396 (Book 2, chapter 10, sentences 000–028)
+
+- Chapter 10 opens at 780D low on n394, takes the whole Greek column of n395, 781, and ends at 784A on the second line of n396, above the last lines of Lang's Latin and the heading of chapter 11. The contents list gave 779–784; the row is corrected. Margin letters: on n394, D beside the heading; on n395, A at the first line, B between «ἔῤῥηξαν ἐπ᾽» and «αὐτοῦ Πιλάτου φωνὴν», taken with the second, C beside «πολλοὶ δὲ ὑπὸ σφῶν αὐτῶν κατα-», D beside «λέγεται· ναὶ μὴν».
+- There is no page draft of these plates. The Greek was read on enlarged images of the plates and compared word by word with the Open Greek and Latin OCR of the three pages, and with the Princeton copy (njp.32101077773149, pages 499–501) and, for n395 and n396, the Cornell copy (coo.31924054870500, pages 398–399).
+- Misprints of the plate kept in the text, with a note: ἐόπλους for ἐνόπλους (019), μενελθούσης for μετελθούσης (027).
+- The attested form is given where a mark is lost or wrongly set: νύκτωρ (005), τἀληθὲς (010), ἱστορεῖ (022), ὧν and ἠφάνισεν (023), ἠρέμα (024). ὧν is without its marks in the other printing also.
+- στρατιωτικαῖς (019) is in both printings and in Lang's Latin and is kept, 'the garments of soldiers', though it spoils the sense: Eusebios has ἰδιωτικαῖς, of private men.
+- Sources: the chapter follows Eusebios, Ecclesiastical History 2.6.3–2.7.1, compared in the Perseus edition. 005–009 and 014–021 are Josephus, Jewish War 2.169–170 and 175–177, as Eusebios quotes them. The places are cited from the margin of that edition; the text of Josephus himself was not compared. The journey of Mary Magdalene to Rome (025), and the punishment of Annas, Caiaphas and the others (027–028), are not in Eusebios here.
+- The plate closes the second quotation at the end of 019; the words of Josephus go on to the end of 021.
+- Probable: 013, whether μετὰ μικρὸν goes with the coming of the calamity or with the place in the book.
+- Renderings: νεωτεροποιία 'uprising' (022); στάσις 'revolt' where it stands beside battles (023); δίκη 'justice' as a power that comes upon men (011, 024, 027), 'penalty' where it is paid (028); ἐπίτροπος 'governor' (005), as at 1.16.005; δείκηλον 'likeness' (009), since εἰκών is 'image'; κορβανᾶς is kept as a word, 'korbanas' (015).
+- Names: Vespasian and Olympiad are added. Identifications extended: Τιβέριος, Μαρία.

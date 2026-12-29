@@ -127,7 +127,7 @@ greek	english	exception	identification	first_occurrence
 Αἴλουρος	Ailouros		epithet of Timothy of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Ἰουστινιανός	Justinian	english-usage	Justinian I at sentence 074; Justinian II at 077	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-074
 Βελλισάριος	Belisarios		Belisarios, general; printed Βελλισάριον	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-074
-Τιβέριος	Tiberius	english-usage	Tiberius II, emperor (chapter 1); Tiberius, emperor 14-37 (chapters 16, 17, 18 and 40; book 2 chapters 8 and 9)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
+Τιβέριος	Tiberius	english-usage	Tiberius II, emperor (chapter 1); Tiberius, emperor 14-37 (chapters 16, 17, 18 and 40; book 2 chapters 8, 9 and 10)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
 Μαυρίκιος	Maurice	english-usage	Maurice, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
 Ὁρμίσδας	Hormisdas		Hormizd IV, Persian king	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
 Χοσρόης	Chosroes		Chosroes II, Persian king	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
@@ -267,7 +267,7 @@ greek	english	exception	identification	first_occurrence
 Ματθαῖος	Matthew	biblical	the apostle and evangelist	xanthopoulos-ecclesiastical-history-book-01-chapter-21-sentence-021
 Βηθανία	Bethany	biblical	the village on the Mount of Olives	xanthopoulos-ecclesiastical-history-book-01-chapter-25-sentence-009
 Λουκᾶς	Luke	biblical	the evangelist	xanthopoulos-ecclesiastical-history-book-01-chapter-26-sentence-024
-Μαρία	Mary	biblical	the mother of Jesus; the Semitic form Μαριάμ in 7-005; Mary Magdalene, Mary the daughter of Joseph and Mary the mother of James and Joses (chapter 33); Mary the sister of Lazarus (chapters 25 and 27); Mary the wife of Matthan and Mary their daughter (book 2 chapter 3)	xanthopoulos-ecclesiastical-history-book-01-chapter-07-sentence-001
+Μαρία	Mary	biblical	the mother of Jesus; the Semitic form Μαριάμ in 7-005; Mary Magdalene, Mary the daughter of Joseph and Mary the mother of James and Joses (chapter 33); Mary the sister of Lazarus (chapters 25 and 27); Mary the wife of Matthan and Mary their daughter (book 2 chapter 3); Mary Magdalene again (book 2 chapter 10)	xanthopoulos-ecclesiastical-history-book-01-chapter-07-sentence-001
 Θωμᾶς	Thomas	biblical	the apostle, called Didymus	xanthopoulos-ecclesiastical-history-book-01-chapter-21-sentence-019
 Ναθαναήλ	Nathanael	biblical	the disciple of Cana (John 21:2)	xanthopoulos-ecclesiastical-history-book-01-chapter-35-sentence-000
 Τιβεριάς	Tiberias	biblical	the city on the lake of Galilee; the sea of Tiberias (chapter 35)	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-027
@@ -491,3 +491,5 @@ greek	english	exception	identification	first_occurrence
 Ἀλεξανδρεύς	Alexandrian	english-usage	a man of Alexandria in Egypt	xanthopoulos-ecclesiastical-history-book-02-chapter-09-sentence-017
 Ἀπίων	Apion		the ambassador of the Greeks of Alexandria to Gaius	xanthopoulos-ecclesiastical-history-book-02-chapter-09-sentence-017
 Σεϊανός	Sejanus	english-usage	the minister of Tiberius	xanthopoulos-ecclesiastical-history-book-02-chapter-09-sentence-029
+Οὐεσπασιανός	Vespasian	english-usage	Vespasian, emperor 69-79, who began the siege of Jerusalem	xanthopoulos-ecclesiastical-history-book-02-chapter-10-sentence-023
+Ὀλυμπιάς	Olympiad	english-usage	a span of four years from one Olympic games to the next	xanthopoulos-ecclesiastical-history-book-02-chapter-10-sentence-026
