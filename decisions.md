@@ -1366,3 +1366,10 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - πάθη φυσικὰ καὶ ἀδιάβλητα is rendered 'natural and blameless passions' (001, 008), the term of John of Damascus, Exposition 3.20.
 - No scripture is quoted word for word; the places meant are in scripture notes.
 - Names: Ἰωάννης (the Baptist) is extended to this chapter.
+
+## 2026-12-29: a second address, with a column for the translator's own translation
+
+- The site is also to be published at z.fust.us/writings-of-the-greek-fathers, by a Cloudflare Worker. GitHub Pages stays as it is.
+- There a fourth column lets the translator write a translation of each sentence, kept in a D1 database under the sentence's identifier. It is private to the person signed in and does not change a sentence's status.
+- Sign-in is by Cloudflare Access. Turnstile was considered; it tells people from bots and does not say who a person is.
+- The column's script and stylesheet are added when the site is built, so the chapter files keep one stylesheet and one optional script (CONVENTIONS.md section 4).

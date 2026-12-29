@@ -1,0 +1,33 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Serves site/, which tools/build_site.py writes, and keeps the reader's own translations in a D1 database.
+  // The routes run before the "print" Worker, which holds the rest of z.fust.us.
+  "name": "writings-of-the-greek-fathers",
+  "main": "cloudflare/worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "z.fust.us/writings-of-the-greek-fathers", "zone_name": "fust.us" },
+    { "pattern": "z.fust.us/writings-of-the-greek-fathers/*", "zone_name": "fust.us" }
+  ],
+  "assets": {
+    "directory": "./site",
+    "base_path": "/writings-of-the-greek-fathers",
+    "run_worker_first": ["/writings-of-the-greek-fathers/own-translations/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DATABASE",
+      "database_name": "writings-of-the-greek-fathers",
+      "database_id": "6303be08-6bd9-431e-80a2-c30ae3f71a60",
+      "migrations_dir": "cloudflare/migrations"
+    }
+  ],
+  // From the Cloudflare Access application that protects own-translations/. Neither is a secret.
+  // While either is empty the Worker refuses every request for the translations.
+  "vars": {
+    "ACCESS_TEAM_DOMAIN": "https://fragrant-smoke-8d70.cloudflareaccess.com",
+    "ACCESS_AUDIENCE": "91b9f4a3e1decd50cab041de3b5e601b07f876902434f221e86e7f9cf2a43808"
+  }
+}

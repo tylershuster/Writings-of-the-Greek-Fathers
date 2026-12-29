@@ -13,6 +13,10 @@ https://tylershuster.github.io/Writings-of-the-Greek-Fathers/
 A survey of which volumes of the Patrologia Graeca already exist in English is at
 https://tylershuster.github.io/Writings-of-the-Greek-Fathers/existing-translations/
 
+The same pages are at https://z.fust.us/writings-of-the-greek-fathers/, where the
+translator can sign in and write a translation of each sentence in a fourth
+column; see [Publishing to Cloudflare](#publishing-to-cloudflare).
+
 A workflow checks every chapter and rebuilds the contents page on each push.
 To do the same by hand, run the three scripts in `tools/` named in `CONVENTIONS.md`.
 
@@ -105,6 +109,49 @@ in about half a minute.
 `tools/check_chapters.py` warns of the same rule breaks and forms in committed
 Greek; without the downloads, as in CI, it tests the rules only. See
 `phase-0-findings.md`, 2026-12-08 and 2026-12-09.
+
+## Publishing to Cloudflare
+
+`tools/build_site.py` writes `site/`: the pages, with the script and stylesheet of
+the fourth column added to each chapter. A Worker serves it at
+z.fust.us/writings-of-the-greek-fathers. The rest of z.fust.us belongs to another
+Worker, `print`; this one's routes run before it.
+
+The pages are public. The translations are not: Cloudflare Access protects
+`own-translations/`, and the Worker (`cloudflare/worker.js`) checks Access's
+signature again before it reads or writes the D1 database. Each translation is
+kept under the sentence's identifier and the email address signed in.
+
+Wrangler must be signed in to the account that holds the zone fust.us. To publish:
+
+```sh
+npm install
+```
+
+```sh
+npm run deploy
+```
+
+Nothing is published by a push; run this again after chapters change. The
+translations are in the database, so publishing does not touch them. To save a copy:
+
+```sh
+npx wrangler d1 export writings-of-the-greek-fathers --remote --output own-translations.sql
+```
+
+### Setting it up the first time
+
+1. Create the database, and put the `database_id` it prints in `wrangler.jsonc`:
+   `npx wrangler d1 create writings-of-the-greek-fathers`
+2. Create its table: `npx wrangler d1 migrations apply DATABASE --remote`
+3. In the Cloudflare dashboard, under Zero Trust, Access controls, Applications,
+   create a self-hosted application with the public hostname `z.fust.us` and the
+   path `writings-of-the-greek-fathers/own-translations`, and a policy that allows
+   only the translator's email address.
+4. Put the application's audience tag and the team domain
+   (`https://TEAM.cloudflareaccess.com`) in `wrangler.jsonc` as `ACCESS_AUDIENCE`
+   and `ACCESS_TEAM_DOMAIN`.
+5. `npm run deploy`
 
 ## Licence
 

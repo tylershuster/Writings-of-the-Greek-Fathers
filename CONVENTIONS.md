@@ -127,6 +127,11 @@ names in the survey of existing translations (section 13).
 - No scripts are required to read a file. One optional script, `scans.js`,
   keeps the scan column on the place in the plate where the sentence being read
   begins; without it the scan column scrolls by hand.
+- The pages published on Cloudflare have a fourth column, in which the translator,
+  once signed in, writes a translation of each sentence. `tools/build_site.py` adds
+  its script and stylesheet to the published copies only; the chapter files here do
+  not name them. What is written there is kept in a database under the sentence's
+  identifier. It is not part of the chapter file and does not change its status.
 - Greek is Unicode NFC, polytonic, with Migne's accents and breathings.
 
 ### Note types (`data-type`)
@@ -292,6 +297,9 @@ translation.
 | `tools/transcribe_page.py` | Drafts the transcription of a page with local vision models: one reads the Greek column, another corrects that reading and a second OCR against the page image; lists the words of the draft to check first |
 | `scans/` | Page images, OCR, readings and transcription drafts downloaded or written by `tools/transcribe_page.py`; ignored by git |
 | `references/` | The Morpheus parser, the Open Greek and Latin texts and the Liddell-Scott-Jones lexicon, downloaded as `README.md` says, and the forms counted from them; ignored by git, as their licences differ from the project's |
+| `tools/build_site.py` | Writes `site/`, the files published on Cloudflare; ignored by git |
+| `cloudflare/` | The Worker that keeps the translator's own translations, its database table, and the script and stylesheet of their column |
+| `wrangler.jsonc`, `package.json` | Publishing to Cloudflare; see `README.md` |
 | `.github/workflows/check-and-build.yml` | Runs the checker, the digest and word-count writer, the contents page builder, the survey builder and the version stamp on every push to main and every pull request |
 | `status.tsv` | Every chapter: PG columns, stage, word count, hours spent |
 | `pages.tsv` | Every scan page with a machine transcription: scan, page, Greek column, and whether it has been read or also corrected; rows are only added or advanced |
