@@ -1,0 +1,743 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 2,
+ "chapter": 7,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 2.7",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 2, Chapter 7",
+ "description": "Patrologia Graeca 145, columns 772A-773D. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n390-n391). This chapter is complete: it holds the chapter heading and all forty-one sentences, 000-040. The chapter runs to roughly 807 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:772A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὰ ὑπὸ Αὐγάρου{Αὔγαρος|noun-genitive-masculine-singular|Abgar} ἐν Ἐδέσσῃ{Ἔδεσσα|noun-dative-feminine-singular|Edessa} τῇ πόλει γενόμενα διὰ τοῦ ἀποστόλου Θαδδαίου,{Θαδδαῖος|noun-genitive-masculine-singular|Thaddaeus} καὶ περὶ τῆς ἀχειροποιήτου{ἀχειροποίητος|adjective-genitive-feminine-singular|not made with hands} εἰκόνος{εἰκών|noun-genitive-feminine-singular|image} τοῦ Σωτῆρος{σωτήρ|noun-genitive-masculine-singular|Saviour} Χριστοῦ.",
+   "english": "The things that were done by Abgar in the city of Edessa through the apostle Thaddaeus; and on the image of the Saviour Christ not made with hands.",
+   "reasoning": "The chapter heading.",
+   "notes": [
+    [
+     "source",
+     "The story of Abgar and Thaddaeus, 001-030 and 037-040, follows Eusebios, Ecclesiastical History 1.13. The image is not in Eusebios."
+    ],
+    [
+     "lexical",
+     "The author writes the name Αὔγαρος; Eusebios has Ἄβγαρος. The usual English form is given."
+    ],
+    [
+     "textual",
+     "The breathing of Ἐδέσσῃ is worn to a point on the plate."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:772A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εἰδέναι{οἶδα|infinitive-perfect-active|to know} μέν τοι{τοι|particle|indeed} καὶ τοῦτο τῶν ἀναγκαίων{ἀναγκαῖος|adjective-genitive-neuter-plural|necessary} ἐστὶν, ὡς ἡ τοῦ Σωτῆρος{σωτήρ|noun-genitive-masculine-singular|Saviour} ἡμῶν θεότης{θεότης|noun-nominative-feminine-singular|godhead} καὶ παραδοξοποιὸς{παραδοξοποιός|adjective-nominative-feminine-singular|marvel-working} δύναμις{δύναμις|noun-nominative-feminine-singular|power} ἁπανταχοῦ{ἁπανταχοῦ|adverb|everywhere} τῆς γῆς διαβοωμένη,{διαβοάω|participle-present-middle-passive-nominative-feminine-singular|noised abroad} πολλοὺς καὶ τῶν ἐξ ἀλλοδαπῆς{ἀλλοδαπός|adjective-genitive-feminine-singular|foreign land} ἐλπίδι{ἐλπίς|noun-dative-feminine-singular|hope} νόσων{νόσος|noun-genitive-feminine-plural|sicknesses} ἀνιάτων{ἀνίατος|adjective-genitive-feminine-plural|incurable} θεραπείας{θεραπεία|noun-genitive-feminine-singular|cure} ἠγάγετο·{ἄγω|verb-aorist-middle-indicative-third-person-singular|drew to itself}",
+   "english": "To know this also, indeed, is among the necessary things, that the godhead and marvel-working power of our Saviour, noised abroad everywhere on the earth, drew to itself many even of those from foreign lands, by the hope of a cure of incurable sicknesses;",
+   "reasoning": "ἐλπίδι is a dative of means. ἀλλοδαπῆς has γῆς understood.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.1: «εἰς πάντας ἀνθρώπους τῆς παραδοξοποιοῦ δυνάμεως ἕνεκεν βοωμένη»."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:772A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἔνθεν{ἔνθεν|adverb|whence} τοι{τοι|particle|indeed} καὶ ὁ τοπάρχης{τοπάρχης|noun-nominative-masculine-singular|toparch} Αὔγαρος,{Αὔγαρος|noun-nominative-masculine-singular|Abgar} τῶν ὑπὲρ Εὐφράτην{Εὐφράτης|noun-accusative-masculine-singular|Euphrates} ἐπισήμως{ἐπισήμως|adverb|with distinction} δυναστεύων,{δυναστεύω|participle-present-active-nominative-masculine-singular|holding power over [with the genitive]} πάθει{πάθος|noun-dative-neuter-singular|affliction} ἀνιάτῳ{ἀνίατος|adjective-dative-neuter-singular|incurable} καὶ οὗτος ἐκπιεζόμενος,{ἐκπιέζω|participle-present-middle-passive-nominative-masculine-singular|hard pressed} ἐπεὶ{ἐπεί|conjunction|when} τὸ Ἰησοῦ διακούσειεν{διακούω|verb-aorist-active-optative-third-person-singular|heard} ὄνομα πολύ τι διαθέον{διαθέω|participle-present-active-accusative-neuter-singular|running through} τὴν γῆν,{γῆ|noun-accusative-feminine-singular|earth} ἐμαρτύρει{μαρτυρέω|verb-imperfect-active-indicative-third-person-singular|bore witness} δὲ ἄρα{ἄρα|particle|then} καὶ τῇ φήμῃ{φήμη|noun-dative-feminine-singular|report} τὰ πράγματα,{πρᾶγμα|noun-nominative-neuter-plural|deeds} ἱκέτης{ἱκέτης|noun-nominative-masculine-singular|suppliant} αὐτοῦ δι᾽ ἐπιστογῆς{ἐπιστολή|noun-genitive-feminine-singular|letter [for ἐπιστολῆς]} ἐγένετο, τὴν τῆς νόσου{νόσος|noun-genitive-feminine-singular|sickness} ἀπαλλαγὴν{ἀπαλλαγή|noun-accusative-feminine-singular|release} ἀξιῶν.{ἀξιόω|participle-present-active-nominative-masculine-singular|asking for}",
+   "english": "whence also the toparch Abgar, who with distinction held power over those beyond the Euphrates, himself too hard pressed by an incurable affliction, when he heard the name of Jesus running far through the earth (and then the deeds also bore witness to the report), became his suppliant by a letter, asking for release from the sickness.",
+   "reasoning": "The clause with ἐμαρτύρει is a parenthesis between ἐπεὶ and the main verb. πολύ τι is an adverb with διαθέον.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.2: «βασιλεὺς Ἄβγαρος, τῶν ὑπὲρ Εὐφράτην ἐθνῶν ἐπισημότατα δυναστεύων»."
+    ],
+    [
+     "textual",
+     "The plate prints ἐπιστογῆς, a misprint for ἐπιστολῆς, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:772A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ δ᾽ ἥκειν{ἥκω|infinitive-present-active|to come} μὴ ὑπακούσας,{ὑπακούω|participle-aorist-active-nominative-masculine-singular|having consented} ἀντίγραφον{ἀντίγραφον|noun-accusative-neuter-singular|a reply in writing} δ᾽ ὅμως{ὅμως|adverb|nevertheless} οἰκείαις{οἰκεῖος|adjective-dative-feminine-plural|own} διασημήνας{διασημαίνω|participle-aorist-active-nominative-masculine-singular|having set down} χερσὶν, ἀποστέλλει,{ἀποστέλλω|verb-present-active-indicative-third-person-singular|sends} Δεῖν{δεῖ|infinitive-present-active|to be necessary} ἑαυτὸν, διεξιὼν,{διέξειμι|participle-present-active-nominative-masculine-singular|recounting} ὅσα γε πρὸς τοῦ Πατρὸς ἐντέταλμαι{ἐντέλλομαι|verb-perfect-middle-passive-indicative-first-person-singular|I have been charged with} διανύσαντα,{διανύω|participle-aorist-active-accusative-masculine-singular|having accomplished} πρὸς αὐτὸν ἀνελθεῖν.{ἀνέρχομαι|infinitive-aorist-active|to go up}",
+   "english": "But he did not consent to come, yet nevertheless set down a reply with his own hands and sends it, recounting that he himself must accomplish all that I have been charged with by the Father, and go up to him.",
+   "reasoning": "The words of the letter begin in reported speech, with δεῖν ἑαυτὸν, and pass into the first person at ἐντέταλμαι; the change is kept. αὐτὸν is the Father.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.3 and 1.13.10, where the letter is given whole: «δέον ἐστὶ πάντα δι᾽ ἃ ἀπεστάλην ἐνταῦθα, πληρῶσαι»."
+    ],
+    [
+     "textual",
+     "The plate sets ἥκειν with a second accent and χερσὶν without one; the attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:772B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἡνίκα{ἡνίκα|conjunction|when} δ᾽ οὖν πρὸς ἐκεῖνον στείλασθαί{στέλλω|infinitive-aorist-middle|to set out on} μοι γένοιτο{γίγνομαι|verb-aorist-middle-optative-third-person-singular|it should come about} τὴν πορείαν,{πορεία|noun-accusative-feminine-singular|journey} ἕνα τοι{σύ|pronoun-dative-masculine-singular|to you [for σοι]} τῶν ἐμῶν{ἐμός|adjective-genitive-masculine-plural|my} ἁπαδῶν{ὀπαδός|noun-genitive-masculine-plural|followers [for ὀπαδῶν]} ἐπιπέμψω,{ἐπιπέμπω|verb-future-active-indicative-first-person-singular|I will send} Θαδδαῖον{Θαδδαῖος|noun-accusative-masculine-singular|Thaddaeus} ὄνομα·",
+   "english": "When, then, it should come about for me to set out on the journey to him, I will send to you one of my followers, Thaddaeus by name;",
+   "reasoning": "ὄνομα is an accusative of respect. The letter goes on in the first person.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.10: «ἐπειδὰν ἀναληφθῶ, ἀποστελῶ σοί τινα τῶν μαθητῶν μου». There the letter does not name Thaddaeus."
+    ],
+    [
+     "textual",
+     "The plate prints τοι and ἁπαδῶν, misprints for σοι and ὀπαδῶν, the forms of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:772B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὃς καὶ τὸ σὸν{σός|adjective-accusative-neuter-singular|your} ἰασάμενος{ἰάομαι|participle-aorist-middle-nominative-masculine-singular|having healed} πάθος,{πάθος|noun-accusative-neuter-singular|affliction} καὶ ζωῆς μείζονος{μέγας|adjective-genitive-feminine-singular|greater [comparative]} σοῖς{σός|adjective-dative-masculine-plural|your own people} τε καὶ τοῖς σὺν σοὶ γένηται{γίγνομαι|verb-aorist-middle-subjunctive-third-person-singular|may become} χορηγός.{χορηγός|noun-nominative-masculine-singular|supplier}",
+   "english": "who, having healed your affliction, may become also the supplier of a greater life both to your own and to those with you.",
+   "reasoning": "The subjunctive γένηται after ὃς gives the purpose of the sending.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.10: «ἵνα ἰάσηταί σου τὸ πάθος καὶ ζωήν σοι καὶ τοῖς σὺν σοὶ παράσχηται»."
+    ],
+    [
+     "textual",
+     "σοῖς, to your own, is in both printings. Eusebios has σοι, to you, which the sense would lead one to expect."
+    ],
+    [
+     "latin",
+     "Lang: 'vitæ sibi suisque melioris administer futurus'."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:772B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ τοίνυν{τοίνυν|particle|therefore} μετὰ τὴν ἐκ νεκρῶν ἀνάστασιν{ἀνάστασις|noun-accusative-feminine-singular|resurrection} καὶ εἰς οὐρανοὺς ἄνοδον{ἄνοδος|noun-accusative-feminine-singular|ascent} Θωμᾶς{Θωμᾶς|noun-nominative-masculine-singular|Thomas} ὁ τῶν δώδεκα{δώδεκα|numeral|twelve} εἷς, θείᾳ{θεῖος|adjective-dative-feminine-singular|divine} τινὶ{τις|pronoun-dative-feminine-singular|a certain} κινήσει{κίνησις|noun-dative-feminine-singular|movement} Θαδδαῖον,{Θαδδαῖος|noun-accusative-masculine-singular|Thaddaeus} εἷς δὲ τῶν οʹ{ἑβδομήκοντα|numeral|seventy [the letter numeral, ο 70]} οὗτος ἀνεγνωρίζετο,{ἀναγνωρίζω|verb-imperfect-middle-passive-indicative-third-person-singular|was recognized} τῇ Ἐδέσσῃ{Ἔδεσσα|noun-dative-feminine-singular|Edessa} κήρυκα{κῆρυξ|noun-accusative-masculine-singular|herald} πέμπει{πέμπω|verb-present-active-indicative-third-person-singular|sends} καὶ εὐαγγελιστὴν,{εὐαγγελιστής|noun-accusative-masculine-singular|evangelist} ὡς ἄν γε δι᾽ αὐτοῦ, πέρας{πέρας|noun-accusative-neuter-singular|end} τὰ κατὰ Χριστὸν ἅπαντα{ἅπας|adjective-nominative-neuter-plural|all} σχοίη.{ἔχω|verb-aorist-active-optative-third-person-singular|might have}",
+   "english": "And so, after the resurrection from the dead and the ascent into the heavens, Thomas, one of the twelve, by a certain divine movement sends Thaddaeus (and he was recognized as one of the seventy) to Edessa as herald and evangelist, so that through him all the things concerning Christ might have their end.",
+   "reasoning": "The clause with ἀνεγνωρίζετο is a parenthesis between commas. πέρας σχοίη is said of the promises, which are to be fulfilled.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.4: «κινήσει θειοτέρᾳ ἐπὶ τὰ Ἔδεσσα κήρυκα καὶ εὐαγγελιστὴν»."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:772B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ δὴ Θαδδαῖος{Θαδδαῖος|noun-nominative-masculine-singular|Thaddaeus} ἐκεῖσε{ἐκεῖσε|adverb|there} γενόμενος, παρά τινι Τωβίᾳ{Τωβίας|noun-dative-masculine-singular|Tobias} εἰσοικισθεὶς,{εἰσοικίζω|participle-aorist-passive-nominative-masculine-singular|having been lodged} πᾶσαν νόσον{νόσος|noun-accusative-feminine-singular|sickness} ἰώμενος{ἰάομαι|participle-present-middle-passive-nominative-masculine-singular|healing} ἦν.",
+   "english": "And indeed Thaddaeus, having come to be there, and having been lodged with a certain Tobias, was healing every sickness.",
+   "reasoning": "ἰώμενος ἦν stands for the imperfect.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.11-12, where the host is Tobias the son of Tobias."
+    ],
+    [
+     "scripture",
+     "The words πᾶσαν νόσον are those of Matthew 4:23 and 10:1."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:772B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὃ δὴ ἐνωτισάμενος{ἐνωτίζομαι|participle-aorist-middle-nominative-masculine-singular|having given ear to} Αὔγαρος,{Αὔγαρος|noun-nominative-masculine-singular|Abgar} καὶ ἐν μνήμῃ{μνήμη|noun-dative-feminine-singular|memory} τῶν ἀπεσταλμένων{ἀποστέλλω|participle-perfect-middle-passive-genitive-neuter-plural|sent} τῷ Ἰησοῦ γενόμενος, εὐθὺς αὐτὸν μεταστέλλεται.{μεταστέλλω|verb-present-middle-passive-indicative-third-person-singular|sends for}",
+   "english": "And Abgar, having given ear to this, and having come to remember the things sent by Jesus, at once sends for him.",
+   "reasoning": "τῷ Ἰησοῦ is a dative of the agent with the perfect passive, as Lang takes it.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.12-13."
+    ],
+    [
+     "latin",
+     "Lang: 'quæ ei a Jesu per epistolam scripta fuerant, in memoriam revocans'."
+    ],
+    [
+     "textual",
+     "The plate sets the first word with an acute; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:772C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ δὴ τὰς ὄψεις{ὄψις|noun-accusative-feminine-plural|eyes} αὐτῷ προσβαλὼν,{προσβάλλω|participle-aorist-active-nominative-masculine-singular|having cast upon} καὶ τῇ ἐκεῖθεν{ἐκεῖθεν|adverb|from there} ἀστραπτούσῃ{ἀστράπτω|participle-present-active-dative-feminine-singular|flashing} αἴγλῃ{αἴγλη|noun-dative-feminine-singular|radiance} καταπλαγεὶς,{καταπλήσσω|participle-aorist-passive-nominative-masculine-singular|astounded} πεσὼν{πίπτω|participle-aorist-active-nominative-masculine-singular|having fallen down} ἐνώπιον{ἐνώπιον|preposition|before [with the genitive]} τῶν ὑπερεχόντων{ὑπερέχω|participle-present-active-genitive-masculine-plural|eminent} αὐτῷ, τὴν προσκύνησιν{προσκύνησις|noun-accusative-feminine-singular|worship, obeisance} τῷ Θαδδαίῳ{Θαδδαῖος|noun-dative-masculine-singular|Thaddaeus} ἀπένειμε,{ἀπονέμω|verb-aorist-active-indicative-third-person-singular|rendered} καὶ ἀκριβῶς{ἀκριβῶς|adverb|exactly} ἀνηρεύνα,{ἀνερευνάω|verb-imperfect-active-indicative-third-person-singular|was searching out} εἰ τοῦ γράψαντος{γράφω|participle-aorist-active-genitive-masculine-singular|having written} Ἰησοῦ τὴν ἐπιστολήν{ἐπιστολή|noun-accusative-feminine-singular|letter} ἐστι μαθητής.{μαθητής|noun-nominative-masculine-singular|disciple}",
+   "english": "And indeed, having cast his eyes upon him, and astounded at the radiance flashing from there, he fell down before his eminent men and rendered worship to Thaddaeus, and was searching out exactly whether he is a disciple of Jesus, who wrote the letter.",
+   "reasoning": "ἐκεῖθεν is from the face of Thaddaeus. τῶν ὑπερεχόντων αὐτῷ are the chief men about Abgar.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.14-15: «ὅραμα μέγα ἐφάνη τῷ Ἀβγάρῳ ἐν τῷ προσώπῳ τοῦ ἀποστόλου Θαδδαίου»."
+    ],
+    [
+     "lexical",
+     "προσκύνησις is worship in the older sense, the bowing down before a man as well as before God."
+    ],
+    [
+     "latin",
+     "Lang: 'in conspectu primariorum circa se virorum procidens'."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:772C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Τὸν δὲ φάναι,{φημί|infinitive-present-active|to say} ἐκείνου τε εἶναι, καὶ δι᾽ αὐτό γε ἥκειν{ἥκω|infinitive-present-active|to have come} τῇ πίστει{πίστις|noun-dative-feminine-singular|faith} τὰ πιστὰ{πιστός|adjective-accusative-neuter-plural|trustworthy} δοῦναι.{δίδωμι|infinitive-aorist-active|to give}",
+   "english": "And <span class=\"supplied\">it is said</span> that he said that he was his, and had come for this very thing, to give to <span class=\"supplied\">his</span> faith the things that are trustworthy.",
+   "reasoning": "The infinitive φάναι has no verb of saying to govern it. τῇ πίστει is taken as what receives, the faith of Abgar, and τὰ πιστὰ as what was promised to it. The dative could also be of means, to give by faith the things that are trustworthy.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.15: «ἐπεὶ μεγάλως πεπίστευκας εἰς τὸν ἀποστείλαντά με, διὰ τοῦτο ἀπεστάλην πρὸς σέ»."
+    ],
+    [
+     "latin",
+     "Lang: 'ut fidei fide digna præstaret'."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:772C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ εἴγε{εἴγε|conjunction|if indeed} τοῖς προτέροις{πρότερος|adjective-dative-neuter-plural|former} ἐμμένοι,{ἐμμένω|verb-present-active-optative-third-person-singular|should abide in} μείζονά{μέγας|adjective-accusative-neuter-plural|greater [comparative]} τε ἰδεῖν,{ὁράω|infinitive-aorist-active|to see} καὶ τὰ τῆς καρδίας αἰδήματα{αἴτημα|noun-accusative-neuter-plural|requests [for αἰτήματα]} ἐντελῆ{ἐντελής|adjective-accusative-neuter-plural|complete} καθεστῶτα.{καθίστημι|participle-perfect-active-accusative-neuter-plural|being, standing}",
+   "english": "And that, if indeed he should abide in the former things, he would see both greater things, and the requests of his heart made complete.",
+   "reasoning": "Reported speech still, after φάναι in 010. The aorist ἰδεῖν is of the future.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.15: «ἔσται σοι τὰ αἰτήματα τῆς καρδίας σου»."
+    ],
+    [
+     "scripture",
+     "Compare John 1:50 for the greater things, and Psalm 36:4 (37:4) for the requests of the heart; neither is word for word."
+    ],
+    [
+     "textual",
+     "The plate prints αἰδήματα, a misprint for αἰτήματα, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:772C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ δὲ, Οὕτω πιστεύω,{πιστεύω|verb-present-active-indicative-first-person-singular|I believe} φησὶν, ὡς καὶ δύυαμιν{δύναμις|noun-accusative-feminine-singular|force [for δύναμιν]} ἀναλαβέσθαι{ἀναλαμβάνω|infinitive-aorist-middle|to take up} αἱρεῖσθαι,{αἱρέω|infinitive-present-middle-passive|to choose} καὶ κατὰ τῶν σταυρωσάντων{σταυρόω|participle-aorist-active-genitive-masculine-plural|having crucified} ἐκεῖνον, πόλεμον{πόλεμος|noun-accusative-masculine-singular|war} ἀνεγείρειν,{ἀνεγείρω|infinitive-present-active|to raise} εἰ μὴ δέος{δέος|noun-nominative-neuter-singular|fear} ἦν ἐκ Ῥωμαίων,{Ῥωμαῖος|noun-genitive-masculine-plural|Romans} ἡμῶν ἐκείνοις τὸν αὐχένα{αὐχήν|noun-accusative-masculine-singular|neck} κλινάντων.{κλίνω|participle-aorist-active-genitive-masculine-plural|having bowed}",
+   "english": "And he, I so believe, he says, that I would even choose to take up a force, and to raise war against those who crucified him, were there not fear from the Romans, since we have bowed the neck to them.",
+   "reasoning": "ὡς with the infinitive gives the result. ἡμῶν ... κλινάντων is a genitive absolute.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.16: «εἰ μὴ διὰ τὴν βασιλείαν τὴν Ῥωμαίων ἀνεκόπην τούτου»."
+    ],
+    [
+     "textual",
+     "The plate prints δύυαμιν, a misprint for δύναμιν, the form of the other printing. The ε of πιστεύω and the comma after it are worn, and αἱρεῖσθαι has a smooth breathing; the attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:772C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ δὲ Θαδδαῖος,{Θαδδαῖος|noun-nominative-masculine-singular|Thaddaeus} Ὁ Κύριος ἡμῶν, φησὶν, Ἰησοῦς οὐκ ἐπιδεής{ἐπιδεής|adjective-nominative-masculine-singular|in need of [with the genitive]} ἐστιν ἀνθρωπίνης{ἀνθρώπινος|adjective-genitive-feminine-singular|human} χειρός·{χείρ|noun-genitive-feminine-singular|hand}",
+   "english": "And Thaddaeus, Our Lord Jesus, he says, is not in need of a human hand;",
+   "reasoning": "The answer is to the offer of war in 012. Eusebios does not have these words.",
+   "notes": []
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:772C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τὸ θέλημα{θέλημα|noun-accusative-neuter-singular|will} τοῦ ἰδίου{ἴδιος|adjective-genitive-masculine-singular|own} Πατρὸς ἐκπληρώσας,{ἐκπληρόω|participle-aorist-active-nominative-masculine-singular|having fulfilled} πρὸς αὐτὸν ἀνελήφθη.{ἀναλαμβάνω|verb-aorist-passive-indicative-third-person-singular|was taken up}",
+   "english": "having fulfilled the will of his own Father, he was taken up to him.",
+   "reasoning": "αὐτὸν is the Father.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.16: «τὸ θέλημα τοῦ πατρὸς αὐτοῦ πεπλήρωκεν καὶ πληρώσας ἀνελήφθη πρὸς τὸν πατέρα»."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:772D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Αὔγαρος{Αὔγαρος|noun-nominative-masculine-singular|Abgar} δὲ, Ἀλλ᾽ ἐγὼ, φησὶν, αὐτῷ τε τὰ τῆς πίστεως ἀπεδόμην,{ἀποδίδωμι|verb-aorist-middle-indicative-first-person-singular|I rendered} καὶ τῷ αὐτοῦ Πατρί.{πατήρ|noun-dative-masculine-singular|Father}",
+   "english": "And Abgar, But I, he says, have rendered the things of faith both to him and to his Father.",
+   "reasoning": "The middle of ἀποδίδωμι, which is commonly to sell, has here the sense of the active.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.17: «κἀγὼ πεπίστευκα εἰς αὐτὸν καὶ εἰς τὸν πατέρα αὐτοῦ»."
+    ],
+    [
+     "textual",
+     "The bar of the first letter of Αὔγαρος and part of the last letter of φησὶν are lost; the attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:772D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ εἰ τοῦτο, ἐπάγει{ἐπάγω|verb-present-active-indicative-third-person-singular|adds} Θαδδαῖος,{Θαδδαῖος|noun-nominative-masculine-singular|Thaddaeus} ἰδοὺ ἐν τῷ ὀνόματι{ὄνομα|noun-dative-neuter-singular|name} Ἰησοῦ Χριστοῦ τὴν ἐμὴν{ἐμός|adjective-accusative-feminine-singular|my} χεῖρά{χείρ|noun-accusative-feminine-singular|hand} σοι{σύ|pronoun-dative-masculine-singular|you} ἐπιτίθημι.{ἐπιτίθημι|verb-present-active-indicative-first-person-singular|I lay upon}",
+   "english": "And if this <span class=\"supplied\">is so</span>, adds Thaddaeus, behold, in the name of Jesus Christ I lay my hand upon you.",
+   "reasoning": "The verb to be is understood with τοῦτο.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.17: «τίθημι τὴν χεῖρά μου ἐπὶ σὲ ἐν ὀνόματι αὐτοῦ»."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:772D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἅμα{ἅμα|preposition|together with [with the dative]} δὲ τῇ ἁφῇ{ἁφή|noun-dative-feminine-singular|touch} καὶ ἡ νόσος{νόσος|noun-nominative-feminine-singular|sickness} δραπετεύουσα{δραπετεύω|participle-present-active-nominative-feminine-singular|running away} ἦν.",
+   "english": "And together with the touch the sickness also was running away.",
+   "reasoning": "δραπετεύουσα ἦν stands for the imperfect.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.17."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:772D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ αὐτὸς ἀκαρεὶ{ἀκαρεί|adverb|in an instant} ὥσπερ{ὥσπερ|conjunction|just as} ἦν πρὸ{πρό|preposition|before [with the genitive]} τῆς νόσου{νόσος|noun-genitive-feminine-singular|sickness} ἀνεγνωρίζετο.{ἀναγνωρίζω|verb-imperfect-middle-passive-indicative-third-person-singular|was recognized}",
+   "english": "And he himself in an instant was recognized just as he was before the sickness.",
+   "reasoning": "The subject is Abgar.",
+   "notes": []
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:772D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Οὐκ αὐτὸς δὲ μόνος,{μόνος|adjective-nominative-masculine-singular|alone} ἀλλὰ καὶ Αὖδος{Αὖδος|noun-nominative-masculine-singular|Audos} ὁ παῖς,{παῖς|noun-nominative-masculine-singular|son} νόσῳ{νόσος|noun-dative-feminine-singular|sickness} καὶ αὐτὸς τοὺς πόδας ἀλγῶν.{ἀλγέω|participle-present-active-nominative-masculine-singular|being in pain}",
+   "english": "And not he alone, but also Audos his son, he too being in pain in his feet with a sickness.",
+   "reasoning": "The verb is understood from 018. ὁ παῖς is taken as the son of Abgar, with Lang. It could also be his servant.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.18: «Ἄβδον τὸν τοῦ Ἄβδου, ποδάγραν ἔχοντα». There he is the son of Abdos, not of Abgar, and the sickness is gout."
+    ],
+    [
+     "latin",
+     "Lang: 'Audus filius ejus, pedum morbo laborans'."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:772D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Πολλοὶ{πολύς|adjective-nominative-masculine-plural|many} δὲ καὶ ἄλλοι{ἄλλος|adjective-nominative-masculine-plural|others} τῶν τῆς πόλεως νόσοις{νόσος|noun-dative-feminine-plural|sicknesses} ποικίλαις{ποικίλος|adjective-dative-feminine-plural|various} παλαίοντες,{παλαίω|participle-present-active-nominative-masculine-plural|wrestling} εὐχῇ{εὐχή|noun-dative-feminine-singular|prayer} τε ἅμα{ἅμα|adverb|together} καὶ τῇ ἁφῇ{ἁφή|noun-dative-feminine-singular|touch} θᾶττον{ταχύς|adjective-accusative-neuter-singular|quickly [comparative, as an adverb]} τῶν δυσχερῶν{δυσχερής|adjective-genitive-neuter-plural|hardships} ἀπσλλάττοντο.{ἀπαλλάσσω|verb-imperfect-middle-passive-indicative-third-person-plural|were being released [for ἀπηλλάττοντο]}",
+   "english": "And many others also of those of the city, wrestling with various sicknesses, were quickly being released from their hardships by prayer and the touch together.",
+   "reasoning": "εὐχῇ and ἁφῇ are datives of means.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.18."
+    ],
+    [
+     "textual",
+     "The plate prints ἀπσλλάττοντο, a misprint for ἀπηλλάττοντο, the form of the other printing, and closes πόλεως with a σ. The sentence passes from plate n390 to n391, and from 772D to 773A, after θᾶττον τῶν."
+    ]
+   ]
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:773A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπὶ δὲ τούτοις τὴν πόλιν ἅπασαν{ἅπας|adjective-accusative-feminine-singular|whole} ἐκκλησιάσας,{ἐκκλησιάζω|participle-aorist-active-nominative-masculine-singular|having assembled} τὴν κατὰ τὸν Σωτῆρα{σωτήρ|noun-accusative-masculine-singular|Saviour} Χριστὸν οἰκονομίαν{οἰκονομία|noun-accusative-feminine-singular|dispensation} ἅπασαν{ἅπας|adjective-accusative-feminine-singular|whole} ὁ ἀπόστολος{ἀπόστολος|noun-nominative-masculine-singular|apostle} διεξῄει·{διέξειμι|verb-imperfect-active-indicative-third-person-singular|was recounting}",
+   "english": "And after these things the apostle, having assembled the whole city, was recounting the whole dispensation concerning the Saviour Christ;",
+   "reasoning": "ὁ ἀπόστολος is Thaddaeus.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.20-21."
+    ],
+    [
+     "textual",
+     "The accent of ἐκκλησιάσας is lost on the plate; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:773A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τὰ τελεώτερα{τέλειος|adjective-accusative-neuter-plural|more perfect things [comparative]} δὲ τούτοις μυήσας,{μυέω|participle-aorist-active-nominative-masculine-singular|having initiated into} τοῦ τε θείου{θεῖος|adjective-genitive-neuter-singular|divine} καταξιώσας{καταξιόω|participle-aorist-active-nominative-masculine-singular|having counted worthy of [with the genitive]} γουτροῦ,{λουτρόν|noun-genitive-neuter-singular|washing [for λουτροῦ]} ἱερέας{ἱερεύς|noun-accusative-masculine-plural|priests} τε καταστησάμενος{καθίστημι|participle-aorist-middle-nominative-masculine-singular|having established} οὕς γε χρεὼν{χρεών|noun-nominative-neuter-singular|right, fitting} ἦν, καὶ τἄλλα{ἄλλος|adjective-accusative-neuter-plural|the rest [τὰ ἄλλα, by crasis]} πάντα καλῶς διαθέμενος,{διατίθημι|participle-aorist-middle-nominative-masculine-singular|having set in order} πᾶσαν ἐκείνην ἀφιέρωσε{ἀφιερόω|verb-aorist-active-indicative-third-person-singular|consecrated} τῷ Θεῷ.",
+   "english": "and having initiated these into the more perfect things, and counted them worthy of the divine washing, and established as priests those who it was right should be, and set all the rest well in order, he consecrated the whole of it to God.",
+   "reasoning": "ἐκείνην is the city. μυήσας has the dative of the persons here, where the accusative is usual.",
+   "notes": [
+    [
+     "source",
+     "Eusebios does not tell of the baptism, the priests or the consecration of the city."
+    ],
+    [
+     "textual",
+     "The plate prints γουτροῦ, a misprint for λουτροῦ, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:773A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Χρημάτων{χρῆμα|noun-genitive-neuter-plural|money} δ᾽ ἐντεῦθεν{ἐντεῦθεν|adverb|thereupon} διὰ ταῦτα τῷ ἀποστόλῳ{ἀπόστολος|noun-dative-masculine-singular|apostle} πρὸς Αὐγάρου{Αὔγαρος|noun-genitive-masculine-singular|Abgar} κομιζομένων,{κομίζω|participle-present-middle-passive-genitive-neuter-plural|being brought} ἀπείπατο{ἀπεῖπον|verb-aorist-middle-indicative-third-person-singular|refused} δέξασθαι,{δέχομαι|infinitive-aorist-middle|to receive} Εἰ τὰ ἡμέτερα,{ἡμέτερος|adjective-accusative-neuter-plural|our own} εἰπὼν,{εἶπον|participle-aorist-active-nominative-masculine-singular|having said} κατελείψαμεν,{καταλείπω|verb-aorist-active-indicative-first-person-plural|we left} πῶς ληψόμεθα{λαμβάνω|verb-future-middle-indicative-first-person-plural|shall we take} τὰ ἀλλότρια;{ἀλλότριος|adjective-accusative-neuter-plural|of others}",
+   "english": "And when money was thereupon being brought to the apostle by Abgar on account of these things, he refused to receive it, saying, If we have left our own things, how shall we take those of others?",
+   "reasoning": "A genitive absolute. The subject of ἀπείπατο is the apostle.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.21: «εἰ τὰ ἡμέτερα καταλελοίπαμεν, πῶς τὰ ἀλλότρια ληψόμεθα;»"
+    ],
+    [
+     "scripture",
+     "Compare Matthew 19:27 for the leaving of all."
+    ],
+    [
+     "textual",
+     "The bar of the first letter of Αὐγάρου is lost on the plate."
+    ]
+   ]
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:773A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἥ γε μὴν τοῦ Αὐγάρου{Αὔγαρος|noun-genitive-masculine-singular|Abgar} ἐπιστολὴ{ἐπιστολή|noun-nominative-feminine-singular|letter} πρὸς Χριστὸν, ἣν δι᾽ Ἀνανίου{Ἀνανίας|noun-genitive-masculine-singular|Ananias} ταχυδρόμου{ταχυδρόμος|noun-genitive-masculine-singular|swift runner} καὶ κούρσωρος{κούρσωρ|noun-genitive-masculine-singular|courier [Latin cursor]} ἐξαπέστειλεν,{ἐξαποστέλλω|verb-aorist-active-indicative-third-person-singular|sent out} ὡς ἐν τύπῳ{τύπος|noun-dative-masculine-singular|outline} διαλαβεῖν,{διαλαμβάνω|infinitive-aorist-active|to set out} τάδε{ὅδε|pronoun-accusative-neuter-plural|these things} λέξεσιν{λέξις|noun-dative-feminine-plural|words} αὐταῖς περιεῖχε·{περιέχω|verb-imperfect-active-indicative-third-person-singular|contained}",
+   "english": "Now the letter of Abgar to Christ, which he sent out by Ananias, a swift runner and courier, to set it out in outline, contained these things in its very words;",
+   "reasoning": "ὡς ἐν τύπῳ διαλαβεῖν is a phrase apart from the grammar of the sentence, on how the author will tell it.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.6, on the letter written by Abgar and sent by Ananias the courier. The author gives the letter in his own wording, though he says in its very words."
+    ],
+    [
+     "textual",
+     "The plate sets the first word with a smooth breathing, Χριστὸν and ἐξαπέστειλεν with a second accent, and a final ς within ἐπιστολὴ; the attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "025",
+   "patrologia_graeca": "145:773A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ σοῦ{σύ|pronoun-genitive-masculine-singular|you} καὶ τῶν σῶν{σός|adjective-genitive-feminine-plural|your} ἰάσεων{ἴασις|noun-genitive-feminine-plural|healings} ἀκηκοὼς,{ἀκούω|participle-perfect-active-nominative-masculine-singular|having heard} ὡς φαρμάκων{φάρμακον|noun-genitive-neuter-plural|drugs} ἄνευ{ἄνευ|preposition|without [with the genitive]} καὶ βοτανῶν,{βοτάνη|noun-genitive-feminine-plural|herbs} λόγῳ δὲ μόνῳ{μόνος|adjective-dative-masculine-singular|alone} τυφλοῖς{τυφλός|adjective-dative-masculine-plural|blind} μὲν τὸ βλέπειν,{βλέπω|infinitive-present-active|to see} χωλοῖς{χωλός|adjective-dative-masculine-plural|lame} δὲ τὸ περιπατεῖν,{περιπατέω|infinitive-present-active|to walk} λεπροῖς{λεπρός|adjective-dative-masculine-plural|lepers} δὲ τὴν κάθαρσιν,{κάθαρσις|noun-accusative-feminine-singular|cleansing} καὶ τοῖς μακραῖς{μακρός|adjective-dative-feminine-plural|long} νόσοις{νόσος|noun-dative-feminine-plural|sicknesses} πιεζομένοις{πιέζω|participle-present-middle-passive-dative-masculine-plural|pressed} κατάλληλον{κατάλληλος|adjective-accusative-feminine-singular|fitting} τὴν ἰατρείαν{ἰατρεία|noun-accusative-feminine-singular|treatment} ἀμισθὶ{ἀμισθί|adverb|without pay} καὶ ταῦτα παρέχεις,{παρέχω|verb-present-active-indicative-second-person-singular|you give} καὶ ἄλλα πολλὰ{πολύς|adjective-accusative-neuter-plural|many} μείζω{μέγας|adjective-accusative-neuter-plural|greater [comparative]} καὶ ὑπερτέρας{ὑπέρτερος|adjective-genitive-feminine-singular|higher [comparative]} ἢ καθ᾽ ἡμᾶς δυνάμεως,{δύναμις|noun-genitive-feminine-singular|power} ἔργα ποιεῖς,{ποιέω|verb-present-active-indicative-second-person-singular|you do} κατὰ νοῦν{νοῦς|noun-accusative-masculine-singular|mind} ἐθέμην,{τίθημι|verb-aorist-middle-indicative-first-person-singular|I set} θάτερον{ἕτερος|adjective-accusative-neuter-singular|the one or the other [τὸ ἕτερον, by crasis]} τῶν δύο εἶναί σε{σύ|pronoun-accusative-masculine-singular|you} λογίζεσθαι·{λογίζομαι|infinitive-present-middle-passive|to reckon}",
+   "english": "Having heard of you and of your healings, that without drugs and herbs, and by word alone, you give sight to the blind, and walking to the lame, and cleansing to the lepers, and to those pressed by long sicknesses the fitting treatment, and that without pay, and do many other works that are greater and of a power higher than ours, I set it in my mind to reckon you to be one or the other of the two;",
+   "reasoning": "καὶ ταῦτα with ἀμισθὶ is: and that too. ὑπερτέρας ... δυνάμεως is a genitive of quality with ἔργα.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.6-7: «κατὰ νοῦν ἐθέμην τὸ ἕτερον τῶν δύο»."
+    ],
+    [
+     "scripture",
+     "Compare Matthew 11:5 and Luke 7:22."
+    ],
+    [
+     "textual",
+     "The plate sets μείζω with a grave accent; the attested form is given. The comma after δυνάμεως is not in the other printing. B stands in the margin of n391 beside λεπροῖς δὲ τὴν κάθαρσιν."
+    ]
+   ]
+  },
+  {
+   "number": "026",
+   "patrologia_graeca": "145:773B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἢ ὅτι σὺ εἶ{εἰμί|verb-present-active-indicative-second-person-singular|you are} ὁ Θεὸς, καὶ λιπὼν{λείπω|participle-aorist-active-nominative-masculine-singular|having left} τοὺς οὐρανοὺς ἐπεχωρίασας{ἐπιχωριάζω|verb-aorist-active-indicative-second-person-singular|you came to sojourn} πρὸς ἡμᾶς·",
+   "english": "either that you are God, and having left the heavens came to sojourn with us;",
+   "reasoning": "ὅτι depends on the reckoning of 025.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.7: «ἢ ὅτι σὺ εἶ ὁ θεὸς καὶ καταβὰς ἀπὸ τοῦ οὐρανοῦ ποιεῖς ταῦτα»."
+    ]
+   ]
+  },
+  {
+   "number": "027",
+   "patrologia_graeca": "145:773B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἢ Υἱὸς εἶ{εἰμί|verb-present-active-indicative-second-person-singular|you are} τοῦ Θεοῦ, τοιαῦτα παράδοξα{παράδοξος|adjective-accusative-neuter-plural|marvels} ἐργαζόμενος,{ἐργάζομαι|participle-present-middle-passive-nominative-masculine-singular|working} δι᾽ ἅ τοι{τοι|particle|indeed} καὶ γράψας,{γράφω|participle-aorist-active-nominative-masculine-singular|having written} δέομαί{δέομαι|verb-present-middle-passive-indicative-first-person-singular|I beg [with the genitive]} σου{σύ|pronoun-genitive-masculine-singular|you} σκυλῆναι{σκύλλω|infinitive-aorist-passive|to take the trouble to come} πρός με, καὶ τοῦ πάλαι{πάλαι|adverb|long since} με πιέζοντος{πιέζω|participle-present-active-genitive-neuter-singular|pressing} ἀπαλλάττειν{ἀπαλλάσσω|infinitive-present-active|to release from [with the genitive]} πάθους.{πάθος|noun-genitive-neuter-singular|affliction}",
+   "english": "or you are the Son of God, working such marvels, on account of which indeed I have written, and beg you to take the trouble to come to me, and to release me from the affliction that has long since been pressing <span class=\"supplied\">me</span>.",
+   "reasoning": "με before πιέζοντος serves for ἀπαλλάττειν also.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.7-8: «γράψας ἐδεήθην σου σκυλῆναι πρός με καὶ τὸ πάθος, ὃ ἔχω, θεραπεῦσαι»."
+    ]
+   ]
+  },
+  {
+   "number": "028",
+   "patrologia_graeca": "145:773B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Πέπεισμαι{πείθω|verb-perfect-middle-passive-indicative-first-person-singular|I am persuaded} δὲ ὅτι καὶ Ἰουδαῖοι πονήρως{πονήρως|adverb|wickedly} πρὸς σὲ διακείμενοι,{διάκειμαι|participle-present-middle-passive-nominative-masculine-plural|being disposed} οὐ καλὰ{καλός|adjective-accusative-neuter-plural|good} περὶ σοῦ{σύ|pronoun-genitive-masculine-singular|you} φρονοῦσιν·{φρονέω|verb-present-active-indicative-third-person-plural|think, intend}",
+   "english": "And I am persuaded that the Jews also, being wickedly disposed toward you, intend no good things concerning you;",
+   "reasoning": "οὐ καλὰ φρονοῦσιν is said mildly of a plot.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.9: «Ἰουδαῖοι καταγογγύζουσί σου καὶ βούλονται κακῶσαί σε»."
+    ]
+   ]
+  },
+  {
+   "number": "029",
+   "patrologia_graeca": "145:773B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐμοὶ δ᾽ ἔστι{εἰμί|verb-present-active-indicative-third-person-singular|there is} πόλις, μικρά{μικρός|adjective-nominative-feminine-singular|small} τε καὶ ἄσημος·{ἄσημος|adjective-nominative-feminine-singular|undistinguished, obscure}",
+   "english": "but I have a city, small and obscure;",
+   "reasoning": "A dative of possession with εἰμί.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.9: «πόλις δὲ μικροτάτη μοί ἐστι καὶ σεμνή», where the city is not obscure but worthy of honour."
+    ]
+   ]
+  },
+  {
+   "number": "030",
+   "patrologia_graeca": "145:773B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "πλὴν{πλήν|conjunction|yet} καὶ ἀμφοτέροις{ἀμφότερος|adjective-dative-masculine-plural|both} ἀρκέσει.{ἀρκέω|verb-future-active-indicative-third-person-singular|will suffice}",
+   "english": "yet it will suffice for both of us.",
+   "reasoning": "The letter ends here. Both are Abgar and Christ.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.9: «ἥτις ἐξαρκεῖ ἀμφοτέροις»."
+    ]
+   ]
+  },
+  {
+   "number": "031",
+   "patrologia_graeca": "145:773B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπεὶ{ἐπεί|conjunction|when, since} δὲ ὁ Αὔγαρος{Αὔγαρος|noun-nominative-masculine-singular|Abgar} γράφων{γράφω|participle-present-active-nominative-masculine-singular|writing} ἥκιστα{ἥκιστα|adverb|least of all, not at all} εἶχε πείθειν,{πείθω|infinitive-present-active|to persuade} ἀπέγυω{ἀπογιγνώσκω|verb-aorist-active-indicative-third-person-singular|he despaired of [for ἀπέγνω]} γὰρ τὴν Ἰησοῦ παρουσίαν{παρουσία|noun-accusative-feminine-singular|coming} τῇ ἀντεπιστολῇ,{ἀντεπιστολή|noun-dative-feminine-singular|letter in answer} λοιπὸν{λοιπός|adjective-accusative-neuter-singular|thenceforth [as an adverb]} ἐν ἀμηχάνῳ{ἀμήχανος|adjective-dative-neuter-singular|helplessness, a loss} καθεστὼς,{καθίστημι|participle-perfect-active-nominative-masculine-singular|standing, being} τῷ πρὸς Χριστὸν δ᾽ ὅμως{ὅμως|adverb|nevertheless} βεβλημένος{βάλλω|participle-perfect-middle-passive-nominative-masculine-singular|smitten} πόθῳ,{πόθος|noun-dative-masculine-singular|longing} γράφειν{γράφω|infinitive-present-active|to paint} εὖ{εὖ|adverb|well} εἰδότα{οἶδα|participle-perfect-active-accusative-masculine-singular|knowing how} ἄνδρα διέπεμπε·{διαπέμπω|verb-imperfect-active-indicative-third-person-singular|was sending}",
+   "english": "But since Abgar by writing was not at all able to persuade (for he despaired of the coming of Jesus because of the letter in answer), being thenceforth at a loss, yet nevertheless smitten with longing for Christ, he was sending a man who knew well how to paint;",
+   "reasoning": "ἔχω with the infinitive is to be able. γράφω is to paint here and in 032, 033 and 036.",
+   "notes": [
+    [
+     "source",
+     "The story of the painter, 031-035, is not in Eusebios. It is told by John of Damascus, On the Orthodox Faith 4.16, where also the painter fails because of the brightness of the face, and Christ lays a cloth on his face and sends it to Abgar."
+    ],
+    [
+     "textual",
+     "The plate prints ἀπέγυω, a misprint for ἀπέγνω, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "032",
+   "patrologia_graeca": "145:773C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τὸν τοῦ προσώπου τύπον{τύπος|noun-accusative-masculine-singular|figure} ἀκριβῶς{ἀκριβῶς|adverb|exactly} γράφειν{γράφω|infinitive-present-active|to paint} ἐπέταττε,{ἐπιτάσσω|verb-imperfect-active-indicative-third-person-singular|was enjoining} καὶ αὐτῷ ἐκεῖνο τὸ εἶδος{εἶδος|noun-accusative-neuter-singular|form} ἀντὶ{ἀντί|preposition|in place of [with the genitive]} τοῦ ποθουμένου{ποθέω|participle-present-middle-passive-genitive-masculine-singular|longed for} κομίζειν.{κομίζω|infinitive-present-active|to bring}",
+   "english": "and he was enjoining <span class=\"supplied\">him</span> to paint exactly the figure of the face, and to bring to him that form in place of the one longed for.",
+   "reasoning": "αὐτῷ is Abgar. τοῦ ποθουμένου is Christ.",
+   "notes": []
+  },
+  {
+   "number": "033",
+   "patrologia_graeca": "145:773C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ ὁ μὲν ἧκε,{ἥκω|verb-imperfect-active-indicative-third-person-singular|came} καὶ στὰς{ἵστημι|participle-aorist-active-nominative-masculine-singular|having stood} ἐπὶ μετεώρου,{μετέωρος|adjective-genitive-neuter-singular|a high place} γράφειν{γράφω|infinitive-present-active|to paint} ὡς εἰκὸς{εἰκός|adjective-nominative-neuter-singular|fitting} ἐπεχείρει·{ἐπιχειρέω|verb-imperfect-active-indicative-third-person-singular|was attempting}",
+   "english": "And he came, and having stood upon a high place, was attempting to paint, as was fitting;",
+   "reasoning": "ὁ μὲν is the painter.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'pingere Christi vultum, ut decebat, conabatur'."
+    ]
+   ]
+  },
+  {
+   "number": "034",
+   "patrologia_graeca": "145:773C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐπεὶ{ἐπεί|conjunction|when, since} δ᾽ οὐκ ἐφικνεῖτο{ἐφικνέομαι|verb-imperfect-middle-passive-indicative-third-person-singular|was attaining to [with the genitive]} τοῦ ἔργου.{ἔργον|noun-genitive-neuter-singular|work} ἐμποδὼν{ἐμποδών|adverb|in the way} καθισταμένης{καθίστημι|participle-present-middle-passive-genitive-feminine-singular|standing} ἐκείνῳ τῆς ἐκεῖθεν{ἐκεῖθεν|adverb|from there} ἀστραπτούσης{ἀστράπτω|participle-present-active-genitive-feminine-singular|flashing} τῷ προσώπῳ{πρόσωπον|noun-dative-neuter-singular|face} θείας{θεῖος|adjective-genitive-feminine-singular|divine} αἴγλης{αἴγλη|noun-genitive-feminine-singular|radiance} καὶ χάριτος, τὸ δρώμενον{δράω|participle-present-middle-passive-accusative-neuter-singular|being done} γνοὺς,{γιγνώσκω|participle-aorist-active-nominative-masculine-singular|having known} ὁ Σωτὴρ,{σωτήρ|noun-nominative-masculine-singular|Saviour} ὕφασμα{ὕφασμα|noun-accusative-neuter-singular|woven cloth} ἐκ λίνου{λίνον|noun-genitive-neuter-singular|flax, linen} πεποιημένον{ποιέω|participle-perfect-middle-passive-accusative-neuter-singular|made} αἰτεῖ·{αἰτέω|verb-present-active-indicative-third-person-singular|asks for}",
+   "english": "but since he was not attaining to the work, as the divine radiance and grace that flashed from there in the face stood in his way, the Saviour, having known what was being done, asks for a woven cloth made of linen;",
+   "reasoning": "ἐμποδὼν ... χάριτος is a genitive absolute within the clause of ἐπεὶ.",
+   "notes": [
+    [
+     "textual",
+     "The plate has a period after ἔργου, where the other printing has a comma; the sentence is not divided. After αἰτεῖ it has a dash in place of the raised point of the other printing, which is given."
+    ]
+   ]
+  },
+  {
+   "number": "035",
+   "patrologia_graeca": "145:773C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "νιψάμενος{νίπτω|participle-aorist-middle-nominative-masculine-singular|having washed himself} δὲ καὶ τὴν ἰδίαν ὄψιν{ὄψις|noun-accusative-feminine-singular|face} τῇ ἀθόνῃ{ὀθόνη|noun-dative-feminine-singular|sheet, linen [for ὀθόνῃ]} ἀπομορξάμενος,{ἀπομόργνυμι|participle-aorist-middle-nominative-masculine-singular|having wiped off} τῷ Αὐγάρῳ{Αὔγαρος|noun-dative-masculine-singular|Abgar} ἀπέστειλε.{ἀποστέλλω|verb-aorist-active-indicative-third-person-singular|sent}",
+   "english": "and having washed himself, and wiped off his own face on the linen sheet, he sent <span class=\"supplied\">it</span> to Abgar.",
+   "reasoning": "The author does not say outright that the face was left on the cloth; the chapter heading, with its image not made with hands, supplies it.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints ἀθόνῃ, a misprint for ὀθόνῃ, the form of the other printing."
+    ],
+    [
+     "latin",
+     "Lang: 'textum lineum petit, in eoque prius loto faciem', and then that he presses out his face on it."
+    ]
+   ]
+  },
+  {
+   "number": "036",
+   "patrologia_graeca": "145:773C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Μόγος{λόγος|noun-nominative-masculine-singular|account [for Λόγος]} γε μὴν ἔχει, καὶ τὸν Περσῶν{Πέρσης|noun-genitive-masculine-plural|Persians} βασιλέα, εὐφυᾶ{εὐφυής|adjective-accusative-masculine-singular|gifted} τὰς χεῖρας ζωγράφον{ζωγράφος|noun-accusative-masculine-singular|painter} διαπεμψάμενον,{διαπέμπω|participle-aorist-middle-accusative-masculine-singular|having sent} αὐτοῦ τε Χριστοῦ τὸ εἶδος{εἶδος|noun-accusative-neuter-singular|form} καὶ τῆς αὐοὸν{αὐτός|pronoun-accusative-masculine-singular|him [for αὐτὸν]} ὑπερφυῶς{ὑπερφυῶς|adverb|in a manner above nature} τετοκυίας{τίκτω|participle-perfect-active-genitive-feminine-singular|having borne} ζέοντι{ζέω|participle-present-active-dative-masculine-singular|fervent} πίστεως πόθῳ,{πόθος|noun-dative-masculine-singular|longing} ὅτι τάχιστα{τάχιστα|adverb|as quickly as possible [with ὅτι]} γράψαι{γράφω|infinitive-aorist-active|to paint} καὶ ἀπολαβεῖν{ἀπολαμβάνω|infinitive-aorist-active|to receive} κτησάμενον.{κτάομαι|participle-aorist-middle-accusative-masculine-singular|having gained possession}",
+   "english": "There is indeed an account that the king of the Persians also, having sent a painter gifted in his hands, with a fervent longing of faith had the form painted, as quickly as possible, both of Christ himself and of her who bore him in a manner above nature, and received it for his own possession.",
+   "reasoning": "λόγος ἔχει governs the accusative and infinitive. γράψαι is taken as said of the king who had it painted. It could also have the painter for its subject, with ἀπολαβεῖν of the king.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'quam celerrime imaginem depictam accepisse'."
+    ],
+    [
+     "textual",
+     "The plate prints Μόγος and αὐοὸν, misprints for Λόγος and αὐτὸν, the forms of the other printing. It sets ἀπολαβεῖν with a second mark over the first letter; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "037",
+   "patrologia_graeca": "145:773D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ταῦτα δ᾽ ἐκ τῶν ἀνὰ{ἀνά|preposition|throughout, in [with the accusative]} τὴν Ἔδεσσαν{Ἔδεσσα|noun-accusative-feminine-singular|Edessa} τηνικαῦοα{τηνικαῦτα|adverb|at that time [for τηνικαῦτα]} βασιλευομένην{βασιλεύω|participle-present-middle-passive-accusative-feminine-singular|ruled by a king} πόλιν γραμματοφυλακείων{γραμματοφυλακεῖον|noun-genitive-neuter-plural|archives} ἐλήφθη·{λαμβάνω|verb-aorist-passive-indicative-third-person-singular|were taken}",
+   "english": "And these things were taken from the archives in Edessa, a city at that time ruled by a king;",
+   "reasoning": "A neuter plural subject with a singular verb.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.5: «ἐκ τῶν κατὰ Ἔδεσσαν τὸ τηνικάδε βασιλευομένην πόλιν γραμματοφυλακείων ληφθεῖσαν». Eusebios says it of the letters and of Thaddaeus, not of the image."
+    ],
+    [
+     "textual",
+     "The plate prints τηνικαῦοα, a misprint for τηνικαῦτα, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "038",
+   "patrologia_graeca": "145:773D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "δημοσίοις{δημόσιος|adjective-dative-masculine-plural|public} γὰρ ἦσαν χάρταις{χάρτης|noun-dative-masculine-plural|papers} ἐυπεριειλημμένα.{ἐμπεριλαμβάνω|participle-perfect-middle-passive-nominative-neuter-plural|contained in [for ἐμπεριειλημμένα]}",
+   "english": "for they were contained in public papers.",
+   "reasoning": "ἦσαν with the participle is a pluperfect.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.5: «ἐν γοῦν τοῖς αὐτόθι δημοσίοις χάρταις»."
+    ],
+    [
+     "textual",
+     "The plate prints ἐυπεριειλημμένα, a misprint for ἐμπεριειλημμένα, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "039",
+   "patrologia_graeca": "145:773D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Τὰ γὰρ κατὰ τὸν Αὔγαρον{Αὔγαρος|noun-accusative-masculine-singular|Abgar} πραχθέντα{πράσσω|participle-aorist-passive-nominative-neuter-plural|made, done} βιβλία{βιβλίον|noun-nominative-neuter-plural|books} καὶ ταῦτα δὴ περιεῖχον,{περιέχω|verb-imperfect-active-indicative-third-person-plural|contained} ἐκ τῆς Σύρων{Σύρος|noun-genitive-masculine-plural|Syrians} μεταληφθέντα{μεταλαμβάνω|participle-aorist-passive-accusative-neuter-plural|taken over} γλώσσης·{γλῶσσα|noun-genitive-feminine-singular|tongue}",
+   "english": "For the books made concerning Abgar contained these things also, taken over from the tongue of the Syrians;",
+   "reasoning": "πραχθέντα is taken with βιβλία. In Eusebios the papers contain the things done, and the author may have meant the books of the things done in the time of Abgar. μεταληφθέντα is taken with ταῦτα.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.5: «τοῖς τὰ παλαιὰ καὶ τὰ ἀμφὶ τὸν Ἄβγαρον πραχθέντα περιέχουσι», and «ἐκ τῆς Σύρων φωνῆς μεταβληθεισῶν»."
+    ],
+    [
+     "latin",
+     "Lang: 'libri de Abgari rebus conscripti'."
+    ]
+   ]
+  },
+  {
+   "number": "040",
+   "patrologia_graeca": "145:773D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἃ καὶ προσηκόντως{προσηκόντως|adverb|fittingly} ἐνταῦθά{ἐνταῦθα|adverb|here} μοι τέθεινται.{τίθημι|verb-perfect-middle-passive-indicative-third-person-plural|have been set down}",
+   "english": "which have also fittingly been set down here by me.",
+   "reasoning": "μοι is a dative of the agent with the perfect passive. The plural verb has a neuter plural subject.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.13.22: «ἐνταῦθά μοι κατὰ καιρὸν κείσθω»."
+    ],
+    [
+     "textual",
+     "The plate sets προσηκόντως with a second accent; the attested form is given."
+    ]
+   ]
+  }
+ ]
+}

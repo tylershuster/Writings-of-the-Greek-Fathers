@@ -200,7 +200,7 @@ greek	english	exception	identification	first_occurrence
 Ἐπιφανής	Epiphanes		epithet of Antiochus IV	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
 Συρία	Syria		the country and kingdom	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
 Ὀνίας	Onias		the high priest; six high priests of the name, and Onias who built the temple in Egypt (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
-Τωβίας	Tobias		the name of the father of the expelled sons	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
+Τωβίας	Tobias		the name of the father of the expelled sons; Tobias of Edessa, the host of Thaddaeus (book 2 chapter 7)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
 Ἡλιουπολίτης	Helioupolis		the district name, dative of the region	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-025
 Βακχίδης	Bacchides		the governor who served the impiety	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-027
 Ματθίας	Matthias		the father of Judas the Maccabee; Matthias chosen an apostle in place of Judas Iscariot (book 2 chapter 1); three later high priests (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-028
@@ -394,7 +394,7 @@ greek	english	exception	identification	first_occurrence
 Ἐλαμίτης	Elamite	biblical	a man of Elam; Acts 2:9	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-006
 Φρύξ	Phrygian	biblical	a man of Phrygia; Acts 2:10 has the country	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-006
 Ἰωήλ	Joel	biblical	the prophet	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-008
-Ἀνανίας	Ananias	biblical	the husband of Sapphira; Acts 5:1; Ananias of Damascus; Acts 9:10 (book 2 chapter 5)	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-016
+Ἀνανίας	Ananias	biblical	the husband of Sapphira; Acts 5:1; Ananias of Damascus; Acts 9:10 (book 2 chapter 5); Ananias, the courier of Abgar (book 2 chapter 7)	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-016
 Σάπφειρα	Sapphira	biblical	the wife of Ananias; Acts 5:1	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-016
 Γαμαλιήλ	Gamaliel	biblical	the Pharisee, of the council; Acts 5:34; the father of the high priest Jesus (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-028
 Θευδᾶς	Theudas	biblical	the leader of a rising; Acts 5:36	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-031
@@ -479,3 +479,7 @@ greek	english	exception	identification	first_occurrence
 Κύπριος	Cyprian		a man of Cyprus; Acts 11:20	xanthopoulos-ecclesiastical-history-book-02-chapter-06-sentence-024
 Κυρηναῖος	Cyrenian	biblical	a man of Cyrene; Acts 11:20	xanthopoulos-ecclesiastical-history-book-02-chapter-06-sentence-024
 Ἄγαβος	Agabus	biblical	the prophet; Acts 11:28	xanthopoulos-ecclesiastical-history-book-02-chapter-06-sentence-029
+Αὔγαρος	Abgar	english-usage	the toparch of Edessa; Ἄβγαρος in Eusebios	xanthopoulos-ecclesiastical-history-book-02-chapter-07-sentence-000
+Ἔδεσσα	Edessa	english-usage	the city beyond the Euphrates	xanthopoulos-ecclesiastical-history-book-02-chapter-07-sentence-000
+Θαδδαῖος	Thaddaeus	biblical	one of the seventy, sent to Edessa; the name is that of the apostle at Matthew 10:3	xanthopoulos-ecclesiastical-history-book-02-chapter-07-sentence-000
+Αὖδος	Audos		called the son of Abgar; Ἄβδος son of Abdos in Eusebios	xanthopoulos-ecclesiastical-history-book-02-chapter-07-sentence-019
