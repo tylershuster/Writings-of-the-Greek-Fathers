@@ -154,14 +154,14 @@ Covers sentences 000-090, 3150 Greek words. This part is written by `tools/updat
 | ἀληθῶς | 019 |
 | ἀμφισβητέω | 019 |
 | δόγμα | 019 |
-| ἐῤῥωμένον | 019 |
+| ῥώννυμι | 019 |
 | καθάπαξ | 019 |
 | ἀντίπαλος | 019 |
 | καθίστημι | 019 |
 | μοῖρα | 019 |
 | ὕστερος | 020 |
 | εἰκός | 020 |
-| φράζω | 020 |
+| φρονέω | 020 |
 | ἔρις | 020 |
 | παραλείπω | 020 |
 | ἔμπεδος | 021 |
@@ -788,3 +788,6 @@ Covers sentences 000-090, 3150 Greek words. This part is written by `tools/updat
 - Impersonal future in -εῖ: ἐξῇ (085).
 - Zeugma noun-phrases and participle clauses as members of one period under a single future verb (054, 056).
 
+- αἱρεῖσθαι governing two infinitives set against each other, μὴ ζητεῖν and μιμεῖσθαι δέ: to choose not to search but to imitate (006-007).
+- A neuter participle with τό as an abstract noun: τὸ μὴ ἐῤῥωμένον, the unsoundness (019).
+- οἱ μέν ... οἱ δέ across a long period, the verb of the second far from its subject: οἱ δέ (019), ἔχουσιν (021).

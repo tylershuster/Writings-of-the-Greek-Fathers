@@ -4,7 +4,7 @@ Covers sentences 000-098, 2653 Greek words. This part is written by `tools/updat
 
 ## New lemmas
 
-463 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+462 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -143,7 +143,6 @@ Covers sentences 000-098, 2653 Greek words. This part is written by `tools/updat
 | νομός | 025 |
 | ἀπεικάζω | 025 |
 | ἀκρασία | 026 |
-| φρονέω | 026 |
 | πάτριος | 026 |
 | παροράω | 026 |
 | ῦς | 026 |
@@ -474,7 +473,7 @@ Covers sentences 000-098, 2653 Greek words. This part is written by `tools/updat
 
 ## New forms
 
-322 forms of lemmas met in an earlier chapter are met here for the first time.
+325 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -581,6 +580,7 @@ Covers sentences 000-098, 2653 Greek words. This part is written by `tools/updat
 | ἀντανίστησι | ἀνίστημι | 025 |
 | Ἱεροσολύμοις | Ἱεροσόλυμα | 025 |
 | μεῖζον | μέγας | 026 |
+| φρονήσας | φρονέω | 026 |
 | ἔπειθε | πείθω | 026 |
 | ἀπερίτμητα | ἀπερίτμητος | 026 |
 | λατρείαν | λατρεία | 026 |
@@ -615,6 +615,7 @@ Covers sentences 000-098, 2653 Greek words. This part is written by `tools/updat
 | ἀδελφοῦ | ἀδελφός | 034 |
 | κρατήσαντος | κρατέω | 034 |
 | γίνεται | γίνομαι | 034 |
+| φρονοῦντα | φρονέω | 034 |
 | ἔγνω | γιγνώσκω | 034 |
 | ἄγειν | ἄγω | 034 |
 | πάσαις | πᾶς | 035 |
@@ -723,6 +724,7 @@ Covers sentences 000-098, 2653 Greek words. This part is written by `tools/updat
 | βασιλεῖ | βασιλεύς | 072 |
 | ἐτίθει | τίθημι | 073 |
 | διαφθαρεὶς | διαφθείρω | 074 |
+| φρονούντων | φρονέω | 074 |
 | τεθεὶς | τίθημι | 074 |
 | ὑπ᾽ | ὑπό | 074 |
 | πατρῴοις | πατρῷος | 074 |

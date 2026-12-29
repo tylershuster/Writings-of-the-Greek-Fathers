@@ -120,23 +120,19 @@
   {
    "number": "006",
    "patrologia_graeca": "145:604B",
-   "status": "drafted",
-   "confidence": "doubtful",
+   "status": "checked",
+   "confidence": "probable",
    "greek": "Καί γε ῥᾴδιον{ῥᾴδιος|adjective-nominative-neuter-singular|easy} ἐντεῦθεν{ἐντεῦθεν|adverb|from here; thereupon} ᾑρημένῳ{αἱρέω|participle-perfect-middle-passive-dative-masculine-singular|middle: choose} παντὶ, τοῖς τῶν ἄλλων ἀγνοήμασι{ἀγνόημα|noun-dative-neuter-plural|error made in ignorance} τὰ οἰκεῖα{οἰκεῖος|adjective-accusative-neuter-plural|one's own} εὖ{εὖ|adverb|well} τίθεσθαι{τίθημι|infinitive-present-middle-passive|middle: arrange, dispose}, καὶ πρὸς τὴν ποικίλην{ποικίλος|adjective-accusative-feminine-singular|manifold, varied} τῶν πραγμάτων{πρᾶγμα|noun-genitive-neuter-plural|affair, thing} ἐξαλλαγὴν{ἐξαλλαγή|noun-accusative-feminine-singular|change, alteration} μὴ ζητεῖν{ζητέω|infinitive-present-active|seek} αἱρεῖσθαι{αἱρέω|infinitive-present-middle-passive|middle: choose}·",
-   "english": "And indeed it is easy from this for everyone who has so chosen to dispose his own affairs well by the errors of others, and, in the face of the manifold change of affairs, not to be seeking what to choose;",
-   "reasoning": "ῥᾴδιον, with 'it is' understood, governs the infinitives τίθεσθαι and ζητεῖν; the dative ᾑρημένῳ παντί is the person for whom it is easy. ἐντεῦθεν is 'from this source', the common treasury of 005. τοῖς ... ἀγνοήμασι is an instrumental dative. Two points are doubtful. First, ᾑρημένῳ: taken as perfect middle of αἱρέω, 'having chosen', with no object, so 'who has so chosen'; Lang passes over it. Second, μὴ ζητεῖν αἱρεῖσθαι, literally 'not to seek to choose': taken as 'not to be casting about for a course', that is, to know what to do when circumstances shift. Lang gives a different sense.",
+   "english": "And indeed it is easy from this for everyone who has so chosen to dispose his own affairs well by the errors of others, and, in the face of the manifold change of affairs, to choose not to search;",
+   "reasoning": "ῥᾴδιον, with 'it is' understood, governs the infinitives τίθεσθαι and αἱρεῖσθαι; the dative ᾑρημένῳ παντί is the person for whom it is easy. ἐντεῦθεν is 'from this source', the common treasury of 005. τοῖς ... ἀγνοήμασι is an instrumental dative. ᾑρημένῳ is the perfect middle of αἱρέω with no object, 'who has so chosen'. αἱρεῖσθαι governs two infinitives set against each other, μὴ ζητεῖν here and μεμεῖσθαι δέ in 007: to choose not to search, but to imitate. The passage of Diodoros that lies behind the sentence has the same contrast, not inquiry but imitation. The alternative, which the first draft had, makes αἱρεῖσθαι depend on ζητεῖν: not to be seeking what to choose.",
    "notes": [
     [
      "latin",
      "Lang: Facile quippe cuivis est, 'it is easy for anyone', with nothing for ᾑρημένῳ; and non variare opinionibus, 'not to waver in his opinions', for μὴ ζητεῖν αἱρεῖσθαι."
     ],
     [
-     "textual",
-     "The breathing and iota subscript of ᾑρημένῳ are not clear in the scan; the word is divided across a line as ηρη-μένῳ."
-    ],
-    [
-     "grammar",
-     "This sentence has not had the independent second pass that a doubtful sentence should get. Its status is left at drafted."
+     "source",
+     "Diodoros of Sicily, Library 1.1.4: καλὸν γὰρ τὸ δύνασθαι τοῖς τῶν ἄλλων ἀγνοήμασι πρὸς διόρθωσιν χρῆσθαι παραδείγμασι, καὶ πρὸς τὰ συγκυροῦντα ποικίλως κατὰ τὸν βίον ἔχειν μὴ ζήτησιν τῶν πραττομένων, ἀλλὰ μίμησιν τῶν ἐπιτετευγμένων. Sentences 004 and 005 also follow his preface, 1.1.1 and 1.1.3: the thanks owed to the writers of common histories, and the servants of divine providence."
     ]
    ]
   },
@@ -147,7 +143,7 @@
    "confidence": "probable",
    "greek": "μεμεῖσθαι{μιμέομαι|infinitive-present-middle-passive?|imitate (printed μεμεῖσθαι)} δ’ ὡς οἷόν{οἷος|adjective-nominative-neuter-singular|οἷόν τε: possible} τε τῶν καλῶς{καλῶς|adverb|well, rightly} χρησαμένων{χράομαι|participle-aorist-middle-genitive-masculine-plural|use, manage} τὴν ἐργασίαν{ἐργασία|noun-accusative-feminine-singular|working, practice}.",
    "english": "but to imitate, as far as possible, the practice of those who have managed well.",
-   "reasoning": "A third infinitive depending on ῥᾴδιον in 006, set against the second by δέ. ὡς οἷόν τε is 'as far as is possible'. τῶν καλῶς χρησαμένων has no expressed object; 'affairs' is understood from 006.",
+   "reasoning": "An infinitive governed, like μὴ ζητεῖν, by αἱρεῖσθαι in 006, and set against it by δέ: to choose not to search, but to imitate. ὡς οἷόν τε is 'as far as is possible'. τῶν καλῶς χρησαμένων has no expressed object; 'affairs' is understood from 006.",
    "notes": [
     [
      "textual",
@@ -332,7 +328,7 @@
    "confidence": "probable",
    "greek": "Οἱ μὲν γὰρ αὐτῶν, μὴ τῷ ὑγιαίνοντι{ὑγιαίνω|participle-present-active-dative-masculine-singular|sound, healthy} λόγῳ{λόγος|noun-dative-masculine-singular|word, doctrine} ξυμβαίνοντες{ξυμβαίνω|participle-present-active-nominative-masculine-plural|agree (with dative)}, ἐν πολλοῖς{πολύς|adjective-dative-neuter-plural|in many things} οὐδὲ ἄξιοι{ἄξιος|adjective-nominative-masculine-plural|worthy (with genitive)} δοκοῦσι{δοκέω|verb-present-active-indicative-third-person-plural|seem} τῶν σφίσι{σύ|pronoun-dative-masculine-plural|to them (reflexive σφεῖς)} λεγομένων{λέγω|participle-present-middle-passive-genitive-neuter-plural|of the things said} μάρτυρες{μάρτυς|noun-nominative-masculine-plural|witnesses} εἶναι{εἰμί|infinitive-present-active|to be}·",
    "english": "For some of them, not joining with the sound word, seem in many things not even worthy to be witnesses of the things said by them;",
-   "reasoning": "Οἱ μὲν γὰρ here opens the second period, 018 to 021; the μὲν carries on the argument rather than pairing with a δὲ of plain contrast. μὴ ξυμβαίνοντες is 'not joining with', ξυμβαίνω taking the dative τῷ λόγῳ. δοκοῦσι governs the infinitive εἶναι with ἄξιοι and μάρτυρες; μάρτυρες takes the genitive τῶν ... λεγομένων, 'witnesses of the things said', and σφίσι is the dative of the agent, 'by them'.",
+   "reasoning": "Οἱ μὲν γὰρ here opens the second period, 018 to 021; οἱ μέν is a first group of the earlier historians, answered by οἱ δέ, a second group, in 019. μὴ ξυμβαίνοντες is 'not joining with', ξυμβαίνω taking the dative τῷ λόγῳ. δοκοῦσι governs the infinitive εἶναι with ἄξιοι and μάρτυρες; μάρτυρες takes the genitive τῶν ... λεγομένων, 'witnesses of the things said', and σφίσι is the dative of the agent, 'by them'.",
    "notes": [
     [
      "latin",
@@ -343,19 +339,19 @@
   {
    "number": "019",
    "patrologia_graeca": "145:605B",
-   "status": "drafted",
-   "confidence": "doubtful",
-   "greek": "ἔνθεν{ἔνθεν|adverb|whence} τοι{τοι|particle|therefore} καὶ τοῖς ὡς ἀληθῶς{ἀληθῶς|adverb|truly} παρ᾽ αὐτῶν εἰρημένοις{λέγω|participle-perfect-middle-passive-dative-masculine-plural|have been said truly by them} ἀμφισβητοῦσιν{ἀμφισβητέω|verb-present-active-indicative-third-person-plural|dispute} οἱ πλεῖστοι{πλεῖστος|adjective-nominative-masculine-plural|most} διὰ τὸ τῶν δογμάτων{δόγμα|noun-genitive-neuter-plural|tenets, dogmas} μὴ ἐῤῥωμένον{ἐῤῥωμένον|participle-perfect-middle-passive-nominative-neuter-singular?|garbled; sense per Lang: not sound}, οἱ δὲ τῷ καθάπαξ{καθάπαξ|adverb|once for all} διενηνέχθαι{διαφέρω|infinitive-perfect-passive|to have differed, to be at variance [perfect passive infinitive; τῷ καθάπαξ διενηνέχθαι τῷ τῆς πίστεως λόγῳ: by having wholly diverged from the doctrine of the faith]} τῷ τῆς πίστεως λόγῳ{λόγος|noun-dative-masculine-singular|word}, καὶ πρὸς ἀντίπαλον{ἀντίπαλος|adjective-accusative-masculine-singular|opposite, adverse} ἐκείνῳ καταστῆναι{καθίστημι|infinitive-aorist-middle|middle: have stood} μοῖραν{μοῖρα|noun-accusative-feminine-singular|lot}·",
-   "english": "whence therefore most men dispute the things said truly by them, because their tenets are not sound, others because they once for all departed from the word of faith and took their stand on the side opposed to it;",
-   "reasoning": "The period 018-021 turns on the contrast between those who dispute the writers and the writers themselves. ἔνθεν τοί is 'whence therefore'. ἀμφισβητοῦσιν ... οἱ πλεῖστοι is 'most men dispute'; τοῖς ... εἰρημένοις is the dative of the things disputed. διὰ τὸ introduces the cause, but the clause τῶν δογμάτων μὴ ἐῤῥωμένον is garbled in the plate and its exact construction uncertain. The second half (οἱ δέ ... μοῖραν) is continued by 020 and 021; the articular infinitives τῷ διενηνέχθαι and καταστῆναι give the cause, 'by having departed and taken a stand against'.",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ἔνθεν{ἔνθεν|adverb|whence} τοι{τοι|particle|therefore} καὶ τοῖς ὡς ἀληθῶς{ἀληθῶς|adverb|truly} παρ᾽ αὐτῶν εἰρημένοις{λέγω|participle-perfect-middle-passive-dative-masculine-plural|have been said truly by them} ἀμφισβητοῦσιν{ἀμφισβητέω|verb-present-active-indicative-third-person-plural|dispute} οἱ πλεῖστοι{πλεῖστος|adjective-nominative-masculine-plural|most} διὰ τὸ τῶν δογμάτων{δόγμα|noun-genitive-neuter-plural|tenets, dogmas} μὴ ἐῤῥωμένον{ῥώννυμι|participle-perfect-middle-passive-accusative-neuter-singular|sound [τὸ μὴ ἐῤῥωμένον: the unsoundness]}, οἱ δὲ τῷ καθάπαξ{καθάπαξ|adverb|once for all} διενηνέχθαι{διαφέρω|infinitive-perfect-passive|to have differed, to be at variance [perfect passive infinitive; τῷ καθάπαξ διενηνέχθαι τῷ τῆς πίστεως λόγῳ: by having wholly diverged from the doctrine of the faith]} τῷ τῆς πίστεως λόγῳ{λόγος|noun-dative-masculine-singular|word}, καὶ πρὸς ἀντίπαλον{ἀντίπαλος|adjective-accusative-feminine-singular|opposite, adverse [with μοῖραν]} ἐκείνῳ καταστῆναι{καθίστημι|infinitive-aorist-active|to have taken their stand} μοῖραν{μοῖρα|noun-accusative-feminine-singular|side, party}·",
+   "english": "whence indeed most men dispute even the things truly said by them, because of the unsoundness of their tenets; but others, by having once for all departed from the word of faith and taken their stand on the side opposed to it,",
+   "reasoning": "ἔνθεν τοι is 'whence indeed'. The first half still concerns the historians of 018: οἱ πλεῖστοι are the readers, who dispute what these say, τοῖς ... εἰρημένοις being the dative of the things disputed. διὰ governs the participle as an abstract noun, τὸ ... μὴ ἐῤῥωμένον, 'the unsoundness', with τῶν δογμάτων depending on it. οἱ δέ answers οἱ μέν of 018 and opens a second group of historians, whose verb is ἔχουσιν in 021; 020 belongs to them too. The infinitives διενηνέχθαι and καταστῆναι, both with the one τῷ, give the cause, 'by having departed and taken a stand'. Lang divides the period in the same way. The alternative, which the first draft had, makes οἱ δέ a second group of readers, 'others because they departed'; it leaves ἔχουσιν in 021 without a subject of its own.",
    "notes": [
     [
-     "textual",
-     "ἐῤῥωμένον is worn or misprinted; Lang's propter minime sanas eorum opiniones, 'because their opinions are by no means sound', gives the sense. It is kept as printed."
+     "latin",
+     "Lang: 'Nonnulli autem, cum semel a verbo fidei discessissent', 'but some, when they had once departed from the word of faith', with the verb 'obtinuere' in 021. For the first half he has 'propter minime sanas eorum opiniones'."
     ],
     [
-     "grammar",
-     "This sentence has not had the independent second pass that a doubtful sentence should get. Its status is left at drafted."
+     "textual",
+     "The plate has a second mark beside the accent of διενηνέχθαι; the attested form is given."
     ]
    ]
   },
@@ -364,17 +360,17 @@
    "patrologia_graeca": "145:605C",
    "status": "checked",
    "confidence": "probable",
-   "greek": "κἂν{καί|conjunction|and if, moreover} ἐς ὕστερον{ὕστερος|adverb|later, hereafter} τὰ εἰκότα{εἰκός|adjective-accusative-neuter-plural|the likely, plausible things} φρανῆσαι{φράζω|infinitive-aorist-active?|to speak (printed φρανῆσαι)} ξυνέβη{ξυμβαίνω|verb-aorist-active-indicative-third-person-singular|it befell}, τῇ πρὸς οὓς διεφέροντο{διαφέρω|verb-imperfect-middle-indicative-third-person-plural|were at variance} ἔριδι{ἔρις|noun-dative-feminine-singular|strife} τὰ πολλὰ{πολύς|adjective-accusative-neuter-plural|many things} παραλελοιπότες{παραλείπω|participle-perfect-active-nominative-masculine-plural|having let pass}·",
-   "english": "and though it befell them later to speak the likely things, they had let much pass in the strife with those against whom they were at variance;",
-   "reasoning": "κἂν ξυνέβη with the infinitive is 'and though it befell'; τὰ εἰκότα φρανῆσαι is 'to speak the likely things', the object of the happening. τῇ ἔριδι is the dative of the strife; τὰ πολλὰ παραλελοιπότες is 'having let pass many things', the perfect participle with its accusative object. The member qualifies the praise of plausible later writing: much had been omitted in the earlier strife.",
+   "greek": "κἂν{καί|conjunction|and if, moreover} ἐς ὕστερον{ὕστερος|adverb|later, hereafter} τὰ εἰκότα{εἰκός|adjective-accusative-neuter-plural|what is right, fitting} φρανῆσαι{φρονέω|infinitive-aorist-active|to think [for φρονῆσαι]} ξυνέβη{ξυμβαίνω|verb-aorist-active-indicative-third-person-singular|it befell}, τῇ πρὸς οὓς διεφέροντο{διαφέρω|verb-imperfect-middle-indicative-third-person-plural|were at variance} ἔριδι{ἔρις|noun-dative-feminine-singular|strife} τὰ πολλὰ{πολύς|adjective-accusative-neuter-plural|many things} παραλελοιπότες{παραλείπω|participle-perfect-active-nominative-masculine-plural|having let pass}·",
+   "english": "even if it befell them later to think what is right, having let many things pass through their strife with those with whom they were at variance,",
+   "reasoning": "κἂν ξυνέβη with the infinitive is 'even if it befell them'; τὰ εἰκότα φρονῆσαι is 'to think what is right', of historians who later returned to sound belief. The sentence belongs to οἱ δέ of 019: παραλελοιπότες agrees with it, and the main verb is ἔχουσιν in 021. τῇ ἔριδι is a dative of cause, with πρὸς οὓς διεφέροντο between the article and the noun.",
    "notes": [
-    [
-     "textual",
-     "φρανῆσαι is worn or misprinted for a form of φράζω or a synonym; Lang's etiamsi postea eos squa et decentia sapere contigerit, 'though it happened that they savored of elegance and decorum later', confirms the sense."
-    ],
     [
      "latin",
      "Lang continues: 'adversandi tamen eis, a quibus aliquando dissenserant, studio, permulta in scriptis suis praetermentes', 'yet through their zeal of contradicting those with whom they had once differed, passing over many things in their writings'."
+    ],
+    [
+     "textual",
+     "The plate prints φρανῆσαι, a misprint for φρονῆσαι; Lang has sapere."
     ]
    ]
   },
@@ -383,13 +379,13 @@
    "patrologia_graeca": "145:605C",
    "status": "checked",
    "confidence": "probable",
-   "greek": "οὐδὲ οὕτως ἔμπεδον{ἔμπεδος|adjective-accusative-neuter-singular|firm, stable} ἀκραιφνῶς{ἀκραιφνής|adverb|purely} τὸ ἀξιόπιστον{ἀξιόπιστος|adjective-accusative-neuter-singular|credible, to be trusted} ἔχουσιν{ἔχω|verb-present-active-indicative-third-person-plural|hold}, καίτοι{καίτοι|conjunction|although indeed} γε ἄλλως{ἄλλως|adverb|in another way}, λόγου δυνάμει{δύναμις|noun-dative-feminine-singular|force, power} κρατοῦντες{κρατέω|participle-present-active-nominative-masculine-plural|holding, prevailing}, καὶ τῷ τῆς γραφῆς{γραφή|noun-genitive-feminine-singular|scripture} βάθει{βάθος|noun-dative-neuter-singular|depth}, ἔτι δὲ καὶ τῷ περὶ Χριστὸν πόθῳ{πόθος|noun-dative-masculine-singular|longing, desire} καὶ ζήλῳ{ζῆλος|noun-dative-masculine-singular|zeal}, τῶν καθ᾽ ἡμᾶς τὸ πρωτεῖον{πρωτεῖον|noun-accusative-neuter-singular|the first place} φέρειν{φέρω|infinitive-present-active|to bear} διενιστάμενοι{διανίστημι|participle-imperfect-middle-nominative-masculine-plural|striving}·",
-   "english": "nor do they hold the credible so firmly and purely, although indeed in another way, holding by the force of speech and by the depth of scripture, and yet also by the longing and zeal for Christ, they strive to bear the first place among those after us;",
-   "reasoning": "οὐδὲ οὕτως ἔμπεδον ... ἔχουσιν is 'nor do they hold the credible so firmly and purely'; τὸ ἀξιόπιστον is the adjective as a neuter, 'that which is credible'. The datives λόγου δυνάμει, γραφῆς βάθει, πόθῳ καὶ ζήλῳ are means. καίτοι γε ἄλλως is 'although indeed in another way'. The final participle διενιστάμενοι governs the infinitive φέρειν with τὸ πρωτεῖον and the genitive τῶν καθ᾽ ἡμᾶς, 'to bear the first place among those after us'.",
+   "greek": "οὐδὲ οὕτως ἔμπεδον{ἔμπεδος|adjective-accusative-neuter-singular|firm, stable} ἀκραιφνῶς{ἀκραιφνής|adverb|purely} τὸ ἀξιόπιστον{ἀξιόπιστος|adjective-accusative-neuter-singular|trustworthy [substantive with τό: trustworthiness]} ἔχουσιν{ἔχω|verb-present-active-indicative-third-person-plural|hold}, καίτοι{καίτοι|conjunction|although indeed} γε ἄλλως{ἄλλως|adverb|otherwise}, λόγου δυνάμει{δύναμις|noun-dative-feminine-singular|force, power} κρατοῦντες{κρατέω|participle-present-active-nominative-masculine-plural|holding, prevailing}, καὶ τῷ τῆς γραφῆς{γραφή|noun-genitive-feminine-singular|writing} βάθει{βάθος|noun-dative-neuter-singular|depth}, ἔτι δὲ καὶ τῷ περὶ Χριστὸν πόθῳ{πόθος|noun-dative-masculine-singular|longing, desire} καὶ ζήλῳ{ζῆλος|noun-dative-masculine-singular|zeal}, τῶν καθ᾽ ἡμᾶς τὸ πρωτεῖον{πρωτεῖον|noun-accusative-neuter-singular|the first place} φέρειν{φέρω|infinitive-present-active|to bear} διενιστάμενοι{διανίστημι|participle-present-middle-nominative-masculine-plural|striving [for διανιστάμενοι]}·",
+   "english": "not even so do they hold trustworthiness firmly and purely, although otherwise, prevailing by the force of speech and by the depth of their writing, and further by their longing and zeal for Christ, they strive to bear away the first place among those of our side;",
+   "reasoning": "The main clause of the period that οἱ δέ opened in 019. οὐδὲ οὕτως is 'not even so', that is, even after their return to what is right. τὸ ἀξιόπιστον is the adjective as an abstract noun. The datives λόγου δυνάμει, γραφῆς βάθει, πόθῳ καὶ ζήλῳ are means. καίτοι γε ἄλλως is 'although otherwise'. The participle διενιστάμενοι governs the infinitive φέρειν with τὸ πρωτεῖον and the genitive τῶν καθ᾽ ἡμᾶς, 'those of our side', the Christians, as Lang takes it (inter nostri nominis homines); it could also be 'those of our time'. γραφή is here their own writing, as in Lang (scribendi acumine), not Scripture.",
    "notes": [
     [
      "textual",
-     "οὕτως is printed with the final ως worn to a dot and ἀξιόπιστον with the xi worn; both readings are certain from Lang and from the sense."
+     "οὕτως is printed with the final ως worn to a dot and ἀξιόπιστον with the xi worn; both readings are certain from Lang and from the sense. διενιστάμενοι is printed for διανιστάμενοι."
     ],
     [
      "latin",
