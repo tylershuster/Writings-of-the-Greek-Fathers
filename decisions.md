@@ -1600,3 +1600,15 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - `known-word-forms.tsv` had σε under ἐγώ; it is under σύ (1.04.012, 1.04.023, 1.08.013, 1.30.034), and is left unannotated at 2.04.066 and 2.07.025.
 - The same table had δυναστείᾳ and δυναστείαις under δύναμις. The lemma is δυναστεία, which is not a known word: the two forms are removed from the table and annotated in full (1.01.058, 1.04.021).
 - No Greek and no translation changed.
+
+## 2026-12-29 — n396 (Book 2, chapter 11, sentences 000–016)
+
+- Chapter 11 opens at 784A on n396, below the end of chapter 10, and ends at 784C on the same plate, above the last line of Lang's Latin and the heading of chapter 12. The contents list gave 783–784; the row is corrected to the Greek column. Margin letters: B between «μέγαν ἱστοροῦσι» and «φητεύων, ἐμήνυεν», taken with the second, C beside «καὶ προστάγματι τὸν ποταμὸν».
+- There is no page draft of this plate. The Greek was read on enlarged images of the plate and compared word by word with the Open Greek and Latin OCR, the Princeton copy (njp.32101077773149, page 501) and the Cornell copy (coo.31924054870500, page 399).
+- Misprints of the plate kept in the text, with a note: φηλυτέραις for θηλυτέραις (001), Παῦλο for Παῦλος (005), διεπέμπετδ for διεπέμπετο (006), υοῖς for τοῖς (007), οὸν for τὸν (009), ἀποτέμνολσι for ἀποτέμνουσι (016).
+- Misprints of both printings kept in the text, with a note: λεφθεὶς for ληφθεὶς (001), Ἄγαυος for Ἄγαβος (004), Διαβηνῶν for Ἀδιαβηνῶν (006). They are translated as the word meant, which Lang's Latin and Eusebios have.
+- The attested form is given where a mark or letter is lost, broken or wrongly set: Διαβηνῶν (006), Θευδᾶς, ὄνομα and ἀναλαβόντα (009), ὄνασθαι (013).
+- Sources: the chapter follows Eusebios, Ecclesiastical History 2.8.1–2, 2.11 and 2.12, compared in the Perseus edition. 009–016 are Josephus, Jewish Antiquities 20.97–98, as Eusebios quotes them; the text of Josephus himself was not compared. The dress of Gaius and his death in a bath (001–002) are not in Eusebios.
+- The plate closes the quotation at the end of 015; the words of Josephus go on to the end of 016.
+- Renderings: γόης 'sorcerer' (000, 008, 009); διακονία 'ministry' (005), as at 2.06.001, here of the relief sent to Judaea; διαφανής 'conspicuous' of the pillars (007), where of men it is 'distinguished'; στήλη 'pillar', as at 1.17.024.
+- Names: Adiabenian, Aelia and Fadus are added. Identifications extended: Ἑλένη, Παῦλος.

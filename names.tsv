@@ -86,7 +86,7 @@ greek	english	exception	identification	first_occurrence
 Ναυᾶτος	Novatian	english-usage	Novatian of Rome	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
 Ἀπολλινάριος	Apollinaris	english-usage	Apollinaris of Laodikeia	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
 Σαμοσατεύς	Samosatean	english-usage	of Samosata, said of Paul of Samosata	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
-Παῦλος	Paul	biblical	Paul of Samosata at sentence 057; another Paul at 077; Paul the apostle (book 2 chapters 3, 5 and 6)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
+Παῦλος	Paul	biblical	Paul of Samosata at sentence 057; another Paul at 077; Paul the apostle (book 2 chapters 3, 5, 6 and 11)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
 Ἀλεξάνδρεια	Alexandria	english-usage	Alexandria in Egypt	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
 Διοκλητιανός	Diocletian	english-usage	Diocletian, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-058
 Μαξιμιανός	Maximian	english-usage	Maximian, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-058
@@ -97,7 +97,7 @@ greek	english	exception	identification	first_occurrence
 Νίκαια	Nicaea	english-usage	Nicaea in Bithynia	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-059
 Ἀρειανός	Arian	english-usage	a follower of Arius	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-059
 Ἀθανάσιος	Athanasios		Athanasios of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-059
-Ἑλένη	Helena	english-usage	Helena, mother of Constantine I	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-059
+Ἑλένη	Helena	english-usage	Helena, mother of Constantine I; Helena, queen of Adiabene (book 2 chapter 11)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-059
 Κωνστάντιος	Constantius	english-usage	Constantius II, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-060
 Παλαιστίνη	Palestine	english-usage	Palestine	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-060
 Αἴγυπτος	Egypt	biblical	Egypt	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-060
@@ -493,3 +493,6 @@ greek	english	exception	identification	first_occurrence
 Σεϊανός	Sejanus	english-usage	the minister of Tiberius	xanthopoulos-ecclesiastical-history-book-02-chapter-09-sentence-029
 Οὐεσπασιανός	Vespasian	english-usage	Vespasian, emperor 69-79, who began the siege of Jerusalem	xanthopoulos-ecclesiastical-history-book-02-chapter-10-sentence-023
 Ὀλυμπιάς	Olympiad	english-usage	a span of four years from one Olympic games to the next	xanthopoulos-ecclesiastical-history-book-02-chapter-10-sentence-026
+Ἀδιαβηνός	Adiabenian	english-usage	a man of Adiabene, a kingdom beyond the Tigris	xanthopoulos-ecclesiastical-history-book-02-chapter-11-sentence-006
+Αἰλία	Aelia		Aelia Capitolina, the name of Jerusalem from Hadrian on	xanthopoulos-ecclesiastical-history-book-02-chapter-11-sentence-007
+Φάδος	Fadus	english-usage	Cuspius Fadus, governor of Judaea from 44	xanthopoulos-ecclesiastical-history-book-02-chapter-11-sentence-009
