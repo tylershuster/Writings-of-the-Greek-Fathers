@@ -4,7 +4,7 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-97 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+94 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -17,14 +17,12 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | φειδώ | 004 |
 | νᾶπυ | 005 |
 | κόκκος | 005 |
-| δένδρον | 005 |
 | ὑψόω | 005 |
 | ἄλευρον | 006 |
 | ζύμη | 006 |
 | παραβύω | 006 |
 | ὠνέομαι | 007 |
 | πη | 007 |
-| κατορύσσω | 007 |
 | πολύτιμος | 008 |
 | μαργαρίτης | 008 |
 | ἔμπορος | 008 |
@@ -45,7 +43,6 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | γεωργός | 014 |
 | ἐγκεράννυμι | 014 |
 | πολυτελής | 015 |
-| δαιτυμών | 015 |
 | παρευρίσκω | 015 |
 | συνεστιάω | 015 |
 | πενταδικός | 016 |
@@ -108,7 +105,7 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 
 ## New forms
 
-89 forms of lemmas met in an earlier chapter are met here for the first time.
+88 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -121,6 +118,7 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | ἀξιούμενος | ἀξιόω | 004 |
 | χρυσίῳ | χρυσίον | 007 |
 | ἐκεῖσέ | ἐκεῖσε | 007 |
+| κατορωρυγμένου | κατορύσσω | 007 |
 | χρυσοῦ | χρυσός | 007 |
 | κέρδει | κέρδος | 008 |
 | περικλειόμενον | περικλείω | 009 |
@@ -135,6 +133,7 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | δεσπότου | δεσπότης | 014 |
 | γάμους | γάμος | 015 |
 | ἐνεργῶν | ἐνεργέω | 015 |
+| δαιτυμόσιν | δαιτυμών | 015 |
 | αἵ | ὁ | 016 |
 | παρθένων | παρθένος | 016 |
 | ἡμμέναι | ἅπτω | 016 |
@@ -173,7 +172,6 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | ἐπανήκοντα | ἐπανήκω | 033 |
 | προσδεχόμενον | προσδέχομαι | 033 |
 | προσιεμένην | προσίημι | 034 |
-| καρποῦ | καρπός | 034 |
 | δραχμῆς | δραχμή | 036 |
 | καλοῦσα | καλέω | 036 |
 | χαίρουσα | χαίρω | 036 |
@@ -184,7 +182,6 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | μέσῃ | μέσος | 039 |
 | φλογὶ | φλόξ | 039 |
 | αἰτῶν | αἰτέω | 039 |
-| οὐρανοὺς | οὐρανός | 040 |
 | ἀνοίγων | ἀνοίγω | 040 |
 | Φαρισαῖος | Φαρισαῖος | 041 |
 | κενῷ | κενός | 041 |
@@ -196,7 +193,6 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | Διαθήκην | διαθήκη | 044 |
 | ἐμφαίνων | ἐμφαίνω | 044 |
 | ἐσομένης | εἰμί | 044 |
-| ἐντελὲς | ἐντελής | 044 |
 | ἐπιδόσεως | ἐπίδοσις | 044 |
 | ἀρίστως | ἄριστος | 044 |
 | ὑπαινιξάμενος | ὑπαινίσσομαι | 044 |

@@ -94,7 +94,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 
 ## New forms
 
-119 forms of lemmas met in an earlier chapter are met here for the first time.
+118 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -190,7 +190,6 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | φυσικὴ | φυσικός | 029 |
 | ἐνέργεια | ἐνέργεια | 029 |
 | ἑκατέρα | ἑκάτερος | 030 |
-| ἑαυτῇ | ἑαυτοῦ | 030 |
 | ἐνήργει | ἐνεργέω | 030 |
 | θατέρου | ἕτερος | 030 |
 | κοινωνίας | κοινωνία | 030 |

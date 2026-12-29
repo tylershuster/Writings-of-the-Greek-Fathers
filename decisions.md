@@ -1408,3 +1408,14 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - No scripture is quoted; the places meant are in scripture notes.
 - Names: added Ἡρωδιάς, Ἄραψ, Πετραῖος, Βιέννα, Γαλλίαι, Μαχαιροῦς. Identifications extended: Ἡρώδης, Ἰωάννης, Φίλιππος, Ἀρέτας. First occurrence of Ἰώσηπος, the historian, corrected to chapter 10.
 - Chapter 21 is corrected from Eusebios 1.10.7, its source at 015 and 026–027: source notes are added, and οὐ μετὰ πλεῖστον τοῦ κηρύγματος χρόνον (015) is now 'after no very long time of the preaching'.
+
+## 2026-12-29 — n349–n350 (chapter 19, sentences 000–033)
+
+- Chapter 19 opens at 689A at the top of n349, fills column 689, the left column, and ends at 692B in the right column of n350, above the heading of chapter 20. The contents list gave the same columns, and the row gains plate n350. Margin letters: on n349, A beside the heading, B beside «οὖσαν τοῦ ἀδελφοῦ», C between «ἐπειπὼν, τὰ σημεῖα» and «ὧν αὐτουργὸς ἦν», nearer the second, D beside «οὐχ ἁπλῶς ἄφιλον μό»; on n350, A at the first line, B beside «ῥίπτειν διεκελεύετο».
+- Kept as the plate clearly prints them, each with a textual note: καθειργμέταις for καθειργμέναις (001), ἔλλεγχον for ἔλεγχον and καντὸς for παντὸς (002), κσὶ for καὶ and ἔχοοτα for ἔχοντα (008), οὔτω for οὔπω and πάμπει for πέμπει (010), ἀφθαλμοῖς for ὀφθαλμοῖς (020), ὅοκων for ὅρκων (024), τύπῳ for τόπῳ (029).
+- The attested form is given where a letter or mark is lost, broken or wrongly set, with a note: ᾅδῃ (000), εἰς, αὐτὴν and φίλτρον (002), τἀδελφοῦ (004), ἰσχυρότερος and ἔρως (008), Ἰωάννην (011), Ἰωάννῃ (012), τἀληθὲς (013), παρῆκτο (018), ὦ (022), πολλῷ, ὑπερκείμενον and κεφαλήν (023), δὲ (026), ἀνῄρητο (028), Θηβαΐδα (032), οἷς, εἴληχε and ἓξ (033). A period is given after παραμυθούμενος (032), where a comma is set and a capital follows.
+- Corrected from the plate: κἀν (001), διά and ὃς (002), ἐμπεσὼν (008), ἀπολιπὼν (010), Ἔπειτα (015), προῄει (017), ἀρεστὸν (022), εἴργουσαν and ὁρᾷν (027), ἆθλον, κεφαλὴ, ὑπιδομένη and αὖθις (028), ἔν τινι (029), Ὃ (031).
+- The narrative follows Matthew 14:3-13 and Mark 6:17-29; no scripture is quoted word for word, and the places meant are in scripture notes. 015 agrees with John Chrysostom, Homilies on Matthew 37, compared in the English text on New Advent. Josephus is named at 004 (Jewish Antiquities 18.136).
+- Θηβαΐς (032) is kept as 'Thebaid', with a note that the Gospel has a desert place.
+- ὑπόνοια is 'supposition', as at chapter 35; φίλτρον 'affection'; διάκενος 'empty'; κόρη 'girl'; λύγισμα 'twisting'.
+- Names: added Θηβαΐς. First occurrences moved to this chapter: Ἡρωδιάς, Ἄραψ. Identifications extended: Ἡρώδης, Ἰωάννης, Φίλιππος, Ἀρέτας.

@@ -93,11 +93,10 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 
 ## New forms
 
-164 forms of lemmas met in an earlier chapter are met here for the first time.
+160 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
-| ἧττον | ἥσσων | 001 |
 | Πισταὶ | πιστός | 002 |
 | αὗται | οὗτος | 002 |
 | ἄρσεν | ἄρσην | 003 |
@@ -109,7 +108,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ἐζωγρήθη | ζωγρέω | 005 |
 | φέροντες | φέρω | 005 |
 | γυναῖκες | γυνή | 006 |
-| πλεῖσται | πολύς | 006 |
 | παρελήφθησαν | παραλαμβάνω | 006 |
 | πιστεύσασαι | πιστεύω | 006 |
 | διακονοῦσαι | διακονέω | 006 |
@@ -127,7 +125,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | συνοῦσα | σύνειμι | 009 |
 | θεραπεύουσα | θεραπεύω | 009 |
 | διακονοῦσα | διακονέω | 009 |
-| ἀνίει | ἀνίημι | 009 |
 | ἐκδέδωκασι | ἐκδίδωμι | 010 |
 | Ἰνύδα | Ἰούδας | 011 |
 | μικροῦ | μικρός | 011 |
@@ -180,7 +177,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ἀρθέντα | αἴρω | 026 |
 | ἰδοῦσα | ὁράω | 026 |
 | προεώρακε | προοράω | 026 |
-| Ἰωάννῃ | Ἰωάννης | 026 |
 | θερμοτέροις | θερμός | 026 |
 | ἀπαγγεῖλαι | ἀπαγγέλλω | 026 |
 | ἦρθαι | αἴρω | 026 |

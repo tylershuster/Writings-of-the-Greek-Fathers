@@ -4,7 +4,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-121 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+118 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -35,7 +35,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | παρυποφαίνω | 005 |
 | φονικός | 005 |
 | ἐπισύστασις | 005 |
-| ἥσυχος | 006 |
 | ἀτάραχος | 006 |
 | ἐπιτιμάω | 007 |
 | μάχαιρα | 007 |
@@ -77,8 +76,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | δίφρος | 029 |
 | ἐκκυλίω | 029 |
 | φιλαρχέω | 029 |
-| ἀρεστός | 029 |
-| ἥσσων | 029 |
 | τράχηλος | 029 |
 | ἐξάπτω | 029 |
 | πραιτώριον | 030 |
@@ -132,7 +129,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 
 ## New forms
 
-149 forms of lemmas met in an earlier chapter are met here for the first time.
+146 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -168,7 +165,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | λαχόντα | λαγχάνω | 013 |
 | ὁμολογῆσαι | ὁμολογέω | 014 |
 | προσεδόκων | προσδοκάω | 014 |
-| τἀληθὲς | ἀληθής | 015 |
 | ἠκηκόει | ἀκούω | 015 |
 | ῥᾳδίως | ῥᾴδιος | 015 |
 | ὁμολογήσαντος | ὁμολογέω | 015 |
@@ -188,7 +184,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | κατηγορίαν | κατηγορία | 018 |
 | πικρὰν | πικρός | 019 |
 | ὁρῶν | ὁράω | 019 |
-| ἠξίου | ἀξιόω | 020 |
 | Κραυγὴ | κραυγή | 021 |
 | διάπεμπομένης | διαπέμπω | 022 |
 | δικαίου | δίκαιος | 022 |
@@ -198,7 +193,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ἐπεχείρει | ἐπιχειρέω | 022 |
 | ἄγοντα | ἄγω | 023 |
 | ἐπιδημοῦντι | ἐπιδημέω | 024 |
-| ὥστ᾽ | ὥστε | 024 |
 | ἐλέγχῳ | ἔλεγχος | 024 |
 | γνωσθῆναι | γινώσκω | 024 |
 | διεπράξατο | διαπράσσω | 024 |
@@ -216,7 +210,8 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | προστριβείη | προστρίβω | 029 |
 | καντεῦθεν | ἐντεῦθεν | 029 |
 | ἡγεμονίας | ἡγεμονία | 029 |
-| δοκεῖν | δοκέω | 029 |
+| ἀρεστὸς | ἀρεστός | 029 |
+| ἥττων | ἥσσων | 029 |
 | φραγγέλλιον | φραγγέλλιον | 029 |
 | μιαιφόνοις | μιαιφόνος | 029 |
 | ἀνῆκε | ἀνίημι | 029 |
@@ -257,7 +252,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ληστῶν | λῃστής | 040 |
 | ἐσύλα | συλάω | 040 |
 | ὑπερώφθη | ὑπεροράω | 041 |
-| ἅπαντα | ἅπας | 042 |
 | ἐπιλέγει | ἐπιλέγω | 042 |
 | χολῇ | χολή | 043 |
 | προσάγουσιν | προσάγω | 043 |

@@ -4,11 +4,10 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-95 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+93 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
-| παράβυστος | 001 |
 | κατεργάζομαι | 001 |
 | μετεωρίζω | 002 |
 | ἐπισπάω | 002 |
@@ -78,7 +77,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | σουδάριον | 026 |
 | ὁποῖος | 026 |
 | προσαραρίσκω | 027 |
-| κλοπή | 027 |
 | συγχωρέω | 027 |
 | φρενοβλάβεια | 027 |
 | γυμνόω | 028 |
@@ -106,7 +104,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New forms
 
-111 forms of lemmas met in an earlier chapter are met here for the first time.
+108 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -114,8 +112,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | γωνίᾳ | γωνία | 001 |
 | ἀποκρύφῳ | ἀπόκρυφος | 001 |
 | ὁρώντων | ὁράω | 002 |
-| τόπῳ | τόπος | 002 |
-| ἐπισήμῳ | ἐπίσημος | 002 |
 | τάφος | τάφος | 003 |
 | ἐπίσημος | ἐπίσημος | 003 |
 | πλουσίου | πλούσιος | 004 |
@@ -136,7 +132,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | οὐσίαν | οὐσία | 009 |
 | ἁμαρτίας | ἁμαρτία | 009 |
 | ζωοποιὸν | ζωοποιός | 010 |
-| κατιδεῖν | καθοράω | 010 |
 | ὑψηλῆς | ὑψηλός | 012 |
 | βασκάνοις | βάσκανος | 012 |
 | ἅγιον | ἅγιος | 012 |
@@ -194,8 +189,8 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | κεφαλῇ | κεφαλή | 026 |
 | σμύρνῃ | σμύρνα | 027 |
 | ζωαρχικῷ | ζωαρχικός | 027 |
-| σώματι | σῶμα | 027 |
 | γεγενημένα | γίνομαι | 027 |
+| κλοπὴν | κλοπή | 027 |
 | Ἰουδαϊκὴν | Ἰουδαϊκός | 027 |
 | ἑκάστων | ἕκαστος | 028 |
 | σωφρόνως | σώφρων | 028 |

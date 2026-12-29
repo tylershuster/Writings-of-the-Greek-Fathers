@@ -4,7 +4,7 @@ Covers sentences 000-033, 536 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-70 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+66 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -12,7 +12,6 @@ Covers sentences 000-033, 536 Greek words. This part is written by `tools/update
 | ἐκλογή | 000 |
 | εὐαγγελικός | 000 |
 | κήρυγμα | 000 |
-| ᾅδης | 001 |
 | ἔρημος | 002 |
 | ἄσιτος | 003 |
 | προσευχή | 003 |
@@ -30,7 +29,6 @@ Covers sentences 000-033, 536 Greek words. This part is written by `tools/update
 | προσυποτίθημι | 007 |
 | κατάλληλος | 008 |
 | κενοδοξία | 009 |
-| ὑποδείκνυμι | 009 |
 | καθυπισχνέομαι | 010 |
 | θεότης | 010 |
 | γραφικός | 011 |
@@ -47,10 +45,8 @@ Covers sentences 000-033, 536 Greek words. This part is written by `tools/update
 | ἀκροθίνιον | 015 |
 | ἀπαρχή | 015 |
 | δωδεκάς | 015 |
-| ἐπιλέγω | 015 |
 | Ἀνδρέας | 016 |
 | πρώτιστος | 016 |
-| ἐνωτίζομαι | 016 |
 | διαρρίπτω | 016 |
 | Ἰάκωβος | 017 |
 | Ζεβεδαῖος | 017 |
@@ -81,16 +77,15 @@ Covers sentences 000-033, 536 Greek words. This part is written by `tools/update
 
 ## New forms
 
-83 forms of lemmas met in an earlier chapter are met here for the first time.
+86 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | ιβ΄ | δώδεκα | 000 |
 | ο΄ | ἑβδομήκοντα | 000 |
+| ᾅδου | ᾅδης | 001 |
 | πρόδρομος | πρόδρομος | 001 |
 | ἵετο | ἵημι | 001 |
-| παρουσίαν | παρουσία | 001 |
-| κηρύξων | κηρύσσω | 001 |
 | μονώτατος | μόνος | 002 |
 | ἤγετο | ἄγω | 002 |
 | σχολάζων | σχολάζω | 003 |
@@ -120,6 +115,7 @@ Covers sentences 000-033, 536 Greek words. This part is written by `tools/update
 | ἑλεῖν | αἱρέω | 009 |
 | σπουδάζων | σπουδάζω | 009 |
 | πάσας | πᾶς | 009 |
+| ὑπεδείκνυ | ὑποδείκνυμι | 009 |
 | πεσὼν | πίπτω | 010 |
 | ἀνθίστατο | ἀνθίστημι | 011 |
 | μαρτυρίας | μαρτυρία | 011 |
@@ -127,7 +123,6 @@ Covers sentences 000-033, 536 Greek words. This part is written by `tools/update
 | κατῄει | κάτειμι | 011 |
 | εἰρημένων | λέγω | 011 |
 | κρείττων | κρείττων | 011 |
-| γενόμενος | γίγνομαι | 011 |
 | ὅλαις | ὅλος | 012 |
 | δυνάμεσι | δύναμις | 012 |
 | ααταλείπει | καταλείπω | 012 |
@@ -139,16 +134,20 @@ Covers sentences 000-033, 536 Greek words. This part is written by `tools/update
 | Λόγος | Λόγος | 015 |
 | κοινῆς | κοινός | 015 |
 | πλεῖστον | πολύς | 015 |
+| ἐπιλέγεται | ἐπιλέγω | 015 |
 | ἀποστόλους | ἀπόστολος | 015 |
 | κατωνόμασε | κατονομάζω | 015 |
 | δῆτ᾽ | δῆτα | 016 |
 | Προδρόμῳ | πρόδρομος | 016 |
 | τελέσας | τελέω | 016 |
+| μαθητὴν | μαθητής | 016 |
 | Πέτρῳ | Πέτρος | 016 |
 | ἀδελφῷ | ἀδελφός | 016 |
+| πλοῖον | πλοῖον | 016 |
 | γεννηθέντες | γεννάω | 017 |
 | υἱοὺς | υἱός | 017 |
 | Φίλιππος | Φίλιππος | 018 |
+| μαθητὴς | μαθητής | 018 |
 | κεκλημένος | καλέω | 019 |
 | συνῆν | σύνειμι | 020 |
 | ἐπεκλήθη | ἐπικαλέω | 023 |

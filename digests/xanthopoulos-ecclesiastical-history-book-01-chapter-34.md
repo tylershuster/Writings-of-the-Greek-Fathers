@@ -4,7 +4,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-57 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+54 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -17,7 +17,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | κατακρύπτω | 003 |
 | θεηγόρος | 004 |
 | διάλειμμα | 004 |
-| ἄνευ | 004 |
 | οἷόσπερ | 005 |
 | ζέω | 006 |
 | ὑπερβαλλόντως | 006 |
@@ -27,7 +26,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | ὑπερῷον | 009 |
 | δεῖπνος | 009 |
 | καταδύω | 009 |
-| ἡδέως | 009 |
 | ἀστράπτω | 010 |
 | κλάω | 011 |
 | διαγινώσκω | 011 |
@@ -50,7 +48,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | ἀμπλακίσκω | 021 |
 | γεῦσις | 023 |
 | φάσμα | 023 |
-| καθείργνυμι | 023 |
 | ἀναρρήγνυμι | 023 |
 | σχέδιος | 023 |
 | ὀπτός | 024 |
@@ -68,7 +65,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 
 ## New forms
 
-120 forms of lemmas met in an earlier chapter are met here for the first time.
+119 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -96,7 +93,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | ὁδὸν | ὁδός | 007 |
 | παριοῦσι | πάρειμι | 007 |
 | γνωρίζεται | γνωρίζω | 007 |
-| δεῖπνον | δεῖπνον | 007 |
 | κἀν | ἐν | 007 |
 | ἄρτου | ἄρτος | 007 |
 | μέσου | μέσος | 007 |
@@ -126,7 +122,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | ἀνεὶς | ἀνίημι | 015 |
 | ψηλαφᾷν | ψηλαφάω | 015 |
 | διελύετο | διαλύω | 015 |
-| βεβαίῳ | βέβαιος | 016 |
 | πληροφορῶν | πληροφορέω | 016 |
 | πνεῦμά | πνεῦμα | 016 |
 | σαρκὶ | σάρξ | 017 |
@@ -150,6 +145,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | σχοίητε | ἔχω | 023 |
 | εἰμι | εἰμί | 023 |
 | ξύλῳ | ξύλον | 023 |
+| καθειρχθεὶς | καθείργνυμι | 023 |
 | τροφὴν | τροφή | 023 |
 | παρίτω | πάρειμι | 023 |
 | προὐτίθεσαν | προτίθημι | 024 |

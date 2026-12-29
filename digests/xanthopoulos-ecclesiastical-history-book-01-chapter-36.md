@@ -35,7 +35,7 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 
 ## New forms
 
-42 forms of lemmas met in an earlier chapter are met here for the first time.
+41 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -59,7 +59,6 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 | νεφέλης | νεφέλη | 006 |
 | περισχούσης | περιέχω | 006 |
 | θεωθέντος | θεόω | 007 |
-| πρᾶγμα | πρᾶγμα | 008 |
 | στέρησιν | στέρησις | 008 |
 | ἐμέλησε | μέλω | 008 |
 | διττοὺς | διττός | 009 |

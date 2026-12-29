@@ -63,14 +63,13 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 
 ## New forms
 
-66 forms of lemmas met in an earlier chapter are met here for the first time.
+64 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | θεανθρώπῳ | θεάνθρωπος | 000 |
 | προσήκει | προσήκω | 000 |
 | λογίζεσθαι | λογίζομαι | 000 |
-| ᾅδῃ | ᾅδης | 000 |
 | ἠλευθέρωσεν | ἐλευθερόω | 000 |
 | προσεγένοντο | προσγίνομαι | 001 |
 | σε | τε | 002 |
@@ -97,7 +96,6 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | ἀκριβέστατα | ἀκριβής | 009 |
 | παριστάνοντες | παρίστημι | 009 |
 | ἐπιφανεὶς | ἐπιφαίνω | 010 |
-| ψυχαῖς | ψυχή | 010 |
 | ὁδηγὸς | ὁδηγός | 010 |
 | ἐχρημάτιζε | χρηματίζω | 010 |
 | φωτὸς | φῶς | 010 |

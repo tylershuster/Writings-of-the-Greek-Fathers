@@ -4,11 +4,10 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-45 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+44 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
-| δεῖπνον | 000 |
 | νιπτήρ | 000 |
 | κτῆσις | 002 |
 | ἀπεμπολάω | 002 |
@@ -56,12 +55,14 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 
 ## New forms
 
-71 forms of lemmas met in an earlier chapter are met here for the first time.
+72 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | μυστικοῦ | μυστικός | 000 |
+| δείπνου | δεῖπνον | 000 |
 | προσευχῆς | προσευχή | 000 |
+| Δεῖπνος | δεῖπνον | 001 |
 | ηὐτρέπισται | εὐτρεπίζω | 001 |
 | οἰκία | οἰκία | 001 |
 | φασιν | φημί | 001 |
@@ -74,7 +75,6 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | λογίοις | λόγιον | 002 |
 | περιοχῇ | περιοχή | 002 |
 | ἐκνήσατο | κτάομαι | 002 |
-| μαθηταὶ | μαθητής | 003 |
 | ὥριστο | ὁρίζω | 003 |
 | δέον | δεῖ | 004 |
 | ὂν | εἰμί | 004 |
@@ -86,10 +86,10 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | πληρῶσαι | πληρόω | 005 |
 | νομικοῦ | νομικός | 005 |
 | Πέμπτης | πέμπτος | 005 |
-| γλῶτταν | γλῶσσα | 006 |
 | ἄλογον | ἄλογος | 006 |
 | φαγεῖν | ἐσθίω | 006 |
 | μυστικῷ | μυστικός | 007 |
+| δείπνῳ | δεῖπνον | 007 |
 | ἀνακλιθέντα | ἀνακλίνω | 007 |
 | διαλιπόντα | διαλείπω | 007 |
 | διακονίαν | διακονία | 007 |
