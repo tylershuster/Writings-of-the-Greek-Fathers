@@ -4,7 +4,7 @@ Covers sentences 000-010, 190 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-9 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+8 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -12,7 +12,6 @@ Covers sentences 000-010, 190 Greek words. This part is written by `tools/update
 | ιηʹ | 000 |
 | ἀρχαιολογία | 002 |
 | κορωνίς | 002 |
-| ποιητής | 005 |
 | ἔνδειξις | 008 |
 | εἰσέτι | 009 |
 | ἐπιλείπω | 009 |
@@ -20,7 +19,7 @@ Covers sentences 000-010, 190 Greek words. This part is written by `tools/update
 
 ## New forms
 
-21 forms of lemmas met in an earlier chapter are met here for the first time.
+22 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -33,6 +32,7 @@ Covers sentences 000-010, 190 Greek words. This part is written by `tools/update
 | Ἰώσηπον | Ἰώσηπος | 002 |
 | διέξεισιν | διέξειμι | 002 |
 | ἐπιθεῖναι | ἐπιτίθημι | 002 |
+| ποιητὴς | ποιητής | 005 |
 | ἡδονῇ | ἡδονή | 005 |
 | τἀληθῆ | ἀληθής | 005 |
 | δεχομένων | δέχομαι | 005 |

@@ -1373,3 +1373,15 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - There a fourth column lets the translator write a translation of each sentence, kept in a D1 database under the sentence's identifier. It is private to the person signed in and does not change a sentence's status.
 - Sign-in is by Cloudflare Access. Turnstile was considered; it tells people from bots and does not say who a person is.
 - The column's script and stylesheet are added when the site is built, so the chapter files keep one stylesheet and one optional script (CONVENTIONS.md section 4).
+
+## 2026-12-29 — n353–n355 (chapter 22, sentences 000–046)
+
+- Chapter 22 opens at 697C in the left column of n353, below the end of chapter 21, fills column 700, the right column of n354, and ends at 701C in the left column of n355. The contents list gave 697–704; 704 belongs to chapter 23, and the row is corrected. Margin letters, from the gutter fragments of the column crops: on n353, C beside the heading, D beside «πίστιν ἦγε τῆς πρεσβευομένης»; on n354, A at the first line, B between «ὥσπερ σκοπὸς παντὶ» and «νῳ τῇ τῶν μαθημάτων», C beside «σμοῖς ἀποσοβοῦσι», D beside «μεναι μετὰ διακρίσεις»; on n355, A at the first line, B beside «τος καὶ αἰνίγματα», C beside «σθενῆ τῷ Πατρὶ».
+- The plate of n355 prints one line twice, «τὴν πρακτικὴν μετιών. Καί γ᾽ ἐπήβολος τῶν ἀῤῥή-». The line breaks off within a word, so it is given once (037–038), and the repetition is recorded in a note at 038.
+- Kept as the plate clearly prints them, each with a textual note: ὑπέρσοφες for ὑπέρσοφος (001), θεοριδῆ for θεοειδῆ (002), ἑαυσῷ for ἑαυτῷ (007), ὄντες for ὄντως and Χριστοῦ for Χριστῷ (015), διακρίσεις for διακρίσεως (027), ἀμηκάνων for ἀμηχάνων (044).
+- The attested form is given where a letter or mark is lost, broken or wrongly set, with a note: εὐεργεσίας (001), λόγοις, ἀκροατάς and εἰκὸς (006), εὐαγγελικῆς (008), μάλιστά and ἀναγκαῖόν (010), ῥυθμίζουσαι and ἄγνοιαν (019), ἁπλῶς (024), ἁγνείαν and σεμνότητα (025), τὸν and ἐξασκεῖν (030), ἑτοίμου and ἐπίβασιν (033), ἐρευνᾷ (039), Ἀλλ᾽ (042), ἀδελφούς (043), ῥώμῃ (044), ἑξῆς (045), ἐννοοῦντας (046). A comma is given after ἐπιβῆναι (044), where the mark looks like a period and a small letter follows.
+- Corrected from the plate: ὥς (006, 014), Ὥσπερ (011), ᾑρημένον and ζῇν (013), μακράν (019), κατορθούμεναι (027), οἷός and ὢν (036), ἑρμηνευομένων and ἑρμηνεὺς (037), ἐπανῃρημένους (043), ὃ (045); no raised point after ὑπερφυέσι (001) or ἀποσοβοῦσι (020).
+- πρᾶξις is rendered 'action' and θεωρία 'contemplation' throughout, πρακτικός 'of action, active', and ἡ πρακτική, with no noun, 'the active life'. λογιστικόν, θυμοειδές and ἐπιθυμητικόν are 'the reasoning part', 'the spirited part' and 'the appetitive part'. ἀπάθεια is 'dispassion'.
+- Θεόν τε καὶ (046) is translated as printed; a second member, 'and perfect man', is probably lost, as Lang's Latin has it.
+- No scripture is quoted word for word; the places meant are in scripture notes.
+- No new names.

@@ -4,7 +4,7 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-86 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+84 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -17,7 +17,6 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | ἀναμετρέω | 003 |
 | πειθώ | 004 |
 | εὐπαράδεκτος | 004 |
-| συντείνω | 005 |
 | βιβλίον | 005 |
 | ἀφήγησις | 006 |
 | ἐπίτομος | 006 |
@@ -79,7 +78,6 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | στερρότης | 026 |
 | ἔδαφος | 026 |
 | περίπατος | 026 |
-| κορυφαῖος | 026 |
 | προτροπή | 026 |
 | σφοδρός | 027 |
 | ἐπιτίμησις | 027 |
@@ -97,7 +95,7 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 
 ## New forms
 
-71 forms of lemmas met in an earlier chapter are met here for the first time.
+70 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -105,19 +103,16 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | τέσσαρσιν | τέσσαρες | 000 |
 | Εὐαγγελίοις | εὐαγγέλιον | 000 |
 | ὑπερφυῶν | ὑπερφυής | 000 |
-| θαυμάτων | θαῦμα | 000 |
 | Κυρίον | κύριος | 000 |
 | διατρανοῦν | διατρανόω | 001 |
 | τρόπῳ | τρόπος | 001 |
 | ἀφεστῶσι | ἀφίστημι | 001 |
-| θεωρίας | θεωρία | 001 |
 | δυσέφικτα | δυσέφικτος | 001 |
 | θείοις | θεῖος | 002 |
 | εὐαγγελισταῖς | εὐαγγελιστής | 002 |
 | ὁραθέντων | ὁράω | 002 |
 | ὑπῆρξε | ὑπάρχω | 002 |
 | ἀκεῖνας | ἀκτίς | 003 |
-| θεωρεῖν | θεωρέω | 003 |
 | ἐπισημότατα | ἐπίσημος | 004 |
 | ἀκούουσιν | ἀκούω | 004 |
 | πλείω | πολύς | 004 |
@@ -128,10 +123,12 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | πιστεύεσθαι | πιστεύω | 004 |
 | φρονοῦσι | φρονέω | 004 |
 | παχυτέροις | παχύς | 004 |
+| συντείνει | συντείνω | 005 |
 | Ἐὰν | ἐάν | 005 |
 | γράφηται | γράφω | 005 |
 | χωρήσειν | χωρέω | 005 |
 | γραφόμενα | γράφω | 005 |
+| συντείνοντα | συντείνω | 006 |
 | ᾑρημένοι | αἱρέω | 006 |
 | χωρήσομεν | χωρέω | 006 |
 | εἰσὶν | εἰμί | 007 |
@@ -166,7 +163,7 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | τρεφόμενοι | τρέφω | 025 |
 | θαυμαστῶς | θαυμαστός | 025 |
 | μόνου | μόνος | 026 |
-| μαθητῶν | μαθητής | 026 |
+| κορυφαίου | κορυφαῖος | 026 |
 | ἀθρόαν | ἀθρόος | 027 |
 | γαλήνην | γαλήνη | 027 |
 | ὁρᾷ | ὁράω | 029 |

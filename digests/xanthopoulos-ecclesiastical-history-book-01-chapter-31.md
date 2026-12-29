@@ -4,7 +4,7 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-55 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+53 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -27,7 +27,6 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | αὐθωρόν | 011 |
 | ἀναθρῴσκω | 011 |
 | διακριβόω | 011 |
-| εὔλογος | 012 |
 | ἀστραπή | 013 |
 | ὑπεραστράπτω | 013 |
 | καταυγάζω | 013 |
@@ -56,7 +55,6 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | ὄρθρος | 016 |
 | Ἐδέμ | 016 |
 | ἀνατέλλω | 016 |
-| ἄκρος | 016 |
 | ὑψηλός | 016 |
 | ὁρίζων | 017 |
 | ἐπέχω | 017 |
@@ -75,7 +73,6 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | λογίζεσθαι | λογίζομαι | 000 |
 | ᾅδῃ | ᾅδης | 000 |
 | ἠλευθέρωσεν | ἐλευθερόω | 000 |
-| ἀνθρώπῳ | ἄνθρωπος | 001 |
 | προσεγένοντο | προσγίνομαι | 001 |
 | σε | τε | 002 |
 | καθαίρεσιν | καθαίρεσις | 002 |
@@ -100,7 +97,6 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | ἀνιστάντος | ἀνίστημι | 009 |
 | ἀκριβέστατα | ἀκριβής | 009 |
 | παριστάνοντες | παρίστημι | 009 |
-| δικαιοσύνης | δικαιοσύνη | 010 |
 | ἐπιφανεὶς | ἐπιφαίνω | 010 |
 | ψυχαῖς | ψυχή | 010 |
 | ὁδηγὸς | ὁδηγός | 010 |
@@ -109,6 +105,7 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | λῃστῇ | λῃστής | 010 |
 | χρυσῷ | χρυσοῦς | 011 |
 | σως | πως | 012 |
+| εὐλόγων | εὔλογος | 012 |
 | κατέχεσθαι | κατέχω | 012 |
 | ἐπαγομένην | ἐπάγω | 012 |
 | τάχει | τάχος | 013 |
@@ -129,6 +126,7 @@ Covers sentences 000-017, 402 Greek words. This part is written by `tools/update
 | ἀνάστασιθ | ἀνάστασις | 015 |
 | βαθέος | βαθύς | 016 |
 | μετέωρα | μετέωρος | 016 |
+| ἄκρως | ἄκρος | 016 |
 | ὀρέων | ὄρος | 016 |
 | καταλαμβάνοντος | καταλαμβάνω | 016 |
 | ἑβδόμης | ἕβδομος | 017 |

@@ -4,7 +4,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-100 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+98 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -90,13 +90,11 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | εὐσχήμων | 028 |
 | περίκειμαι | 028 |
 | φύρδην | 028 |
-| τοιγαροῦν | 029 |
 | οὐκέτι | 029 |
 | φθαρτός | 029 |
 | ἄφθαρτος | 029 |
 | πνευματικός | 029 |
 | ὁμόθεος | 029 |
-| αἴσθησις | 029 |
 | ἐσθής | 029 |
 | βρῶσις | 029 |
 | κλείω | 029 |
@@ -111,12 +109,11 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New forms
 
-114 forms of lemmas met in an earlier chapter are met here for the first time.
+112 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | γεγενημένων | γίνομαι | 000 |
-| σημείων | σημεῖον | 000 |
 | γωνίᾳ | γωνία | 001 |
 | ἀποκρύφῳ | ἀπόκρυφος | 001 |
 | ὁρώντων | ὁράω | 002 |
@@ -150,17 +147,16 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | ἅγιον | ἅγιος | 012 |
 | παραδίδοσθαι | παραδίδωμι | 012 |
 | καθεστάναι | καθίστημι | 012 |
-| λογισμοῖς | λογισμός | 012 |
 | κρίσιν | κρίσις | 012 |
 | προβεβλημένοις | προβάλλω | 012 |
 | ὀρθὴν | ὀρθός | 012 |
 | εὐθέσι | εὐθύς | 013 |
+| καρδίαν | καρδία | 013 |
 | καθαρὰν | καθαρός | 013 |
 | κεκτημένοις | κτάομαι | 013 |
 | σαφῆ | σαφής | 013 |
 | λοιπαῖς | λοιπός | 014 |
 | μʹ | τεσσαράκοντα | 015 |
-| ὑπερφυέσι | ὑπερφυής | 016 |
 | ἐξαίρων | ἐξαίρω | 016 |
 | διαλύων | διαλύω | 016 |
 | ἐπιστοῦτο | πιστόω | 017 |
@@ -181,7 +177,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | πέτραν | πέτρα | 022 |
 | παχὺν | παχύς | 022 |
 | προσγενόμενον | προσγίνομαι | 022 |
-| ἀμφοῖν | ἄμφω | 022 |
 | ἐλάσαντες | ἐλαύνω | 022 |
 | σχῆμα | σχῆμα | 022 |
 | ἀσφαλεῖ | ἀσφαλής | 022 |
@@ -218,6 +213,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | θειοτέρου | θεῖος | 029 |
 | θαῤῥῶ | θαρρέω | 029 |
 | κατάληψίν | κατάληψις | 029 |
+| αἰσθήσεως | αἴσθησις | 029 |
 | ὑπερβαίνοντος | ὑπερβαίνω | 029 |
 | ὑπερτέρου | ὑπέρτερος | 029 |
 | θυρῶν | θύρα | 029 |

@@ -4,7 +4,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-91 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+89 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -38,7 +38,6 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | παλινζωΐα | 010 |
 | μύρον | 010 |
 | καταδιαίνω | 010 |
-| πορνεία | 011 |
 | συζάω | 011 |
 | ὁλκή | 011 |
 | καταρρέω | 011 |
@@ -90,7 +89,6 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | διατήκω | 027 |
 | θέλησις | 029 |
 | ἐνέργεια | 029 |
-| κοινωνία | 030 |
 | ἀκοινώνητος | 031 |
 | θεαρχία | 033 |
 | ἀσθένημα | 033 |
@@ -102,7 +100,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 
 ## New forms
 
-115 forms of lemmas met in an earlier chapter are met here for the first time.
+114 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -115,14 +113,12 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | ἁγίαις | ἅγιος | 002 |
 | τεθεσπισμένα | θεσπίζω | 002 |
 | προεῖναι | προΐημι | 002 |
-| ζωῆς | ζωή | 002 |
 | σωτηρίας | σωτηρία | 002 |
 | ἀξίους | ἄξιος | 003 |
 | πιστεῦσαι | πιστεύω | 003 |
 | ἠνέσχοντο | ἀνέχω | 003 |
 | ἀνασῶσαι | ἀνασῴζω | 003 |
 | Λόγον | Λόγος | 004 |
-| ἰδίοις | ἴδιος | 004 |
 | κηρῦξαι | κηρύσσω | 004 |
 | ἀναλάμψαι | ἀναλάμπω | 004 |
 | καλέσαι | καλέω | 005 |
@@ -143,6 +139,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | πολυτίμῳ | πολύτιμος | 010 |
 | ἄλλη | ἄλλος | 011 |
 | μέσα | μέσος | 011 |
+| πορνείᾳ | πορνεία | 011 |
 | ποδῶν | πούς | 011 |
 | καθείλκυσεν | καθέλκω | 012 |
 | χρωμένη | χράομαι | 012 |
@@ -197,6 +194,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | ἑαυτῇ | ἑαυτοῦ | 030 |
 | ἐνήργει | ἐνεργέω | 030 |
 | θατέρου | ἕτερος | 030 |
+| κοινωνίας | κοινωνία | 030 |
 | ἴδια | ἴδιος | 031 |
 | ἔπραττεν | πράσσω | 031 |
 | θεότης | θεότης | 032 |
@@ -215,7 +213,6 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | κεκρατημένη | κρατέω | 035 |
 | κἂν | ἐάν | 035 |
 | γράμματος | γράμμα | 035 |
-| νόμοις | νόμος | 035 |
 | τρέφεται | τρέφω | 035 |
 | διαπίπτουσα | διαπίπτω | 035 |
 | εὐλογίας | εὐλογία | 035 |

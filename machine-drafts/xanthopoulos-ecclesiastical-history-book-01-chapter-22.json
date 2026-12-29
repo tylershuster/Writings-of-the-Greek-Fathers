@@ -1,0 +1,836 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 22,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.22",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 22",
+ "description": "Patrologia Graeca 145, columns 697C-701C. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n353-n355). This chapter is complete: it holds the chapter heading and all forty-seven sentences, 000-046. The chapter runs to roughly 881 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:697C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τίς ὁ σκοπὸς{σκοπός|noun-nominative-masculine-singular|aim} τῆς εὐαγγελικῆς{εὐαγγελικός|adjective-genitive-feminine-singular|of the Gospel} διδασκαλίας{διδασκαλία|noun-genitive-feminine-singular|teaching} τῶν ἐντολῶν·{ἐντολή|noun-genitive-feminine-plural|commandments} καὶ τίς ἡ τῶν παραβολῶν{παραβολή|noun-genitive-feminine-plural|parables} δύναμις·{δύναμις|noun-nominative-feminine-singular|force, meaning} ὅτι διὰ πράξεως{πρᾶξις|noun-genitive-feminine-singular|action} καὶ θεωρίας{θεωρία|noun-genitive-feminine-singular|contemplation} εἰς τὴν θείαν{θεῖος|adjective-accusative-feminine-singular|divine} καὶ τελείαν{τέλειος|adjective-accusative-feminine-singular|perfect} ἀγάπην{ἀγάπη|noun-accusative-feminine-singular|love} ἀγόμεθα,{ἄγω|verb-present-middle-passive-indicative-first-person-plural|we are led} θεοειδεῖς{θεοειδής|adjective-nominative-masculine-plural|god-like} γινόμενοι{γίγνομαι|participle-present-middle-nominative-masculine-plural|becoming} καὶ συγκληρονόμοι{συγκληρονόμος|noun-nominative-masculine-plural|joint-heirs} Χριστοῦ.",
+   "english": "What the aim is of the Gospel teaching of the commandments; and what the force of the parables is; that through action and contemplation we are led to the divine and perfect love, becoming god-like and joint-heirs of Christ.",
+   "reasoning": "The chapter heading: two indirect questions and a statement with ὅτι. πρᾶξις and θεωρία, action and contemplation, are the pair on which the chapter is built, and are rendered so throughout.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'quod scilicet per opera et contemplationem ad divinam et perfectam ducamur charitatem, Deo similes facti, et cohæredes Christi'."
+    ],
+    [
+     "scripture",
+     "Joint-heirs of Christ: Romans 8:17."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:697C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Λόγοις τοιγαροῦν{τοιγαροῦν|particle|so then} καὶ ἔργοις{ἔργον|noun-dative-neuter-plural|works} ἐφ᾽ ἅπασι{ἅπας|adjective-dative-masculine-plural|all} τῆς εὐεργεσίας{εὐεργεσία|noun-genitive-feminine-singular|beneficence} θεωρουμένης,{θεωρέω|participle-present-middle-passive-genitive-feminine-singular|being beheld [genitive absolute]} λόγοις μὲν σοφίας{σοφία|noun-genitive-feminine-singular|wisdom} ὑπερτελοῦς{ὑπερτελής|adjective-genitive-feminine-singular|more than perfect} ὁ ὑπέρσοφες{ὑπέρσοφος|adjective-nominative-masculine-singular|exceedingly wise [for ὑπέρσοφος]} Λόγος{Λόγος|noun-nominative-masculine-singular|Word} τοῦ Θεοῦ καὶ συνέσεως{σύνεσις|noun-genitive-feminine-singular|understanding} ὑγιοῦς,{ὑγιής|adjective-genitive-feminine-singular|sound} καὶ νόμοις{νόμος|noun-dative-masculine-plural|laws} ὑπερφυέσι{ὑπερφυής|adjective-dative-masculine-plural|above nature} τοῦ Πνεύματος τῆς ζωῆς, τοὺς μαθητιῶντας{μαθητιάω|participle-present-active-accusative-masculine-plural|those wishing to be disciples} ἀκριβῶς{ἀκριβῶς|adverb|strictly} ἤσκει,{ἀσκέω|verb-imperfect-active-indicative-third-person-singular|was training} πρὸς θεωρίαν{θεωρία|noun-accusative-feminine-singular|contemplation} Θεοῦ ἐνάγων{ἐνάγω|participle-present-active-nominative-masculine-singular|leading on} καὶ κατανόησιν·{κατανόησις|noun-accusative-feminine-singular|apprehension}",
+   "english": "So then, his beneficence being beheld toward all in words and in works, by words of more than perfect wisdom and of sound understanding, and by laws, above nature, of the Spirit of life, the exceedingly wise Word of God was strictly training those who wished to be disciples, leading <span class=\"supplied\">them</span> on to the contemplation and apprehension of God;",
+   "reasoning": "001-005 form one period, divided at the raised points: λόγοις μὲν here, with ἤσκει, is answered by ἔργοις δὲ in 003, with ἦγε and προσανῆγε. Confidence probable: ἐφ᾽ ἅπασι is taken as 'toward all'; Lang takes it with the words and works, 'in all words and works'. συνέσεως is parallel to σοφίας, both depending on λόγοις.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'Beneficentia porro ejus in sermonibus et factis omnibus egregie est spectata'."
+    ],
+    [
+     "scripture",
+     "The law of the Spirit of life: Romans 8:2."
+    ],
+    [
+     "textual",
+     "The plate prints ὑπέρσοφες, a misprint for ὑπέρσοφος (n353 flags, word 237), and sets εὐεργεσίας with a second accent on its first syllable; the attested form of the latter is given. Two specks beside ὑπερφυέσι are not taken for a raised point."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:697C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἔτι δὲ καὶ πρὸς πρᾶξιν{πρᾶξις|noun-accusative-feminine-singular|action} θεοριδῆ,{θεοειδής|adjective-accusative-feminine-singular|god-like [for θεοειδῆ]} καὶ πρὸς μίμησιν{μίμησις|noun-accusative-feminine-singular|imitation} θείαν,{θεῖος|adjective-accusative-feminine-singular|divine} κατ᾽ ὀλίγον{ὀλίγος|adjective-accusative-neuter-singular|little [κατ᾽ ὀλίγον: little by little]} ἐπιβάλλων{ἐπιβάλλω|participle-present-active-nominative-masculine-singular|laying upon} τούτοις τὰ τῆς ἀρετῆς{ἀρετή|noun-genitive-feminine-singular|virtue} χρώματα·{χρῶμα|noun-accusative-neuter-plural|colours}",
+   "english": "and further also to god-like action, and to divine imitation, laying the colours of virtue upon them little by little;",
+   "reasoning": "πρὸς πρᾶξιν and πρὸς μίμησιν continue πρὸς θεωρίαν with ἐνάγων (001). The figure is of a painter who lays the colours on a drawing.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'præterea ad actiones Deo placitas, imitationemque divinam adduceret, paulatim eis virtutis colores adumbrans'."
+    ],
+    [
+     "textual",
+     "The plate prints θεοριδῆ, a misprint for θεοειδῆ (n353 flags, word 266)."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:697C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἔργοις{ἔργον|noun-dative-neuter-plural|works} δὲ τεράτων{τέρας|noun-genitive-neuter-plural|prodigies} καὶ σημείων ἐξαισίων{ἐξαίσιος|adjective-genitive-neuter-plural|extraordinary} τὸ τῆς θεοσόφου{θεόσοφος|adjective-genitive-feminine-singular|wise in the things of God} γνώσεως{γνῶσις|noun-genitive-feminine-singular|knowledge} ὕψος{ὕψος|noun-accusative-neuter-singular|height} πιστούμενος,{πιστόω|participle-present-middle-nominative-masculine-singular|confirming} εἰς συγκατάθεσιν{συγκατάθεσις|noun-accusative-feminine-singular|assent} καὶ πίστιν ἦγε{ἄγω|verb-imperfect-active-indicative-third-person-singular|was leading} τῆς πρεσβευομένης{πρεσβεύω|participle-present-middle-passive-genitive-feminine-singular|being proclaimed} ἀληθείας·{ἀλήθεια|noun-genitive-feminine-singular|truth}",
+   "english": "and by works of prodigies and extraordinary signs confirming the height of the knowledge that is wise in the things of God, he was leading <span class=\"supplied\">them</span> to assent to and faith in the truth that was being proclaimed;",
+   "reasoning": "The second member of the pair begun in 001: ἔργοις δὲ against λόγοις μὲν. The genitive τῆς ... ἀληθείας depends on both συγκατάθεσιν and πίστιν.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'factis vero prodigiorum et miraculorum immensorum magnitudinem cognitionis divinæ confirmans, ut crederent, fideque certa assentirentur a se prædicatæ veritati, persuadebat'."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:697D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "καὶ διὰ πίστεως, τῇ τῆς τελειότητος{τελειότης|noun-genitive-feminine-singular|perfection} ἐλπίδι{ἐλπίς|noun-dative-feminine-singular|hope} συμβιβάζων{συμβιβάζω|participle-present-active-nominative-masculine-singular|knitting to} καὶ συγκρατῶν{συγκρατέω|participle-present-active-nominative-masculine-singular|holding together} δι᾽ ἀμφοῖν,{ἄμφω|pronoun-genitive-neuter-dual|both} τῇ κορυφαίᾳ{κορυφαῖος|adjective-dative-feminine-singular|chief} καὶ ἀκροτάτῃ{ἄκρος|adjective-dative-feminine-singular|highest [superlative]} προσανῆγε{προσανάγω|verb-imperfect-active-indicative-third-person-singular|was leading up to} τῶν ἀρετῶν·{ἀρετή|noun-genitive-feminine-plural|virtues}",
+   "english": "and through faith knitting <span class=\"supplied\">them</span> to the hope of perfection, and holding <span class=\"supplied\">them</span> together through both, he was leading <span class=\"supplied\">them</span> up to the chief and highest of the virtues;",
+   "reasoning": "'Both' are faith and hope, which lead to love, named in 005. Confidence probable: συμβιβάζων is taken with the dative as 'knitting to'; it can also mean 'instructing', with the dative as the means.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'per fidem et spem perfectionis conceptam eos producens, ac per utramque conservans atque protegens'."
+    ],
+    [
+     "scripture",
+     "Faith, hope and love, and the greatest of these love: 1 Corinthians 13:13. Knit together: Colossians 2:2."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:697D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τῇ ἀγάπῃ{ἀγάπη|noun-dative-feminine-singular|love} δηλαδὴ{δηλαδή|adverb|that is to say} τοῦ Θεοῦ.",
+   "english": "to the love of God, that is.",
+   "reasoning": "In apposition to the dative in 004; the end of the period begun in 001.",
+   "notes": []
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:697D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ τοίνυν{τοίνυν|conjunction|then, so} οὕτω τοὺς οἰκείους{οἰκεῖος|adjective-accusative-masculine-plural|his own} ἀκροατάς{ἀκροατής|noun-accusative-masculine-plural|hearers} τε καὶ θεατὰς{θεατής|noun-accusative-masculine-plural|beholders} ἐκπαιδεύσας,{ἐκπαιδεύω|participle-aorist-active-nominative-masculine-singular|having thoroughly taught} ἔργοις{ἔργον|noun-dative-neuter-plural|works} τε καὶ λόγοις, ὥς γε ἦν εἰκὸς,{εἰκός|noun-nominative-neuter-singular|fitting} διὰ πίστεως καταρτισάμενος·{καταρτίζω|participle-aorist-middle-nominative-masculine-singular|having made ready}",
+   "english": "And so, having thus thoroughly taught his own hearers and beholders by works and words, and having, as was fitting, made <span class=\"supplied\">them</span> ready through faith;",
+   "reasoning": "006-007 form one period; the main verbs ἐκπαιδεύει, προσοικειοῖ, θεοῖ and καταξιοῖ stand in 007. The hearers answer to the words and the beholders to the works.",
+   "notes": [
+    [
+     "textual",
+     "The plate sets λόγοις with a second acute, ἀκροατάς with a grave before the enclitic, and εἰκὸς with an extra mark over its first syllable; the attested forms are given (n353 flags, words 328 and 340)."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:697D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ παντὶ τῷ κόσμῳ αὐτοὺς παρασχὼν,{παρέχω|participle-aorist-active-nominative-masculine-singular|having given} πᾶσαν εὐθεῖαν{εὐθύς|adjective-accusative-feminine-singular|upright} ψυχὴν διὰ τῆς αὐτῶν διδασκαλίας{διδασκαλία|noun-genitive-feminine-singular|teaching} ἐκπαιδεύει{ἐκπαιδεύω|verb-present-active-indicative-third-person-singular|thoroughly teaches} καὶ προσοικειοῖ{προσοικειόω|verb-present-active-indicative-third-person-singular|makes his own} ἑαυσῷ,{ἑαυτοῦ|pronoun-dative-masculine-singular|himself [for ἑαυτῷ]} καὶ ὡς ἐνόν{ἔνειμι|participle-present-active-accusative-neuter-singular|being possible [ὡς ἐνόν γε: as far as may be]} γε, θεοῖ{θεόω|verb-present-active-indicative-third-person-singular|makes divine} καὶ τῆς δικαιοσύνης{δικαιοσύνη|noun-genitive-feminine-singular|righteousness} καταξιοῖ.{καταξιόω|verb-present-active-indicative-third-person-singular|counts worthy [with the genitive]}",
+   "english": "and having given them to all the world, he thoroughly teaches every upright soul through their teaching and makes it his own, and, as far as may be, makes <span class=\"supplied\">it</span> divine and counts <span class=\"supplied\">it</span> worthy of righteousness.",
+   "reasoning": "The end of the period begun in 006. The verbs pass to the present: what he did for the disciples he still does through them.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'sibi ipsi familiariter adjungit, et, quoad ejus fieri potest, deificat, justitiaque dignatur'."
+    ],
+    [
+     "scripture",
+     "Matthew 28:19-20; those who believe through their word: John 17:20."
+    ],
+    [
+     "textual",
+     "The plate prints ἑαυσῷ, a misprint for ἑαυτῷ (n353 flags, word 360). The sentence passes from plate n353 to n354, and from 697D to 700A, within δικαιοσύνης."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:700A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὴν μὲν οὖν ἀκριβῆ{ἀκριβής|adjective-accusative-feminine-singular|exact} καὶ πρὸς λεπτὸν{λεπτός|adjective-accusative-neuter-singular|fine [πρὸς λεπτὸν: in detail]} τῆς εὐαγγελικῆς{εὐαγγελικός|adjective-genitive-feminine-singular|of the Gospel} φωνῆς ἐξήγησιν,{ἐξήγησις|noun-accusative-feminine-singular|exposition} καὶ τὴν ἐν μέρει{μέρος|noun-dative-neuter-singular|part [ἐν μέρει: one by one]} τῶν Χριστοῦ θαυμάτων{θαῦμα|noun-genitive-neuter-plural|wonders} μεγαλοπρέπειαν,{μεγαλοπρέπεια|noun-accusative-feminine-singular|magnificence} ἡ τετρακτὺς{τετρακτύς|noun-nominative-feminine-singular|group of four} τῶν Χριστοῦ μαθητῶν παρίστησιν{παρίστημι|verb-present-active-indicative-third-person-singular|sets before us} εὐαγγελιστῶν.{εὐαγγελιστής|noun-genitive-masculine-plural|evangelists}",
+   "english": "Now the exact and detailed exposition of the voice of the Gospel, and the magnificence of the wonders of Christ one by one, the four evangelists, disciples of Christ, set before us.",
+   "reasoning": "The object stands first, for the contrast with 009. εὐαγγελιστῶν is in apposition to μαθητῶν. The collective 'group of four' takes a singular verb in Greek.",
+   "notes": [
+    [
+     "historical",
+     "Mark and Luke are counted among the disciples in the wider sense; they were not of the twelve."
+    ],
+    [
+     "latin",
+     "Lang: 'quaternio discipulorum eorumdemque evangelistarum Christi repræsentat'."
+    ],
+    [
+     "textual",
+     "The plate sets εὐαγγελικῆς with an acute in place of its breathing; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:700A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εἰκαῖον{εἰκαῖος|adjective-nominative-neuter-singular|idle, purposeless} δ᾽ ἔμοιγε{ἔγωγε|pronoun-dative-masculine-singular|to me at least} φαίνεται{φαίνω|verb-present-middle-passive-indicative-third-person-singular|appears} καὶ αὖθις{αὖθις|adverb|again} αὐτὰ{αὐτός|pronoun-accusative-neuter-plural|them} διεξέρχεσθαι,{διεξέρχομαι|infinitive-present-middle|to go through} μὴ τῷ παρόντι{πάρειμι|participle-present-active-dative-masculine-singular|present} σκοπῷ{σκοπός|noun-dative-masculine-singular|aim} προσήκοντα·{προσήκω|participle-present-active-accusative-neuter-plural|belonging to}",
+   "english": "But to me at least it appears idle to go through these things yet again, since <span class=\"supplied\">they</span> do not belong to the present aim;",
+   "reasoning": "The infinitive is the subject of φαίνεται, with εἰκαῖον as predicate. The participle with μὴ gives the ground.",
+   "notes": [
+    [
+     "latin",
+     "Lang has the opposite word, 'Æquum vero mihi videtur, hæc denuo persequi', as if he read an adjective meaning 'fair', and turns the clause to fit: 'et non illa quidem, quasi præsentis sint instituti aut propositi'. The plate has εἰκαῖον, 'idle', and the contrast with 010 bears it out."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:700A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐν κεφαλαίῳ{κεφάλαιον|noun-dative-neuter-singular|summary} μέντοι{μέντοι|particle|however} ταῦτα διαλαβεῖν{διαλαμβάνω|infinitive-aorist-active|to treat of} χρεὼν{χρεών|noun-nominative-neuter-singular|needful} μάλιστά{μάλιστα|adverb|most of all} γε καὶ ἀναγκαῖόν{ἀναγκαῖος|adjective-nominative-neuter-singular|necessary} ἐστιν.",
+   "english": "to treat of them in summary, however, is most of all needful and necessary.",
+   "reasoning": "μέντοι answers εἰκαῖον in 009: not to repeat them at length, but to sum them up. The signs and the parables follow in summary in chapters 24 and 26.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'summatim tantum perstringantur, peropus esse duco'."
+    ],
+    [
+     "textual",
+     "The plate sets μάλιστά with a breathing mark beside its second accent, and a speck above ἀναγκαῖόν; the attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:700A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὥσπερ{ὥσπερ|adverb|as} τοίνυν{τοίνυν|conjunction|then, so} ἐφ᾽ ἑκάστου{ἕκαστος|adjective-genitive-neuter-singular|each} πράγματος{πρᾶγμα|noun-genitive-neuter-singular|matter} καὶ ἐπιστήμης{ἐπιστήμη|noun-genitive-feminine-singular|science} ἀνάγκη{ἀνάγκη|noun-nominative-feminine-singular|necessity} τὸν σκοπὸν{σκοπός|noun-accusative-masculine-singular|aim} εἰδέναι,{οἶδα|infinitive-perfect-active|to know} καὶ τὸ ὠφέλιμον{ὠφέλιμος|adjective-accusative-neuter-singular|useful [τὸ ὠφέλιμον: the benefit]} τὸ ἐκ τοῦ μαθήματος·{μάθημα|noun-genitive-neuter-singular|learning, lesson}",
+   "english": "As, then, in every matter and science <span class=\"supplied\">it is</span> necessary to know the aim, and the benefit that comes from the learning;",
+   "reasoning": "011-013 form one period: the comparison with Ὥσπερ is broken by the condition in 012, taken up again by ὥσπερ οὖν in 013, and answered there by οὕτω καὶ with χρεὼν. The verb 'to be' is understood with ἀνάγκη.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'in arte et disciplina omni necesse est, finem et utilitatem ejus cognoscere'."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:700A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "εἴ τῳ{τις|pronoun-dative-masculine-singular|anyone} μὲν παρέργως{παρέργως|adverb|as a by-work} μέλοι{μέλω|verb-present-active-optative-third-person-singular|should be a care} ταῖς μελέταις{μελέτη|noun-dative-feminine-plural|studies} συντείνεσθαι·{συντείνω|infinitive-present-middle|to exert himself}",
+   "english": "if it should be a care to anyone, though but as a by-work, to exert himself in his studies;",
+   "reasoning": "A condition within the comparison of 011. Confidence probable: μέν has no answer, and Lang's version supposes μὴ in its place, 'if anyone should care to exert himself in his studies not as a by-work', which suits συντείνεσθαι better. The printed μὲν is translated.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'siquidem non otiose et quasi aliud agens quispiam'."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:700A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὥσπερ{ὥσπερ|adverb|as} οὖν ἐν τοῖς ἄλλοις, οὕτω καὶ τὸν κατὰ τὸ Εὐαγγέλιον ᾑρημένον{αἱρέω|participle-perfect-middle-accusative-masculine-singular|having chosen} ζῇν{ζάω|infinitive-present-active|to live} τὸν τούτου σκοπὸν{σκοπός|noun-accusative-masculine-singular|aim} εἰδέναι{οἶδα|infinitive-perfect-active|to know} πρῶτον χρεὼν,{χρεών|noun-nominative-neuter-singular|needful} καὶ τίς ἡ ἐντεῦθεν{ἐντεῦθεν|adverb|from this} ὄνησις{ὄνησις|noun-nominative-feminine-singular|profit} τοῖς κατ᾽ αὐτό γε τὴν τελείωσιν{τελείωσις|noun-accusative-feminine-singular|perfection} λαβοῦσιν{λαμβάνω|participle-aorist-active-dative-masculine-plural|having received} ἐφέπεται·{ἐφέπω|verb-present-middle-indicative-third-person-singular|follows}",
+   "english": "as, then, in the others, so also he who has chosen to live according to the Gospel must first know its aim, and what profit from it follows for those who have received their perfection according to it;",
+   "reasoning": "The apodosis of the comparison begun in 011: χρεὼν with the accusative and infinitive, and an indirect question as a second object of εἰδέναι. αὐτό is the Gospel.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'eos qui ex præscripto Evangelii vitam sibi agendam constituerunt, finem ejus in primis ... scire convenit'."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:700A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τοίνυν{τοίνυν|conjunction|then, so} ὥσπερ{ὥσπερ|adverb|as} σκοπὸς{σκοπός|noun-nominative-masculine-singular|aim} παντὶ διδασκάλῳ,{διδάσκαλος|noun-dative-masculine-singular|teacher} ὥς γ᾽ ἐφικτὸν{ἐφικτός|adjective-nominative-neuter-singular|attainable} ἐκείνῳ τῇ τῶν μαθημάτων{μάθημα|noun-genitive-neuter-plural|lessons} κοινωνίᾳ{κοινωνία|noun-dative-feminine-singular|sharing} τὸν μαθητὴν ὁμοιῶσαι·{ὁμοιόω|infinitive-aorist-active|to make like}",
+   "english": "and so, as every teacher <span class=\"supplied\">has</span> the aim, as far as <span class=\"supplied\">it is</span> attainable for him, of making the disciple like <span class=\"supplied\">himself</span> by the sharing of the lessons;",
+   "reasoning": "014-017 form one period: the comparison with ὥσπερ here is answered by οὕτω in 015. The verb 'to be' is understood with σκοπὸς and its dative of possession.",
+   "notes": [
+    [
+     "scripture",
+     "Every one that is perfect shall be as his master: Luke 6:40; Matthew 10:25."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:700B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οὕτω τῷ ὄντες{ὄντως|adverb|truly [for ὄντως]} ὄντι{εἰμί|participle-present-active-dative-masculine-singular|being} ὑπεραγάθῳ{ὑπεράγαθος|adjective-dative-masculine-singular|good beyond all} διδασκάλῳ{διδάσκαλος|noun-dative-masculine-singular|teacher} Ἰησοῦ Χριστοῦ,{Χριστός|noun-dative-masculine-singular|Christ [for Χριστῷ]} ὅσον ἀνθρωπίνῃ{ἀνθρώπινος|adjective-dative-feminine-singular|human} ἐφεῖται{ἐφίημι|verb-perfect-middle-passive-indicative-third-person-singular|has been allowed} φύσει,{φύσις|noun-dative-feminine-singular|nature} ἑαυτῷ τὸν διὰ τοῦ Εὐαγγελίου προσιόντα{πρόσειμι|participle-present-active-accusative-masculine-singular|coming to} πάντα σκοπὸς{σκοπός|noun-nominative-masculine-singular|aim} ὁμοιοῦν·{ὁμοιόω|infinitive-present-active|to make like}",
+   "english": "so the teacher who truly is good beyond all, Jesus Christ, <span class=\"supplied\">has</span> the aim of making like himself, as far as has been allowed to human nature, everyone who comes to <span class=\"supplied\">him</span> through the Gospel;",
+   "reasoning": "The apodosis to 014, built in the same way: σκοπὸς with a dative and an infinitive.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'præceptori Christo Jesu, qui revera summe bonus est, constitutum scilicet est ... unumquemque per Evangelium ad se accedentem sibi ipsi conformare'."
+    ],
+    [
+     "textual",
+     "The plate prints ὄντες, a misprint for ὄντως (n354 flags, word 130, where the second OCR has ὄντως), and Χριστοῦ, where the dative Χριστῷ is required by διδασκάλῳ."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:700B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οὕτω δ᾽ ἐξομοιωθέντας,{ἐξομοιόω|participle-aorist-passive-accusative-masculine-plural|having been made fully like} τέκνα{τέκνον|noun-accusative-neuter-plural|children} τῷ ἐκείνου ἀναδεῖξαι{ἀναδείκνυμι|infinitive-aorist-active|to present, show forth} Πατρί·{πατήρ|noun-dative-masculine-singular|Father}",
+   "english": "and, when they have thus been made fully like <span class=\"supplied\">him</span>, to present <span class=\"supplied\">them</span> as children to his Father;",
+   "reasoning": "The infinitive depends on σκοπὸς in 015. The number passes from the singular of 015 to the plural.",
+   "notes": [
+    [
+     "scripture",
+     "Behold I and the children which God hath given me: Hebrews 2:13."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:700B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "κληρονόμους{κληρονόμος|noun-accusative-masculine-plural|heirs} μὲν Θεοῦ, συγκληρονόμους{συγκληρονόμος|noun-accusative-masculine-plural|joint-heirs} δὲ διὰ τῆς κατὰ χάριν υἱοθεσίας{υἱοθεσία|noun-genitive-feminine-singular|adoption} καταστῆσαι{καθίστημι|infinitive-aorist-active|to establish, make} αὐτοῦ τοῦ μονογενοῦς{μονογενής|adjective-genitive-masculine-singular|only-begotten} καὶ πρωτοτόκου{πρωτότοκος|adjective-genitive-masculine-singular|firstborn} Ἰησοῦ Χριστοῦ.",
+   "english": "to make <span class=\"supplied\">them</span> heirs of God, and through the adoption that is according to grace joint-heirs of the only-begotten and firstborn Jesus Christ himself.",
+   "reasoning": "The last infinitive depending on σκοπὸς (015), and the end of the period begun in 014.",
+   "notes": [
+    [
+     "scripture",
+     "Heirs of God, and joint-heirs with Christ: Romans 8:17. Adoption: Romans 8:15 and Ephesians 1:5. The firstborn among many brethren: Romans 8:29; the only-begotten: John 1:18."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:700B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ἔνθεν{ἔνθεν|adverb|hence} τοι{τοι|particle|then} καὶ πρὸς τὸν οὕτω μέγαν καὶ ὑπερφυᾶ{ὑπερφυής|adjective-accusative-masculine-singular|marvellous} τοῦ Εὐαγγελίου σκοπὸν,{σκοπός|noun-accusative-masculine-singular|aim} καὶ πρὸς τὸ τῆς τηλικαύτης{τηλικοῦτος|pronoun-genitive-feminine-singular|so great} υἱοθεσίας{υἱοθεσία|noun-genitive-feminine-singular|adoption} ἀποσκοποῦντας{ἀποσκοπέω|participle-present-active-accusative-masculine-plural|looking to} γέρας,{γέρας|noun-accusative-neuter-singular|prize of honour} καὶ τὰς καθ᾽ ἕκαστον{ἕκαστος|adjective-accusative-neuter-singular|each [καθ᾽ ἕκαστον: one by one]} ἐντολὰς ἐνάγειν{ἐνάγω|infinitive-present-active|to bring forward} καὶ θεωρεῖν{θεωρέω|infinitive-present-active|to consider} δεῖ·{δεῖ|verb-present-active-indicative-third-person-singular|it is necessary}",
+   "english": "Hence, then, it is necessary for <span class=\"supplied\">us</span>, looking to the aim of the Gospel, so great and marvellous, and to the prize of so great an adoption, to bring forward and consider the commandments also one by one;",
+   "reasoning": "018-023 form one period; the main verb is δεῖ here, and 019-023 explain it with ὡς. The accusative participle agrees with the understood subject of the infinitives. Confidence probable: ἐνάγειν is taken as 'bring forward', to the mind, as Lang takes it; the verb elsewhere means 'lead on' (001).",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'unumquodque seorsim præceptum ejus ad animum adducere, et penitius perspicere debemus'."
+    ]
+   ]
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:700B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὡς αἱ μὲν αὐτῶν τὸ λογιστικὸν{λογιστικός|adjective-accusative-neuter-singular|reasoning [τὸ λογιστικὸν: the reasoning part]} ῥυθμίζουσαι{ῥυθμίζω|participle-present-active-nominative-feminine-plural|bringing into order} καὶ ἀνακαθαίρουσαι,{ἀνακαθαίρω|participle-present-active-nominative-feminine-plural|cleansing} μακράν{μακράν|adverb|far off} που{που|particle|I suppose; somewhere} διωθοῦσι{διωθέω|verb-present-active-indicative-third-person-plural|thrust away} πᾶσαν ἄγνοιαν{ἄγνοια|noun-accusative-feminine-singular|ignorance} καὶ ἀφροσύνην·{ἀφροσύνη|noun-accusative-feminine-singular|folly}",
+   "english": "since some of them, bringing the reasoning part into order and cleansing it, thrust far away all ignorance and folly;",
+   "reasoning": "ὡς gives the reason for 018. αἱ μὲν is answered by αἱ δὲ in 022 and 026 and ἄλλαι δὲ in 024.",
+   "notes": [
+    [
+     "source",
+     "The commandments are sorted by the three parts of the soul in Plato, Republic 4 (439d-441a): the reasoning part here, the spirited part in 022, and the appetitive part in 024."
+    ],
+    [
+     "textual",
+     "The plate sets ῥυθμίζουσαι with a grave on its first syllable, and the breathing and accent of ἄγνοιαν run together; the attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:700B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ὅσον τῆς ματαιότητος{ματαιότης|noun-genitive-feminine-singular|vanity} ἐν λογισμοῖς{λογισμός|noun-dative-masculine-plural|thoughts} ἀποσοβοῦσι{ἀποσοβέω|verb-present-active-indicative-third-person-plural|scare off} καὶ ἀπελαύνουσι·{ἀπελαύνω|verb-present-active-indicative-third-person-plural|drive out}",
+   "english": "and whatever <span class=\"supplied\">there is</span> of vanity in the thoughts they scare off and drive out;",
+   "reasoning": "ὅσον with a partitive genitive, the verb 'to be' understood, is the object of both verbs.",
+   "notes": [
+    [
+     "scripture",
+     "The vanity of thoughts: Psalm 93:11 (94:11); 1 Corinthians 3:20."
+    ]
+   ]
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:700C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "θεοφιλῆ{θεοφιλής|adjective-accusative-feminine-singular|dear to God} δὲ γνῶσιν{γνῶσις|noun-accusative-feminine-singular|knowledge} καὶ φρόνησιν{φρόνησις|noun-accusative-feminine-singular|prudence} εὔλογον{εὔλογος|adjective-accusative-feminine-singular|reasonable} ἀντεισάγουσιν·{ἀντεισάγω|verb-present-active-indicative-third-person-plural|bring in instead}",
+   "english": "and they bring in instead a knowledge dear to God and a reasonable prudence;",
+   "reasoning": "Knowledge and prudence replace the ignorance and folly of 019. The subject is still αἱ μὲν.",
+   "notes": [
+    [
+     "latin",
+     "Lang gives θεοφιλῆ two senses: 'cognitionem Dei amantem Deoque gratam'."
+    ]
+   ]
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:700C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "αἱ δὲ τῶν ἐντολῶν{ἐντολή|noun-genitive-feminine-plural|commandments} τὸ θυμοειδὲς{θυμοειδής|adjective-accusative-neuter-singular|spirited [τὸ θυμοειδὲς: the spirited part]} τάττουσι,{τάσσω|verb-present-active-indicative-third-person-plural|set in order} καὶ ἀτακτοῦν{ἀτακτέω|participle-present-active-accusative-neuter-singular|being disorderly} ἀνασειράζουσι{ἀνασειράζω|verb-present-active-indicative-third-person-plural|rein back} θυμόν{θυμός|noun-accusative-masculine-singular|wrath} τε πᾶσαν κραυγήν{κραυγή|noun-accusative-feminine-singular|clamour} τε καὶ βλασφημίαν{βλασφημία|noun-accusative-feminine-singular|blasphemy} ἐξαίρουσι,{ἐξαίρω|verb-present-active-indicative-third-person-plural|take away} μειοῦσαι{μειόω|participle-present-active-nominative-feminine-plural|lessening} ἢ ἀναιροῦσαι·{ἀναιρέω|participle-present-active-nominative-feminine-plural|destroying}",
+   "english": "and others of the commandments set the spirited part in order, and rein <span class=\"supplied\">it</span> back when it is disorderly, and take away wrath and all clamour and blasphemy, lessening or destroying <span class=\"supplied\">them</span>;",
+   "reasoning": "The spirited part, the second of the soul's three parts (019). A stop is understood after ἀνασειράζουσι, whose object is the spirited part; θυμόν and the rest are objects of ἐξαίρουσι.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'incompositos enim, inobedientes et rebelles, quasi catenis constringunt'."
+    ],
+    [
+     "scripture",
+     "Wrath, clamour and blasphemy put away: Ephesians 4:31."
+    ]
+   ]
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:700C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "πραότητα{πραότης|noun-accusative-feminine-singular|meekness} δὲ πᾶσαν καὶ ἐπιείκειαν{ἐπιείκεια|noun-accusative-feminine-singular|gentleness} ἐν ἀνδρίᾳ{ἀνδρεία|noun-dative-feminine-singular|manliness} ψυχῆς κατορθοῦσιν.{κατορθόω|verb-present-active-indicative-third-person-plural|accomplish aright}",
+   "english": "and all meekness and gentleness, in manliness of soul, they accomplish aright.",
+   "reasoning": "The end of the period begun in 018. Manliness is the virtue proper to the spirited part, so that the meekness is not weakness.",
+   "notes": [
+    [
+     "scripture",
+     "The meekness and gentleness of Christ: 2 Corinthians 10:1."
+    ]
+   ]
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:700C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἄλλαι δὲ ἀκριβῶς{ἀκριβῶς|adverb|strictly} τηρούμεναι,{τηρέω|participle-present-middle-passive-nominative-feminine-plural|being kept} τὸ ἐπιθυμητικὸν{ἐπιθυμητικός|adjective-accusative-neuter-singular|appetitive [τὸ ἐπιθυμητικὸν: the appetitive part]} καθιστῶσι,{καθίστημι|verb-present-active-indicative-third-person-plural|settle} πορνείαν{πορνεία|noun-accusative-feminine-singular|fornication} καὶ πᾶσαν ἄλλην ἀκαθαρσίαν,{ἀκαθαρσία|noun-accusative-feminine-singular|uncleanness} καὶ σύμπαν{σύμπας|adjective-accusative-neuter-singular|all together} ἁπλῶς{ἁπλῶς|adverb|simply} εἰπεῖν{εἶπον|infinitive-aorist-active|to speak [absolute]} πάθος{πάθος|noun-accusative-neuter-singular|passion} καρδίας μαραίνουσαι{μαραίνω|participle-present-active-nominative-feminine-plural|withering} καὶ ἐξαφανίζουσαι·{ἐξαφανίζω|participle-present-active-nominative-feminine-plural|making to vanish}",
+   "english": "And others, strictly kept, settle the appetitive part, withering and making to vanish fornication and every other uncleanness and, to speak simply, every passion of the heart;",
+   "reasoning": "024-026 form one period; its verbs are καθιστῶσι here, εἰσοικίζουσιν in 025, and παιδαγωγοῦσι and ῥυθμίζουσι in 026. The appetitive part is the third of the soul (019).",
+   "notes": [
+    [
+     "scripture",
+     "Fornication and all uncleanness: Ephesians 5:3; Colossians 3:5."
+    ],
+    [
+     "textual",
+     "The first letter of ἁπλῶς is blotted on the plate; the attested form is given (n354 flags, word 280)."
+    ]
+   ]
+  },
+  {
+   "number": "025",
+   "patrologia_graeca": "145:700C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἁγνείαν{ἁγνεία|noun-accusative-feminine-singular|chastity} δὲ καὶ σωφροσύνην{σωφροσύνη|noun-accusative-feminine-singular|temperance} καὶ ἀπάθειαν,{ἀπάθεια|noun-accusative-feminine-singular|dispassion} καὶ οἱονεὶ{οἱονεί|adverb|as it were} παντὸς μολυσμοῦ{μολυσμός|noun-genitive-masculine-singular|defilement} σαρκὸς καὶ πνεύματος καθαρότητα{καθαρότης|noun-accusative-feminine-singular|purity} καὶ σεμνότητα{σεμνότης|noun-accusative-feminine-singular|gravity} εἰσοικίζουσιν·{εἰσοικίζω|verb-present-active-indicative-third-person-plural|bring in to dwell}",
+   "english": "and they bring in to dwell there chastity and temperance and dispassion and, as it were, purity from every defilement of flesh and spirit, and gravity;",
+   "reasoning": "The virtues that replace the vices of 024. The genitive μολυσμοῦ is one of separation with καθαρότητα.",
+   "notes": [
+    [
+     "lexical",
+     "ἀπάθεια, dispassion, is the ascetic term for freedom from the disordered passions, not want of feeling."
+    ],
+    [
+     "scripture",
+     "From all filthiness of the flesh and spirit: 2 Corinthians 7:1 (ἀπὸ παντὸς μολυσμοῦ σαρκὸς καὶ πνεύματος)."
+    ],
+    [
+     "textual",
+     "The plate sets ἁγνείαν with a smooth breathing, and the first syllable of σεμνότητα is blotted; the attested forms are given (n354 flags, words 287 and 302)."
+    ]
+   ]
+  },
+  {
+   "number": "026",
+   "patrologia_graeca": "145:700C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "αἱ δὲ ἄλλην αἴσθησιν{αἴσθησις|noun-accusative-feminine-singular|sense} παιδαγωγοῦσι,{παιδαγωγέω|verb-present-active-indicative-third-person-plural|train} καὶ τὴν γλῶσσαν{γλῶσσα|noun-accusative-feminine-singular|tongue} ῥυθμίζουσι.{ῥυθμίζω|verb-present-active-indicative-third-person-plural|bring into order}",
+   "english": "and others train another sense, and bring the tongue into order.",
+   "reasoning": "After the three parts of the soul, the senses and speech. The end of the period begun in 024.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'Omnia denique, aliud alium sensum, pædagogorum more, erudiunt atque instruunt, et linguam recte formant atque frenant'."
+    ],
+    [
+     "scripture",
+     "The bridling of the tongue: James 1:26 and 3:2-8."
+    ]
+   ]
+  },
+  {
+   "number": "027",
+   "patrologia_graeca": "145:700C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Πᾶσαι{πᾶς|adjective-nominative-feminine-plural|all} δ᾽ οὖν καλῶς{καλῶς|adverb|well} τῷ πνεύματι ἐνεργούμεναι{ἐνεργέω|participle-present-middle-passive-nominative-feminine-plural|being worked} εἴτουν{εἴτουν|conjunction|or rather} κατορθούμεναι{κατορθόω|participle-present-middle-passive-nominative-feminine-plural|being accomplished aright} μετὰ διακρίσεις,{διάκρισις|noun-genitive-feminine-singular|discernment [for διακρίσεως]} πρακτικοὺς{πρακτικός|adjective-accusative-masculine-plural|active} τοὺς αὐτῶν ποιητὰς{ποιητής|noun-accusative-masculine-plural|doers} ἐνεργοῦσιν·{ἐνεργέω|verb-present-active-indicative-third-person-plural|work, make}",
+   "english": "All of them, then, being well worked by the spirit, or rather accomplished aright with discernment, make their doers men of action;",
+   "reasoning": "027-032 form one period; its verbs are ἐνεργοῦσιν here and παρασκευάζουσι in 029, on which the infinitives of 029-030 depend, and 031 adds the result. πρακτικοὺς is predicate.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'per spiritum efficaciam suam consecuta, riteque et cum judicio in animo concepta ... vividos exsecutores eorum efficiunt'."
+    ],
+    [
+     "scripture",
+     "Doers of the word: James 1:22; the doers of the law: Romans 2:13."
+    ],
+    [
+     "textual",
+     "The plate prints διακρίσεις, a misprint for διακρίσεως, the genitive that μετὰ requires here (n354 flags, word 323)."
+    ]
+   ]
+  },
+  {
+   "number": "028",
+   "patrologia_graeca": "145:700D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἀγαθούς{ἀγαθός|adjective-accusative-masculine-plural|good} τε καὶ δικαίους,{δίκαιος|adjective-accusative-masculine-plural|just} χρηστούς{χρηστός|adjective-accusative-masculine-plural|kind} τε ἅμα{ἅμα|adverb|at the same time} καὶ ἐπιεικεῖς,{ἐπιεικής|adjective-accusative-masculine-plural|gentle} ἐλεήμονάς{ἐλεήμων|adjective-accusative-masculine-plural|merciful} τε καὶ φιλοθέους·{φιλόθεος|adjective-accusative-masculine-plural|loving God}",
+   "english": "both good and just, kind and at the same time gentle, merciful and loving God;",
+   "reasoning": "Further predicates of τοὺς αὐτῶν ποιητὰς (027).",
+   "notes": []
+  },
+  {
+   "number": "029",
+   "patrologia_graeca": "145:700D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ συνόλως{συνόλως|adverb|altogether [συνόλως εἰπεῖν: to say all in one]} εἰπεῖν,{εἶπον|infinitive-aorist-active|to speak [absolute]} πᾶσαν ἀδικίαν{ἀδικία|noun-accusative-feminine-singular|injustice} καὶ παρανομίαν{παρανομία|noun-accusative-feminine-singular|lawlessness} εἰς τέλος{τέλος|noun-accusative-neuter-singular|end [εἰς τέλος: utterly]} ἐκ καρδίας ἀποστρέφεσθαι{ἀποστρέφω|infinitive-present-middle|to turn away from [with the accusative]} παρασκευάζουσι·{παρασκευάζω|verb-present-active-indicative-third-person-plural|prepare}",
+   "english": "and, to say all in one, they prepare <span class=\"supplied\">them</span> to turn utterly, from the heart, from all injustice and lawlessness;",
+   "reasoning": "The absolute infinitive sums up the list of 028. The understood object of παρασκευάζουσι is the doers of the commandments.",
+   "notes": []
+  },
+  {
+   "number": "030",
+   "patrologia_graeca": "145:700D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "δικαιοσύνην{δικαιοσύνη|noun-accusative-feminine-singular|righteousness} δὲ πᾶσαν καὶ ἀρετὴν{ἀρετή|noun-accusative-feminine-singular|virtue} κατὰ τὸ ἀναλογοῦν{ἀναλογέω|participle-present-active-accusative-neuter-singular|proportionate [τὸ ἀναλογοῦν: the measure]} τῆς πρὸς τὸν διδάσκαλον ὁμοιώσεως{ὁμοίωσις|noun-genitive-feminine-singular|likeness} ἐξασκεῖν·{ἐξασκέω|infinitive-present-active|to practise fully}",
+   "english": "and to practise fully all righteousness and virtue, according to the measure of the likeness to the teacher;",
+   "reasoning": "The second infinitive depending on παρασκευάζουσι (029).",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'juxta proportionem conformationis et similitudinis ad doctorem ipsum, exercere et meditari docent'."
+    ],
+    [
+     "textual",
+     "The second syllable of ἐξασκεῖν is blotted at the end of the line, and τὸν before διδάσκαλον has no accent; the attested forms are given (n354 flags, word 368, where the second OCR has ἐξασκεῖν)."
+    ]
+   ]
+  },
+  {
+   "number": "031",
+   "patrologia_graeca": "145:700D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὡς ἐντεῦθεν{ἐντεῦθεν|adverb|from this} καὶ εἰς διάθεσιν{διάθεσις|noun-accusative-feminine-singular|disposition} καρδίας εἴτουν{εἴτουν|conjunction|or rather} ἕξιν{ἕξις|noun-accusative-feminine-singular|settled habit} τἀγαθοῦ{ἀγαθός|adjective-genitive-neuter-singular|the good [τοῦ ἀγαθοῦ]} πεφθακότας,{φθάνω|participle-perfect-active-accusative-masculine-plural|having arrived at} καὶ ὡς ἐνόν{ἔνειμι|participle-present-active-accusative-neuter-singular|being possible [ὡς ἐνόν γε: as far as may be]} γε διατηροῦντας,{διατηρέω|participle-present-active-accusative-masculine-plural|keeping throughout} μηκέθ᾽{μηκέτι|adverb|no longer} ἁμαρτάνειν{ἁμαρτάνω|infinitive-present-active|to sin} δύνασθαι{δύναμαι|infinitive-present-middle|to be able} κατηρτισμένους{καταρτίζω|participle-perfect-middle-passive-accusative-masculine-plural|made ready} εἰς τελειότητα,{τελειότης|noun-accusative-feminine-singular|perfection} ὡς ἀνθρώπῳ δύναμις{δύναμις|noun-nominative-feminine-singular|power} πάρεστιν·{πάρειμι|verb-present-active-indicative-third-person-singular|is present}",
+   "english": "so that from this, having arrived even at a disposition of heart, or rather a settled habit, of the good, and keeping <span class=\"supplied\">it</span> throughout as far as may be, they are no longer able to sin, being made ready for perfection, as <span class=\"supplied\">far as</span> power is present to man;",
+   "reasoning": "ὡς with the infinitive δύνασθαι gives the result of 029-030; the accusative participles agree with its understood subject. The second and third ὡς limit what is said.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'non amplius peccare possint: quippe ad perfectionem, quam vis humana capit, compositi atque deducti'."
+    ],
+    [
+     "scripture",
+     "He cannot sin, because he is born of God: 1 John 3:9."
+    ]
+   ]
+  },
+  {
+   "number": "032",
+   "patrologia_graeca": "145:700D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὥσπερ{ὥσπερ|adverb|as} ὁ τῶν καλλίστων{καλός|adjective-genitive-neuter-plural|best things [superlative]} αὐτοῖς ἡγεμὼν{ἡγεμών|noun-nominative-masculine-singular|leader} καὶ διδάσκαλος.",
+   "english": "as <span class=\"supplied\">is</span> he who is their leader in the best things and <span class=\"supplied\">their</span> teacher.",
+   "reasoning": "A comparison completing 031, with the verb understood: they become as their teacher is. The end of the period begun in 027.",
+   "notes": [
+    [
+     "scripture",
+     "Be ye therefore perfect, even as your Father: Matthew 5:48; it is enough for the disciple that he be as his master: Matthew 10:25."
+    ]
+   ]
+  },
+  {
+   "number": "033",
+   "patrologia_graeca": "145:700D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Οὕτω δὲ τελειωθεῖσι{τελειόω|participle-aorist-passive-dative-masculine-plural|having been perfected} διὰ τῆς τῶν ἐντολῶν{ἐντολή|noun-genitive-feminine-plural|commandments} πρακτικῆς{πρακτικός|adjective-genitive-feminine-singular|active, practical} γνώσεως,{γνῶσις|noun-genitive-feminine-singular|knowledge} ἐξ ἑτοίμου{ἕτοιμος|adjective-genitive-neuter-singular|ready [ἐξ ἑτοίμου: readily at hand]} εἶναι αὐτοῖς διὰ τῆς πρακτικῆς{πρακτικός|adjective-genitive-feminine-singular|active [ἡ πρακτική: the active life]} καὶ τὴν τῆς θεωρίας{θεωρία|noun-genitive-feminine-singular|contemplation} ἐπίβασιν.{ἐπίβασις|noun-accusative-feminine-singular|stepping up to}",
+   "english": "And for those who have been thus perfected through the active knowledge of the commandments, the step up to contemplation also <span class=\"supplied\">is</span> readily at hand, through the active life.",
+   "reasoning": "The clause has the infinitive εἶναι with an accusative subject and no finite verb. Confidence probable: it is taken as carrying on the result construction of 031, and is put as a statement in English, as Lang puts it; a verb such as 'they say' could be understood instead.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'proclivis facilisque fit, per effectricem eam vim, ad contemplatricem sublimitatem transitus'."
+    ],
+    [
+     "lexical",
+     "ἡ πρακτική, with no noun, is the ascetic term for the active life, the keeping of the commandments, by which one passes to contemplation."
+    ],
+    [
+     "textual",
+     "The plate sets ἑτοίμου with a smooth breathing and ἐπίβασιν without its accent; the attested forms are given (n355 flags, words 4 and 14). The sentence passes from plate n354 to n355, and from 700D to 701A, after ἐντολῶν."
+    ]
+   ]
+  },
+  {
+   "number": "034",
+   "patrologia_graeca": "145:701A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ γοῦν{γοῦν|particle|indeed, at any rate} τις φόβῳ{φόβος|noun-dative-masculine-singular|fear} Κυρίου τὰς ἐντολάς ἐστι κατορθῶν,{κατορθόω|participle-present-active-nominative-masculine-singular|accomplishing aright [with ἐστι]} καὶ ἅμα{ἅμα|adverb|at the same time} τῆς θείας{θεῖος|adjective-genitive-feminine-singular|divine} γλυκύτητος{γλυκύτης|noun-genitive-feminine-singular|sweetness} καὶ ἀγάπης{ἀγάπη|noun-genitive-feminine-singular|love} καταξιοῦται·{καταξιόω|verb-present-middle-passive-indicative-third-person-singular|is counted worthy}",
+   "english": "And indeed one is accomplishing the commandments aright in the fear of the Lord, and at the same time is counted worthy of the divine sweetness and love;",
+   "reasoning": "034-037 form one period of statements joined by raised points. Two clauses set side by side have the force of a condition: no sooner does one keep the commandments than he is counted worthy.",
+   "notes": [
+    [
+     "latin",
+     "Lang makes it a condition: 'Si quis enim præcepta recte exsequendo, per timorem Domini, implet, eum ille simul divina dulcedine et charitate dignatur'."
+    ],
+    [
+     "scripture",
+     "He that hath my commandments, and keepeth them ... I will love him, and will manifest myself to him: John 14:21."
+    ]
+   ]
+  },
+  {
+   "number": "035",
+   "patrologia_graeca": "145:701A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ὥσπερ{ὥσπερ|adverb|as it were} τι ἔπαθλον{ἔπαθλον|noun-accusative-neuter-singular|prize} ταύτης κατ᾽ ἀναλογίαν{ἀναλογία|noun-accusative-feminine-singular|proportion} τῆς προκοπῆς,{προκοπή|noun-genitive-feminine-singular|progress} τῶν θείων{θεῖος|adjective-genitive-neuter-plural|divine} μυστηρίων{μυστήριον|noun-genitive-neuter-plural|mysteries} καρποῦται{καρπόω|verb-present-middle-indicative-third-person-singular|reaps} τὴν ἀποκάλυψιν·{ἀποκάλυψις|noun-accusative-feminine-singular|revelation}",
+   "english": "and as a kind of prize of this <span class=\"supplied\">life</span>, in proportion to his progress, he reaps the revelation of the divine mysteries;",
+   "reasoning": "ταύτης is referred to the active life (ἡ πρακτική, 033), as Lang refers it; the nearest feminine noun is ἀγάπης, 'love', but the prize is of labour done.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'effectricis operum virtutis, tanquam præmium, juxta profectus proportionem, revelationis divinorum mysteriorum percipit fructus'."
+    ]
+   ]
+  },
+  {
+   "number": "036",
+   "patrologia_graeca": "145:701A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ὧν οὐδὲ ἀκούειν{ἀκούω|infinitive-present-active|to hear} οἷός{οἷος|pronoun-nominative-masculine-singular|such as [οἷός τέ ἐστιν: he is able]} τέ{τε|particle|and [with οἷός: able]} ἐστιν, ἄπρακτος{ἄπρακτος|adjective-nominative-masculine-singular|without action} ὢν,{εἰμί|participle-present-active-nominative-masculine-singular|being} διὰ τῆς πράξεως{πρᾶξις|noun-genitive-feminine-singular|action} ἥκων,{ἥκω|participle-present-active-nominative-masculine-singular|having come} σαφῶς{σαφῶς|adverb|clearly} καταθρεῖ·{καταθρέω|verb-present-active-indicative-third-person-singular|looks into}",
+   "english": "and what he is not even able to hear of while he is without action, having come by way of action he clearly looks into;",
+   "reasoning": "The relative clause, with its genitive governed by ἀκούειν, serves as the object of καταθρεῖ.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'eas, per opera aditum sibi faciens, clare et evidenter contemplatur'."
+    ]
+   ]
+  },
+  {
+   "number": "037",
+   "patrologia_graeca": "145:701A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὧν τε οὐ συνίησιν{συνίημι|verb-present-active-indicative-third-person-singular|understands} ἑρμηνευομένων,{ἑρμηνεύω|participle-present-middle-passive-genitive-neuter-plural|being interpreted} πόῤῥω{πόρρω|adverb|far from [with the genitive]} πράξεως{πρᾶξις|noun-genitive-feminine-singular|action} ὢν,{εἰμί|participle-present-active-nominative-masculine-singular|being} αὐτὸς ἑρμηνεὺς{ἑρμηνεύς|noun-nominative-masculine-singular|interpreter} καθίσταται{καθίστημι|verb-present-middle-indicative-third-person-singular|becomes} ἄριστος,{ἀγαθός|adjective-nominative-masculine-singular|best [superlative]} τὴν πρακτικὴν{πρακτικός|adjective-accusative-feminine-singular|active [ἡ πρακτική: the active life]} μετιών.{μέτειμι|participle-present-active-nominative-masculine-singular|pursuing}",
+   "english": "and of what he does not understand when it is interpreted, while he is far from action, he himself becomes the best interpreter, pursuing the active life.",
+   "reasoning": "The same pattern as 036: the relative clause depends on ἑρμηνεὺς. The end of the period begun in 034.",
+   "notes": []
+  },
+  {
+   "number": "038",
+   "patrologia_graeca": "145:701A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καί γ᾽ ἐπήβολος{ἐπήβολος|adjective-nominative-masculine-singular|having gained possession of [with the genitive]} τῶν ἀῤῥήτων{ἄρρητος|adjective-genitive-neuter-plural|unspeakable} τῇ θεωρίᾳ{θεωρία|noun-dative-feminine-singular|contemplation} κομιδῇ{κομιδῇ|adverb|wholly} γίνεται·{γίγνομαι|verb-present-middle-indicative-third-person-singular|becomes}",
+   "english": "And indeed by contemplation he comes wholly to possess the unspeakable things;",
+   "reasoning": "After the active life (037), contemplation. The genitive depends on ἐπήβολος.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'composque fit rerum arcanarum et ineffabilium omnino per contemplationem'."
+    ],
+    [
+     "scripture",
+     "Unspeakable words (ἄρρητα ῥήματα): 2 Corinthians 12:4."
+    ],
+    [
+     "textual",
+     "The plate prints one line twice: «τὴν πρακτικὴν μετιών. Καί γ᾽ ἐπήβολος τῶν ἀῤῥή-» and again «τὴν πρακτικὴν μετιών. Καὶ γ᾽ ἐπήβολος τῶν ἀῤῥή-», after which «των» follows (n355 flags, words 77-87). The line is given once."
+    ]
+   ]
+  },
+  {
+   "number": "039",
+   "patrologia_graeca": "145:701A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τὸ τῶν θείων{θεῖος|adjective-genitive-neuter-plural|divine things} βάθος{βάθος|noun-accusative-neuter-singular|depth} παραβαλὼν,{παραβάλλω|participle-aorist-active-nominative-masculine-singular|having drawn near} ἐρευνᾷ,{ἐρευνάω|verb-present-active-indicative-third-person-singular|searches} καὶ ἀκλύστως{ἀκλύστως|adverb|unbeaten by the waves} τοῖς τῆς σοφίας{σοφία|noun-genitive-feminine-singular|wisdom} βυθοῖς{βυθός|noun-dative-masculine-plural|deeps} ἀνανήχεται.{ἀνανήχομαι|verb-present-middle-indicative-third-person-singular|swims}",
+   "english": "and, having drawn near, he searches the depth of the divine things, and swims, unbeaten by the waves, in the deeps of wisdom.",
+   "reasoning": "βάθος is the object of ἐρευνᾷ, and παραβαλὼν stands without an object. The figure of the sea runs through βάθος, ἀκλύστως, βυθοῖς and ἀνανήχεται.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'ac divinarum scientiarum altitudinem aggressus, eas inquirit, sapientiæque profundo libere atque sine periculo innatat'."
+    ],
+    [
+     "scripture",
+     "The Spirit searcheth all things, yea, the deep things of God: 1 Corinthians 2:10."
+    ],
+    [
+     "textual",
+     "The plate sets ἐρευνᾷ with a second accent on its middle syllable; the attested form is given (n355 flags, word 100)."
+    ]
+   ]
+  },
+  {
+   "number": "040",
+   "patrologia_graeca": "145:701A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Παραβολὰς{παραβολή|noun-accusative-feminine-plural|parables} οὖν ὁ τοιοῦτος{τοιοῦτος|pronoun-nominative-masculine-singular|such a one} καὶ αἰνίγματα{αἴνιγμα|noun-accusative-neuter-plural|riddles} πρὸς οἰκοδομὴν{οἰκοδομή|noun-accusative-feminine-singular|edification} τῶν μαθητευομένων{μαθητεύω|participle-present-middle-passive-genitive-masculine-plural|being made disciples} τῷ ἴσῳ{ἴσος|adjective-dative-neuter-singular|same, equal} πνεύματι προτίθησι·{προτίθημι|verb-present-active-indicative-third-person-singular|sets forth}",
+   "english": "Such a one, then, sets forth parables and riddles in the same spirit, for the edification of those who are being made disciples;",
+   "reasoning": "The disciple perfected in action and contemplation teaches as his master taught. 'The same spirit' is the spirit in which Christ gave the parables. 040-041 form one period.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'parabolas et ænigmata ad ædificationem discentium eodem proponit spiritu'."
+    ]
+   ]
+  },
+  {
+   "number": "041",
+   "patrologia_graeca": "145:701B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ἀναβάσεις{ἀνάβασις|noun-accusative-feminine-plural|ascents} ἐν καρδίᾳ{καρδία|noun-dative-feminine-singular|heart} νοερῶς{νοερῶς|adverb|noetically, in the mind} ἐποικοδομεῖ,{ἐποικοδομέω|verb-present-active-indicative-third-person-singular|builds up} τὰ τῆς Θεοῦ σοφίας{σοφία|noun-genitive-feminine-singular|wisdom} ἄδηλά{ἄδηλος|adjective-accusative-neuter-plural|unseen} τε καὶ κρύφια{κρύφιος|adjective-accusative-neuter-plural|hidden} ἱερῶς{ἱερῶς|adverb|in a sacred manner} τε ἅμα{ἅμα|adverb|at the same time} καὶ μυστικῶς{μυστικῶς|adverb|mystically} θεωρῶν.{θεωρέω|participle-present-active-nominative-masculine-singular|contemplating}",
+   "english": "and in his heart he noetically builds up ascents, contemplating in a manner at once sacred and mystical the unseen and hidden things of the wisdom of God.",
+   "reasoning": "The end of the period begun in 040.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'quasi gradus et ascensus in corde sibi per mentis acumen construit'."
+    ],
+    [
+     "scripture",
+     "Two psalms are woven in: the ascents in the heart, Psalm 83:6 (84:5), and the unseen and hidden things of wisdom, Psalm 50:8 (51:6), τὰ ἄδηλα καὶ τὰ κρύφια τῆς σοφίας σου."
+    ]
+   ]
+  },
+  {
+   "number": "042",
+   "patrologia_graeca": "145:701B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀλλ᾽ ἡ μὲν τῶν εὐαγγελικῶν{εὐαγγελικός|adjective-genitive-feminine-plural|of the Gospel} ἐντολῶν{ἐντολή|noun-genitive-feminine-plural|commandments} καὶ παραβολῶν,{παραβολή|noun-genitive-feminine-plural|parables} ὡς ἐν βραχεῖ{βραχύς|adjective-dative-neuter-singular|brief} φάναι{φημί|infinitive-present-active|to say [absolute]} δύναμις,{δύναμις|noun-nominative-feminine-singular|force, meaning} ἐν τούτοις·",
+   "english": "But the force of the Gospel commandments and parables, to say it in brief, <span class=\"supplied\">is</span> in these things;",
+   "reasoning": "The summing up of the chapter's question (000). μὲν is answered by Ἐπεὶ δ᾽ οὖν in 044. The verb 'to be' is understood.",
+   "notes": [
+    [
+     "textual",
+     "The plate sets Ἀλλ᾽ with a rough breathing; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "043",
+   "patrologia_graeca": "145:701B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "πρακτικούς{πρακτικός|adjective-accusative-masculine-plural|men of action} τε γὰρ καὶ θεωρητικοὺς{θεωρητικός|adjective-accusative-masculine-plural|men of contemplation} καὶ φιλοσόφους{φιλόσοφος|noun-accusative-masculine-plural|philosophers} τῷ ὄντι,{εἰμί|participle-present-active-dative-neuter-singular|being [τῷ ὄντι: in very truth]} καὶ ἀποστολικὸν{ἀποστολικός|adjective-accusative-masculine-singular|apostolic} ἐπανῃρημένους{ἐπαναιρέω|participle-perfect-middle-accusative-masculine-plural|having taken upon themselves} βίον,{βίος|noun-accusative-masculine-singular|life} ἀδελφούς{ἀδελφός|noun-accusative-masculine-plural|brothers} τε καὶ συμμεριστὰς{συμμεριστής|noun-accusative-masculine-plural|fellow-sharers} τοῦ Χριστοῦ τοὺς κατ᾽ ἐκείνας{ἐκεῖνος|pronoun-accusative-feminine-plural|those} ἐντελεῖς,{ἐντελής|adjective-accusative-masculine-plural|complete} ἀποφαίνουσιν.{ἀποφαίνω|verb-present-active-indicative-third-person-plural|show to be}",
+   "english": "for they show those who are complete according to them to be men of action and of contemplation, and philosophers in very truth, and men who have taken upon themselves an apostolic life, and brothers and fellow-sharers of Christ.",
+   "reasoning": "The subject is the commandments and parables of 042. The object is τοὺς κατ᾽ ἐκείνας ἐντελεῖς, and all the accusatives before it are predicates.",
+   "notes": [
+    [
+     "lexical",
+     "Philosophers here in the Christian sense: those who live the ascetic life, the true philosophy."
+    ],
+    [
+     "scripture",
+     "Brothers of Christ: Matthew 12:50; Hebrews 2:11-12. Sharers of Christ: Hebrews 3:14."
+    ],
+    [
+     "textual",
+     "The plate sets ἀδελφούς with a grave before the enclitic; the attested form is given (n355 flags, word 170)."
+    ]
+   ]
+  },
+  {
+   "number": "044",
+   "patrologia_graeca": "145:701B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ἐπεὶ{ἐπεί|conjunction|since} δ᾽ οὖν τῶν ἀμηκάνων{ἀμήχανος|adjective-genitive-neuter-plural|impracticable [for ἀμηχάνων]} ἐστὶ καὶ τῶν μὴ δυνατῶν{δυνατός|adjective-genitive-neuter-plural|possible} τὴν ἀνθρωπίνην{ἀνθρώπινος|adjective-accusative-feminine-singular|human} φύσιν{φύσις|noun-accusative-feminine-singular|nature} οἴκοθεν{οἴκοθεν|adverb|from itself} κινουμένην{κινέω|participle-present-middle-passive-accusative-feminine-singular|being moved} τῇ φυσικῇ{φυσικός|adjective-dative-feminine-singular|natural} ῥώμῃ{ῥώμη|noun-dative-feminine-singular|strength} εἰς τὸ τέλειον{τέλειος|adjective-accusative-neuter-singular|perfect [τὸ τέλειον: the perfection]} τῆς πράξεως{πρᾶξις|noun-genitive-feminine-singular|action} ἐπιβῆναι,{ἐπιβαίνω|infinitive-aorist-active|to step up to} ἢ τῷ ὕψει{ὕψος|noun-dative-neuter-singular|height} τῆς θεωρίας{θεωρία|noun-genitive-feminine-singular|contemplation} ἐπιβαλεῖν,{ἐπιβάλλω|infinitive-aorist-active|to reach to} εἰ μή τις τοῖς τῆς καρδίας μυχοῖς{μυχός|noun-dative-masculine-plural|recesses} τὸν Σωτῆρα{Σωτήρ|noun-accusative-masculine-singular|Saviour} Κύριον ὡς Θεὸν τέλειον{τέλειος|adjective-accusative-masculine-singular|perfect} καὶ ὁμοσθενῆ{ὁμοσθενής|adjective-accusative-masculine-singular|of equal might} τῷ Πατρὶ{πατήρ|noun-dative-masculine-singular|Father} καὶ ἄνθρωπον{ἄνθρωπος|noun-accusative-masculine-singular|man} τέλειον{τέλειος|adjective-accusative-masculine-singular|perfect} οἷά{οἷος|adverb|as [οἷά τινα: as a kind of]} τινα θεμέλιον{θεμέλιος|noun-accusative-masculine-singular|foundation} ἀῤῥαγῆ{ἀρραγής|adjective-accusative-masculine-singular|unbreakable} προβάλλοιτο,{προβάλλω|verb-present-middle-optative-third-person-singular|should lay down} καὶ αὐτῷ ἀρωγῷ{ἀρωγός|noun-dative-masculine-singular|helper} κεχρημένος{χράομαι|participle-perfect-middle-nominative-masculine-singular|using} προσεύχοιτο,{προσεύχομαι|verb-present-middle-optative-third-person-singular|should pray} πρός τε πρᾶξιν{πρᾶξις|noun-accusative-feminine-singular|action} καὶ θεωρίαν{θεωρία|noun-accusative-feminine-singular|contemplation} εὐθυνθείη·{εὐθύνω|verb-aorist-passive-optative-third-person-singular|should be guided}",
+   "english": "Since, then, it is among the things impracticable and not possible for human nature, moved from itself by its natural strength, to step up to the perfection of action or to reach to the height of contemplation, unless one should lay down in the recesses of his heart the Saviour, the Lord, as perfect God and of equal might with the Father, and as perfect man, as a kind of unbreakable foundation, and, using him as helper, should pray, <span class=\"supplied\">and</span> should be guided to both action and contemplation;",
+   "reasoning": "Ἐπεὶ has no main clause; the period runs on into the relative clause of 045, which does the work of one. Confidence probable for that, and for the last clause: εὐθυνθείη is taken as a third optative after εἰ μή, set beside the others without a conjunction; Lang takes it as the content of the prayer, that he may be guided.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'tanquam quoddam firmissimum fundamentum jecerit: atque eo adjutore utens, sedulo oret, ut ei simul et operum effectio, et arcanorum contemplatio ...'."
+    ],
+    [
+     "scripture",
+     "Other foundation can no man lay than that is laid, which is Jesus Christ: 1 Corinthians 3:11. Without me ye can do nothing: John 15:5."
+    ],
+    [
+     "textual",
+     "The plate prints ἀμηκάνων, a misprint for ἀμηχάνων (n355 flags, word 185). The mark after ἐπιβῆναι looks like a period, but a small ἢ follows and the sense runs on; it is given as a comma. The iota subscript of ῥώμῃ does not show; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "045",
+   "patrologia_graeca": "145:701C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὃ δὴ τότε μὲν αὐτὸς δι᾽ ἑαυτοῦ τοῖς ἰδίοις ὁ Κύριος Ἰησοῦς ὑπέφηνε{ὑποφαίνω|verb-aorist-active-indicative-third-person-singular|disclosed} θιασώταις,{θιασώτης|noun-dative-masculine-plural|followers} ἑξῆς{ἑξῆς|adverb|in order, next} δὲ καὶ πάσαις{πᾶς|adjective-dative-feminine-plural|all} ταῖς τῶν ἀνθρώπων γενεαῖς{γενεά|noun-dative-feminine-plural|generations} διὰ τῶν ἱερῶν{ἱερός|adjective-genitive-neuter-plural|sacred} Εὐαγγελίων καὶ διδάσκει{διδάσκω|verb-present-active-indicative-third-person-singular|teaches} καὶ καταγγέλλει,{καταγγέλλω|verb-present-active-indicative-third-person-singular|announces} Θεὸν καὶ ἄνθρωπον{ἄνθρωπος|noun-accusative-masculine-singular|man} εἶναι τέλειον{τέλειος|adjective-accusative-masculine-singular|perfect} ἑαυτὸν ἐμφανῶς{ἐμφανῶς|adverb|manifestly} παριστῶν.{παρίστημι|participle-present-active-nominative-masculine-singular|proving, setting before us}",
+   "english": "this very thing the Lord Jesus himself then disclosed through himself to his own followers, and next in order both teaches and announces <span class=\"supplied\">it</span> to all the generations of men also through the sacred Gospels, manifestly proving himself to be perfect God and man.",
+   "reasoning": "ὃ takes up the need set out in 044: to hold him as perfect God and perfect man. The words lead into chapter 23, which takes the two proofs in turn.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'Deum se et simul hominem perfectum esse clare et diserte astruens'."
+    ],
+    [
+     "textual",
+     "The plate sets ἑξῆς with a smooth breathing; the attested form is given (n355 flags, word 261)."
+    ]
+   ]
+  },
+  {
+   "number": "046",
+   "patrologia_graeca": "145:701C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Τοῦτο χρὴ{χρή|verb-present-active-indicative-third-person-singular|it is needful} καὶ ἡμᾶς πρὸ{πρό|preposition|before [with the genitive]} παντὸς ἐννοοῦντας,{ἐννοέω|participle-present-active-accusative-masculine-plural|having in mind} Θεόν τε καὶ ὑπὸ τῶν τούτου ἐντολῶν{ἐντολή|noun-genitive-feminine-plural|commandments} καταρτιζομένους,{καταρτίζω|participle-present-middle-passive-accusative-masculine-plural|being made ready} ἀνατρέχειν{ἀνατρέχω|infinitive-present-active|to run up} πρὸς τὴν ἔνθεον{ἔνθεος|adjective-accusative-feminine-singular|full of God} ἐκείνην τελείωσιν.{τελείωσις|noun-accusative-feminine-singular|perfection}",
+   "english": "It is needful that we also, having this in mind before everything, <span class=\"supplied\">that he is</span> God, and being made ready by his commandments, should run up to that perfection which is full of God.",
+   "reasoning": "Confidence probable: Θεόν stands alone after ἐννοοῦντας and is taken as explaining τοῦτο. The text is probably defective: Lang's version has 'and the same a perfect man' after it, and τε καὶ leads one to expect the second member, lost before ὑπὸ.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'Deum ipsum et Dominum, eumdemque hominem perfectum profiteri oportet, et per præcepta ejus probe instructos, ad divinam illam contendere et anhelare perfectionem'."
+    ],
+    [
+     "textual",
+     "The plate divides ἐννοοῦν τας across the line without a hyphen; the word is given whole (n355 flags, words 291 and 292)."
+    ]
+   ]
+  }
+ ]
+}

@@ -4,7 +4,7 @@ Covers sentences 000-013, 276 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-20 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+19 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -20,7 +20,6 @@ Covers sentences 000-013, 276 Greek words. This part is written by `tools/update
 | Γρᾶτος | 006 |
 | Ἄνανος | 006 |
 | Ἰσμάηλος | 006 |
-| ἀποφαίνω | 006 |
 | Φαβί | 006 |
 | Ἐλεάζαρος | 008 |
 | Κάμεθος | 009 |
@@ -31,14 +30,12 @@ Covers sentences 000-013, 276 Greek words. This part is written by `tools/update
 
 ## New forms
 
-42 forms of lemmas met in an earlier chapter are met here for the first time.
+41 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | Ἄννα | Ἄννας | 000 |
-| Εἰδέναι | οἶδα | 001 |
 | τελέσαι | τελέω | 001 |
-| Σωτῆρα | Σωτήρ | 001 |
 | λειτουργίας | λειτουργία | 001 |
 | σύμπας | σύμπας | 001 |
 | κατᾶ | κατά | 001 |
@@ -65,6 +62,7 @@ Covers sentences 000-013, 276 Greek words. This part is written by `tools/update
 | ἱστοροῦντι | ἱστορέω | 005 |
 | λέξιν | λέξις | 005 |
 | διεξιόντι | διέξειμι | 005 |
+| ἀποφαίνει | ἀποφαίνω | 006 |
 | μεταστήσας | μεθίστημι | 007 |
 | ἀποδείκνυσιν | ἀποδείκνυμι | 008 |
 | τόνδε | ὅδε | 009 |

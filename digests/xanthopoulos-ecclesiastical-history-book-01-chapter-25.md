@@ -4,7 +4,7 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-56 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+55 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -59,7 +59,6 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | κειρία | 017 |
 | σφίγγω | 017 |
 | ταράσσω | 019 |
-| μελέτη | 019 |
 | χῶρος | 020 |
 | Ἐφραίμ | 020 |
 | αὐλίζομαι | 020 |
@@ -83,6 +82,7 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | κατηξιώθησαν | καταξιόω | 002 |
 | Πέτρος | Πέτρος | 002 |
 | υἱοί | υἱός | 002 |
+| Προσευχομένου | προσεύχομαι | 003 |
 | εἶδος | εἶδος | 003 |
 | πρόσωπον | πρόσωπον | 003 |
 | οἷάπερ | οἷος | 004 |
@@ -96,7 +96,6 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | λογιζόμενοι | λογίζομαι | 007 |
 | νεκρῶν | νεκρός | 008 |
 | ἐθεάσαννο | θεάομαι | 008 |
-| πίστιν | πίστις | 008 |
 | ὁρμώμενον | ὁρμάω | 009 |
 | Μαρίας | Μαρία | 009 |
 | ἐγγίζοντος | ἐγγίζω | 010 |
@@ -104,7 +103,6 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | ἀμύνειν | ἀμύνω | 010 |
 | εἶναί | εἰμί | 011 |
 | διωμιλεῖτο | διομιλέω | 011 |
-| φάναι | φημί | 012 |
 | χαίρειν | χαίρω | 012 |
 | τάφῳ | τάφος | 013 |
 | τεταρταῖος | τεταρταῖος | 013 |
@@ -125,6 +123,7 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | ἵετο | ἵημι | 018 |
 | κτεῖναι | κτείνω | 019 |
 | ποιουμένων | ποιέω | 019 |
+| μελέτην | μελέτη | 019 |
 | καλεῖται | καλέω | 020 |
 | ξένων | ξένος | 021 |
 

@@ -57,7 +57,7 @@ Covers sentences 000-012, 319 Greek words. This part is written by `tools/update
 
 ## New forms
 
-55 forms of lemmas met in an earlier chapter are met here for the first time.
+54 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -77,12 +77,12 @@ Covers sentences 000-012, 319 Greek words. This part is written by `tools/update
 | τελευταῖον | τελευταῖος | 003 |
 | θάνατος | θάνατος | 003 |
 | ταφή | ταφή | 003 |
+| μαθηταῖς | μαθητής | 004 |
 | ἑωρᾶτο | ὁράω | 004 |
 | ἐσεξῆς | ἐφεξῆς | 005 |
 | Εὐτγγελίων | εὐαγγέλιον | 005 |
 | γραφή | γραφή | 005 |
 | ὑποστάσει | ὑπόστασις | 007 |
-| ἀνθρωπίνην | ἀνθρώπινος | 007 |
 | προσελάβετο | προσλαμβάνω | 007 |
 | προσῳκειώσατο | προσοικειόω | 007 |
 | πτιούμενος | ποιέω | 007 |
@@ -114,7 +114,6 @@ Covers sentences 000-012, 319 Greek words. This part is written by `tools/update
 | τάρασιν | τέρας | 012 |
 | ἐξαισίοις | ἐξαίσιος | 012 |
 | στηρίζων | στηρίζω | 012 |
-| Λόγος | Λόγος | 012 |
 | ἐπιστώσατο | πιστόω | 012 |
 
 ## Constructions met

@@ -4,7 +4,7 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-33 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+32 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -35,7 +35,6 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 | ἰσάριθμος | 005 |
 | εἰσαγωγεύς | 006 |
 | εἴσοδος | 006 |
-| πρωτότοκος | 007 |
 | ἀφθαρσία | 007 |
 | καινίζω | 007 |
 | ὑπερουράνιος | 007 |
@@ -77,7 +76,6 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 | φθορᾶς | φθορά | 003 |
 | ἀναλόγῳ | ἀνάλογος | 003 |
 | ᾅδην | ᾅδης | 003 |
-| τῳ | τις | 004 |
 | ἐνεργουμένην | ἐνεργέω | 004 |
 | καταλελύσθαι | καταλύω | 004 |
 | κοσμικῆς | κοσμικός | 005 |
@@ -88,6 +86,7 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 | τικτομένοις | τίκτω | 006 |
 | ἀριθμοῦ | ἀριθμός | 006 |
 | ἐχαρίζετο | χαρίζομαι | 006 |
+| πρωτότοκος | πρωτότοκος | 007 |
 | πλάσματι | πλάσμα | 007 |
 | ἱερώτερον | ἱερός | 007 |
 | εἰσελαύνων | εἰσελαύνω | 007 |

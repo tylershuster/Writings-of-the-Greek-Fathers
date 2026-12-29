@@ -4,7 +4,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-53 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+52 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -33,7 +33,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | νʹ | 012 |
 | ρʹ | 012 |
 | θαυμάσιος | 013 |
-| τηλικοῦτος | 013 |
 | ἅπαξ | 015 |
 | ἀποπειράομαι | 015 |
 | τριττός | 015 |
@@ -104,6 +103,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | μεγέθει | μέγεθος | 011 |
 | ἀριθμῷ | ἀριθμός | 011 |
 | διεπέραινον | διαπεραίνω | 012 |
+| τηλικούτων | τηλικοῦτος | 013 |
 | διεῤῥωγὸς | διαρρήγνυμι | 013 |
 | τἀσφαλὲς | ἀσφαλής | 014 |
 | ἐσχηκότων | ἔχω | 014 |
@@ -132,7 +132,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | συνῆκε | συνίημι | 020 |
 | ἑπόμενον | ἕπομαι | 020 |
 | θεασάμενος | θεάομαι | 020 |
-| μαθητὴν | μαθητής | 020 |
 | ἐθέλοντα | ἐθέλω | 021 |
 | θέλω | θέλω | 021 |
 | ζωῇ | ζωή | 021 |

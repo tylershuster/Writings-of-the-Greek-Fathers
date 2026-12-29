@@ -4,7 +4,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-61 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+60 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -29,7 +29,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | δεῖπνος | 009 |
 | καταδύω | 009 |
 | ἡδέως | 009 |
-| καταγγέλλω | 009 |
 | ἀστράπτω | 010 |
 | κλάω | 011 |
 | διαγινώσκω | 011 |
@@ -72,7 +71,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 
 ## New forms
 
-125 forms of lemmas met in an earlier chapter are met here for the first time.
+122 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -88,12 +87,10 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | συντετμημένου | συντέμνω | 001 |
 | διδόντος | δίδωμι | 001 |
 | παραθεῖναι | παρατίθημι | 002 |
-| τεράτων | τέρας | 004 |
 | εὐηγγελίζετο | εὐαγγελίζω | 004 |
 | θερμοτέραις | θερμός | 005 |
 | ἐκκαιομέναις | ἐκκαίω | 005 |
 | ὀπτάνεται | ὀπτάνομαι | 005 |
-| διδάσκαλον | διδάσκαλος | 006 |
 | ὀλίσθῳ | ὄλισθος | 006 |
 | γλώττης | γλῶσσα | 006 |
 | περιπεσόντι | περιπίπτω | 006 |
@@ -114,6 +111,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | ἀθρόοι | ἀθρόος | 009 |
 | Πέτρον | Πέτρος | 009 |
 | ἐμφάνειαν | ἐμφάνεια | 009 |
+| κατήγγελλον | καταγγέλλω | 009 |
 | ἐξάλλοις | ἔξαλλος | 010 |
 | ἀγγέλους | ἄγγελος | 010 |
 | διεξῄεσαν | διέξειμι | 011 |
@@ -128,7 +126,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | μέσοις | μέσος | 013 |
 | στὰς | ἵστημι | 013 |
 | σύνηθες | συνήθης | 014 |
-| θείαν | θεῖος | 015 |
 | ἀνεὶς | ἀνίημι | 015 |
 | ψηλαφᾷν | ψηλαφάω | 015 |
 | διελύετο | διαλύω | 015 |
@@ -168,7 +165,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | μαθητὰς | μαθητής | 026 |
 | θεστέσιος | θεσπέσιος | 026 |
 | εὐηγγελίσαντο | εὐαγγελίζω | 026 |
-| θεωρίᾳ | θεωρία | 028 |
 | ἐπανήκοντι | ἐπανήκω | 029 |
 | διηγουμένων | διηγέομαι | 029 |
 | χαρᾷ | χαρά | 029 |

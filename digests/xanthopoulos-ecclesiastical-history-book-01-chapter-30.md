@@ -4,7 +4,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-127 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+126 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -67,7 +67,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ἀπάνθρωπος | 019 |
 | ὑλακή | 019 |
 | ἀπόκρισις | 020 |
-| κραυγή | 021 |
 | ἐξακούω | 021 |
 | σταυρόω | 021 |
 | πῇ | 022 |
@@ -138,7 +137,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 
 ## New forms
 
-152 forms of lemmas met in an earlier chapter are met here for the first time.
+150 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -146,7 +145,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | Καϊάφᾳ | Καϊάφας | 001 |
 | κῷ | ὁ | 001 |
 | πονηρῷ | πονηρός | 001 |
-| ἀῤῥήτων | ἄρρητος | 001 |
 | λοιποῖς | λοιπός | 001 |
 | Σωτῆρι | Σωτήρ | 001 |
 | ἀλλότριον | ἀλλότριος | 001 |
@@ -191,13 +189,13 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | χεῖρας | χείρ | 016 |
 | ἄγουσιν | ἄγω | 016 |
 | ἡμέρα | ἡμέρα | 017 |
-| ἡγεμὼν | ἡγεμών | 017 |
 | βάλλοντες | βάλλω | 017 |
 | ὕβρεσιν | ὕβρις | 017 |
 | σιωπῇ | σιωπή | 018 |
 | κατηγορίαν | κατηγορία | 018 |
 | ὁρῶν | ὁράω | 019 |
 | ἠξίου | ἀξιόω | 020 |
+| Κραυγὴ | κραυγή | 021 |
 | διάπεμπομένης | διαπέμπω | 022 |
 | δικαίου | δίκαιος | 022 |
 | οἰκείῳ | οἰκεῖος | 022 |
@@ -277,7 +275,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | χαριζόμενος | χαρίζομαι | 047 |
 | λόγχῃ | λόγχη | 047 |
 | παραδόξως | παράδοξος | 048 |
-| φόβῳ | φόβος | 049 |
 | μόνη | μόνος | 049 |
 | φιλούμανος | φιλέω | 049 |
 | μαθητὴς | μαθητής | 049 |

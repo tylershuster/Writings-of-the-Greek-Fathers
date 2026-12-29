@@ -4,7 +4,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-86 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+84 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -14,7 +14,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | θῆλυς | 003 |
 | ἐλεύθερος | 003 |
 | παραδεκτέος | 005 |
-| εὐαγγελικός | 005 |
 | δευτερεῖα | 005 |
 | χρεία | 006 |
 | Μάγδαλα | 007 |
@@ -41,7 +40,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ἑωθινός | 019 |
 | ἄλγος | 019 |
 | ἀκέομαι | 019 |
-| μακράν | 020 |
 | ὑπερκάθημαι | 020 |
 | ἐκπλήσσω | 020 |
 | ἐγκελεύομαι | 020 |
@@ -109,6 +107,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | εὐθεῖς | εὐθύς | 005 |
 | ἔδοξαν | δοκέω | 005 |
 | πιστοὶ | πιστός | 005 |
+| εὐαγγελικῇ | εὐαγγελικός | 005 |
 | ἐζωγρήθη | ζωγρέω | 005 |
 | φέροντες | φέρω | 005 |
 | γυναῖκες | γυνή | 006 |
@@ -139,7 +138,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | Ταύταις | οὗτος | 013 |
 | πιστὰ | πιστός | 013 |
 | φρονούσαις | φρονέω | 013 |
-| ἄλλαι | ἄλλος | 013 |
 | πλείους | πολύς | 013 |
 | ἐφείποντο | ἐφέπω | 013 |
 | δεξιαὶ | δεξιός | 013 |

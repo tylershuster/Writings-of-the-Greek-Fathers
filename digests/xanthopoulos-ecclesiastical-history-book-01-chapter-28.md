@@ -4,7 +4,7 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-48 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+47 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -29,7 +29,6 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | περιζώννυμι | 007 |
 | λέντιον | 007 |
 | πρόθυμος | 007 |
-| ὕψος | 007 |
 | ταπείνωσις | 007 |
 | παραφαίνω | 007 |
 | παραδηλόω | 007 |
@@ -59,7 +58,7 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 
 ## New forms
 
-78 forms of lemmas met in an earlier chapter are met here for the first time.
+74 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -74,7 +73,6 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | γνωστὸς | γνωστός | 002 |
 | ἱεροῖς | ἱερός | 002 |
 | λογίοις | λόγιον | 002 |
-| παρίστησιν | παρίστημι | 002 |
 | περιοχῇ | περιοχή | 002 |
 | ἐκνήσατο | κτάομαι | 002 |
 | μαθηταὶ | μαθητής | 003 |
@@ -91,7 +89,6 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | νομικοῦ | νομικός | 005 |
 | Πέμπτης | πέμπτος | 005 |
 | γλῶτταν | γλῶσσα | 006 |
-| πιστούμενος | πιστόω | 006 |
 | ἄλογον | ἄλογος | 006 |
 | φαγεῖν | ἐσθίω | 006 |
 | μυστικῷ | μυστικός | 007 |
@@ -108,7 +105,6 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | εἶτ᾽ | εἶτα | 010 |
 | μυστικὴν | μυστικός | 010 |
 | παραδοῦναι | παραδίδωμι | 010 |
-| μυστηρίων | μυστήριον | 010 |
 | ἄρτῳ | ἄρτος | 010 |
 | οἴνῳ | οἶνος | 010 |
 | γεγενημένῳ | γίνομαι | 010 |
@@ -137,7 +133,6 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | κάρῳ | κάρος | 016 |
 | βεβαπτισμένοι | βαπτίζω | 016 |
 | τύχοι | τυγχάνω | 016 |
-| διδάσκαλος | διδάσκαλος | 017 |
 | Πέτρῳ | Πέτρος | 017 |
 | θερμοτέρῳ | θερμός | 017 |
 | κινδύνοις | κίνδυνος | 017 |
