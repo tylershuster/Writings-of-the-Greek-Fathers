@@ -1465,3 +1465,15 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - 001–007 follow the preface to Book 2 of Eusebios, Ecclesiastical History, compared with 1.12.3 also in the text of the Greek Wikisource.
 - Θεοτόκος is 'Theotokos', as in chapters 7, 8 and 33. μυστηπόλος is 'celebrant of the mysteries'; διακονία, of the apostles' office, 'ministry'; παραδίδωμι, of Judas, 'hand over'.
 - Names: added Ἐλαιών (Olivet, as the King James Version at Acts 1:12) and Ἰοῦστος. Identifications extended: Ἰωάννης, Πέτρος, Ἰούδας, Ματθίας.
+
+## 2026-12-29 — n381–n382 (Book 2, chapter 2, sentences 000–036)
+
+- Chapter 2 opens at 753B in the left column of n381, fills it, and ends at 756D in the right column of n382, above the heading of chapter 3. The contents list gave 753–762; the row is corrected. Margin letters: on n381, B beside the number of the chapter, C beside «τὴν Ἰησοῦ θεότητα», D beside «χέειν Θεὸν ἐπὶ πᾶσαν σάρκα»; on n382, A at the first line, B beside «μενοι, ὡς ἄν γε», C beside «εἰ Θεῷ βουλομένῳ», D beside «δεῖν ἔκρινον».
+- There is no page draft of n381 or n382. The Greek was read on enlarged images of the plates, as for chapter 1, and compared word by word with the Open Greek and Latin OCR; every difference was an error of the OCR or a fault of the plate noted in the chapter.
+- The attested form is given where a letter or mark is lost, worn or wrongly set, with a note: ἦν (002), ἔθεον (005), δὲ (008), κοινωνίᾳ and προσευχῇ (012), πάσῃ (013), αἴφνης (016), ἁλλόμενος (021), Ἑλληνιστῶν (034), ἐπιθέσει (035).
+- Stops: the commas after θαύματι (007) and διεβεβαίου (011) are worn to points; the period after διεπράττοντο (026) is missing and is supplied; the raised point after ἐφελκυσάμενον (031) is missing here and is given from the OCR of the other scan, so 031 and 032 are divided there.
+- The chapter retells Acts 2:1 to 6:6 and quotes nothing word for word, so the King James Version is not used; the places are in scripture notes. Where the author departs from Acts the note says so (003, 005, 006, 015).
+- Probable: 007, the dative διομιλίᾳ as the object of the railing, where Lang has the means; 009, τὸν λόγον as the word of the prophet; 022, τούτοις as the apostles.
+- παρουσία is 'presence' at 019, of the apostles, with a lexical note; of Christ it is 'coming'. κοινωνία is 'fellowship' (012), as the King James Version at Acts 2:42; it was 'sharing' at 1.22.014 and 'communion' at 1.27.030. παρρησία is 'boldness', as at 1.27.023. Ἑλληνιστής is 'Grecian', as the King James Version, to keep it apart from Ἕλλην, 'Greek'.
+- `known-word-forms.tsv` has δυναστείᾳ and δυναστείαις under δύναμις. The lemma is δυναστεία, and the word is annotated so at 025; the table is not changed.
+- Names: eight are added. Identifications extended: Πέτρος, Ἰούδας, Στέφανος.
