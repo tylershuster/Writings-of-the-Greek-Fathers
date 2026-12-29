@@ -1,0 +1,303 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 2,
+ "chapter": 12,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 2.12",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 2, Chapter 12",
+ "description": "Patrologia Graeca 145, columns 784C-785B. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n396-n397). This chapter is complete: it holds the chapter heading and all sixteen sentences, 000-015. The chapter runs to roughly 241 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:784C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Μαρτύριον{μαρτύριον|noun-nominative-neuter-singular|martyrdom} Ἰακώβου{Ἰάκωβος|noun-genitive-masculine-singular|James} τοῦ ἀποστόλου, μἱοῦ{υἱός|noun-genitive-masculine-singular|son [for υἱοῦ]} μὲν Ζεβεδαίου,{Ζεβεδαῖος|noun-genitive-masculine-singular|Zebedee} ἀδελφοῦ δὲ Ἰωάννου τοῦ Θεολόγου.{θεολόγος|noun-genitive-masculine-singular|theologian}",
+   "english": "The martyrdom of James the apostle, the son of Zebedee, and the brother of John the Theologian.",
+   "reasoning": "The chapter heading. John the Theologian is the evangelist.",
+   "notes": [
+    [
+     "source",
+     "The chapter follows Eusebios, Ecclesiastical History 2.8.2-2.10.1, with 2.12.1 at the beginning."
+    ],
+    [
+     "textual",
+     "The plate prints μἱοῦ, a misprint for υἱοῦ, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:784D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἑξῆς{ἑξῆς|adverb|next after [with the dative]} δὲ τούτῳ καὶ τὰ κατὰ τὸν μέγαν ἱστορεῖ{ἱστορέω|verb-present-active-indicative-third-person-singular|records} γενέσθαι λιμὸν,{λιμός|noun-accusative-masculine-singular|famine} ὡς καὶ Λουκᾶς{Λουκᾶς|noun-nominative-masculine-singular|Luke} ἐν ταῖς Πράξεσι{Πράξεις|noun-dative-feminine-plural|Acts} τὰ κατὰ τὸν λιμὸν{λιμός|noun-accusative-masculine-singular|famine} καὶ τὴν τῶν ἀποστόλων{ἀπόστολος|noun-genitive-masculine-plural|apostles} διακονίαν{διακονία|noun-accusative-feminine-singular|ministry} εἰπὼν,{λέγω|participle-aorist-active-nominative-masculine-singular|having told} εἶτα{εἶτα|adverb|then} ἐπάγει.{ἐπάγω|verb-present-active-indicative-third-person-singular|adds}",
+   "english": "And next after this he records that the things concerning the great famine also came to be, as Luke also in the Acts, having told of the things concerning the famine and the ministry of the apostles, then adds;",
+   "reasoning": "The subject of ἱστορεῖ is Josephus, from chapter 11. The words of Luke follow, 002-003.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.12.1 and 2.8.2."
+    ],
+    [
+     "scripture",
+     "Acts 11:28-30, the famine and the relief sent by Barnabas and Saul."
+    ],
+    [
+     "textual",
+     "The plate sets a period after ἐπάγει, where the other printing has a raised point."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:784D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Κατ᾽ ἐκεῖνον δὲ τὸν καιρὸν, τὸν ἐπὶ Κλαυδίου{Κλαύδιος|noun-genitive-masculine-singular|Claudius} δηλαδὴ,{δηλαδή|adverb|that is} ἐπέβαλεν{ἐπιβάλλω|verb-aorist-active-indicative-third-person-singular|laid upon} Ἡρώδης{Ἡρώδης|noun-nominative-masculine-singular|Herod} ὁ βασιλεὺς (ὃν δὲ Ἀγρίππαν{Ἀγρίππας|noun-accusative-masculine-singular|Agrippa} Ἰώσηπος{Ἰώσηπος|noun-nominative-masculine-singular|Josephus} λέγει, τοῦτον ὁ Λουκᾶς{Λουκᾶς|noun-nominative-masculine-singular|Luke} Ἡρώδην{Ἡρώδης|noun-accusative-masculine-singular|Herod} καλεῖ·{καλέω|verb-present-active-indicative-third-person-singular|calls} ἴσως{ἴσως|adverb|perhaps} διώνυμος{διώνυμος|adjective-nominative-masculine-singular|of two names} ἦν)·{εἰμί|verb-imperfect-active-indicative-third-person-singular|was} ἐπέβαλε{ἐπιβάλλω|verb-aorist-active-indicative-third-person-singular|laid upon} τὰς χεῖρας κακῶσαι{κακόω|infinitive-aorist-active|to do evil to} τινὰς τῶν ἀπὸ τῆς Ἐκκλησίας.{ἐκκλησία|noun-genitive-feminine-singular|Church}",
+   "english": "<q class=\"scripture\" data-reference=\"Acts 12:1\">Now about that time</q>, that is, the time under Claudius, <q class=\"scripture\" data-reference=\"Acts 12:1\">Herod the king stretched forth</q> (and him whom Josephus calls Agrippa, this man Luke calls Herod; perhaps he was of two names), <q class=\"scripture\" data-reference=\"Acts 12:1\">stretched forth his hands to vex certain of the church.</q>",
+   "reasoning": "The verb ἐπέβαλεν is taken up again after the parenthesis. κακῶσαι is an infinitive of purpose.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 12:1, broken by two remarks of the author; the King James Version is given."
+    ],
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.9.1: «δῆλον δ᾽ ὅτι τὸν ἐπὶ Κλαυδίου». The two names of the king are considered there at 2.10.10."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:784D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀνεῖλε{ἀναιρέω|verb-aorist-active-indicative-third-person-singular|slew} δὲ Ἰάκωβον{Ἰάκωβος|noun-accusative-masculine-singular|James} τὸν ἀδελφὸν Ἰωάννου μαχαίρᾳ.{μάχαιρα|noun-dative-feminine-singular|sword}",
+   "english": "<q class=\"scripture\" data-reference=\"Acts 12:2\">And he killed James the brother of John with the sword.</q>",
+   "reasoning": "μαχαίρᾳ is a dative of means.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 12:2, word for word; the King James Version is given."
+    ],
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.9.1."
+    ],
+    [
+     "textual",
+     "The sentence passes from plate n396 to n397, and from 784D to 785A, before μαχαίρᾳ. The plate opens a quotation mark after it that belongs to the words of Clement, 005."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:785A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ οὗ καὶ Κλήμης{Κλήμης|noun-nominative-masculine-singular|Clement} ὁ στρωματεὺς{στρωματεύς|noun-nominative-masculine-singular|compiler [the byname of Clement]} ἐν τῇ ἑβδόμῃ{ἕβδομος|adjective-dative-feminine-singular|seventh} τῶν Ὑποτυπώσεων{ὑποτύπωσις|noun-genitive-feminine-plural|outlines [the title of a work of Clement]} μνήμης{μνήμη|noun-genitive-feminine-singular|memory} ἄξιον{ἄξιος|adjective-accusative-neuter-singular|worthy} ἱστορεῖ,{ἱστορέω|verb-present-active-indicative-third-person-singular|records} ἐκ τῆς ἄνωθεν{ἄνωθεν|adverb|from of old} παραδόσεως{παράδοσις|noun-genitive-feminine-singular|tradition} εἰληφέναι{λαμβάνω|infinitive-perfect-active|to have received} φάσκων{φάσκω|participle-present-active-nominative-masculine-singular|affirming} αὐτήν·",
+   "english": "About whom Clement the compiler also, in the seventh <span class=\"supplied\">book</span> of the Outlines, records <span class=\"supplied\">a thing</span> worthy of memory, affirming that he has received it from the tradition from of old;",
+   "reasoning": "βίβλῳ is understood with ἑβδόμῃ. αὐτήν, feminine, has nothing before it to agree with but the thought of the ἱστορία, which Eusebios names.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.9.2: «ἱστορίαν μνήμης ἀξίαν ἐν τῇ τῶν Ὑποτυπώσεων ἑβδόμῃ παρατίθεται». The Outlines of Clement of Alexandria are lost."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:785A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὅτιπερ{ὅτιπερ|conjunction|that} ὁ εἰς τὸ μαρτύριον{μαρτύριον|noun-accusative-neuter-singular|martyrdom} ἀγαγὼν{ἄγω|participle-aorist-active-nominative-masculine-singular|having led} αὐτὸν, ἰδὼν{ὁράω|participle-aorist-active-nominative-masculine-singular|having seen} αὐτὸν γενναίῳ{γενναῖος|adjective-dative-neuter-singular|noble} ψυχῆς παραστήματι{παράστημα|noun-dative-neuter-singular|bearing, courage} διαγωνιζόμενον,{διαγωνίζομαι|participle-present-middle-passive-accusative-masculine-singular|contending} Χριστιανὸν{Χριστιανός|noun-accusative-masculine-singular|Christian} καὶ αὐτὸς ἑαυτὸν εἶναι ἀνωμολόγει·{ἀνομολογέω|verb-imperfect-active-indicative-third-person-singular|was confessing}",
+   "english": "that he who led him to the martyrdom, having seen him contending with a noble bearing of soul, was confessing that he himself also was a Christian;",
+   "reasoning": "The words of Clement, brought in by ὅτιπερ.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.9.2: «μαρτυρήσαντα αὐτὸν ἰδὼν κινηθείς, ὡμολόγησεν εἶναι καὶ αὐτὸς ἑαυτὸν Χριστιανόν». Eusebios has the man bring James into the court of judgment, not to the martyrdom."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:785A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ἄμφω{ἄμφω|pronoun-nominative-masculine-dual|both} οὖν, φησὶ, συναπήχθησαν·{συναπάγω|verb-aorist-passive-indicative-third-person-plural|were led away together}",
+   "english": "and so both, he says, were led away together;",
+   "reasoning": "The speaker is Clement.",
+   "notes": [
+    [
+     "source",
+     "Word for word, in another order, from Eusebios, Ecclesiastical History 2.9.3."
+    ],
+    [
+     "textual",
+     "The closing quotation mark of the plate stands here, though the words of Clement go on to 010."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:785A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ κατὰ τὴν ὁδὸν ἠξίωσεν{ἀξιόω|verb-aorist-active-indicative-third-person-singular|asked} αὐτῷ ἀφεθῆναι{ἀφίημι|infinitive-aorist-passive|to be forgiven} ὑπὸ Ἰακώβου.{Ἰάκωβος|noun-genitive-masculine-singular|James}",
+   "english": "and on the way he asked that he be forgiven by James.",
+   "reasoning": "The subject is the man who led James. The passive infinitive is impersonal, with αὐτῷ: that forgiveness be given him.",
+   "notes": [
+    [
+     "source",
+     "Almost word for word from Eusebios, Ecclesiastical History 2.9.3."
+    ],
+    [
+     "latin",
+     "Lang: 'noxam sibi ille a Jacobo remitti rogavit'."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:785A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ δ᾽ ὀλίγον{ὀλίγος|adjective-accusative-neuter-singular|a little [as an adverb]} σκεψάμενος,{σκέπτομαι|participle-aorist-middle-nominative-masculine-singular|having considered} Εἰρήνη{εἰρήνη|noun-nominative-feminine-singular|peace} σοι,{σύ|pronoun-dative-masculine-singular|you} εἶπε·{λέγω|verb-aorist-active-indicative-third-person-singular|said}",
+   "english": "And he, having considered a little, said, Peace <span class=\"supplied\">be</span> to you;",
+   "reasoning": "ὁ δέ marks the change of subject, to James.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Eusebios, Ecclesiastical History 2.9.3."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:785A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ κατεφίλησεν{καταφιλέω|verb-aorist-active-indicative-third-person-singular|kissed} αὐτόν·",
+   "english": "and kissed him;",
+   "reasoning": "The subject is James.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Eusebios, Ecclesiastical History 2.9.3."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:785A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ οὕτως ἀμφότεροι{ἀμφότερος|adjective-nominative-masculine-plural|both} ἐκαρατομήθησαν.{καρατομέω|verb-aorist-passive-indicative-third-person-plural|were beheaded}",
+   "english": "and in this way both were beheaded.",
+   "reasoning": "The end of the words of Clement.",
+   "notes": [
+    [
+     "source",
+     "Almost word for word from Eusebios, Ecclesiastical History 2.9.3."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:785A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰδών{ὁράω|participle-aorist-active-nominative-masculine-singular|having seen} γε μὴν Ἡρώδης,{Ἡρώδης|noun-nominative-masculine-singular|Herod} ὥς φησιν{φημί|verb-present-active-indicative-third-person-singular|says} ἡ θεία{θεῖος|adjective-nominative-feminine-singular|divine} Γραφὴ,{γραφή|noun-nominative-feminine-singular|Scripture} ὡς πρὸς ἡδονῆς{ἡδονή|noun-genitive-feminine-singular|pleasure} ἦν Ἰουδαίοις ἡ τοῦ Ἰακώβου{Ἰάκωβος|noun-genitive-masculine-singular|James} ἀνείρεσις,{ἀναίρεσις|noun-nominative-feminine-singular|slaying [for ἀναίρεσις]} καὶ Πέτρον{Πέτρος|noun-accusative-masculine-singular|Peter} συσχὼν,{συνέχω|participle-aorist-active-nominative-masculine-singular|having seized} ὑπὸ φρουρὰν{φρουρά|noun-accusative-feminine-singular|custody} ἐτίθει,{τίθημι|verb-imperfect-active-indicative-third-person-singular|was putting} ἁλύσει{ἅλυσις|noun-dative-feminine-singular|chain} βαρείᾳ{βαρύς|adjective-dative-feminine-singular|heavy} περιβαλὼν,{περιβάλλω|participle-aorist-active-nominative-masculine-singular|having put round} καὶ τὴν ἐκείνου ἀναίρεσιν{ἀναίρεσις|noun-accusative-feminine-singular|slaying} ἐν μελέτῃ{μελέτη|noun-dative-feminine-singular|design} δὴ εἶχε.",
+   "english": "And Herod, having seen, as the divine Scripture says, that the slaying of James was to the pleasure of the Jews, having seized Peter also, was putting him in custody, having put a heavy chain round him, and indeed had his slaying in design.",
+   "reasoning": "πρὸς ἡδονῆς εἶναι is an idiom: to be to the pleasure of someone.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.9.4."
+    ],
+    [
+     "scripture",
+     "Acts 12:3-6, the taking of Peter; the words are the author’s own."
+    ],
+    [
+     "textual",
+     "The plate prints ἀνείρεσις, a misprint for ἀναίρεσις, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:785A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Κἂν{καί|conjunction|and [καὶ ἄν, by crasis]} ἔπραξε{πράσσω|verb-aorist-active-indicative-third-person-singular|did [with ἄν: would have done]} τὸ ἀνόσιον,{ἀνόσιος|adjective-accusative-neuter-singular|unholy} εἰ μὴ νύκτωρ{νύκτωρ|adverb|by night} ἄγγελος{ἄγγελος|noun-nominative-masculine-singular|angel} ἐπιστὰς,{ἐφίστημι|participle-aorist-active-nominative-masculine-singular|having stood by} τῶν μὲν δεσμῶν{δεσμός|noun-genitive-masculine-plural|bonds} ἀνῆκεν·{ἀνίημι|verb-aorist-active-indicative-third-person-singular|released}",
+   "english": "And he would have done the unholy deed, if an angel, having stood by at night, had not released <span class=\"supplied\">Peter</span> from his bonds;",
+   "reasoning": "A condition contrary to fact in the past, with ἄν in Κἂν. The genitive is of separation.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.9.4: «εἰ μὴ διὰ θείας ἐπιφανείας, ἐπιστάντος αὐτῷ νύκτωρ ἀγγέλου»."
+    ],
+    [
+     "scripture",
+     "Acts 12:7-11."
+    ],
+    [
+     "textual",
+     "The plate sets Κἂν with an acute accent; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:785B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "εἰς δὲ τὴν τοῦ κηρύγματος{κήρυγμα|noun-genitive-neuter-singular|preaching} αὖθις{αὖθις|adverb|again} ὡδοποίει{ὁδοποιέω|verb-imperfect-active-indicative-third-person-singular|was making a way} διακονίαν.{διακονία|noun-accusative-feminine-singular|ministry}",
+   "english": "and was making a way <span class=\"supplied\">for him</span> again to the ministry of the preaching.",
+   "reasoning": "The subject is still the angel. The clause goes on from εἰ μὴ, though the verb is now in the imperfect.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.9.4: «ἐπὶ τὴν τοῦ κηρύγματος ἀφεῖται διακονίαν»."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:785B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ τὰ μὲν τῆς κατὰ Πέτρον{Πέτρος|noun-accusative-masculine-singular|Peter} θείας{θεῖος|adjective-genitive-feminine-singular|divine} οἰκονομίας{οἰκονομία|noun-genitive-feminine-singular|dispensation} ἐν τούτοις·",
+   "english": "And the things of the divine dispensation concerning Peter <span class=\"supplied\">were</span> in this state;",
+   "reasoning": "The verb is understood.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.9.4: «καὶ τὰ μὲν κατὰ Πέτρον οὕτως εἶχεν οἰκονομίας»."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:785B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τὰ δὲ τῆς κατὰ τῶν ἀποστόλων{ἀπόστολος|noun-genitive-masculine-plural|apostles} ἐπιχειρήστως{ἐπιχείρησις|noun-genitive-feminine-singular|attempt [for ἐπιχειρήσεως]} Ἡρώδου{Ἡρώδης|noun-genitive-masculine-singular|Herod} οὐκέτ᾽{οὐκέτι|adverb|no longer} ἐν ἀναβολαῖς{ἀναβολή|noun-dative-feminine-plural|delays} ἦσαν τῇ δίκῃ,{δίκη|noun-dative-feminine-singular|justice} ἀλλ᾽ ἐξ αὐτῆς μετῄει,{μέτειμι|verb-imperfect-active-indicative-third-person-singular|was pursuing} καίπερ{καίπερ|particle|although [with a participle]} εἰωθυῖα{εἴωθα|participle-perfect-active-nominative-feminine-singular|being accustomed} βραδύνειν{βραδύνω|infinitive-present-active|to be slow} ὡς τὰ πολλά.{πολύς|adjective-accusative-neuter-plural|many [ὡς τὰ πολλά: for the most part]}",
+   "english": "but the things of the attempt of Herod against the apostles were no longer among the delays of justice, but at once it was pursuing <span class=\"supplied\">him</span>, although it is accustomed for the most part to be slow.",
+   "reasoning": "ἐξ αὐτῆς is an idiom, with ὥρας understood: at once. A neuter plural has a plural verb. δίκη, justice, is the subject of μετῄει.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.10.1: «οὐκέτ᾽ ἀναβολῆς εἴχετο». The slowness of justice is not spoken of there; the author has the same words at 1.20.008."
+    ],
+    [
+     "textual",
+     "The plate prints ἐπιχειρήστως, a misprint for ἐπιχειρήσεως, the form of the other printing, and sets ἀναβολαῖς with a diaeresis in the place of the circumflex; the attested form of this last is given."
+    ]
+   ]
+  }
+ ]
+}

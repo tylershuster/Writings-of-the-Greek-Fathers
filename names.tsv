@@ -1,6 +1,6 @@
 greek	english	exception	identification	first_occurrence
 Χριστός	Christ	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-000
-Ἡρώδης	Herod	biblical	Herod the Great; Herod Antipas, tetrarch of Galilee, at chapters 18, 19, 20 and 30, and book 2 chapter 9	xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-000
+Ἡρώδης	Herod	biblical	Herod the Great; Herod Antipas, tetrarch of Galilee, at chapters 18, 19, 20 and 30, and book 2 chapter 9; Herod Agrippa the first (book 2 chapter 12)	xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-000
 Ἰησοῦς	Jesus	biblical	Jesus the son of Nave (chapter 4); Jesus the son of Josedech and four later high priests (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-001
 Ναζαρέτ	Nazareth	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-001
 Βηθλεέμ	Bethlehem	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-003
@@ -71,7 +71,7 @@ greek	english	exception	identification	first_occurrence
 Σύρος	Syrian	english-usage	a Syrian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Ζώσιμος	Zosimos		Zosimos, historian; printed Ζωσιμου	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Πρίσκος	Priskos		Priskos of Panion, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
-Ἰωάννης	John	english-usage	John of Epiphaneia here; John of Damascus at sentence 079; John the apostle and evangelist (chapters 21, 33, 34, 35 and 39, and book 2 chapters 1 and 3); John the Baptist (chapters 8, 14, 18, 19, 20, 21 and 23, and book 2 chapter 3)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
+Ἰωάννης	John	english-usage	John of Epiphaneia here; John of Damascus at sentence 079; John the apostle and evangelist (chapters 21, 33, 34, 35 and 39, and book 2 chapters 1, 3 and 12); John the Baptist (chapters 8, 14, 18, 19, 20, 21 and 23, and book 2 chapter 3)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Προκόπιος	Prokopios		Prokopios of Caesarea, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Καισάρεια	Caesarea	english-usage	Caesarea in Palestine; Caesarea in Cappadocia, formerly Mazaca (chapter 17)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Ἀγαθίας	Agathias		Agathias, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
@@ -120,7 +120,7 @@ greek	english	exception	identification	first_occurrence
 Βασίλισκος	Basiliskos		Basiliskos, usurper	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
 Δίκορος	Dikoros		epithet of the emperor Anastasios I	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
 Ἀναστάσιος	Anastasios		Anastasios I at sentence 072; Anastasios II at 077	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
-Πέτρος	Peter	biblical	Peter the Fuller and Peter Mongos at sentence 073; another Peter at 077; Peter the apostle (chapters 18, 21, 24, 25, 33, 34 and 35, and book 2 chapters 1 to 3 and 6)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
+Πέτρος	Peter	biblical	Peter the Fuller and Peter Mongos at sentence 073; another Peter at 077; Peter the apostle (chapters 18, 21, 24, 25, 33, 34 and 35, and book 2 chapters 1 to 3, 6 and 12)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Κναφεύς	Knapheus		Peter the Fuller, patriarch of Antioch	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Μόγγος	Mongos		Peter Mongos, patriarch of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Τιμόθεος	Timothy	english-usage	Timothy Ailouros, patriarch of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
@@ -327,7 +327,7 @@ greek	english	exception	identification	first_occurrence
 Μάγδαλα	Magdala	biblical	the town of Mary Magdalene	xanthopoulos-ecclesiastical-history-book-01-chapter-33-sentence-007
 Κλωπᾶς	Klopas		the brother of Joseph (John 19:25); Κλοπᾶ on the plate	xanthopoulos-ecclesiastical-history-book-01-chapter-33-sentence-009
 Χαναναῖος	Canaanite	biblical	the Canaanite woman of Matthew 15:22	xanthopoulos-ecclesiastical-history-book-01-chapter-33-sentence-010
-Ἰάκωβος	James	biblical	James the son of Zebedee (chapters 21 and 33); James the son of Alphaeus and James the Brother of God (chapter 21); James the little (chapter 33); James the Just, the Brother of God, first bishop of Jerusalem (book 2 chapter 3)	xanthopoulos-ecclesiastical-history-book-01-chapter-21-sentence-017
+Ἰάκωβος	James	biblical	James the son of Zebedee (chapters 21 and 33, and book 2 chapter 12); James the son of Alphaeus and James the Brother of God (chapter 21); James the little (chapter 33); James the Just, the Brother of God, first bishop of Jerusalem (book 2 chapter 3)	xanthopoulos-ecclesiastical-history-book-01-chapter-21-sentence-017
 Ἰωσῆς	Joses	biblical	the brother of James the little; Joses the son of Joseph (book 2 chapter 3)	xanthopoulos-ecclesiastical-history-book-01-chapter-33-sentence-011
 Ἰωάννα	Joanna	biblical	one of the women at the tomb (Luke 24:10); here called mother of the sons of Zebedee	xanthopoulos-ecclesiastical-history-book-01-chapter-33-sentence-012
 Μᾶρκος	Mark	biblical	the evangelist	xanthopoulos-ecclesiastical-history-book-01-chapter-26-sentence-019

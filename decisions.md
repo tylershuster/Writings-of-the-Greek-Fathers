@@ -1612,3 +1612,16 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - The plate closes the quotation at the end of 015; the words of Josephus go on to the end of 016.
 - Renderings: γόης 'sorcerer' (000, 008, 009); διακονία 'ministry' (005), as at 2.06.001, here of the relief sent to Judaea; διαφανής 'conspicuous' of the pillars (007), where of men it is 'distinguished'; στήλη 'pillar', as at 1.17.024.
 - Names: Adiabenian, Aelia and Fadus are added. Identifications extended: Ἑλένη, Παῦλος.
+
+## 2026-12-29 — n396–n397 (Book 2, chapter 12, sentences 000–015)
+
+- Chapter 12 opens at 784C low on n396, below the end of chapter 11, and ends at 785B on n397, above the last lines of Lang's Latin and the heading of chapter 13. The contents list gave 783–786; the row is corrected to the Greek columns. Margin letters: on n396, D beside «Ἑξῆς δὲ τούτῳ»; on n397, A at the first line, B between «νύκτωρ ἄγγελος ἐπιστὰς» and «εἰς δὲ τὴν τοῦ κηρύγματος», taken with the second.
+- There is no page draft of these plates. The Greek was read on enlarged images of the plates and compared word by word with the Open Greek and Latin OCR of both pages and the Cornell copy (coo.31924054870500, pages 399–400).
+- Misprints of the plate kept in the text, with a note: μἱοῦ for υἱοῦ (000), a period for the raised point after ἐπάγει (001), ἀνείρεσις for ἀναίρεσις (011), ἐπιχειρήστως for ἐπιχειρήσεως (015).
+- The attested form is given where a mark is wrongly set: Κἂν (012), ἀναβολαῖς (015).
+- The raised points round the parenthesis of 002 do not divide the sentence.
+- Sources: the chapter follows Eusebios, Ecclesiastical History 2.8.2–2.10.1, with 2.12.1 for the famine (001), compared in the Perseus edition. 005–010 are Clement of Alexandria, from the lost Outlines, as Eusebios quotes him. The author has the man lead James to the martyrdom where Eusebios has him bring James into the court (005).
+- Scripture: 002 and 003 are Acts 12:1–2, given in the King James Version. 011–013 follow Acts 12:3–11 in the author's own words and are translated so.
+- The words of Clement are marked by the plate as ending at 006; in Eusebios they go on to the end of 010.
+- Renderings: μαρτύριον 'martyrdom'; ὁ στρωματεύς 'the compiler', as at 2.03.003; οἰκονομία 'dispensation'; δίκη 'justice' (015), the sentence being close to 1.20.008; ἀναβολή 'delay' (015), where at 1.30.015 it is a mantle.
+- Names: none added. Identifications extended: Ἡρώδης, Ἰάκωβος, Ἰωάννης, Πέτρος.
