@@ -176,7 +176,7 @@ greek	english	exception	identification	first_occurrence
 Σωτήρ	Saviour	biblical	of Christ	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-001
 Μωυσῆς	Moses	biblical	the lawgiver	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-004
 Ἑβραος	Hebrew	biblical	the people of the Hebrews	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-009
-Σαοῦλ	Saul	biblical	the first king of the Jews	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-010
+Σαοῦλ	Saul	biblical	the first king of the Jews; Saul who became Paul (book 2 chapter 5)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-010
 Σαμουήλ	Samuel	biblical	the prophet who anointed Saul	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-010
 Σολομών	Solomon	biblical	the son and successor of David	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-011
 Βαβυλών	Babylon	biblical	the city	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-012
@@ -394,7 +394,7 @@ greek	english	exception	identification	first_occurrence
 Ἐλαμίτης	Elamite	biblical	a man of Elam; Acts 2:9	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-006
 Φρύξ	Phrygian	biblical	a man of Phrygia; Acts 2:10 has the country	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-006
 Ἰωήλ	Joel	biblical	the prophet	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-008
-Ἀνανίας	Ananias	biblical	the husband of Sapphira; Acts 5:1	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-016
+Ἀνανίας	Ananias	biblical	the husband of Sapphira; Acts 5:1; Ananias of Damascus; Acts 9:10 (book 2 chapter 5)	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-016
 Σάπφειρα	Sapphira	biblical	the wife of Ananias; Acts 5:1	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-016
 Γαμαλιήλ	Gamaliel	biblical	the Pharisee, of the council; Acts 5:34; the father of the high priest Jesus (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-028
 Θευδᾶς	Theudas	biblical	the leader of a rising; Acts 5:36	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-031
@@ -461,3 +461,8 @@ greek	english	exception	identification	first_occurrence
 Κλαύδιος	Claudius	english-usage	the emperor	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-068
 Φιναῖος	Phinaios		the last high priest	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-069
 Τίτος	Titus	english-usage	the son of Vespasian, who took Jerusalem	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-069
+Σαμάρεια	Samaria	biblical	the region	xanthopoulos-ecclesiastical-history-book-02-chapter-05-sentence-008
+Φοινίκη	Phenicia	biblical	KJV spelling, Acts 21:2; Phenice in Acts 11:19	xanthopoulos-ecclesiastical-history-book-02-chapter-05-sentence-008
+Κύπρος	Cyprus	biblical	the island	xanthopoulos-ecclesiastical-history-book-02-chapter-05-sentence-008
+Ταρσός	Tarsus	biblical	the city of Paul, in Cilicia	xanthopoulos-ecclesiastical-history-book-02-chapter-05-sentence-010
+Δαμασκός	Damascus	biblical		xanthopoulos-ecclesiastical-history-book-02-chapter-05-sentence-012

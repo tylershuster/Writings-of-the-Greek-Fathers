@@ -1504,3 +1504,16 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Probable: 071, whether ἀνάγωμεν has τὴν τῆς ἱστορίας ῥύμην as its object.
 - Names: fifty-three are added. Where the man is one whom the King James Version names, its form is used, also when the Greek form differs (Ahimelech for Ἀβιμέλεχ, Jehoiada for Ἰωδᾶς, Athaliah for Γοδολία, Jaddua for Ἰαδαῖος); the others are transliterated. Ἰησοῦς is 'Jesus' for the son of Josedech, as for the son of Nave at 1.04. Ἰωακείμ is 'Joiakim' for the high priest and 'Joachim' for the father of Mary. Ἔσδρας stays 'Esdras'. Ἀσαμωναίου is 'Hasmon', as at 1.06.028.
 - ῥύμη is 'current' (071), as at 1.03.008. κηδεστής is 'kinsman by marriage' (054) and πενθερός 'father-in-law' (058).
+
+## 2026-12-29 — n387–n388 (Book 2, chapter 5, sentences 000–027)
+
+- Chapter 5 opens at 765A at the head of n387 and ends at 768B on n388, above the heading of chapter 6. The Greek column of n387 is 765 and that of n388 is 768. Margin letters: on n387, A at the heading, B between «σθαι· Θεόν. Ὁ μὲν οὖν» and «Μεγίστου», taken with the second, C beside «βαλόντων ἱμάτια διετήρει», D beside «ἔπνει, τοιοῦτος ὑπὲρ ἡμῶν ἦν»; on n388, A at the first line, B beside «Ἀλλὰ ταῦτα μὲν ὕστερον».
+- There is no page draft of these plates. The Greek was read on enlarged images of the plates and compared word by word with the Open Greek and Latin OCR, which is of another printing.
+- Misprints of the plate kept in the text, with a note: τοότων for τούτων (008), ταὶ for καὶ (012), ταῖς for τοῖς (020), and a raised point after ποιεῖσθαι (006). κατήγγελον, with one λ, is in both printings and is taken as an aorist (009).
+- The attested form is given where a mark is worn, doubled or wrongly set: ἐκείνων (004), διεῤῥωγότας and οὐρανοὺς (005), οἷά and αἰτῶν (012), λεγούσῃ (013), ἀκριβῶς (021), Ἑλληνιστῶν (025).
+- The sentence is not divided at the raised points after Βαρνάβας and χορῷ (022): they enclose a parenthesis, and the subject would be parted from its verb. The parenthesis is given in round brackets in the English.
+- σκεῦος ἐκλογῆς is 'vessel of election' (000, 013). The King James Version has 'a chosen vessel', but the author does not quote word for word. ἐκλογή stays 'choosing' elsewhere.
+- Acts 9:4 (013) and Acts 9:25 (019) are word for word and take the King James wording. λεγούσῃ, set inside the first, is put before it in the English. Galatians 1:1 and 1:12 are joined at 013 and translated literally.
+- τὸ Ἰουδαϊκόν is 'the Judaean people' (003), as the glossary has it. ἔθνη is 'nations' (008), as before; the King James Version has Gentiles.
+- Probable: 012, the force of κἂν; 016, whether ὡς gives the result or belongs to τάχιστα; 017, whose words the coils are; 027, whether 'later' is of the events or of the telling.
+- Names: Samaria, Phenicia, Cyprus, Tarsus and Damascus are added, in the King James form. Σαοὺλ of Acts 9:4 goes under Σαοῦλ, with the king.
