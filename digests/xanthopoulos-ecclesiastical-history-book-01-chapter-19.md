@@ -4,13 +4,12 @@ Covers sentences 000-033, 595 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-79 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+77 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | Ἡρωδιάς | 000 |
 | τέμνω | 000 |
-| ᾅδης | 000 |
 | ἔνσωμος | 001 |
 | κἀν | 001 |
 | κἀκεῖσε | 001 |
@@ -86,7 +85,6 @@ Covers sentences 000-033, 595 Greek words. This part is written by `tools/update
 | Θηβαΐς | 032 |
 | ἥσυχος | 032 |
 | κατοικία | 033 |
-| ἕξ | 033 |
 
 ## New forms
 
@@ -94,6 +92,7 @@ Covers sentences 000-033, 595 Greek words. This part is written by `tools/update
 
 | Form | Lemma | First at |
 |---|---|---|
+| ᾅδῃ | ᾅδης | 000 |
 | κηρύξων | κηρύσσω | 000 |
 | προῆλθε | προέρχομαι | 000 |
 | ζῶσι | ζάω | 001 |
@@ -139,7 +138,6 @@ Covers sentences 000-033, 595 Greek words. This part is written by `tools/update
 | προσμαρτυρῶν | προσμαρτυρέω | 013 |
 | περισσότερον | περισσός | 014 |
 | μικρότερον | μικρός | 015 |
-| προῄει | πρόειμι | 017 |
 | πλεῖσται | πολύς | 017 |
 | μοιχαλίδος | μοιχαλίς | 018 |
 | παρῆκτο | παράγω | 018 |
@@ -196,8 +194,8 @@ Covers sentences 000-033, 595 Greek words. This part is written by `tools/update
 | εἴληχε | λαγχάνω | 033 |
 | λ΄ | τριάκοντα | 033 |
 | μησὶν | μήν | 033 |
+| ἓξ | ἕξ | 033 |
 | ἅπαντα | ἅπας | 033 |
-| διανύσας | διανύω | 033 |
 
 ## Constructions met
 - εἰς ἔλεγχον καθίστασθαι with a dative: to stand forth to reprove (000, 002).

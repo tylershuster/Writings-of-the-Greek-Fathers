@@ -4,7 +4,7 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-92 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+89 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -63,7 +63,6 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | ὁδίτης | 029 |
 | Σαμαρείτης | 029 |
 | ἐπιμέλεια | 029 |
-| κτάομαι | 029 |
 | ἀκαιρία | 030 |
 | βιάζω | 031 |
 | σκορπίος | 031 |
@@ -84,8 +83,6 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | χρέος | 038 |
 | ὑφαιρέω | 038 |
 | πένης | 039 |
-| ἕλκος | 039 |
-| βρύω | 039 |
 | ἀσυμπαθής | 039 |
 | κάμινος | 039 |
 | δρόσος | 039 |
@@ -156,8 +153,8 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | ποιλά | πολύς | 027 |
 | ἀφεθεὶς | ἀφίημι | 027 |
 | φιλεῖν | φιλέω | 028 |
-| περιπεσὼν | περιπίπτω | 029 |
 | λῃσταῖς | λῃστής | 029 |
+| κτησάμενος | κτάομαι | 029 |
 | προσιὼν | πρόσειμι | 030 |
 | λαμβάνων | λαμβάνω | 030 |
 | πονηρὰ | πονηρός | 031 |
@@ -177,6 +174,7 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | καλῆς | καλός | 038 |
 | ἀδικίας | ἀδικία | 038 |
 | Λάζαρος | Λάζαρος | 039 |
+| ἕλκεσι | ἕλκος | 039 |
 | πλούσιος | πλούσιος | 039 |
 | μέσῃ | μέσος | 039 |
 | φλογὶ | φλόξ | 039 |
@@ -188,7 +186,6 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | πίπτων | πίπτω | 041 |
 | διανεμόμενος | διανέμω | 042 |
 | παραβολαί | παραβολή | 043 |
-| ἕτερα | ἕτερος | 044 |
 | παλαιὰν | παλαιός | 044 |
 | Διαθήκην | διαθήκη | 044 |
 | ἐμφαίνων | ἐμφαίνω | 044 |

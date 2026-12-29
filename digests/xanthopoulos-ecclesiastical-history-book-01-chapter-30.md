@@ -4,7 +4,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-117 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+116 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -62,7 +62,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ἐπιστομίζω | 018 |
 | ἀπάνθρωπος | 019 |
 | ὑλακή | 019 |
-| ἀπόκρισις | 020 |
 | ἐξακούω | 021 |
 | σταυρόω | 021 |
 | πῇ | 022 |
@@ -182,6 +181,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | κατηγορίαν | κατηγορία | 018 |
 | πικρὰν | πικρός | 019 |
 | ὁρῶν | ὁράω | 019 |
+| ἀποκρίσεως | ἀπόκρισις | 020 |
 | Κραυγὴ | κραυγή | 021 |
 | διάπεμπομένης | διαπέμπω | 022 |
 | δικαίου | δίκαιος | 022 |
@@ -245,7 +245,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ἑκάτερα | ἑκάτερος | 038 |
 | τρόπον | τρόπος | 038 |
 | ἐσήμαινε | σημαίνω | 039 |
-| γράμμασι | γράμμα | 039 |
 | ληστῶν | λῃστής | 040 |
 | ἐσύλα | συλάω | 040 |
 | ὑπερώφθη | ὑπεροράω | 041 |

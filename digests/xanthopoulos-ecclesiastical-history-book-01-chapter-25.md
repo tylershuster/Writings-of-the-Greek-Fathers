@@ -59,11 +59,10 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 
 ## New forms
 
-58 forms of lemmas met in an earlier chapter are met here for the first time.
+57 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
-| θαύματος | θαῦμα | 000 |
 | ἄριστον | ἄριστος | 001 |
 | ἐναργέστατον | ἐναργής | 001 |
 | ὄρος | ὄρος | 001 |

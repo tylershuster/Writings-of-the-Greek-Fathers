@@ -4,7 +4,7 @@ Covers sentences 000-023, 648 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-107 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+105 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -15,7 +15,6 @@ Covers sentences 000-023, 648 Greek words. This part is written by `tools/update
 | Καϊάφας | 001 |
 | ἀρχιερατεία | 001 |
 | ἐφημερία | 001 |
-| διιθύνω | 001 |
 | θεόπνευστος | 001 |
 | ἔρημος | 001 |
 | ὑπερκόσμιος | 002 |
@@ -28,7 +27,6 @@ Covers sentences 000-023, 648 Greek words. This part is written by `tools/update
 | ἁγνότης | 005 |
 | ἀπάθεια | 005 |
 | ἁπλότης | 005 |
-| κατακοσμέω | 005 |
 | περικύκλῳ | 006 |
 | δορυφορέω | 006 |
 | θεηγόρος | 007 |
@@ -118,7 +116,7 @@ Covers sentences 000-023, 648 Greek words. This part is written by `tools/update
 
 ## New forms
 
-102 forms of lemmas met in an earlier chapter are met here for the first time.
+104 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -130,6 +128,7 @@ Covers sentences 000-023, 648 Greek words. This part is written by `tools/update
 | νεωτέρου | νέος | 001 |
 | Φιλίππου | Φίλιππος | 001 |
 | Δυσανίου | Λυσανίας | 001 |
+| διιθυνόντων | διιθύνω | 001 |
 | εὐαγγελιστὴν | εὐαγγελιστής | 001 |
 | ῥῆμα | ῥῆμα | 001 |
 | τριακοστὸν | τριακοστός | 001 |
@@ -146,6 +145,7 @@ Covers sentences 000-023, 648 Greek words. This part is written by `tools/update
 | ἀλλότριον | ἀλλότριος | 004 |
 | κοσμικῆς | κοσμικός | 004 |
 | νοὸς | νοῦς | 005 |
+| κατακοσμούμενος | κατακοσμέω | 005 |
 | οὐδένα | οὐδείς | 006 |
 | ἐπαγόμενος | ἐπάγω | 006 |
 | ἑστήκει | ἵστημι | 007 |

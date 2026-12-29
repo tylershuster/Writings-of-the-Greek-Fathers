@@ -4,7 +4,7 @@ Covers sentences 000-032, 618 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-82 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+80 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -17,7 +17,6 @@ Covers sentences 000-032, 618 Greek words. This part is written by `tools/update
 | τρυγίας | 001 |
 | κόνδυ | 001 |
 | ἄστεκτος | 001 |
-| τοιόσδε | 002 |
 | χειμών | 003 |
 | ποταμός | 003 |
 | κρυσταλλόω | 003 |
@@ -46,7 +45,6 @@ Covers sentences 000-032, 618 Greek words. This part is written by `tools/update
 | ἐκτόπως | 008 |
 | μισέω | 008 |
 | ἀποστόργως | 009 |
-| ἐξελαύνω | 009 |
 | ὑπεροψία | 011 |
 | ἔκτισις | 012 |
 | ἥττων | 013 |
@@ -93,7 +91,7 @@ Covers sentences 000-032, 618 Greek words. This part is written by `tools/update
 
 ## New forms
 
-84 forms of lemmas met in an earlier chapter are met here for the first time.
+86 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -113,6 +111,7 @@ Covers sentences 000-032, 618 Greek words. This part is written by `tools/update
 | θυγατρὸς | θυγάτηρ | 002 |
 | θάνατος | θάνατος | 002 |
 | διηγήσασθαι | διηγέομαι | 002 |
+| τοιόσδε | τοιόσδε | 002 |
 | δεῆσαν | δεῖ | 003 |
 | ὥρᾳ | ὥρα | 003 |
 | διαβαίνειν | διαβαίνω | 003 |
@@ -129,6 +128,7 @@ Covers sentences 000-032, 618 Greek words. This part is written by `tools/update
 | ἀνάγουσα | ἀνάγω | 007 |
 | μέτεισι | μέτειμι | 008 |
 | οἴκων | οἶκος | 009 |
+| ἐξήλασεν | ἐξελαύνω | 009 |
 | ὕβριν | ὕβρις | 009 |
 | ἐνεγκοῦσα | φέρω | 009 |
 | φθάσαντες | φθάνω | 010 |

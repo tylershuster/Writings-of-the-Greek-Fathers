@@ -4,7 +4,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-81 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+80 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -31,7 +31,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | φλέγω | 014 |
 | διώκτης | 014 |
 | ἡσυχῇ | 014 |
-| καταναγκάζω | 014 |
 | μεσονύκτιος | 017 |
 | ἐπιφώσκω | 017 |
 | κυριακή | 017 |
@@ -97,7 +96,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | Form | Lemma | First at |
 |---|---|---|
 | Πισταὶ | πιστός | 002 |
-| αὗται | οὗτος | 002 |
 | ἄρσεν | ἄρσην | 003 |
 | ἐνεργοῦν | ἐνεργέω | 004 |
 | εὐθεῖς | εὐθύς | 005 |
@@ -139,6 +137,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | διδασκάλου | διδάσκαλος | 014 |
 | συστελλόμεναι | συστέλλω | 014 |
 | Σάββατον | σάββατον | 014 |
+| κατηναγκάζοντο | καταναγκάζω | 014 |
 | δηλοῦν | δηλόω | 015 |
 | Σάββατα | σάββατον | 015 |
 | Ἑβραίοις | Ἑβραῖος | 016 |

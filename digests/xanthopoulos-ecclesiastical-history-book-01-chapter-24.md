@@ -4,14 +4,13 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-81 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+78 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | πληροφορέω | 000 |
 | θεοσημία | 001 |
 | μήτοι | 001 |
-| ἡλιακός | 003 |
 | κῦμα | 003 |
 | ἐπεμβολή | 003 |
 | ἀναμετρέω | 003 |
@@ -50,7 +49,6 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | νεύω | 017 |
 | ἀνόρθωσις | 017 |
 | παρεμβολή | 018 |
-| δαίμων | 018 |
 | τρέπω | 018 |
 | σελήνη | 019 |
 | κράσπεδον | 020 |
@@ -66,7 +64,6 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | χοῖρος | 023 |
 | ἰχθύς | 024 |
 | πεντακισχίλιοι | 024 |
-| κόρος | 024 |
 | περισσεία | 024 |
 | κόφινος | 024 |
 | τετρακισχίλιοι | 025 |
@@ -109,6 +106,7 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | εὐαγγελισταῖς | εὐαγγελιστής | 002 |
 | ὁραθέντων | ὁράω | 002 |
 | ὑπῆρξε | ὑπάρχω | 002 |
+| ἡλιακὰς | ἡλιακός | 003 |
 | ἀκεῖνας | ἀκτίς | 003 |
 | ἐπισημότατα | ἐπίσημος | 004 |
 | ἀκούουσιν | ἀκούω | 004 |
@@ -128,7 +126,6 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | συντείνοντα | συντείνω | 006 |
 | ᾑρημένοι | αἱρέω | 006 |
 | χωρήσομεν | χωρέω | 006 |
-| εἰσὶν | εἰμί | 007 |
 | γάμῳ | γάμος | 008 |
 | πυρετοῦ | πυρετός | 009 |
 | κάθαρσις | κάθαρσις | 010 |
@@ -141,6 +138,7 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | δεσμὰ | δεσμός | 016 |
 | ἀνιέμενα | ἀνίημι | 016 |
 | πλείστων | πολύς | 018 |
+| δαιμόνων | δαίμων | 018 |
 | ἀθρόα | ἀθρόος | 018 |
 | φυγὴν | φυγή | 018 |
 | ἐν | ἐκ | 019 |
@@ -164,7 +162,6 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | ἀθρόαν | ἀθρόος | 027 |
 | γαλήνην | γαλήνη | 027 |
 | ὁρᾷ | ὁράω | 029 |
-| σωμάτων | σῶμα | 030 |
 | θεραπεία | θεραπεία | 030 |
 
 ## Constructions met

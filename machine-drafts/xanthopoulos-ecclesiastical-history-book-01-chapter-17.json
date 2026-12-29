@@ -1,0 +1,586 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 17,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.17",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 17",
+ "description": "Patrologia Graeca 145, columns 681D-685A. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n345-n347). This chapter is complete: it holds the chapter heading and all thirty-six sentences, 000-035. The chapter runs to roughly 511 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:681D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ τῆς τελευτῆς{τελευτή|noun-genitive-feminine-singular|death} τοῦ Καίσαρος{Καῖσαρ|noun-genitive-masculine-singular|Caesar} Αὐγούστου{Αὔγουστος|noun-genitive-masculine-singular|Augustus} καὶ τῶν ἐπ᾽ αὐτοῦ γενομένων· καὶ περὶ τοῦ προγόνου{πρόγονος|noun-genitive-masculine-singular|stepson} αὐτοῦ Τιβερίου{Τιβέριος|noun-genitive-masculine-singular|Tiberius} τὴν ἀρχὴν{ἀρχή|noun-accusative-feminine-singular|rule} αὐτοῦ διαδεξαμένου·{διαδέχομαι|participle-aorist-middle-genitive-masculine-singular|having succeeded to} καὶ περὶ τῶν κατ᾽ αὐτὸν μερικὴ{μερικός|adjective-nominative-feminine-singular|in part} διήγησις.{διήγησις|noun-nominative-feminine-singular|narrative}",
+   "english": "On the death of Caesar Augustus and the things that came to pass in his time; and on his stepson Tiberius, who succeeded to his rule; and a narrative in part of the things that concern him.",
+   "reasoning": "The chapter heading. The third member has a nominative, μερικὴ διήγησις, with περὶ depending on it. The last αὐτὸν is Tiberius.",
+   "notes": [
+    [
+     "lexical",
+     "πρόγονος, commonly a forefather, is here a stepson, as Lang takes it (privignus): Tiberius was the son of Livia, the wife of Augustus."
+    ],
+    [
+     "textual",
+     "The plate leaves out the accent of the first καὶ and of διήγησις (n345 flags, word 303); the attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:681D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καῖσαρ{Καῖσαρ|noun-nominative-masculine-singular|Caesar} δὲ Αὔγυστος{Αὔγουστος|noun-nominative-masculine-singular|Augustus [for Αὔγουστος]} πλείστοις{πολύς|adjective-dative-neuter-plural|very many [superlative]} κατορθώμασι{κατόρθωμα|noun-dative-neuter-plural|successes} μέγας γενόμενος, καὶ μόναρχος{μόναρχος|noun-nominative-masculine-singular|sole ruler} πρῶτος ἀναῤῥηθεὶς,{ἀναγορεύω|participle-aorist-passive-nominative-masculine-singular|having been proclaimed} ἤδη δὲ καὶ τῷ χρόνῳ προήκων,{προήκω|participle-present-active-nominative-masculine-singular|being advanced} Πυθῶδε{Πυθώ|adverb|to Pytho [with the ending -δε, motion toward]} παραγίνεται.{παραγίνομαι|verb-present-middle-indicative-third-person-singular|comes}",
+   "english": "Now Caesar Augustus, having become great by very many successes, and having been proclaimed the first sole ruler, and being by now also advanced in time, comes to Pytho.",
+   "reasoning": "Three participles lead to παραγίνεται, a historic present. Pytho is Delphi, the oracle of Apollo.",
+   "notes": [
+    [
+     "source",
+     "The visit to the oracle, the answer and the altar (001-009) are told in John Malalas, Chronicle 10, 231-232, who places them in the fifty-fifth year of Augustus, and in the Suda, Αὔγουστος (alpha 4413). Malalas was compared in an English translation only."
+    ],
+    [
+     "textual",
+     "The plate prints Αὔγυστος, a misprint for Αὔγουστος (n345 flags, word 306). The last letter of ἀναῤῥηθεὶς is missing before the comma (word 314); the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:681D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἑκατόμβην{ἑκατόμβη|noun-accusative-feminine-singular|hecatomb} δὲ τῷ δαίμονι{δαίμων|noun-dative-masculine-singular|demon} θύσας,{θύω|participle-aorist-active-nominative-masculine-singular|having sacrificed} διεπυνθάνετο{διαπυνθάνομαι|verb-imperfect-middle-indicative-third-person-singular|inquired} τίς δὴ μετ᾽ αὐτὸν τοὺς Ῥωμαϊκοὺς{Ῥωμαϊκός|adjective-accusative-masculine-plural|Roman} ἄξονας{ἄξων|noun-accusative-masculine-plural|axles} διιθύνειεν.{διιθύνω|verb-aorist-active-optative-third-person-singular|should direct [optative of indirect question]}",
+   "english": "And having sacrificed a hecatomb to the demon, he inquired who, then, after him should direct the Roman axles.",
+   "reasoning": "The optative stands in an indirect question after a past tense.",
+   "notes": [
+    [
+     "lexical",
+     "The axles are a figure for the government, as a chariot to be steered; Lang has imperium. ἄξονες are also the turning tablets on which laws were written, and the figure may touch that too."
+    ],
+    [
+     "textual",
+     "The breathing of Ἑκατόμβην is rough on the plate; the page draft had it smooth (n345 flags, word 323)."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:681D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπεὶ{ἐπεί|conjunction|since} δ᾽ ἐκεῖθεν{ἐκεῖθεν|adverb|from there} οὐ προῄει{πρόειμι|verb-imperfect-active-indicative-third-person-singular|came forth} ἀπόκρισις,{ἀπόκρισις|noun-nominative-feminine-singular|answer} καὶ δευτέραν{δεύτερος|adjective-accusative-feminine-singular|second} προσῆγε{προσάγω|verb-imperfect-active-indicative-third-person-singular|offered} θυσίαν·{θυσία|noun-accusative-feminine-singular|sacrifice}",
+   "english": "But since no answer came forth from there, he offered a second sacrifice also;",
+   "reasoning": "καὶ goes with δευτέραν: a second as well.",
+   "notes": [
+    [
+     "textual",
+     "προῄει is so printed; the page draft had προΐει (n345 flags, word 341). The plate prints both an acute and a grave on θυσίαν (word 346); the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:681D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ αὖθις{αὖθις|adverb|again} ἀνήρετο,{ἀνέρομαι|verb-aorist-middle-indicative-third-person-singular|asked} ἵνα τί τὸ πολύφθογγον{πολύφθογγος|adjective-nominative-neuter-singular|of many voices} μαντεῖον{μαντεῖον|noun-nominative-neuter-singular|oracle} νῦν ἄναυδον·{ἄναυδος|adjective-nominative-neuter-singular|speechless}",
+   "english": "and he asked again why the oracle of many voices <span class=\"supplied\">was</span> now speechless;",
+   "reasoning": "ἵνα τί is one phrase, to what end, why. The verb to be is understood.",
+   "notes": [
+    [
+     "textual",
+     "ἀνήρετο is so printed; the page draft had ἀνῆρετο (n345 flags, word 349). The page ends after ἵνα, and n346 begins with τί."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:684A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τὸ δὲ μικρὸν{μικρός|adjective-accusative-neuter-singular|a little [accusative of duration]} διαλιπὸν{διαλείπω|participle-aorist-active-nominative-neuter-singular|having paused} ἀνεῖλεν{ἀναιρέω|verb-aorist-active-indicative-third-person-singular|gave answer [of an oracle]} αὐτῷ·",
+   "english": "and it, having paused a little, gave answer to him:",
+   "reasoning": "τὸ δὲ is the oracle.",
+   "notes": [
+    [
+     "lexical",
+     "ἀναιρέω, which elsewhere in this book is to kill, is the regular verb for the answer of an oracle."
+    ],
+    [
+     "textual",
+     "The breathing of ἀνεῖλεν is blotted; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:684A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Παῖς{παῖς|noun-nominative-masculine-singular|child} Ἑβραῖος{Ἑβραῖος|noun-nominative-masculine-singular|Hebrew} κέλεταί{κέλομαι|verb-present-middle-indicative-third-person-singular|bids [epic]} με, Θεὸς μακάρεσσιν{μάκαρ|adjective-dative-masculine-plural|blessed ones [epic dative, with ἀνάσσων]} ἀνάσσων,{ἀνάσσω|participle-present-active-nominative-masculine-singular|ruling over [with the dative]} Τόνδε{ὅδε|pronoun-accusative-masculine-singular|this} δόμον{δόμος|noun-accusative-masculine-singular|house} προλιπεῖν{προλείπω|infinitive-aorist-active|to leave} καὶ ἄϊδος{ᾅδης|noun-genitive-masculine-singular|of Hades [epic genitive; the house of Hades understood]} αὖθις{αὖθις|adverb|again} ἱκέσθαι.{ἱκνέομαι|infinitive-aorist-middle|to come to}",
+   "english": "A Hebrew child, God ruling over the blessed ones, bids me leave this house, and come again to <span class=\"supplied\">that</span> of Hades.",
+   "reasoning": "Two hexameters. The accusative me goes with both infinitives, and δόμον is understood again with ἄϊδος.",
+   "notes": [
+    [
+     "source",
+     "The Suda (alpha 4413) has the same three verses, with θεοῖς for Θεὸς, ruling over the blessed gods, and with ἀοιδὸν, singer, where the text has ἄϊδος. Migne's note gives the verses from the Suda with ἄϊδος."
+    ],
+    [
+     "textual",
+     "The verses are set as verse, and the ends of the first and the second are carried over or under in brackets: [ἀνάσσων and [θαι, the end of ἱκέσθαι (n346 flags, words 26 and 31). The plate sets a smooth breathing beside the accent of Τόνδε; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:684A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Λοιπὸν{λοιπός|adverb|henceforth} ἄπιθι{ἄπειμι|verb-present-active-imperative-second-person-singular|go away} ἐκ προδόμων{πρόδομος|noun-genitive-masculine-plural|forecourts} ἡμετέρων.{ἡμέτερος|adjective-genitive-masculine-plural|our}",
+   "english": "Henceforth go away from our forecourts.",
+   "reasoning": "The third verse, said to Augustus.",
+   "notes": [
+    [
+     "source",
+     "The verse lacks a foot. The Suda has it whole: λοιπὸν ἄπιθι σιγῶν ἐκ βωμῶν ἡμετέρων, henceforth go away in silence from our altars. Lang's Latin follows that wording: 'Aris ergo dehinc tacitus abscedito nostris'."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:684A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τοιαῦθ᾽{τοιοῦτος|pronoun-accusative-neuter-plural|such things} ὁ Καῖσαρ{Καῖσαρ|noun-nominative-masculine-singular|Caesar} χρησθεὶς,{χράω|participle-aorist-passive-nominative-masculine-singular|having been told by the oracle} ἐπανήκων{ἐπανήκω|participle-present-active-nominative-masculine-singular|coming back} εἰς Ῥώμην{Ῥώμη|noun-accusative-feminine-singular|Rome} περὶ τὸ παρ᾽ αὐτῷ Καπετώλιον{Καπετώλιον|noun-accusative-neuter-singular|Capitol} βωμὸν{βωμός|noun-accusative-masculine-singular|altar} μέγιστον{μέγας|adjective-accusative-masculine-singular|very great [superlative]} ἱδρυσάμενος,{ἱδρύω|participle-aorist-middle-nominative-masculine-singular|having set up} ποιάδε{τοιόσδε|pronoun-accusative-neuter-plural|such as this [for τοιάδε]} Ῥωμαϊκοῖς{Ῥωμαϊκός|adjective-dative-neuter-plural|Roman} ἐπέγραψε{ἐπιγράφω|verb-aorist-active-indicative-third-person-singular|inscribed} γράμμασι·{γράμμα|noun-dative-neuter-plural|letters}",
+   "english": "Having been told such things by the oracle, Caesar, coming back to Rome, set up a very great altar by the Capitol <span class=\"supplied\">that was</span> near him, and inscribed <span class=\"supplied\">on it</span> in Roman letters <span class=\"supplied\">words</span> such as these:",
+   "reasoning": "τοιαῦθ᾽ is the accusative kept with the passive χρησθεὶς. The second participle, ἱδρυσάμενος, is turned by a finite verb in the English.",
+   "notes": [
+    [
+     "source",
+     "The Suda (alpha 4413): ἔστησεν ἐν τῷ Καπιτωλίῳ βωμόν, ἐν ᾧ ἐπέγραψε Ῥωμαϊκοῖς γράμμασιν."
+    ],
+    [
+     "textual",
+     "The plate prints ποιάδε, a misprint for τοιάδε (n346 flags, word 47), and a second mark over the υ of αὐτῷ; the breathing of ἱδρυσάμενος is worn (word 46). For the last two the attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:684A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Βωμὸς{βωμός|noun-nominative-masculine-singular|altar} οὗτός ἐστι τοῦ πρωτογόνου{πρωτόγονος|adjective-genitive-masculine-singular|first-begotten} Θεοῦ.",
+   "english": "This is the altar of the first-begotten God.",
+   "reasoning": "The inscription. βωμὸς is the predicate.",
+   "notes": [
+    [
+     "source",
+     "The Suda (alpha 4413): ὁ βωμὸς οὗτός ἐστι τοῦ πρωτογόνου θεοῦ."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:684A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τούτου δὲ τὴν ἀρχὴν{ἀρχή|noun-accusative-feminine-singular|rule} διιθύνοντος,{διιθύνω|participle-present-active-genitive-masculine-singular|directing [genitive absolute]} στασιάζειν{στασιάζω|infinitive-present-active|to revolt} Ἀθηναῖοι{Ἀθηναῖος|noun-nominative-masculine-plural|Athenians} πρώτως{πρώτως|adverb|for the first time} ἐπέβαλον.{ἐπιβάλλω|verb-aorist-active-indicative-third-person-plural|set about [with an infinitive]}",
+   "english": "While he was directing the rule, the Athenians set about revolting for the first time.",
+   "reasoning": "The genitive absolute refers to Augustus.",
+   "notes": [
+    [
+     "source",
+     "Jerome's Chronicle, from Eusebios, enters a revolt of the Athenians against the Romans late in the reign of Augustus, crushed and its authors killed. It was compared in an English translation only."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:684A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὐκ ἐπὶ πολὺ{πολύς|adjective-accusative-neuter-singular|long [ἐπὶ πολύ: for a long time]} δὲ δίκας{δίκη|noun-accusative-feminine-plural|penalties} τῆς στάσεως{στάσις|noun-genitive-feminine-singular|revolt} εἰσπραχθέντες,{εἰσπράσσω|participle-aorist-passive-nominative-masculine-plural|having been made to pay} τῆς πείρας{πεῖρα|noun-genitive-feminine-singular|attempt} ἀπέσχοντο.{ἀπέχω|verb-aorist-middle-indicative-third-person-plural|desisted from [with the genitive]}",
+   "english": "But <span class=\"supplied\">it was</span> not for long: having been made to pay the penalties of the revolt, they desisted from the attempt.",
+   "reasoning": "The passive participle keeps the accusative of the thing exacted, δίκας. οὐκ ἐπὶ πολὺ goes with the whole sentence.",
+   "notes": []
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:684A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὗτος δὴ καὶ τοὺς τῆς Ῥώμης{Ῥώμη|noun-genitive-feminine-singular|Rome} ἐποίκους{ἔποικος|noun-accusative-masculine-plural|inhabitants} ἀριθμῷ{ἀριθμός|noun-dative-masculine-singular|number} διαθέμενος,{διατίθημι|participle-aorist-middle-nominative-masculine-singular|having set in order} εὗρεν{εὑρίσκω|verb-aorist-active-indicative-third-person-singular|found} ἀνδρῶν μυριάδας{μυριάς|noun-accusative-feminine-plural|myriads} τρισκαίδεκα,{τρισκαίδεκα|numeral|thirteen} καὶ πρὸς ἑπτὰ καὶ τριάκοντα{τριάκοντα|numeral|thirty} δισχιλίους.{δισχίλιοι|adjective-accusative-masculine-plural|two thousand}",
+   "english": "He, indeed, having also set the inhabitants of Rome in order by number, found thirteen myriads of men, and besides two thousand and thirty-seven.",
+   "reasoning": "πρὸς is an adverb, besides. Thirteen myriads are 130,000, so the whole is 132,037.",
+   "notes": [
+    [
+     "historical",
+     "Other counts are far higher. The Suda, Αὔγουστος (alpha 4412), has 410 myriads and 1,017, that is 4,101,017. Jerome's Chronicle has 4,164,000 for the first census of Augustus."
+    ],
+    [
+     "latin",
+     "Lang: 'invenitque myriades tredecim, bis mille et triginta septem'."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:684B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τρία{τρεῖς|numeral|three} μὲν οὖν καὶ τεσσαράκοντα{τεσσαράκοντα|numeral|forty} ἔτη,{ἔτος|noun-accusative-neuter-plural|years} ὡς δ᾽ ἑτέροις{ἕτερος|adjective-dative-masculine-plural|others} δοκεῖ, ὀκτώ{ὀκτώ|numeral|eight} τε καὶ μʹ,{τεσσαράκοντα|numeral|forty [the letter numeral]} μονοκράτωρ{μονοκράτωρ|noun-nominative-masculine-singular|sole sovereign} ἐγένετο, ὑπὲρ δὲ τὰ εʹ{πέντε|numeral|five [the letter numeral]} καὶ οʹ{ἑβδομήκοντα|numeral|seventy [the letter numeral]} τὸν ὅλον τῆς ζωῆς διανύσας{διανύω|participle-aorist-active-nominative-masculine-singular|having completed} χρόνον·",
+   "english": "For three and forty years, then, or, as it seems to others, eight and forty, he was sole sovereign, having completed the whole time of his life beyond five and seventy;",
+   "reasoning": "The number of years lived takes ἔτη from the first member; ὑπὲρ with the accusative is beyond.",
+   "notes": []
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:684B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τούτων δὲ ςʹ{ἕξ|numeral|six [the letter numeral]} καὶ νʹ{πεντήκοντα|numeral|fifty [the letter numeral]} τὸ σύμπαν{σύμπας|adjective-accusative-neuter-singular|in all [τὸ σύμπαν, adverbial]} βεβασιλευκὼς,{βασιλεύω|participle-perfect-active-nominative-masculine-singular|having reigned} καὶ νόσῳ{νόσος|noun-dative-feminine-singular|illness} περιπεσὼν,{περιπίπτω|participle-aorist-active-nominative-masculine-singular|having fallen into} ἐξ ἀνθρώπων ἐγένετο.",
+   "english": "and having reigned six and fifty of these in all, and having fallen into illness, he departed from among men.",
+   "reasoning": "The six and fifty years count from the beginning of his reign, the three and forty of 013 from the time when he ruled alone. ἐξ ἀνθρώπων γίνεσθαι is to die.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.9.2, gives Augustus fifty-seven years (ἑπτὰ ἐπὶ πεντήκοντα ἔτεσιν), and Migne's note 2 here gives that number. Jerome's Chronicle has fifty-six years and six months."
+    ],
+    [
+     "latin",
+     "Lang leaves the fifty-six years out."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:684B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καθ᾽ ὃν δῆτα{δῆτα|particle|indeed} καιρὸν ἡλιακὴν{ἡλιακός|adjective-accusative-feminine-singular|of the sun} ἔκλειψιν{ἔκλειψις|noun-accusative-feminine-singular|eclipse} καὶ μέγαν ἱστόρηται{ἱστορέω|verb-perfect-passive-indicative-third-person-singular|it is recorded} γενέσθαι λιμὸν,{λιμός|noun-accusative-masculine-singular|famine} ὡς δηναρίων{δηνάριον|noun-genitive-neuter-plural|denarii [genitive of price]} πολλῶν τὸν τοῦ σίτου{σῖτος|noun-genitive-masculine-singular|grain} πιπράσκεσθαι{πιπράσκω|infinitive-present-passive|was sold [with ὡς, of result]} μέδιμνον.{μέδιμνος|noun-accusative-masculine-singular|medimnus}",
+   "english": "At which time, indeed, it is recorded that there was an eclipse of the sun and a great famine, so that the medimnus of grain was sold for many denarii.",
+   "reasoning": "ὡς with the infinitive gives the result. The medimnus is a Greek measure for grain.",
+   "notes": [
+    [
+     "source",
+     "Jerome's Chronicle, from Eusebios, has a famine at Rome, with five modii sold for twenty-seven and a half denarii, and an eclipse of the sun at the death of Augustus."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:684B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐκείνου δ᾽ οὕτω τὸ βιοῦν{βιόω|infinitive-present-active|to live [substantive with τό: life]} ἐκμετρήσαντος,{ἐκμετρέω|participle-aorist-active-genitive-masculine-singular|having measured out [genitive absolute]} ὁ τούτου πρόγονος{πρόγονος|noun-nominative-masculine-singular|stepson} Τιβέριος{Τιβέριος|noun-nominative-masculine-singular|Tiberius} τὴν τῶν Ῥωμαίων{Ῥωμαῖος|noun-genitive-masculine-plural|Romans} ἀρχὴν{ἀρχή|noun-accusative-feminine-singular|rule} διαδέχεται·{διαδέχομαι|verb-present-middle-indicative-third-person-singular|succeeds to}",
+   "english": "And when he had thus measured out his life, his stepson Tiberius succeeds to the rule of the Romans;",
+   "reasoning": "The genitive absolute has an infinitive with τὸ for its object.",
+   "notes": []
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:684B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐφ᾽ οὗ καὶ δεκατέσσαρες{δεκατέσσαρες|numeral|fourteen} πόλεις τῆς μικρᾶς{μικρός|adjective-genitive-feminine-singular|Minor [μικρὰ Ἀσία: Asia Minor]} Ἀσίας{Ἀσία|noun-genitive-feminine-singular|Asia} σεισμῷ{σεισμός|noun-dative-masculine-singular|earthquake} πεσεῖν{πίπτω|infinitive-aorist-active|to have fallen} ἱστοροῦνται·{ἱστορέω|verb-present-middle-passive-indicative-third-person-plural|are recorded}",
+   "english": "in whose time fourteen cities of Asia Minor also are recorded to have fallen by an earthquake;",
+   "reasoning": "The relative goes back to Tiberius.",
+   "notes": [
+    [
+     "historical",
+     "The earthquake is that of the year 17. Jerome's Chronicle has thirteen cities and names fourteen or thirteen, as Apollonia Dia is taken for two or one. Migne's note 3 says that some take this earthquake for the one at the passion of Christ."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:684B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "αὗται δ᾽ εἰσὶν Ἔφεσος,{Ἔφεσος|noun-nominative-feminine-singular|Ephesus} Μαγνησία,{Μαγνησία|noun-nominative-feminine-singular|Magnesia} Σάρδεις,{Σάρδεις|noun-nominative-feminine-plural|Sardis} Μωστηνὴ,{Μωστηνή|noun-nominative-feminine-singular|Mostene} Ἱεροκαισάρεια,{Ἱεροκαισάρεια|noun-nominative-feminine-singular|Hierocaesarea} Φιλαδέλφεια,{Φιλαδέλφεια|noun-nominative-feminine-singular|Philadelphia} Τμῶλος,{Τμῶλος|noun-nominative-masculine-singular|Tmolus} Τίμος,{Τίμος|noun-nominative-masculine-singular|Timos} Μυρίνα,{Μυρίνα|noun-nominative-feminine-singular|Myrina} Κύμη,{Κύμη|noun-nominative-feminine-singular|Cyme} Ἀπολλωνία,{Ἀπολλωνία|noun-nominative-feminine-singular|Apollonia} Ὑρκανία,{Ὑρκανία|noun-nominative-feminine-singular|Hyrcania} Δία,{Δία|noun-nominative-feminine-singular|Dia} καὶ{καί|conjunction|and [the plate marks a gap after it]}*",
+   "english": "and these are Ephesus, Magnesia, Sardis, Mostene, Hierocaesarea, Philadelphia, Tmolus, Timos, Myrina, Cyme, Apollonia, Hyrcania, Dia, and *",
+   "reasoning": "A list of thirteen names; the fourteenth is lost, and the sentence breaks off without a period.",
+   "notes": [
+    [
+     "textual",
+     "The asterisk is the plate's, and marks a gap after καὶ. Lang supplies Cibyra, in square brackets: 'Hyrcania Dia [Cibyra]'. The list in Jerome's Chronicle has Aegae, which is not among the names here, and so the lost name may be Aegae."
+    ],
+    [
+     "historical",
+     "Τίμος answers to Temnus in the list of Jerome's Chronicle. Migne's note 4 refers to the second book of Pliny and the second of Tacitus."
+    ]
+   ]
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:684C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Χειρὶ{χείρ|noun-dative-feminine-singular|force [literally hand; a body of troops]} δὲ βαρείᾳ{βαρύς|adjective-dative-feminine-singular|heavy} Τιβέριος{Τιβέριος|noun-nominative-masculine-singular|Tiberius} κατὰ Περσῶν{Πέρσης|noun-genitive-masculine-plural|Persians} ἐκστρατεύσας,{ἐκστρατεύω|participle-aorist-active-nominative-masculine-singular|having marched out} ἐπείπερ{ἐπείπερ|conjunction|since} ταῖς ἐκείνων εἴκων{εἴκω|participle-present-active-nominative-masculine-singular|yielding to [with the dative]} πρεσβείαις{πρεσβεία|noun-dative-feminine-plural|embassies} τὴν μάχην{μάχη|noun-accusative-feminine-singular|battle} διέλυε,{διαλύω|verb-imperfect-active-indicative-third-person-singular|broke off} φόρους{φόρος|noun-accusative-masculine-plural|tribute} τελεῖν{τελέω|infinitive-present-active|to pay} κατηνάγκαζε.{καταναγκάζω|verb-imperfect-active-indicative-third-person-singular|compelled}",
+   "english": "And Tiberius, having marched out against the Persians with a heavy force, since, yielding to their embassies, he broke off the battle, compelled <span class=\"supplied\">them</span> to pay tribute.",
+   "reasoning": "The clause with ἐπείπερ gives the ground for the tribute: it was the price of the peace.",
+   "notes": [
+    [
+     "source",
+     "The campaign, the buildings at Antioch, the two cities and Cappadocia (019-028) are told in John Malalas, Chronicle 10, 232-236, compared in an English translation only. There the Persians ask for peace and are granted it, and no tribute is named."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:684C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ οἱ μὲν ἐπείθοντο·{πείθω|verb-imperfect-middle-indicative-third-person-plural|obeyed}",
+   "english": "And they obeyed;",
+   "reasoning": "οἱ μὲν is a pronoun, the Persians, set against Tiberius in 021.",
+   "notes": []
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:684C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐκεῖθεν{ἐκεῖθεν|adverb|from there} δ᾽ ἐπανήκων{ἐπανήκω|participle-present-active-nominative-masculine-singular|coming back} τὴν Ἀντιόχου{Ἀντίοχος|noun-genitive-masculine-singular|of Antiochus} εἰσήλαυνε.{εἰσελαύνω|verb-imperfect-active-indicative-third-person-singular|marched into}",
+   "english": "and he, coming back from there, marched into the <span class=\"supplied\">city</span> of Antiochus.",
+   "reasoning": "πόλιν is understood with τὴν: Antioch in Syria.",
+   "notes": [
+    [
+     "textual",
+     "εἰσήλαυνε is so printed, faintly; the page draft had εἰσῆλαυνε (n346 flags, word 227)."
+    ]
+   ]
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:684C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Φιλοτίμως{φιλοτίμως|adverb|munificently} δὲ περὶ ταύτην διατεθεὶς,{διατίθημι|participle-aorist-passive-nominative-masculine-singular|having been disposed} τείχει{τεῖχος|noun-dative-neuter-singular|wall} μὲν αὐτὴν περιβάλλει{περιβάλλω|verb-present-active-indicative-third-person-singular|surrounds} στεῤῥῷ{στερρός|adjective-dative-neuter-singular|firm} καὶ ἀδαμαντίνῳ·{ἀδαμάντινος|adjective-dative-neuter-singular|adamantine}",
+   "english": "And having been munificently disposed toward it, he surrounds it with a wall firm and adamantine;",
+   "reasoning": "022-025 list the works at Antioch.",
+   "notes": []
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:684C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ἐμβόλοις{ἔμβολος|noun-dative-masculine-plural|porticoes} τε ἀνεγείρει·{ἀνεγείρω|verb-present-active-indicative-third-person-singular|raises up}",
+   "english": "and raises <span class=\"supplied\">it</span> up with porticoes;",
+   "reasoning": "The object αὐτὴν is carried on from 022. The dative could also be a slip for the accusative, and raises porticoes, which is what Lang has.",
+   "notes": [
+    [
+     "lexical",
+     "ἔμβολος, a wedge or a ram, is in Byzantine Greek a covered street or portico. Malalas uses the word of these streets at Antioch."
+    ],
+    [
+     "latin",
+     "Lang: 'porticus exstruxit'."
+    ]
+   ]
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:684C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "στήλαις{στήλη|noun-dative-feminine-plural|pillars} τε χαλκαῖς,{χαλκοῦς|adjective-dative-feminine-plural|bronze} καὶ ἀγάλμασι,{ἄγαλμα|noun-dative-neuter-plural|statues} καὶ ἄλλαις ποικίλαις{ποικίλος|adjective-dative-feminine-plural|various} κατεκόσμει{κατακοσμέω|verb-imperfect-active-indicative-third-person-singular|adorned} ταύτην οἰκοδομαῖς·{οἰκοδομή|noun-dative-feminine-plural|buildings}",
+   "english": "and with bronze pillars, and statues, and various other buildings he adorned it;",
+   "reasoning": "The datives depend on κατεκόσμει.",
+   "notes": [
+    [
+     "textual",
+     "The accent of χαλκαῖς is lost at the end of the line; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "025",
+   "patrologia_graeca": "145:684C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ νεὼς{νεώς|noun-accusative-masculine-plural|temples} ἀνίστη{ἀνίστημι|verb-imperfect-active-indicative-third-person-singular|raised} Διί{Ζεύς|noun-dative-masculine-singular|Zeus} τε καὶ Διονύσῳ{Διόνυσος|noun-dative-masculine-singular|Dionysos} καὶ Διοσκούροις·{Διόσκουροι|noun-dative-masculine-plural|Dioscuri}",
+   "english": "and he raised temples to Zeus and to Dionysos and to the Dioscuri;",
+   "reasoning": "νεὼς is the accusative plural of the Attic form of ναός.",
+   "notes": [
+    [
+     "historical",
+     "The Dioscuri are commonly Castor and Polydeuces, and Lang so has it. Malalas names those of Antioch as the sons of Antiope, Amphion and Zethos, and gives them two pillars outside the temple of Dionysos, not a temple."
+    ]
+   ]
+  },
+  {
+   "number": "026",
+   "patrologia_graeca": "145:684C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ πλεῖστα{πολύς|adjective-accusative-neuter-plural|very many [superlative]} ἕτερα{ἕτερος|adjective-accusative-neuter-plural|other} θαύματος{θαῦμα|noun-genitive-neuter-singular|wonder} ἔργα τοῦτον ἐκεῖ τελέσαι{τελέω|infinitive-aorist-active|accomplished} φασίν.{φημί|verb-present-active-indicative-third-person-plural|they say}",
+   "english": "and they say that he accomplished there very many other works of wonder.",
+   "reasoning": "An accusative and infinitive after φασίν.",
+   "notes": [
+    [
+     "textual",
+     "The breathing and accent of ἕτερα are blotted (n346 flags, word 265); the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "027",
+   "patrologia_graeca": "145:684C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἔργον τῆς ἐκείνου χειρὸς{χείρ|noun-genitive-feminine-singular|hand} καὶ ἡ κατὰ τὴν Ἰουδαίαν{Ἰουδαία|noun-accusative-feminine-singular|Judaea} περιφανὴς{περιφανής|adjective-nominative-feminine-singular|conspicuous} πόλις Τιβεριὰς,{Τιβεριάς|noun-nominative-feminine-singular|Tiberias} καὶ ἡ κατὰ τὴν Θρᾴκην{Θρᾴκη|noun-accusative-feminine-singular|Thrace} ἑτέρα{ἕτερος|adjective-nominative-feminine-singular|other} Τιβερία{Τιβερία|noun-nominative-feminine-singular|Tiberia} ὄνομα ἔσχεν.",
+   "english": "A work of his hand <span class=\"supplied\">are</span> also the conspicuous city in Judaea, Tiberias, and the other in Thrace, <span class=\"supplied\">which</span> had the name Tiberia.",
+   "reasoning": "ἔργον is the predicate of both cities, and the verb to be is understood. The last words are loosely joined.",
+   "notes": [
+    [
+     "historical",
+     "Josephus, Antiquities 18.36, has Herod the tetrarch found Tiberias and name it for Tiberius, and so does Jerome's Chronicle. Malalas gives it to Tiberius himself."
+    ],
+    [
+     "textual",
+     "The last letters of the second name are crushed at the end of the line (n346 flags, word 290). The page draft had Τιβερίς; the strokes have no final ς, Lang has Tiberia, and so has Malalas in translation. The plate sets a grave on the second ἡ; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "028",
+   "patrologia_graeca": "145:684D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐξελάσας{ἐξελαύνω|participle-aorist-active-nominative-masculine-singular|having driven out} δὲ καὶ τοὺς μετ᾽ Ἀρχέλαον{Ἀρχέλαος|noun-accusative-masculine-singular|Archelaus} τῆς Καππαδοκῶν{Καππαδόκης|noun-genitive-masculine-plural|Cappadocians} τυραννοῦντας,{τυραννέω|participle-present-active-accusative-masculine-plural|being tyrants over [with the genitive]} ὑπόφορον{ὑπόφορος|adjective-accusative-feminine-singular|tributary} Ῥωμαίοις{Ῥωμαῖος|noun-dative-masculine-plural|Romans} τὴν Καισάρειαν{Καισάρεια|noun-accusative-feminine-singular|Caesarea} ἐποιήσατο.{ποιέω|verb-aorist-middle-indicative-third-person-singular|made}",
+   "english": "And having driven out also those who after Archelaus were tyrants over the <span class=\"supplied\">land</span> of the Cappadocians, he made Caesarea tributary to the Romans.",
+   "reasoning": "γῆς or χώρας is understood with τῆς.",
+   "notes": [
+    [
+     "historical",
+     "This Archelaus is the last king of Cappadocia, not the son of Herod. Caesarea is the city formerly called Mazaca, which according to the Suda, Τιβέριος (tau 551), was named for Tiberius when Cappadocia became a province."
+    ],
+    [
+     "textual",
+     "The ends of Ἀρχέλαον and Ῥωμαίοις are crushed at the ends of their lines (n346 flags, words 298 and 303)."
+    ]
+   ]
+  },
+  {
+   "number": "029",
+   "patrologia_graeca": "145:684D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τοῖς μὴν τῶν πόλεων ἄρχουσιν{ἄρχων|noun-dative-masculine-plural|rulers} ἔγραφεν,{γράφω|verb-imperfect-active-indicative-third-person-singular|wrote} ὡς Εἴ τι δ᾽ ἂν παρὰ τοὺς νόμους ἐπιτάξαι{ἐπιτάσσω|infinitive-aorist-active|to command} με γένοιτο,{γίνομαι|verb-aorist-middle-optative-third-person-singular|it should happen} μὴ προσέχειν{προσέχω|infinitive-present-active|to pay heed [as a command]} ὡς ἀγνοίᾳ{ἄγνοια|noun-dative-feminine-singular|ignorance} πράττοντα.{πράσσω|participle-present-active-accusative-masculine-singular|acting}",
+   "english": "To the rulers of the cities, indeed, he wrote: If it should happen that I command anything against the laws, pay no heed, <span class=\"supplied\">taking me</span> as one who acts in ignorance.",
+   "reasoning": "ὡς introduces the words of the letter. The infinitive προσέχειν is a command. πράττοντα is accusative, in agreement with με.",
+   "notes": [
+    [
+     "source",
+     "Plutarch, Sayings of Kings and Commanders 183F, has the same letter from Antiochus III: Ἀντίοχος ὁ τρίτος ἔγραψε ταῖς πόλεσιν, ἄν τι γράψῃ παρὰ τοὺς νόμους κελεύων γενέσθαι, μὴ προσέχειν."
+    ]
+   ]
+  },
+  {
+   "number": "030",
+   "patrologia_graeca": "145:684D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εἴθιστο{ἐθίζω|verb-pluperfect-passive-indicative-third-person-singular|it was customary} δ᾽ αὐτῷ μηδὲ ταχέως{ταχέως|adverb|quickly} ἀμείβειν{ἀμείβω|infinitive-present-active|to change} καὶ τῆς διοικήσεως{διοίκησις|noun-genitive-feminine-singular|administration} ἐξιστᾷν{ἐξιστάω|infinitive-present-active|to remove from [with the genitive]} τοὺς τὰ κοινὰ{κοινός|adjective-accusative-neuter-plural|public [τὰ κοινά: public affairs]} διέπειν{διέπω|infinitive-present-active|to govern} λαχόντας.{λαγχάνω|participle-aorist-active-accusative-masculine-plural|having obtained by lot}",
+   "english": "And it was customary for him not to change quickly, or remove from the administration, those to whose lot it had fallen to govern public affairs.",
+   "reasoning": "The two infinitives share the negative and the object τοὺς ... λαχόντας.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 18.170: Tiberius sent out no successors to governors and procurators, unless they had first died. The reason he gave, and the wounded man and the flies, are in 18.172-176, which 031-034 give in short."
+    ]
+   ]
+  },
+  {
+   "number": "031",
+   "patrologia_graeca": "145:684D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τινῶν δὲ πυνθανομένων{πυνθάνομαι|participle-present-middle-genitive-masculine-plural|inquiring [genitive absolute]} τὸ αἴτιον,{αἴτιος|adjective-accusative-neuter-singular|cause [substantive with τό]} ἀποκρίνασθαι,{ἀποκρίνομαι|infinitive-aorist-middle|answered [they say understood]} Φύσει,{φύσις|noun-dative-feminine-singular|by nature} λέγων,{λέγω|participle-present-active-nominative-masculine-singular|saying} τοῖς ἄρχουσι{ἄρχων|noun-dative-masculine-plural|rulers} τὸ πλεονεκτεῖν,{πλεονεκτέω|infinitive-present-active|to grasp for more [substantive with τό]} καὶ ἡ τοῦ πλείονος{πολύς|adjective-genitive-neuter-singular|more [comparative]} ἔφεσις{ἔφεσις|noun-nominative-feminine-singular|desire} αὐτοῖς ἐστι περισπούδαστος.{περισπούδαστος|adjective-nominative-feminine-singular|much sought after}",
+   "english": "And when some inquired the cause, <span class=\"supplied\">they say</span> that he answered, saying: Grasping for more <span class=\"supplied\">belongs</span> by nature to rulers, and the desire of more is much sought after by them.",
+   "reasoning": "The infinitive ἀποκρίνασθαι stands without a verb of saying. The saying runs on to the end of 034.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 18.172: φύσει μὲν γὰρ εἶναι πᾶσαν ἡγεμονίαν οἰκείαν τοῦ πλεονεκτεῖν."
+    ]
+   ]
+  },
+  {
+   "number": "032",
+   "patrologia_graeca": "145:685A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Νωθεῖς{νωθής|adjective-nominative-masculine-plural|sluggish} τοίνυν{τοίνυν|particle|therefore} περὶ τὸ κτᾶσθαι{κτάομαι|infinitive-present-middle|to acquire [substantive with τό]} τὰ πλείονα,{πολύς|adjective-accusative-neuter-plural|more [comparative]} ταῖς ἀρχαῖς ἐγχρονίζοντες·{ἐγχρονίζω|participle-present-active-nominative-masculine-plural|staying long in [with the dative]}",
+   "english": "Sluggish, therefore, <span class=\"supplied\">are they</span> about acquiring more, when they stay long in their rule;",
+   "reasoning": "The participle gives the condition: those who stay long have had their fill.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 18.173, says that those who stay long are the blunter in their thefts, because of the greatness of what they have already gained."
+    ],
+    [
+     "textual",
+     "Νωθεῖς is so printed, a nominative plural; the page draft had Νωθεὶς (n347 flags, word 9)."
+    ]
+   ]
+  },
+  {
+   "number": "033",
+   "patrologia_graeca": "145:685A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὥσπερ{ὥσπερ|conjunction|just as} δὴ καὶ αἱ μυῖαι,{μυῖα|noun-nominative-feminine-plural|flies} ἐπιπολὺ{ἐπιπολύ|adverb|for long} τοῖς τῶν σωμάτων{σῶμα|noun-genitive-neuter-plural|bodies} ἕλκεσιν{ἕλκος|noun-dative-neuter-plural|sores} ἐφιζάνουσαι,{ἐφιζάνω|participle-present-active-nominative-feminine-plural|sitting on [with the dative]} ἔλαττον{ἐλάσσων|adverb|less} ἀνιάσουσι,{ἀνιάω|verb-future-active-indicative-third-person-plural|will give pain} τοῦ ἰχῶρος{ἰχώρ|noun-genitive-masculine-singular|discharge} καὶ τῶν ἑλκῶν{ἕλκος|noun-genitive-neuter-plural|sores} εἰς κόρον{κόρος|noun-accusative-masculine-singular|satiety} ἐμφορηθεῖσαι.{ἐμφορέω|participle-aorist-passive-nominative-feminine-plural|having been filled with [with the genitive]}",
+   "english": "just as the flies also, sitting for long on the sores of bodies, will give less pain, having been filled to satiety with the discharge and the sores.",
+   "reasoning": "The comparison with 032: long stay makes the flies, like the rulers, less greedy.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 18.174-175."
+    ],
+    [
+     "textual",
+     "The period after ἐμφορηθεῖσαι is lost on the plate, where Χεῖρον follows with a capital after a space; it is supplied."
+    ]
+   ]
+  },
+  {
+   "number": "034",
+   "patrologia_graeca": "145:685A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Χεῖρον{κακός|adverb|worse [comparative]} δ᾽ ἂν ἀνιάσεται{ἀνιάω|verb-future-middle-indicative-third-person-singular|will be pained [passive in sense]} ὁ βρύων{βρύω|participle-present-active-nominative-masculine-singular|teeming [with the dative]} τοῖς ἕλκεσιν,{ἕλκος|noun-dative-neuter-plural|sores} εἴγε{εἴγε|conjunction|if indeed} τις τὰς κορεσθείσας{κορέννυμι|participle-aorist-passive-accusative-feminine-plural|having been sated} μυωπίσας,{μυωπίζω|participle-aorist-active-nominative-masculine-singular|having goaded away} λιμωττούσας{λιμώσσω|participle-present-active-accusative-feminine-plural|starving} ἄλλας ἐπιθέσθαι{ἐπιτίθημι|infinitive-aorist-middle|to set upon [with the dative]} παρασκευάσει{παρασκευάζω|verb-future-active-indicative-third-person-singular|will cause} τοῖς τραύμασιν.{τραῦμα|noun-dative-neuter-plural|wounds}",
+   "english": "But he who teems with sores will be pained worse, if indeed someone, having goaded away the sated ones, will cause others, starving, to set upon the wounds.",
+   "reasoning": "ἂν with the future is late usage and adds little. μυωπίζω is to spur or goad; that the flies are driven off follows from the story in Josephus and from Lang. It could also mean that the sated ones are goaded on, but then the others would have no room.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 18.174-175: the wounded man asks that the flies be left on him, for fresh and hungry ones would be his death."
+    ],
+    [
+     "latin",
+     "Lang: 'si saturis jam repulsis, famelicas alias ad vulnera admittere velit'."
+    ]
+   ]
+  },
+  {
+   "number": "035",
+   "patrologia_graeca": "145:685A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὗτος καὶ τὸν Πόντιον{Πόντιος|noun-accusative-masculine-singular|Pontius} Πιλᾶτον,{Πιλᾶτος|noun-accusative-masculine-singular|Pilate} ὡς εἴρηται,{λέγω|verb-perfect-passive-indicative-third-person-singular|has been said} ἀντὶ{ἀντί|preposition|in place of [with the genitive]} Ἀρχελάου{Ἀρχέλαος|noun-genitive-masculine-singular|Archelaus} τοῦ υἱοῦ Ἡρώδου{Ἡρώδης|noun-genitive-masculine-singular|Herod} ἡγεμόνα,{ἡγεμών|noun-accusative-masculine-singular|governor} οὐ βασιλέα, τῇ Ἰουδαίᾳ{Ἰουδαία|noun-dative-feminine-singular|Judaea} ἐκπέμπει,{ἐκπέμπω|verb-present-active-indicative-third-person-singular|sends out} δωδέκατον{δωδέκατος|adjective-accusative-masculine-singular|twelfth} τῇ ἀρχῇ{ἀρχή|noun-dative-feminine-singular|rule} ἐνιαυτὸν{ἐνιαυτός|noun-accusative-masculine-singular|year} διανύων.{διανύω|participle-present-active-nominative-masculine-singular|completing}",
+   "english": "He also sends out Pontius Pilate to Judaea, as has been said, as governor, not king, in place of Archelaus the son of Herod, while completing the twelfth year in his rule.",
+   "reasoning": "The subject is Tiberius. ὡς εἴρηται refers to chapter 16.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.9.2, from Josephus: Pilate received Judaea in the twelfth year of Tiberius."
+    ]
+   ]
+  }
+ ]
+}

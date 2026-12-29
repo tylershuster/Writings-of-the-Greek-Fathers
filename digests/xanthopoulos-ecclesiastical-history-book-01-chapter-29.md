@@ -4,14 +4,13 @@ Covers sentences 000-013, 276 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-18 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+17 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | διαπεραιόω | 001 |
 | τετραετής | 002 |
 | θεσμός | 003 |
-| πρόγονος | 003 |
 | ἐξωνέομαι | 004 |
 | διατελέω | 004 |
 | διαγίγνομαι | 005 |
@@ -29,11 +28,10 @@ Covers sentences 000-013, 276 Greek words. This part is written by `tools/update
 
 ## New forms
 
-41 forms of lemmas met in an earlier chapter are met here for the first time.
+40 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
-| τελέσαι | τελέω | 001 |
 | Καΐφα | Καϊάφας | 001 |
 | λειτουργίας | λειτουργία | 001 |
 | σύμπας | σύμπας | 001 |
@@ -44,6 +42,7 @@ Covers sentences 000-013, 276 Greek words. This part is written by `tools/update
 | καναλυομένων | καταλύω | 003 |
 | λέλυτο | λύω | 003 |
 | κἀκ | ἐκ | 003 |
+| προγόνων | πρόγονος | 003 |
 | διέφερεν | διαφέρω | 003 |
 | λειτουργία | λειτουργία | 003 |
 | καιροὺς | καιρός | 004 |
@@ -63,7 +62,6 @@ Covers sentences 000-013, 276 Greek words. This part is written by `tools/update
 | ἀποφαίνει | ἀποφαίνω | 006 |
 | μεταστήσας | μεθίστημι | 007 |
 | ἀποδείκνυσιν | ἀποδείκνυμι | 008 |
-| τόνδε | ὅδε | 009 |
 | Σίμωνι | Σίμων | 009 |
 | παραδίδωσιν | παραδίδωμι | 009 |
 | τῷδε | ὅδε | 010 |

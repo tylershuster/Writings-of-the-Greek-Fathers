@@ -4,7 +4,7 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-116 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+114 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -49,7 +49,6 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | λογιστικός | 019 |
 | μακράν | 019 |
 | διωθέω | 019 |
-| ἄγνοια | 019 |
 | ἀφροσύνη | 019 |
 | ἀποσοβέω | 020 |
 | εὔλογος | 021 |
@@ -104,7 +103,6 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | βυθός | 039 |
 | ἀνανήχομαι | 039 |
 | αἴνιγμα | 040 |
-| οἰκοδομή | 040 |
 | μαθητεύω | 040 |
 | ἀνάβασις | 041 |
 | νοερῶς | 041 |
@@ -127,7 +125,7 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 
 ## New forms
 
-134 forms of lemmas met in an earlier chapter are met here for the first time.
+135 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -143,7 +141,6 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | ὑγιοῦς | ὑγιής | 001 |
 | νόμοις | νόμος | 001 |
 | ὑπερφυέσι | ὑπερφυής | 001 |
-| ζωῆς | ζωή | 001 |
 | ἤσκει | ἀσκέω | 001 |
 | ἐνάγων | ἐνάγω | 001 |
 | πρᾶξιν | πρᾶξις | 002 |
@@ -196,6 +193,7 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | θεωρεῖν | θεωρέω | 018 |
 | ῥυθμίζουσαι | ῥυθμίζω | 019 |
 | ἀνακαθαίρουσαι | ἀνακαθαίρω | 019 |
+| ἄγνοιαν | ἄγνοια | 019 |
 | λογισμοῖς | λογισμός | 020 |
 | ἀπελαύνουσι | ἀπελαύνω | 020 |
 | θεοφιλῆ | θεοφιλής | 021 |
@@ -242,6 +240,7 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | μετιών | μέτειμι | 037 |
 | ἀῤῥήτων | ἄρρητος | 038 |
 | τοιοῦτος | τοιοῦτος | 040 |
+| οἰκοδομὴν | οἰκοδομή | 040 |
 | ἴσῳ | ἴσος | 040 |
 | προτίθησι | προτίθημι | 040 |
 | ἄδηλά | ἄδηλος | 041 |

@@ -4,11 +4,10 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-50 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+49 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
-| Τιβεριάς | 000 |
 | Ναθαναήλ | 000 |
 | ἄγρα | 000 |
 | πονέω | 002 |
@@ -65,6 +64,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 | Form | Lemma | First at |
 |---|---|---|
+| Τιβεριάδος | Τιβεριάς | 000 |
 | ἐφάνη | φαίνω | 000 |
 | Θωμᾷ | Θωμᾶς | 000 |
 | ἰχθύων | ἰχθύς | 000 |
@@ -98,7 +98,6 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | εἷλκον | ἕλκω | 010 |
 | Ἔμπλεων | ἔμπλεως | 011 |
 | μεγέθει | μέγεθος | 011 |
-| ἀριθμῷ | ἀριθμός | 011 |
 | διεπέραινον | διαπεραίνω | 012 |
 | τηλικούτων | τηλικοῦτος | 013 |
 | διεῤῥωγὸς | διαρρήγνυμι | 013 |

@@ -4,7 +4,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-82 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+80 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -16,7 +16,6 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | διορίζω | 002 |
 | ζωόω | 003 |
 | παράδεισος | 003 |
-| αἴτιος | 003 |
 | ἐγγύς | 004 |
 | αἰχμαλωτίζω | 004 |
 | ἄφεσις | 004 |
@@ -49,7 +48,6 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | πῶλος | 014 |
 | ὑποζύγιον | 014 |
 | χερουβικός | 014 |
-| εἰσελαύνω | 014 |
 | εἰσόδιος | 015 |
 | σχεδιάζω | 015 |
 | ᾠδή | 015 |
@@ -93,7 +91,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 
 ## New forms
 
-119 forms of lemmas met in an earlier chapter are met here for the first time.
+117 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -118,7 +116,6 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | κηρῦξαι | κηρύσσω | 004 |
 | ἀναλάμψαι | ἀναλάμπω | 004 |
 | καλέσαι | καλέω | 005 |
-| ἐνιαυτὸν | ἐνιαυτός | 005 |
 | ἡμέραν | ἡμέρα | 005 |
 | πενθοῦσιν | πενθέω | 005 |
 | μυσταγωγηθέντας | μυσταγωγέω | 006 |
@@ -149,6 +146,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | ἐποχούμενος | ἐποχέομαι | 014 |
 | ἐπιβαίνει | ἐπιβαίνω | 014 |
 | πυλῶν | πύλη | 014 |
+| εἰσήλαυνεν | εἰσελαύνω | 014 |
 | ὄχλος | ὄχλος | 015 |
 | ἐξαισίῳ | ἐξαίσιος | 015 |
 | κυρίῳ | κύριος | 015 |
@@ -164,7 +162,6 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | ἐπέφανεν | ἐπιφαίνω | 021 |
 | ποιούμενοι | ποιέω | 022 |
 | εἰσῄει | εἴσειμι | 022 |
-| ἐξελάσας | ἐξελαύνω | 023 |
 | παῤῥησίας | παρρησία | 023 |
 | πολλῆς | πολύς | 023 |
 | φθόνον | φθόνος | 023 |
@@ -177,7 +174,6 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | ἔξεισιν | ἔξειμι | 024 |
 | εὐχῆς | εὐχή | 024 |
 | Ἱκανῇ | ἱκανός | 025 |
-| ἐπανήκων | ἐπανήκω | 025 |
 | ἀποκλίνει | ἀποκλίνω | 025 |
 | ἐκείνῃ | ἐκεῖνος | 026 |
 | ἔσχατα | ἔσχατος | 026 |

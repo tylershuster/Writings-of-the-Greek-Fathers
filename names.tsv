@@ -73,7 +73,7 @@ greek	english	exception	identification	first_occurrence
 Πρίσκος	Priskos		Priskos of Panion, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Ἰωάννης	John	english-usage	John of Epiphaneia here; John of Damascus at sentence 079; John the apostle and evangelist (chapters 21, 33, 34, 35 and 39); John the Baptist (chapters 8, 14, 18, 19, 20, 21 and 23)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Προκόπιος	Prokopios		Prokopios of Caesarea, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
-Καισάρεια	Caesarea	english-usage	Caesarea in Palestine	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
+Καισάρεια	Caesarea	english-usage	Caesarea in Palestine; Caesarea in Cappadocia, formerly Mazaca (chapter 17)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Ἀγαθίας	Agathias		Agathias, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Σευῆρος	Severus	english-usage	Septimius Severus, emperor, at sentence 056; Severos of Antioch, written Severos, at sentence 073	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-056
 Δέκιος	Decius	english-usage	Decius, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-056
@@ -127,7 +127,7 @@ greek	english	exception	identification	first_occurrence
 Αἴλουρος	Ailouros		epithet of Timothy of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Ἰουστινιανός	Justinian	english-usage	Justinian I at sentence 074; Justinian II at 077	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-074
 Βελλισάριος	Belisarios		Belisarios, general; printed Βελλισάριον	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-074
-Τιβέριος	Tiberius	english-usage	Tiberius II, emperor (chapter 1); Tiberius, emperor 14-37 (chapters 18 and 40)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
+Τιβέριος	Tiberius	english-usage	Tiberius II, emperor (chapter 1); Tiberius, emperor 14-37 (chapters 16, 17, 18 and 40)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
 Μαυρίκιος	Maurice	english-usage	Maurice, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
 Ὁρμίσδας	Hormisdas		Hormizd IV, Persian king	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
 Χοσρόης	Chosroes		Chosroes II, Persian king	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
@@ -196,7 +196,7 @@ greek	english	exception	identification	first_occurrence
 Ἀρτάβανος	Artabanus		the name of Persian kings	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-017
 Ἀρταξάρης	Artaxerxes		the father of Xerxes, a Magus	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-019
 Μαμμαίας	Mammaeus		the family of Alexander	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-021
-Ἀντίοχος	Antiochus		the name of kings of Syria	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
+Ἀντίοχος	Antiochus		the name of kings of Syria; the city of Antiochus is Antioch in Syria (chapter 17)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
 Ἐπιφανής	Epiphanes		epithet of Antiochus IV	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
 Συρία	Syria		the country and kingdom	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
 Ὀνίας	Onias		the high priest	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
@@ -252,7 +252,7 @@ greek	english	exception	identification	first_occurrence
 Μάλιχος	Malichus		a certain Malichus who killed Antipater by poison in S082	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-082
 Αὔγουστος	Augustus		Octavian Augustus; S083 prints Δὐγούστου in the genitive (plate confirmed, n328 flag 195)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-083
 Ἰταλία	Italy		the country to which Augustus went in S083	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-083
-Ἀσία	Asia		the region to which Antony went in S083	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-083
+Ἀσία	Asia		the region to which Antony went in S083; μικρὰ Ἀσία, Asia Minor (chapter 17)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-083
 Μαριάμμη	Mariamne		Mariamne I, daughter of Aristobulus and wife of Herod the Great; S083	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-083
 Λυσανίας	Lysanias		Lysanias, who held his father's principality in S086; Lysanias, tetrarch of Abilene (chapter 18; Luke 3:1)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-086
 Πάκορος	Pacorus		Pacorus, the Parthian prince persuaded in S086	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-086
@@ -270,7 +270,7 @@ greek	english	exception	identification	first_occurrence
 Μαρία	Mary	biblical	the mother of Jesus; the Semitic form Μαριάμ in 7-005; Mary Magdalene, Mary the daughter of Joseph and Mary the mother of James and Joses (chapter 33); Mary the sister of Lazarus (chapters 25 and 27)	xanthopoulos-ecclesiastical-history-book-01-chapter-07-sentence-001
 Θωμᾶς	Thomas	biblical	the apostle, called Didymus	xanthopoulos-ecclesiastical-history-book-01-chapter-21-sentence-019
 Ναθαναήλ	Nathanael	biblical	the disciple of Cana (John 21:2)	xanthopoulos-ecclesiastical-history-book-01-chapter-35-sentence-000
-Τιβεριάς	Tiberias	biblical	the sea of Tiberias, the lake of Galilee	xanthopoulos-ecclesiastical-history-book-01-chapter-35-sentence-000
+Τιβεριάς	Tiberias	biblical	the city on the lake of Galilee; the sea of Tiberias (chapter 35)	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-027
 Ζεβεδαῖος	Zebedee	biblical	the father of James and John	xanthopoulos-ecclesiastical-history-book-01-chapter-21-sentence-017
 Ἰωακείμ	Joachim	biblical	the father of Mary, husband of Anna	xanthopoulos-ecclesiastical-history-book-01-chapter-07-sentence-000
 Ἄννα	Anna	biblical	the mother of Mary, wife of Joachim	xanthopoulos-ecclesiastical-history-book-01-chapter-07-sentence-000
@@ -281,7 +281,7 @@ greek	english	exception	identification	first_occurrence
 Ἀφρικανός	Africanus		Africanus; the historian whose opinion on Antipater is cited here	xanthopoulos-ecclesiastical-history-book-01-chapter-09-sentence-009
 Ἀσκαλωνίτης	Ascalonite		Ascalonite; a certain Herod the Ascalonite is named in the quotation about Antipater	xanthopoulos-ecclesiastical-history-book-01-chapter-09-sentence-009
 Ἀπόλλων	Apollo		Apollo; of the temple of Apollo around which the priest of the quotation served	xanthopoulos-ecclesiastical-history-book-01-chapter-09-sentence-009
-Ἀρχέλαος	Archelaus		Archelaus; son of Herod the Great, as Josephus records	xanthopoulos-ecclesiastical-history-book-01-chapter-09-sentence-024
+Ἀρχέλαος	Archelaus		Archelaus; son of Herod the Great, as Josephus records; Archelaus, last king of Cappadocia (chapter 17)	xanthopoulos-ecclesiastical-history-book-01-chapter-09-sentence-024
 Μακεδονικός	Macedonian		the Macedonian line; the Ptolemaic dynasty	xanthopoulos-ecclesiastical-history-book-01-chapter-09-sentence-016
 Ζεύγλη	Zeugle		unread; the plate prints Ζεύγλη, the second OCR reads Ζεύγλῃ; Lang drops the word	xanthopoulos-ecclesiastical-history-book-01-chapter-09-sentence-003
 Μαλίχος	Malichus		Malichus; the man by whose deceit Antipater, the father of Herod, was killed	xanthopoulos-ecclesiastical-history-book-01-chapter-09-sentence-013
@@ -367,3 +367,25 @@ greek	english	exception	identification	first_occurrence
 Μαχαιροῦς	Machaerus	english-usage	the fortress east of the Dead Sea where John the Baptist was killed	xanthopoulos-ecclesiastical-history-book-01-chapter-20-sentence-031
 Θηβαΐς	Thebaid		the district of Thebes in Upper Egypt	xanthopoulos-ecclesiastical-history-book-01-chapter-19-sentence-032
 Ἰορδάνειος	of the Jordan		adjective from Ἰορδάνης, the river Jordan	xanthopoulos-ecclesiastical-history-book-01-chapter-18-sentence-015
+Πυθώ	Pytho		Delphi, the oracle of Apollo	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-001
+Ῥωμαϊκός	Roman	english-usage		xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-002
+Καπετώλιον	Capitol	english-usage	the Capitol at Rome	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-008
+Ἀθηναῖος	Athenian	english-usage		xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-010
+Μαγνησία	Magnesia		a city of Asia Minor, by Sipylus	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-018
+Σάρδεις	Sardis	biblical	a city of Lydia	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-018
+Μωστηνή	Mostene		a city of Lydia	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-018
+Ἱεροκαισάρεια	Hierocaesarea	english-usage	a city of Lydia	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-018
+Φιλαδέλφεια	Philadelphia	biblical	a city of Lydia	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-018
+Τμῶλος	Tmolus	english-usage	a city of Lydia, by the mountain of that name	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-018
+Τίμος	Timos		a city of Asia Minor, for Temnus	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-018
+Μυρίνα	Myrina		a city of Aeolis	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-018
+Κύμη	Cyme	english-usage	a city of Aeolis	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-018
+Ἀπολλωνία	Apollonia		a city of Asia Minor	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-018
+Ὑρκανία	Hyrcania	english-usage	a city of Lydia	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-018
+Δία	Dia		a city of Asia Minor, not identified	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-018
+Ζεύς	Zeus		the god	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-025
+Διόνυσος	Dionysos		the god	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-025
+Διόσκουροι	Dioscuri	english-usage	the twin sons of Zeus	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-025
+Θρᾴκη	Thrace	english-usage	the country	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-027
+Τιβερία	Tiberia		a city in Thrace, named for Tiberius	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-027
+Καππαδόκης	Cappadocian	english-usage	a man of Cappadocia	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-028

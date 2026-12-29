@@ -1431,3 +1431,16 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - κοσμικός is 'worldly' (004), as the glossary has it, and 'of the world' at 023, after John 1:29, with a lexical note. οἰκονομία is 'dispensation'; θεοπτικός 'given to the vision of God'; ἀπάθεια 'dispassion', as at chapter 22.
 - Chapter 19 is corrected at 006: πρόνοια is 'providence', as the glossary has it.
 - Names: added Ἰορδάνειος. First occurrences moved to this chapter: Καϊάφας, Ἄννας, Ἀνδρέας; that of Πιλᾶτος is corrected to chapter 16. Identifications extended: Ἡρώδης, Ἰωάννης, Πέτρος, Τιβέριος, Λυσανίας.
+
+## 2026-12-29 — n345–n347 (chapter 17, sentences 000–035)
+
+- Chapter 17 opens at 681D in the left column of n345, below the end of chapter 16. It fills the right column of n346 (684) and ends at 685A in the left column of n347. The contents list had not located it and gave 681–686; the row is corrected. Margin letters: on n345, D beside the number of the chapter; on n346, A at the first line, B beside «τος δὴ καὶ τοὺς τῆς Ῥώμης», C beside «Μωστηνὴ, Ἱεροκαισάρεια», D between «ὄνομα ἔσχεν. Ἐξελάσας» and «τῆς Καππαδοκῶν», nearer the first; on n347, A at the first line.
+- Kept as the plate clearly prints them, each with a textual note: Αὔγυστος for Αὔγουστος (001) and ποιάδε for τοιάδε (008).
+- The attested form is given where a letter or mark is lost, broken or wrongly set, with a note: καὶ and διήγησις (000), ἀναῤῥηθεὶς (001), θυσίαν (003), ἀνεῖλεν (005), Τόνδε (006), αὐτῷ and ἱδρυσάμενος (008), χαλκαῖς (024), ἕτερα (026), ἡ before κατὰ τὴν Θρᾴκην (027). The period after ἐμφορηθεῖσαι (033) is supplied.
+- Corrected from the plate: Ἑκατόμβην (002), προῄει (003), ἀνήρετο (004), εἰσήλαυνε (021), Θρᾴκην (027), Νωθεῖς (032).
+- 006–007 are three verses of an oracle. They are divided at the period, and the words that the plate carries over in brackets, ἀνάσσων and the end of ἱκέσθαι, are put back in their places without the brackets.
+- 018 breaks off at an asterisk, which marks a gap after καὶ. The asterisk is kept in the Greek and in the English, and the sentence is divided there. Lang supplies Cibyra; the note gives Aegae, from Jerome's Chronicle, as the other possibility.
+- 027: the last letters of the name of the city in Thrace are crushed. Τιβερία is given, not the Τιβερίς of the page draft, after the strokes, Lang, and Malalas in translation.
+- Sources: Suda alpha 4412, alpha 4413 and tau 551 are compared in the Suda On Line; Josephus, Antiquities 18.36 and 18.170–176, Eusebios, Ecclesiastical History 1.9.2, and Plutarch, Moralia 183F, in the text of the Greek Wikisource; Malalas 10 and Jerome's Chronicle in English translations only.
+- πρόγονος is 'stepson' here, with a lexical note; elsewhere it is 'forefather'. μόναρχος is 'sole ruler', as before, and μονοκράτωρ 'sole sovereign'. πρωτόγονος is 'first-begotten', to keep it apart from πρωτότοκος, 'firstborn'. ἀρχή is 'rule' throughout, also of the offices at 032.
+- Names: twenty-two are added. The first occurrence of Τιβεριάς moves to this chapter. Identifications are extended for Ἀρχέλαος, Καισάρεια, Ἀντίοχος, Ἀσία and Τιβέριος. Seven forms are added to `known-word-forms.tsv`.
