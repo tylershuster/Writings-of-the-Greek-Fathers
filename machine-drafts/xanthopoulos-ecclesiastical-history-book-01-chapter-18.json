@@ -1,0 +1,438 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 18,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.18",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 18",
+ "description": "Patrologia Graeca 145, columns 685B-688D. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n347-n348). This chapter is complete: it holds the chapter heading and all twenty-four sentences, 000-023. The chapter runs to roughly 648 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:685B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ τοῦ κηρύγματος{κήρυγμα|noun-genitive-neuter-singular|preaching} καὶ τῆς διδασκαλίας{διδασκαλία|noun-genitive-feminine-singular|teaching} Ἰωάννου τοῦ Βαπτιστοῦ·{βαπτιστής|noun-genitive-masculine-singular|Baptist} καὶ περὶ τοῦ βαπτίσματος{βάπτισμα|noun-genitive-neuter-singular|baptism} τοῦ Χριστοῦ· ἔτι δὲ καὶ περὶ τῆς μαρτυρίας{μαρτυρία|noun-genitive-feminine-singular|witness} τοῦ Ἰωάννου.",
+   "english": "On the preaching and the teaching of John the Baptist; and on the baptism of Christ; and further also on the witness of John.",
+   "reasoning": "The chapter heading, three phrases with περί.",
+   "notes": []
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:685B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἔτει{ἔτος|noun-dative-neuter-singular|year} δὲ πεντεκαιδεκάτῳ{πεντεκαιδέκατος|adjective-dative-neuter-singular|fifteenth} μὲν Τιβερίου,{Τιβέριος|noun-genitive-masculine-singular|Tiberius} τρίτῳ{τρίτος|adjective-dative-neuter-singular|third} δὲ τῆς ἡγεμονίας{ἡγεμονία|noun-genitive-feminine-singular|governorship} Πιλάτου, καὶ τῶν τριῶν τετραρχούντων,{τετραρχέω|participle-present-active-genitive-masculine-plural|being tetrarchs [genitive absolute]} Ἡρώδου{Ἡρώδης|noun-genitive-masculine-singular|Herod} τοῦ νεωτέρου,{νέος|adjective-genitive-masculine-singular|younger [comparative]} Φιλίππου{Φίλιππος|noun-genitive-masculine-singular|Philip} τε καὶ Δυσανίου,{Λυσανίας|noun-genitive-masculine-singular|Lysanias [for Λυσανίου]} τῶν ἀδελφῶν{ἀδελφός|noun-genitive-masculine-plural|brothers} μὲν Ἀρχελάου,{Ἀρχέλαος|noun-genitive-masculine-singular|Archelaus} παίδων{παῖς|noun-genitive-masculine-plural|sons} δὲ τοῦ πρώτου{πρῶτος|adjective-genitive-masculine-singular|first} Ἡρώδου,{Ἡρώδης|noun-genitive-masculine-singular|Herod} Ἄννα{Ἄννας|noun-genitive-masculine-singular|Annas} δὲ καὶ Καϊάφα{Καϊάφας|noun-genitive-masculine-singular|Caiaphas} τὴν ἀρχιερατείαν{ἀρχιερατεία|noun-accusative-feminine-singular|high priesthood} κατὰ τὰς ἐφημερίας{ἐφημερία|noun-accusative-feminine-plural|courses} διιθυνόντων{διιθύνω|participle-present-active-genitive-masculine-plural|directing [genitive absolute]} αὐτῶν, τότε δὴ κατὰ τὸν θεόπνευστον{θεόπνευστος|adjective-accusative-masculine-singular|inspired by God} εὐαγγελιστὴν{εὐαγγελιστής|noun-accusative-masculine-singular|evangelist} ῥῆμα{ῥῆμα|noun-nominative-neuter-singular|word} Κυρίου ἐπ᾽ Ἰωάννην τὸν Ζαχαρίου{Ζαχαρίας|noun-genitive-masculine-singular|Zacharias} υἱὸν, ἔτος{ἔτος|noun-accusative-neuter-singular|year} ἐπὶ τῆς ἐρήμου{ἔρημος|noun-genitive-feminine-singular|wilderness} τριακοστὸν{τριακοστός|adjective-accusative-neuter-singular|thirtieth} καὶ μικρόν{μικρός|adjective-accusative-neuter-singular|little [substantive with τι]} τι πρὸς διατρίβοντα{διατρίβω|participle-present-active-accusative-masculine-singular|spending} γεγονὸς,{γίγνομαι|participle-perfect-active-nominative-neuter-singular|having come} βάπτισμα{βάπτισμα|noun-accusative-neuter-singular|baptism} μετανοίας{μετάνοια|noun-genitive-feminine-singular|repentance} κηρύττειν{κηρύσσω|infinitive-present-active|to preach} ἐπὶ τὴν Ἰουδαίαν{Ἰουδαία|noun-accusative-feminine-singular|Judaea} ἐπέταττε.{ἐπιτάσσω|verb-imperfect-active-indicative-third-person-singular|enjoined}",
+   "english": "Now in the fifteenth year of Tiberius, and the third of the governorship of Pilate, and when the three were tetrarchs, Herod the younger, and Philip and Lysanias, the brothers of Archelaus and sons of the first Herod, and when Annas and Caiaphas were themselves directing the high priesthood by their courses, then indeed, according to the evangelist inspired by God, the word of the Lord, having come upon John the son of Zacharias, who was spending in the wilderness his thirtieth year and a little besides, enjoined <span class=\"supplied\">him</span> to preach a baptism of repentance to Judaea.",
+   "reasoning": "The subject is ῥῆμα Κυρίου, with γεγονὸς, and the main verb ἐπέταττε. The rulers stand in genitives absolute. πρὸς is an adverb, besides. The object of ἐπέταττε is understood from Ἰωάννην.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 3:1-3. That John was in the deserts from childhood: Luke 1:80."
+    ],
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.9.1 and 1.10.1. Eusebios has the fourth year of Pilate, τέταρτον δὲ τῆς ἡγεμονίας Ποντίου Πιλάτου, where the text has the third. He names Philip and the younger Herod as brothers of Archelaus, and Lysanias along with them, but not as a brother."
+    ],
+    [
+     "historical",
+     "Luke has Lysanias tetrarch of Abilene, and does not call him a son of Herod."
+    ],
+    [
+     "textual",
+     "The plate prints Δυσανίου, a misprint for Λυσανίου (n347 flags, word 127). Both letters ι of διιθυνόντων are broken (word 146); the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:685B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ παρῆν{πάρειμι|verb-imperfect-active-indicative-third-person-singular|was present} ὁ Ἰωάννης, ἄνθρωπος μὲν τὸ φαινόμενον,{φαίνω|participle-present-middle-passive-accusative-neuter-singular|appearing [τὸ φαινόμενον: in what appeared]} θεοειδὴς{θεοειδής|adjective-nominative-masculine-singular|godlike} δέ τις καὶ ὑπερκόσμιος{ὑπερκόσμιος|adjective-nominative-masculine-singular|above the world} τὸ νοούμενον·{νοέω|participle-present-middle-passive-accusative-neuter-singular|being understood [τὸ νοούμενον: in what the mind perceived]}",
+   "english": "And John was present, a man in what appeared, but one godlike and above the world in what the mind perceived;",
+   "reasoning": "002-006 form one period; the main verb is παρῆν, and the rest describes John. The two neuter participles are accusatives of respect.",
+   "notes": []
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:685C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ὡς ἄν τις εἴποι,{λέγω|verb-aorist-active-optative-third-person-singular|might say} ἄγγελος{ἄγγελος|noun-nominative-masculine-singular|angel} μετὰ σώματος, μόνῳ{μόνος|adjective-dative-masculine-singular|alone} γνησίως{γνήσιος|adverb|genuinely} ἐσχολακὼς{σχολάζω|participle-perfect-active-nominative-masculine-singular|having devoted himself to} τῷ Θεῷ·",
+   "english": "and, as one might say, an angel with a body, having genuinely devoted himself to God alone;",
+   "reasoning": "A second description of John, joined to 002.",
+   "notes": [
+    [
+     "scripture",
+     "John called a messenger, or angel (ἄγγελος): Matthew 11:10, from Malachi 3:1."
+    ],
+    [
+     "textual",
+     "The plate sets a grave on ἄν before the enclitic (n347 flags, word 196); the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:685C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἦθος{ἦθος|noun-nominative-neuter-singular|character} ἄμικτον{ἄμικτος|adjective-nominative-neuter-singular|unmixed} καὶ πάμπαν{πάμπαν|adverb|altogether} ἀλλότριον{ἀλλότριος|adjective-nominative-neuter-singular|foreign to [with the genitive]} τῆς κοσμικῆς{κοσμικός|adjective-genitive-feminine-singular|worldly} ματαιότητος·{ματαιότης|noun-genitive-feminine-singular|vanity}",
+   "english": "a character unmixed, and altogether foreign to worldly vanity;",
+   "reasoning": "In apposition to the subject of 002. It could also be an accusative of respect, in character; the sense is the same.",
+   "notes": []
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:685C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἀκτησίᾳ{ἀκτησία|noun-dative-feminine-singular|lack of possessions} παντελεῖ{παντελής|adjective-dative-feminine-singular|complete} καὶ ἀσιτίᾳ,{ἀσιτία|noun-dative-feminine-singular|abstinence from food} ἁγνότητί{ἁγνότης|noun-dative-feminine-singular|purity} τε βίου{βίος|noun-genitive-masculine-singular|life} καὶ ἀπαθείᾳ,{ἀπάθεια|noun-dative-feminine-singular|dispassion} καὶ νοὸς{νοῦς|noun-genitive-masculine-singular|mind} ἁπλότητι{ἁπλότης|noun-dative-feminine-singular|simplicity} σφόδρα{σφόδρα|adverb|exceedingly} κατακοσμούμενος·{κατακοσμέω|participle-present-middle-passive-nominative-masculine-singular|being adorned}",
+   "english": "exceedingly adorned with a complete lack of possessions and abstinence from food, and with purity of life and dispassion, and with simplicity of mind;",
+   "reasoning": "The datives all depend on κατακοσμούμενος, whose subject is John.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 3:4 and 11:18; Mark 1:6."
+    ],
+    [
+     "textual",
+     "The breathing of ἁπλότητι is worn and looks smooth; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:685C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οὐδένα{οὐδείς|pronoun-accusative-masculine-singular|no one} μὲν ἀνθρώπων ἐπαγόμενος,{ἐπάγω|participle-present-middle-nominative-masculine-singular|bringing with him} περικύκλῳ{περικύκλῳ|adverb|round about} δὲ πάσαις{πᾶς|adjective-dative-feminine-plural|all} ἀρεταῖς{ἀρετή|noun-dative-feminine-plural|virtues} οἷά{οἷος|adverb|like [οἷά τις]} τις δορυφορούμενος{δορυφορέω|participle-present-middle-passive-nominative-masculine-singular|being attended by a bodyguard} βασιλεύς.",
+   "english": "bringing with him no one of men, but guarded round about by all the virtues, like some king.",
+   "reasoning": "The last member of the period begun in 002. The virtues are the bodyguard.",
+   "notes": [
+    [
+     "textual",
+     "The breathing of οἷά is blotted and looks smooth; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:685C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ δῆτα{δῆτα|particle|then} ἑστήκει{ἵστημι|verb-pluperfect-active-indicative-third-person-singular|stood} πᾶσι τὸ θεηγόρον{θεηγόρος|adjective-accusative-neuter-singular|that speaks of God} στόμα{στόμα|noun-accusative-neuter-singular|mouth} ἀνεὶς,{ἀνίημι|participle-aorist-active-nominative-masculine-singular|having opened} καὶ κατάλληλον{κατάλληλος|adjective-accusative-feminine-singular|fitting} ἑκάστῳ{ἕκαστος|adjective-dative-masculine-singular|each} θεοπνεύστως{θεόπνευστος|adverb|with inspiration from God} διδασκαλίαν{διδασκαλία|noun-accusative-feminine-singular|teaching} ἐπισυνείρων,{ἐπισυνείρω|participle-present-active-nominative-masculine-singular|stringing together} καὶ γλυκίω{γλυκύς|adjective-accusative-feminine-singular|sweeter [comparative]} μέλιτος{μέλι|noun-genitive-neuter-singular|honey} ῥέων{ῥέω|participle-present-active-nominative-masculine-singular|pouring forth} αὐδήν·{αὐδή|noun-accusative-feminine-singular|voice}",
+   "english": "And so he stood, having opened to all the mouth that speaks of God, and stringing together, with inspiration from God, teaching fitting to each, and pouring forth a voice sweeter than honey;",
+   "reasoning": "007-010 form one period. The main verbs are ἑστήκει here, and ὑπετίθει and ἐννομοθέτοις in 010.",
+   "notes": [
+    [
+     "source",
+     "Homer, Iliad 1.249, of Nestor: from his tongue flowed a voice sweeter than honey."
+    ],
+    [
+     "textual",
+     "ῥέων and αὐδήν are damaged on the plate (n347 flags, words 258 and 259); the attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:685C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ πλουσίοις{πλούσιος|adjective-dative-masculine-plural|rich [substantive]} μὲν τὴν ἐλεημοσύνην{ἐλεημοσύνη|noun-accusative-feminine-singular|almsgiving} παραζευγνὺς,{παραζεύγνυμι|participle-present-active-nominative-masculine-singular|yoking to} ἄρχουσι{ἄρχων|noun-dative-masculine-plural|rulers} δὲ τὰς τῆς δικαιοσύνης{δικαιοσύνη|noun-genitive-feminine-singular|righteousness} ἰσονομίας·{ἰσονομία|noun-accusative-feminine-plural|equal laws}",
+   "english": "and to the rich yoking almsgiving, and to rulers the equal laws of righteousness;",
+   "reasoning": "παραζευγνὺς depends on ἑστήκει in 007 and is understood also in 009.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 3:10-11."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:685C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τελώναις{τελώνης|noun-dative-masculine-plural|publicans} δὲ καὶ εἰσπράττουσι{εἰσπράσσω|participle-present-active-dative-masculine-plural|exacting [substantive]} τὸ ἀνεπαχθές{ἀνεπαχθής|adjective-accusative-neuter-singular|not burdensome [substantive with τό]} τε καὶ ἥμερον,{ἥμερος|adjective-accusative-neuter-singular|gentle} καὶ τὸ μὴ πέρα{πέρα|adverb|beyond [with the genitive]} τοῦ διατεταγμένου{διατάσσω|participle-perfect-middle-passive-genitive-neuter-singular|appointed [substantive]} ποιεῖν·{ποιέω|infinitive-present-active|to do}",
+   "english": "and to publicans and those who exact <span class=\"supplied\">taxes</span>, what is not burdensome and is gentle, and to do nothing beyond what is appointed;",
+   "reasoning": "The accusatives are further objects of παραζευγνὺς in 008.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 3:12-13 (μηδὲν πλέον παρὰ τὸ διατεταγμένον ὑμῖν πράσσετε)."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:685C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "στρατείᾳ{στρατεία|noun-dative-feminine-singular|soldiering} δ᾽ ἐσχολακόσιν{σχολάζω|participle-perfect-active-dative-masculine-plural|having devoted themselves to [substantive]} ὑπετίθει{ὑποτίθημι|verb-imperfect-active-indicative-third-person-singular|counselled} ἥκιστα{ἥκιστος|adverb|by no means} τοὺς πλησίον{πλησίον|adverb|near [τοὺς πλησίον: their neighbours]} διασείειν,{διασείω|infinitive-present-active|to do violence to} ἢ συκοφαντεῖν{συκοφαντέω|infinitive-present-active|to accuse falsely} αἱρεῖσθαι,{αἱρέω|infinitive-present-middle|to choose} τοῖς δὲ ἰδίοις ὀψωνίοις{ὀψώνιον|noun-dative-neuter-plural|wages} ἕκαστον{ἕκαστος|adjective-accusative-masculine-singular|each} ἀρκεῖσθαι{ἀρκέω|infinitive-present-middle-passive|to be content with} ἐννομοθέτοις.{νομοθετέω|verb-imperfect-active-indicative-third-person-singular|made it a law [for ἐνομοθέτει]}",
+   "english": "and those who had devoted themselves to soldiering he counselled by no means to do violence to their neighbours, or choose to accuse falsely, and he made it a law that each be content with his own wages.",
+   "reasoning": "ἐννομοθέτοις gives no sense as it stands. It is read as ἐνομοθέτει, he made it a law, which governs ἀρκεῖσθαι beside ὑπετίθει. If it were another word, ἀρκεῖσθαι would depend on ὑπετίθει, and he counselled that each be content; the sense is nearly the same.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 3:14 (μηδένα διασείσητε μηδὲ συκοφαντήσητε, καὶ ἀρκεῖσθε τοῖς ὀψωνίοις ὑμῶν)."
+    ],
+    [
+     "latin",
+     "Lang has one verb for the whole sentence, 'cohortabatur'."
+    ],
+    [
+     "textual",
+     "The plate prints ἐννομοθέτοις, here taken as a misprint for ἐνομοθέτει (n347 flags, word 305). The breathings of ἥκιστα and ἕκαστον are worn or wrongly set; the attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:685D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ νέοις{νέος|adjective-dative-masculine-plural|young [substantive]} μὲν τὴν κατὰ τῶν παθῶν{πάθος|noun-genitive-neuter-plural|passions} εἰσηγεῖτο{εἰσηγέομαι|verb-imperfect-middle-indicative-third-person-singular|taught, brought in} ἐγκράτειαν·{ἐγκράτεια|noun-accusative-feminine-singular|self-control}",
+   "english": "And to the young he taught self-control against the passions;",
+   "reasoning": "011-014 form one period with the main verbs εἰσηγεῖτο, ἐνετίθει, ἐνῆγε, ἐδείκνυ and συνεβίβαζεν.",
+   "notes": []
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:685D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "γέρουσι{γέρων|noun-dative-masculine-plural|old men} δὲ καὶ πᾶσιν ἁπλῶς{ἁπλῶς|adverb|simply} νοῦν{νοῦς|noun-accusative-masculine-singular|understanding} ἔχουσι{ἔχω|participle-present-active-dative-masculine-plural|having} φρόνησιν{φρόνησις|noun-accusative-feminine-singular|prudence} ἐνετίθει,{ἐντίθημι|verb-imperfect-active-indicative-third-person-singular|put into} καὶ πρὸς τὴν ἀληθῆ{ἀληθής|adjective-accusative-feminine-singular|true} θεογνωσίαν{θεογνωσία|noun-accusative-feminine-singular|knowledge of God} ἐνῆγε·{ἐνάγω|verb-imperfect-active-indicative-third-person-singular|led on}",
+   "english": "and into the old, and simply all who had understanding, he put prudence, and led <span class=\"supplied\">them</span> on to the true knowledge of God;",
+   "reasoning": "The object of ἐνῆγε is understood from the datives.",
+   "notes": []
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:685D",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "καὶ τέλος{τέλος|noun-accusative-neuter-singular|end [adverbial: at last]} ἀριδήλως{ἀρίδηλος|adverb|most clearly} ἐδείκνυ{δείκνυμι|verb-imperfect-active-indicative-third-person-singular|showed} καὶ συνεβίβαζεν,{συμβιβάζω|verb-imperfect-active-indicative-third-person-singular|instructed} ὥστ᾽ εἰδέναι{οἶδα|infinitive-perfect-active|to know} πάντας{πᾶς|adjective-accusative-masculine-plural|all} σαφῶς,{σαφής|adverb|plainly} αὐτὸν μὲν προαπεστάλθαι{προαποστέλλω|infinitive-perfect-middle-passive|to have been sent before} τοῦ ὅσον{ὅσος|adverb|all but [ὅσον ἤδη: even now]} ἤδη ἥκοντος{ἥκω|participle-present-active-genitive-masculine-singular|coming} Σωτῆρος{Σωτήρ|noun-genitive-masculine-singular|Saviour} Χριστοῦ, καὶ προλαβεῖν{προλαμβάνω|infinitive-aorist-active|to have gone ahead} ἐς{εἰς|preposition|to [ἐς ὅσον: so far as might be]} ὅσον τὰς ὁδοὺς{ὁδός|noun-accusative-feminine-plural|ways} ἐκείνου προευτρεπίσοντα{προευτρεπίζω|participle-future-active-accusative-masculine-singular|to make ready beforehand [future participle of purpose]} τῇ μετανοίᾳ{μετάνοια|noun-dative-feminine-singular|repentance} καὶ τοῦ ὕδατος{ὕδωρ|noun-genitive-neuter-singular|water} βαπτισμῷ·{βαπτισμός|noun-dative-masculine-singular|baptism}",
+   "english": "and at last he showed most clearly and instructed, so that all knew plainly that he himself had been sent before the Saviour Christ, who was even now coming, and had gone ahead, so far as might be, to make ready his ways beforehand by repentance and the baptism of water;",
+   "reasoning": "ὥστ' εἰδέναι governs the infinitives here and παρεῖναι in 014. ἐς ὅσον is taken as so far as might be; it could also be a phrase of time, as in Lang, as soon as possible.",
+   "notes": [
+    [
+     "latin",
+     "Lang has 'quamprimum' for ἐς ὅσον."
+    ],
+    [
+     "scripture",
+     "Matthew 3:3; Mark 1:2-4; Luke 3:4; John 3:28; from Malachi 3:1 and Isaiah 40:3."
+    ],
+    [
+     "textual",
+     "The breathing of ἥκοντος is blotted (n347 flags, word 346); the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:685D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "αὐτὸν δ᾽ ὅσον{ὅσος|adverb|just [ὅσον οὔπω: all but already]} οὔπω{οὔπω|adverb|not yet} παρεῖναι,{πάρειμι|infinitive-present-active|to be present} πυρὶ καὶ ἁγίῳ{ἅγιος|adjective-dative-neuter-singular|holy} βαπτίζοντα{βαπτίζω|participle-present-active-accusative-masculine-singular|baptizing} Πνεύματι, διακρινοῦντά{διακρίνω|participle-future-active-accusative-masculine-singular|about to separate} τε τὸν σῖτον,{σῖτος|noun-accusative-masculine-singular|wheat} καὶ ὅσοι{ὅσος|pronoun-nominative-masculine-plural|all who} τὸν ἀχυρώδη{ἀχυρώδης|adjective-accusative-masculine-singular|like chaff} βίον{βίος|noun-accusative-masculine-singular|life} προείλοντο.{προαιρέω|verb-aorist-middle-indicative-third-person-plural|chose}",
+   "english": "but that he, <span class=\"supplied\">Christ</span>, was all but already present, baptizing with fire and the Holy Spirit, and about to separate the wheat and all who chose the life that is like chaff.",
+   "reasoning": "αὐτὸν here is Christ, set by δέ against John in 013. The clause of ὅσοι is a second object of διακρινοῦντα.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 3:11-12; Luke 3:16-17."
+    ],
+    [
+     "textual",
+     "The plate sets a rough breathing on οὔπω; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:685D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὕτω ἡ πρόδρομος{πρόδρομος|adjective-nominative-feminine-singular|forerunning} τοῦ Λόγου φωνὴ,{φωνή|noun-nominative-feminine-singular|voice} τοὺς προσιόντας{πρόσειμι|participle-present-active-accusative-masculine-plural|coming [substantive]} τοῖς Ἰορδανείοις{Ἰορδάνειος|adjective-dative-neuter-plural|of the Jordan} ἐνιεῖσα{ἐνίημι|participle-present-active-nominative-feminine-singular|sending into} ῥείθροις,{ῥεῖθρον|noun-dative-neuter-plural|streams} προηγουμένης{προηγέομαι|participle-present-middle-genitive-feminine-singular|going before [genitive absolute]} τῆς τῶν ἐπταισμένων{πταίω|participle-perfect-middle-passive-genitive-neuter-plural|things done amiss [substantive]} ἐξαγορείας,{ἐξαγορεία|noun-genitive-feminine-singular|confession} καὶ ταῖς προτελεστηρίοις{προτελεστήριος|adjective-dative-feminine-plural|preparatory} καθάρσεσι{κάθαρσις|noun-dative-feminine-plural|cleansings} διὰ τοῦ ὕδατος{ὕδωρ|noun-genitive-neuter-singular|water} προαγνίζουσα,{προαγνίζω|participle-present-active-nominative-feminine-singular|purifying beforehand} εἰς τὸν μετ᾽ αὐτὸν ἐρχόμενον{ἔρχομαι|participle-present-middle-accusative-masculine-singular|coming [substantive]} ἐταμιεύετο{ταμιεύω|verb-imperfect-middle-indicative-third-person-singular|stored up} ἀσφαλέστατα.{ἀσφαλής|adverb|most securely [superlative]}",
+   "english": "Thus the forerunning voice of the Word, sending those who came into the streams of the Jordan, confession of the things done amiss going before, and purifying <span class=\"supplied\">them</span> beforehand by the preparatory cleansings through the water, stored <span class=\"supplied\">them</span> up most securely for him who was coming after him.",
+   "reasoning": "The voice is John, so that αὐτὸν is masculine. The main verb is ἐταμιεύετο, whose object is carried over from τοὺς προσιόντας. The page turns after τοῦ.",
+   "notes": [
+    [
+     "scripture",
+     "The voice: Isaiah 40:3; Matthew 3:3; John 1:23. The confession of sins in the Jordan: Matthew 3:6; Mark 1:5. He who comes after: Matthew 3:11; John 1:27."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:688A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εὐθὺς, οὖν καὶ αὐτὸς ὁ προσδοκώμενος{προσδοκάω|participle-present-middle-passive-nominative-masculine-singular|awaited} Ἰησοῦς, τῆς Γαλιλαίας ἀφορμηθεὶς{ἀφορμάω|participle-aorist-passive-nominative-masculine-singular|having set out} ὡς εἷς τῶν πολλῶν, πρόσεισι{πρόσειμι|verb-present-active-indicative-third-person-singular|comes} τὸ βάπτισμα{βάπτισμα|noun-accusative-neuter-singular|baptism} ἐκδεξόμενος·{ἐκδέχομαι|participle-future-middle-nominative-masculine-singular|to receive [future participle of purpose]}",
+   "english": "Straightway, then, the awaited Jesus himself also, having set out from Galilee as one of the many, comes to receive the baptism;",
+   "reasoning": "016-018 form one period; the main verb is πρόσεισι.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 3:13; Mark 1:9; Luke 3:21."
+    ],
+    [
+     "textual",
+     "The plate prints πρόσεισι without its accent (n348 flags, word 43); the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:688A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "τυχὸν{τυγχάνω|adverb|perhaps [participle used as an adverb]} μὲν ὥστε καὶ τὸ ὕδωρ{ὕδωρ|noun-accusative-neuter-singular|water} τῇ ἁφῇ{ἁφή|noun-dative-feminine-singular|touch} εὐλογῆσαι,{εὐλογέω|infinitive-aorist-active|to bless} ἁγιάσων{ἁγιάζω|participle-future-active-nominative-masculine-singular|to sanctify [future participle of purpose]} δὲ καὶ τὸν Βαπτιστὴν{βαπτιστής|noun-accusative-masculine-singular|Baptist} τῆς θεαρχικῆς{θεαρχικός|adjective-genitive-feminine-singular|most divine} ἁπτόμενος{ἅπτω|participle-present-middle-nominative-masculine-singular|touching [with the genitive]} κορυφῆς,{κορυφή|noun-genitive-feminine-singular|crown of the head} καὶ τοῖς καναδεδεγμένοις{ἀναδέχομαι|participle-perfect-middle-dative-masculine-plural|having received [for ἀναδεδεγμένοις; substantive]} τὸ ὕδωρ{ὕδωρ|noun-accusative-neuter-singular|water} ἐκ πίστεως καὶ τὸ Πνεῦμα παρ᾽ ἑαυτοῦ προστιθείς·{προστίθημι|participle-present-active-nominative-masculine-singular|adding}",
+   "english": "perhaps so as both to bless the water by his touch, and to sanctify the Baptist also, touching the most divine head, and adding from himself the Spirit also to those who have received the water out of faith;",
+   "reasoning": "The one who touches the most divine head is the Baptist, as Lang has it. The nominative ἁπτόμενος does not agree with τὸν Βαπτιστὴν, where ἁπτόμενον would be regular; the English leaves the participle as loose as the Greek. As the text stands it could be Christ who touches, but the head is his own.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'baptistam ipsum divinum attingentem verticem sanctificaret'."
+    ],
+    [
+     "scripture",
+     "The Spirit given with the water: Matthew 3:11; John 1:33 and 3:5."
+    ],
+    [
+     "textual",
+     "The plate prints καναδεδεγμένοις, a misprint for ἀναδεδεγμένοις with a κ before it (n348 flags, word 67). It sets smooth breathings on ἁφῇ, ἁγιάσων and ἁπτόμενος; the attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:688A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "πίστιν τε διδοὺς,{δίδωμι|participle-present-active-nominative-masculine-singular|giving} ὡς ἐντολὴ{ἐντολή|noun-nominative-feminine-singular|commandment} Θεοῦ ἡ τοῦ βαπτίσματος{βάπτισμα|noun-genitive-neuter-singular|baptism} Ἰωάννου διδασκαλία,{διδασκαλία|noun-nominative-feminine-singular|teaching} ἄνωθεν{ἄνωθεν|adverb|from above} εἰς δικαιοσύνην{δικαιοσύνη|noun-accusative-feminine-singular|righteousness} τοῖς προσιεμένοις{προσίημι|participle-present-middle-dative-masculine-plural|admitting [substantive]} δεδωρημένη.{δωρέω|participle-perfect-middle-passive-nominative-feminine-singular|bestowed}",
+   "english": "and giving assurance that the teaching of the baptism of John <span class=\"supplied\">is</span> a commandment of God, bestowed from above unto righteousness on those who admit it.",
+   "reasoning": "The verb of being is understood after ὡς.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 3:15 and 21:25; Luke 7:29-30."
+    ]
+   ]
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:688A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ταῦτ᾽{οὗτος|pronoun-accusative-neuter-plural|these things [ταῦτ᾽ ἄρα: for this reason, then]} ἄρα{ἄρα|particle|then} καὶ παλάμῃ{παλάμη|noun-dative-feminine-singular|palm} βαπτίζεται{βαπτίζω|verb-present-middle-passive-indicative-third-person-singular|is baptized} γηγενοῦς,{γηγενής|adjective-genitive-masculine-singular|earthborn [substantive]} καὶ ὁ τῇ φύσει{φύσις|noun-dative-feminine-singular|nature} ἀπρόσιτος{ἀπρόσιτος|adjective-nominative-masculine-singular|unapproachable [substantive]} καὶ μόνος{μόνος|adjective-nominative-masculine-singular|alone} καθαρὸς{καθαρός|adjective-nominative-masculine-singular|pure} ὕδασιν{ὕδωρ|noun-dative-neuter-plural|waters} ἀπολούεται,{ἀπολούω|verb-present-middle-passive-indicative-third-person-singular|is washed} ἐμὲ τῆς ἁμαρτίας ἀποκαθαίρων.{ἀποκαθαίρω|participle-present-active-nominative-masculine-singular|cleansing}",
+   "english": "For this reason, then, he is even baptized by the palm of one earthborn, and he who is by nature unapproachable and alone pure is washed in waters, cleansing me of sin.",
+   "reasoning": "ταῦτ' ἄρα is adverbial. ἐμὲ is the author speaking for mankind.",
+   "notes": [
+    [
+     "scripture",
+     "Unapproachable: 1 Timothy 6:16."
+    ],
+    [
+     "latin",
+     "Lang's footnote on this place: 'Peccata quæ non detulit, nos abluendo sustulit'."
+    ],
+    [
+     "textual",
+     "The plate prints γηγενοὺς (n348 flags, word 100), with a grave in place of the circumflex; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:688B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καί γε τῆς ὑπερφυοῦς{ὑπερφυής|adjective-genitive-feminine-singular|beyond nature} αὐτοῦ ταπεινώσεως{ταπείνωσις|noun-genitive-feminine-singular|abasement} γέρας{γέρας|noun-accusative-neuter-singular|prize of honour} οἷον ἄξιον{ἄξιος|adjective-accusative-neuter-singular|worthy} καὶ ὑπερφυὲς{ὑπερφυής|adjective-accusative-neuter-singular|beyond nature} ἐκομίζετο{κομίζω|verb-imperfect-middle-indicative-third-person-singular|received} τὸ ἀνεπτύχθαι{ἀναπτύσσω|infinitive-perfect-middle-passive|to have been opened} μὲν αὐτῷ ἀνερχομένῳ{ἀνέρχομαι|participle-present-middle-dative-masculine-singular|coming up} τοῦ ὕδατος{ὕδωρ|noun-genitive-neuter-singular|water} τὰς πύλας{πύλη|noun-accusative-feminine-plural|gates} τοῦ οὐρανοῦ, τὸ δὲ Πνεῦμα ἅγιον εἴδει{εἶδος|noun-dative-neuter-singular|form} περιστερᾶς{περιστερά|noun-genitive-feminine-singular|dove} ἐπ᾽ αὐτὸν ἐλθεῖν,{ἔρχομαι|infinitive-aorist-active|to have come} καὶ εἰσαεὶ{εἰσαεί|adverb|for ever} μένειν{μένω|infinitive-present-active|to remain} σωματικῶς{σωματικός|adverb|bodily} ἐπ᾽ αὐτόν.",
+   "english": "And indeed, of his abasement beyond nature he received, as it were, a prize of honour worthy <span class=\"supplied\">of it</span> and beyond nature: that the gates of heaven were opened to him as he came up from the water, and that the Holy Spirit came upon him in the form of a dove, and remains for ever bodily upon him.",
+   "reasoning": "The infinitives with τὸ are in apposition to γέρας, the object of ἐκομίζετο.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 3:16; Mark 1:10; Luke 3:21-22 (σωματικῷ εἴδει ὡς περιστεράν); John 1:32-33. Compare Philippians 2:8-9."
+    ],
+    [
+     "textual",
+     "The last letter of σωματικῶς is lost and a raised point stands in its place (n348 flags, word 150); the attested form is given, and no sentence is divided there. The accent of εἴδει is broken (word 142)."
+    ]
+   ]
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:688B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁμοῦ{ὁμοῦ|adverb|at once} μὴν διὰ τὸ καθαρὺν{καθαρός|adjective-accusative-neuter-singular|pure [for καθαρὸν; substantive with τό: purity]} τοῦ πτηνοῦ,{πτηνός|adjective-genitive-neuter-singular|winged [substantive: bird]} ἅμα{ἅμα|adverb|together} δὲ καὶ ὅτι περιστερὰ{περιστερά|noun-nominative-feminine-singular|dove} πάλαι{πάλαι|adverb|of old} ποτὲ{ποτέ|particle|once} τὴν τοῦ κατακλυσμοῦ{κατακλυσμός|noun-genitive-masculine-singular|flood} λύσιν{λύσις|noun-accusative-feminine-singular|ending} εὐηγγελίσατο,{εὐαγγελίζω|verb-aorist-middle-indicative-third-person-singular|brought good news of} καὶ νῦν εἷλκεν{ἕλκω|verb-imperfect-active-indicative-third-person-singular|drew} ἐπὶ τὸν μαρτυρούμενον{μαρτυρέω|participle-present-middle-passive-accusative-masculine-singular|being testified to [substantive]} τὴν φωνὴν{φωνή|noun-accusative-feminine-singular|voice} τοῦ Πατρὸς ἄνωθεν{ἄνωθεν|adverb|from above} ἤχῳ{ἦχος|noun-dative-masculine-singular|sound} βροντῆς,{βροντή|noun-genitive-feminine-singular|thunder} διάτορον{διάτορος|adjective-accusative-neuter-singular|piercing [adverbial: piercingly]} ἐξηχοῦσαν.{ἐξηχέω|participle-present-active-accusative-feminine-singular|sounding out}",
+   "english": "At once, indeed, because of the purity of the bird, and together with that because a dove once, of old, brought good news of the ending of the flood, it now also drew down upon him to whom testimony was borne the voice of the Father from above, sounding out piercingly with a sound of thunder,",
+   "reasoning": "021 and 022 form one period; the main verb is εἷλκεν. Its subject is the dove, or the Spirit in the form of one. The participle προσμαρτυροῦσαν in 022 agrees with φωνὴν here.",
+   "notes": [
+    [
+     "scripture",
+     "The dove and the flood: Genesis 8:11. The voice: Matthew 3:17; Mark 1:11; Luke 3:22. The voice from heaven taken for thunder: John 12:28-29."
+    ],
+    [
+     "textual",
+     "The plate prints καθαρὺν, a misprint for καθαρὸν. It sets a smooth breathing on εἷλκεν (n348 flags, word 174); the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:688B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Υἱὸν τοῦτον ἀγαπητὸν{ἀγαπητός|adjective-accusative-masculine-singular|beloved} ἅτε{ἅτε|particle|as [with a participle]} δὴ μονογενῆ{μονογενής|adjective-accusative-masculine-singular|only-begotten} ὄντα{εἰμί|participle-present-active-accusative-masculine-singular|being} προσμαρτυροῦσαν,{προσμαρτυρέω|participle-present-active-accusative-feminine-singular|bearing witness besides} καὶ τὸ θέλειν{ἐθέλω|infinitive-present-active|to will [substantive with τό: the will]} ἐκείνου ἐν τούτῳ ὂν,{εἰμί|participle-present-active-accusative-neuter-singular|being} καὶ τὴν τοῦ καλοῦ{καλός|adjective-genitive-neuter-singular|good [substantive]} παντὸς δόκησίν{δόκησις|noun-accusative-feminine-singular|good pleasure} τε καὶ εὐλογίαν.{εὐλογία|noun-accusative-feminine-singular|blessing}",
+   "english": "bearing witness besides that this <span class=\"supplied\">is</span> a beloved Son, as being only-begotten, and that his will is in this one, and the good pleasure and blessing of everything good.",
+   "reasoning": "The accusatives depend on προσμαρτυροῦσαν, which agrees with φωνὴν in 021. ἐκείνου is the Father, τούτῳ the Son. δόκησις commonly means opinion or seeming; here it is taken for εὐδοκία, the good pleasure of the Gospel, as Lang takes it.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 3:17; Mark 1:11; Luke 3:22 (ἐν σοὶ εὐδόκησα)."
+    ],
+    [
+     "latin",
+     "Lang: 'voluntatemque suam in hoc uno, beneplacitumque omne et benedictionem esse, promulgantem'."
+    ],
+    [
+     "textual",
+     "δόκησίν is so printed; the page draft had δόξησίν (n348 flags, word 207). The plate sets a rough breathing on ὂν (word 201); the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:688B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ μὲν οὖν Ἰωάννης μείζων{μέγας|adjective-nominative-masculine-singular|greater [comparative]} πάντων ὑπὸ τῆς αὐτοαληθείας{αὐτοαλήθεια|noun-genitive-feminine-singular|Truth itself} μαρτυρηθεὶς,{μαρτυρέω|participle-aorist-passive-nominative-masculine-singular|having been testified to} καὶ τὴν τοῦ βαπτίσματος{βάπτισμα|noun-genitive-neuter-singular|baptism} διακονίαδ{διακονία|noun-accusative-feminine-singular|ministry [for διακονίαν]} ἄριστα{ἀγαθός|adverb|excellently [superlative]} καὶ ὡς ἐχρῆν{χρή|verb-imperfect-active-indicative-third-person-singular|it was needful} ἐκείνῳ ἐξηνυκὼς,{ἐξανύω|participle-perfect-active-nominative-masculine-singular|having accomplished} καὶ τῷ νομφίῳ{νυμφίος|noun-dative-masculine-singular|bridegroom [for νυμφίῳ]} Χριστῷ τὴν νύμφην{νύμφη|noun-accusative-feminine-singular|bride} Ἐκκλησίαν{ἐκκλησία|noun-accusative-feminine-singular|Church} θεοπρεπῶς{θεοπρεπής|adverb|in a manner befitting God} κατεγγυησάμενος,{κατεγγυάω|participle-aorist-middle-nominative-masculine-singular|having betrothed} καὶ ἀμνὸν{ἀμνός|noun-accusative-masculine-singular|lamb} Θεοῦ τὸν Χριστὸν τοῖς πᾶσι διατρανώσας,{διατρανόω|participle-aorist-active-nominative-masculine-singular|having made quite clear} τὴν κοσμικὴν{κοσμικός|adjective-accusative-feminine-singular|of the world} ἁμαρτίαν{ἁμαρτία|noun-accusative-feminine-singular|sin} τῷ ἰδίῳ{ἴδιος|adjective-dative-neuter-singular|own} καὶ ἀπαθεῖ{ἀπαθής|adjective-dative-neuter-singular|passionless} αἴροντα{αἴρω|participle-present-active-accusative-masculine-singular|taking away} σώματι, οὐ τῷ Ἀνδρέᾳ{Ἀνδρέας|noun-dative-masculine-singular|Andrew} καὶ Πέτρῳ μόνον, καὶ πᾶσι τοῖς τηνικάδε{τηνικάδε|adverb|at that time} ὁμιλοῦσιν{ὁμιλέω|participle-present-active-dative-masculine-plural|keeping company with} αὐτῷ, ἀλλὰ καὶ παντὶ τῷ κόσμῳ, καὶ ταῖς ἐφεξῆς{ἐφεξῆς|adverb|next after} ἁπάσαις{ἅπας|adjective-dative-feminine-plural|all} δηλαδὴ{δηλαδή|adverb|clearly} γενεαῖς{γενεά|noun-dative-feminine-plural|generations} τῶν ἀνθρώπων, Υἱὸν Θεοῦ καὶ Θεὸν Λόγον ἄνωθεν{ἄνωθεν|adverb|from above} ἐπὶ σωτηρίᾳ{σωτηρία|noun-dative-feminine-singular|salvation} πάντων ἐρχόμενον,{ἔρχομαι|participle-present-middle-accusative-masculine-singular|coming} δοτῆρά{δοτήρ|noun-accusative-masculine-singular|giver} τε τοῦ Πνεύματος, καὶ τῆς υἱσθεσίας{υἱοθεσία|noun-genitive-feminine-singular|adoption [for υἱοθεσίας]} ἀρχὴν{ἀρχή|noun-accusative-feminine-singular|beginning} καὶ πηγὴν{πηγή|noun-accusative-feminine-singular|fountain} ὄντα{εἰμί|participle-present-active-accusative-masculine-singular|being} τοῖς αὐτῷ πιστεύουσιν{πιστεύω|participle-present-active-dative-masculine-plural|believing [substantive]} ὁ θεοπτικώτατος{θεοπτικός|adjective-nominative-masculine-singular|given to the vision of God [superlative]} ἀναγγέλλων,{ἀναγγέλλω|participle-present-active-nominative-masculine-singular|announcing} καὶ φίλον{φίλος|noun-accusative-masculine-singular|friend} μὲν ἑαυτὸν τῷ τῆς φιλανθρωπίας{φιλανθρωπία|noun-genitive-feminine-singular|love of man} ὑπερβάλλοντι{ὑπερβάλλω|participle-present-active-dative-neuter-singular|surpassing [substantive with τῷ: the excess]} εἶναι ἐκείνου, μὴ οἷον{οἷος|adjective-accusative-masculine-singular|able [οἷος ὤν: being able]} δὲ ὄντα{εἰμί|participle-present-active-accusative-masculine-singular|being} τῶν τῆς οἰκονομίας{οἰκονομία|noun-genitive-feminine-singular|dispensation} λόγων{λόγος|noun-genitive-masculine-plural|reasons} μηδὲ τὴν ἐσχάτην{ἔσχατος|adjective-accusative-feminine-singular|last} καὶ βραχυτάτην{βραχύς|adjective-accusative-feminine-singular|smallest [superlative]} λύσιν{λύσις|noun-accusative-feminine-singular|loosing} εὑρεῖν,{εὑρίσκω|infinitive-aorist-active|to find} διὰ τὴν φυσικὴν{φυσικός|adjective-accusative-feminine-singular|of nature} ταπεινότητα,{ταπεινότης|noun-accusative-feminine-singular|lowliness} τρανῇ{τρανός|adjective-dative-feminine-singular|clear} πᾶσι γλώσσῃ{γλῶσσα|noun-dative-feminine-singular|tongue} ἐκήρυξέ{κηρύσσω|verb-aorist-active-indicative-third-person-singular|preached} τε καὶ ἐπιστώσατο.{πιστόω|verb-aorist-middle-indicative-third-person-singular|confirmed}",
+   "english": "John, then, having been testified to by the Truth itself as greater than all, and having accomplished the ministry of the baptism for him excellently and as was needful, and having betrothed, in a manner befitting God, the bride, the Church, to the bridegroom Christ, and having made it quite clear to all that Christ <span class=\"supplied\">is</span> the Lamb of God, taking away the sin of the world in his own passionless body, the man most given to the vision of God, announcing, not to Andrew and Peter only and to all those who kept company with him at that time, but also to all the world, and clearly to all the generations of men next after, that he is Son of God and God the Word, coming from above for the salvation of all, and giver of the Spirit, and beginning and fountain of adoption to those who believe in him, preached to all with a clear tongue and confirmed that he himself was his friend, by the excess of his love of man, but was not able to find even the last and smallest loosing of the reasons of the dispensation, because of the lowliness of his nature.",
+   "reasoning": "One sentence. The main verbs are ἐκήρυξέ and ἐπιστώσατο at the end; four participles lead up to them, and ἀναγγέλλων governs the accusatives on Christ. φίλον ... εἶναι and μὴ οἷον ... ὄντα depend on the main verbs. ἐκείνου is Christ, whose love of man it is.",
+   "notes": [
+    [
+     "scripture",
+     "Greater than all: Matthew 11:11. The bride and the friend of the bridegroom: John 3:29. The Lamb of God: John 1:29 and 1:36. Andrew: John 1:35-40. Son of God: John 1:34. Coming from above: John 3:31. The loosing alludes to the latchet of the shoe: Mark 1:7; Luke 3:16; John 1:27."
+    ],
+    [
+     "latin",
+     "Lang: 'œconomiæ et administrationis ejus rationum ne infimam quidem et minimam, propter naturalem tenuitatem, disquisitionem invenire possest'."
+    ],
+    [
+     "lexical",
+     "λύσις is both the loosing of the shoe and the solving of a question, and the Greek plays on the two. κοσμικός, elsewhere worldly, is here of the world, after the sin of the world in John 1:29."
+    ],
+    [
+     "textual",
+     "The plate prints διακονίαδ for διακονίαν, νομφίῳ for νυμφίῳ (n348 flags, word 234) and υἱσθεσίας for υἱοθεσίας (word 299), all misprints. It leaves out the accent of ἄριστα and sets a smooth breathing on εὑρεῖν (word 334) and a second accent on the καὶ before παντὶ; the attested forms are given. ἀναγγέλλων is so printed, divided between two lines; the page draft had ἀνηγγέλλων (word 309)."
+    ]
+   ]
+  }
+ ]
+}

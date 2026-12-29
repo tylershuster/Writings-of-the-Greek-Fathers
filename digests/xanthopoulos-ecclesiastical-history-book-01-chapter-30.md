@@ -4,7 +4,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-118 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+117 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -112,7 +112,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ταχύς | 043 |
 | συγκεράννυμι | 043 |
 | ἄνυδρος | 044 |
-| ῥέω | 044 |
 | πηγάζω | 044 |
 | θηλάζω | 045 |
 | ἀνακράζω | 046 |
@@ -129,7 +128,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 
 ## New forms
 
-146 forms of lemmas met in an earlier chapter are met here for the first time.
+145 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -138,7 +137,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | πονηρῷ | πονηρός | 001 |
 | λοιποῖς | λοιπός | 001 |
 | Σωτῆρι | Σωτήρ | 001 |
-| ἀλλότριον | ἀλλότριος | 001 |
 | γυμνὸν | γυμνός | 001 |
 | καταστήσας | καθίστημι | 001 |
 | νιπτῆρα | νιπτήρ | 001 |
@@ -209,7 +207,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ἔλεγον | λέγω | 028 |
 | προστριβείη | προστρίβω | 029 |
 | καντεῦθεν | ἐντεῦθεν | 029 |
-| ἡγεμονίας | ἡγεμονία | 029 |
 | ἀρεστὸς | ἀρεστός | 029 |
 | ἥττων | ἥσσων | 029 |
 | φραγγέλλιον | φραγγέλλιον | 029 |
@@ -255,6 +252,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ἐπιλέγει | ἐπιλέγω | 042 |
 | χολῇ | χολή | 043 |
 | προσάγουσιν | προσάγω | 043 |
+| ἔῤῥει | ῥέω | 044 |
 | πέτρα | πέτρα | 044 |
 | μέλι | μέλι | 045 |
 | χολὴν | χολή | 045 |

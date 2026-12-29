@@ -4,7 +4,7 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-83 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+81 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -27,7 +27,6 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | δραπετεύω | 009 |
 | πενθερά | 009 |
 | λεπρός | 010 |
-| κάθαρσις | 010 |
 | ῥῶσις | 011 |
 | χωλός | 011 |
 | πρόσταγμα | 011 |
@@ -54,7 +53,6 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | δαίμων | 018 |
 | τρέπω | 018 |
 | σελήνη | 019 |
-| ἁφή | 020 |
 | κράσπεδον | 020 |
 | ῥύσις | 020 |
 | ἑκατόνταρχος | 021 |
@@ -94,7 +92,7 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 
 ## New forms
 
-71 forms of lemmas met in an earlier chapter are met here for the first time.
+70 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -131,9 +129,9 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | ᾑρημένοι | αἱρέω | 006 |
 | χωρήσομεν | χωρέω | 006 |
 | εἰσὶν | εἰμί | 007 |
-| Ὕδωρ | ὕδωρ | 008 |
 | γάμῳ | γάμος | 008 |
 | πυρετοῦ | πυρετός | 009 |
+| κάθαρσις | κάθαρσις | 010 |
 | γλώσσης | γλῶσσα | 013 |
 | διαλυθεῖσα | διαλύω | 014 |
 | ἔδειξεν | δείκνυμι | 015 |
@@ -157,7 +155,6 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | πονηρῶν | πονηρός | 023 |
 | πνευμάτων | πνεῦμα | 023 |
 | ἀποπνιγομένῃ | ἀποπνίγω | 023 |
-| ὕδασιν | ὕδωρ | 023 |
 | ἄρτοι | ἄρτος | 024 |
 | τρέφοντες | τρέφω | 024 |
 | τρεφόμενοι | τρέφω | 025 |

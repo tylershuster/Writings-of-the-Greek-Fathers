@@ -4,7 +4,7 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-122 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+116 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -22,7 +22,6 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | ὕψος | 003 |
 | συγκατάθεσις | 003 |
 | πρεσβεύω | 003 |
-| συμβιβάζω | 004 |
 | συγκρατέω | 004 |
 | κορυφαῖος | 004 |
 | ἄκρος | 004 |
@@ -44,8 +43,6 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | κοινωνία | 014 |
 | ὑπεράγαθος | 015 |
 | ἐξομοιόω | 016 |
-| υἱοθεσία | 017 |
-| μονογενής | 017 |
 | πρωτότοκος | 017 |
 | τηλικοῦτος | 018 |
 | ἀποσκοπέω | 018 |
@@ -54,9 +51,7 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | διωθέω | 019 |
 | ἄγνοια | 019 |
 | ἀφροσύνη | 019 |
-| ματαιότης | 020 |
 | ἀποσοβέω | 020 |
-| φρόνησις | 021 |
 | εὔλογος | 021 |
 | ἀντεισάγω | 021 |
 | θυμοειδής | 022 |
@@ -74,7 +69,6 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | ἀκαθαρσία | 024 |
 | μαραίνω | 024 |
 | ἐξαφανίζω | 024 |
-| ἀπάθεια | 025 |
 | μολυσμός | 025 |
 | καθαρότης | 025 |
 | εἰσοικίζω | 025 |
@@ -133,7 +127,7 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 
 ## New forms
 
-135 forms of lemmas met in an earlier chapter are met here for the first time.
+134 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -159,9 +153,9 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | σημείων | σημεῖον | 003 |
 | ἐξαισίων | ἐξαίσιος | 003 |
 | πιστούμενος | πιστόω | 003 |
-| πίστιν | πίστις | 003 |
 | ἦγε | ἄγω | 003 |
 | ἐλπίδι | ἐλπίς | 004 |
+| συμβιβάζων | συμβιβάζω | 004 |
 | ἀμφοῖν | ἄμφω | 004 |
 | ἀρετῶν | ἀρετή | 004 |
 | ἐκπαιδεύσας | ἐκπαιδεύω | 006 |
@@ -171,7 +165,6 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | ἐκπαιδεύει | ἐκπαιδεύω | 007 |
 | προσοικειοῖ | προσοικειόω | 007 |
 | ἑαυσῷ | ἑαυτοῦ | 007 |
-| δικαιοσύνης | δικαιοσύνη | 007 |
 | καταξιοῖ | καταξιόω | 007 |
 | ἀκριβῆ | ἀκριβής | 008 |
 | θαυμάτων | θαῦμα | 008 |
@@ -182,7 +175,6 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | ἀναγκαῖόν | ἀναγκαῖος | 010 |
 | ἑκάστου | ἕκαστος | 011 |
 | ἐπιστήμης | ἐπιστήμη | 011 |
-| εἰδέναι | οἶδα | 011 |
 | τῳ | τις | 012 |
 | μέλοι | μέλω | 012 |
 | ᾑρημένον | αἱρέω | 013 |
@@ -196,7 +188,9 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | προσιόντα | πρόσειμι | 015 |
 | ὁμοιοῦν | ὁμοιόω | 015 |
 | ἀναδεῖξαι | ἀναδείκνυμι | 016 |
+| υἱοθεσίας | υἱοθεσία | 017 |
 | καταστῆσαι | καθίστημι | 017 |
+| μονογενοῦς | μονογενής | 017 |
 | ἐντολὰς | ἐντολή | 018 |
 | ἐνάγειν | ἐνάγω | 018 |
 | θεωρεῖν | θεωρέω | 018 |
@@ -213,6 +207,7 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | εἰπεῖν | εἶπον | 024 |
 | ἁγνείαν | ἁγνεία | 025 |
 | σωφροσύνην | σωφροσύνη | 025 |
+| ἀπάθειαν | ἀπάθεια | 025 |
 | σεμνότητα | σεμνότης | 025 |
 | γλῶσσαν | γλῶσσα | 026 |
 | ῥυθμίζουσι | ῥυθμίζω | 026 |
@@ -266,9 +261,7 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | Σωτῆρα | Σωτήρ | 044 |
 | προβάλλοιτο | προβάλλω | 044 |
 | κεχρημένος | χράομαι | 044 |
-| ἰδίοις | ἴδιος | 045 |
 | ὑπέφηνε | ὑποφαίνω | 045 |
-| γενεαῖς | γενεά | 045 |
 | παριστῶν | παρίστημι | 045 |
 | ἀνατρέχειν | ἀνατρέχω | 046 |
 | ἔνθεον | ἔνθεος | 046 |

@@ -4,17 +4,15 @@ Covers sentences 000-032, 618 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-86 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+82 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
-| βαπτιστής | 000 |
 | μακρός | 001 |
 | πικρός | 001 |
 | ὀρχηστρίς | 001 |
 | καταρρήγνυμι | 001 |
 | δικαιωτήριον | 001 |
-| ταμιεύω | 001 |
 | ἄκρατος | 001 |
 | τρυγίας | 001 |
 | κόνδυ | 001 |
@@ -77,7 +75,6 @@ Covers sentences 000-032, 618 Greek words. This part is written by `tools/update
 | ὄλλυμι | 027 |
 | τίνυμαι | 027 |
 | ἐπασκέω | 028 |
-| βαπτισμός | 028 |
 | βάπτισις | 029 |
 | ἀποδεκτός | 029 |
 | ἁμαρτάς | 029 |
@@ -89,7 +86,6 @@ Covers sentences 000-032, 618 Greek words. This part is written by `tools/update
 | πιθανός | 030 |
 | συμβουλή | 030 |
 | κρείττων | 030 |
-| προλαμβάνω | 030 |
 | μετανοέω | 030 |
 | ὑποψία | 031 |
 | Μαχαιροῦς | 031 |
@@ -111,7 +107,7 @@ Covers sentences 000-032, 618 Greek words. This part is written by `tools/update
 | μόρῳ | μόρος | 001 |
 | καταλύσασαν | καταλύω | 001 |
 | κατιδοῦσα | καθοράω | 001 |
-| οὔπω | οὔπω | 001 |
+| ταμιευομένη | ταμιεύω | 001 |
 | ὀργῆς | ὀργή | 001 |
 | θυμοῦ | θυμός | 001 |
 | θυγατρὸς | θυγάτηρ | 002 |
@@ -135,7 +131,6 @@ Covers sentences 000-032, 618 Greek words. This part is written by `tools/update
 | οἴκων | οἶκος | 009 |
 | ὕβριν | ὕβρις | 009 |
 | ἐνεγκοῦσα | φέρω | 009 |
-| ἰδίῳ | ἴδιος | 009 |
 | φθάσαντες | φθάνω | 010 |
 | διελάβομεν | διαλαμβάνω | 010 |
 | ἀναγγέλλει | ἀναγγέλλω | 011 |
@@ -184,6 +179,7 @@ Covers sentences 000-032, 618 Greek words. This part is written by `tools/update
 | ἡγεῖται | ἡγέομαι | 030 |
 | πρίν | πρίν | 030 |
 | νεώτερον | νέος | 030 |
+| προλαβὼν | προλαμβάνω | 030 |
 | πεμφθεὶς | πέμπω | 031 |
 
 ## Constructions met

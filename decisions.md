@@ -1419,3 +1419,15 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Θηβαΐς (032) is kept as 'Thebaid', with a note that the Gospel has a desert place.
 - ὑπόνοια is 'supposition', as at chapter 35; φίλτρον 'affection'; διάκενος 'empty'; κόρη 'girl'; λύγισμα 'twisting'.
 - Names: added Θηβαΐς. First occurrences moved to this chapter: Ἡρωδιάς, Ἄραψ. Identifications extended: Ἡρώδης, Ἰωάννης, Φίλιππος, Ἀρέτας.
+
+## 2026-12-29 — n347–n348 (chapter 18, sentences 000–023)
+
+- Chapter 18 opens at 685B in the left column of n347, below the end of chapter 17, and ends at 688D at the foot of the right column of n348. The contents list gave 685–690, and the row is corrected. Margin letters: on n347, B beside the first line of the heading, C beside «κόσμιος τὸ νοούμενον», D beside «τοὺς πλησίον διασείειν»; on n348, A at the first line, B between «ἀπρόσιτος καὶ μόνος» and «ἐμὲ τῆς ἁμαρτίας», C between «τῆς αὐτοαληθείας» and «σματος διακονίαδ», D beside «βραχυτάτην λύσιν».
+- Kept as the plate clearly prints them, each with a textual note: Δυσανίου for Λυσανίου (001), ἐννομοθέτοις for ἐνομοθέτει (010), καναδεδεγμένοις for ἀναδεδεγμένοις (017), καθαρὺν for καθαρὸν (021), διακονίαδ for διακονίαν, νομφίῳ for νυμφίῳ and υἱσθεσίας for υἱοθεσίας (023).
+- The attested form is given where a letter or mark is lost, broken or wrongly set, with a note: διιθυνόντων (001), ἄν (003), ἁπλότητι (005), οἷά (006), ῥέων and αὐδήν (007), ἥκιστα and ἕκαστον (010), ἥκοντος (013), οὔπω (014), πρόσεισι (016), ἁφῇ, ἁγιάσων and ἁπτόμενος (017), γηγενοῦς (019), σωματικῶς and εἴδει (020), εἷλκεν (021), ὂν (022), ἄριστα, καὶ and εὑρεῖν (023). The raised point after σωματικῶ (020) stands for the lost ς and divides no sentence.
+- Corrected from the plate: ἑστήκει and ἀνεὶς (007), ἐπταισμένων (015), ἡ (018), δόκησίν (022), μαρτυρηθεὶς, ἐχρῆν, ἁπάσαις and ἀναγγέλλων (023).
+- 001 is compared with Eusebios, Ecclesiastical History 1.9.1 and 1.10.1, in the text of the Greek Wikisource. Eusebios has the fourth year of Pilate where the plate has the third.
+- 007 takes up Homer, Iliad 1.249. No scripture is quoted word for word; the places meant are in scripture notes.
+- κοσμικός is 'worldly' (004), as the glossary has it, and 'of the world' at 023, after John 1:29, with a lexical note. οἰκονομία is 'dispensation'; θεοπτικός 'given to the vision of God'; ἀπάθεια 'dispassion', as at chapter 22.
+- Chapter 19 is corrected at 006: πρόνοια is 'providence', as the glossary has it.
+- Names: added Ἰορδάνειος. First occurrences moved to this chapter: Καϊάφας, Ἄννας, Ἀνδρέας; that of Πιλᾶτος is corrected to chapter 16. Identifications extended: Ἡρώδης, Ἰωάννης, Πέτρος, Τιβέριος, Λυσανίας.

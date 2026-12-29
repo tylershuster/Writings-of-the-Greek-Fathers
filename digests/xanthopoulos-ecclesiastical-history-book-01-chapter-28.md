@@ -4,20 +4,18 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-44 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+40 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | νιπτήρ | 000 |
 | κτῆσις | 002 |
 | ἀπεμπολάω | 002 |
-| Ἄννας | 002 |
 | δεῖνα | 003 |
 | ἄζυμος | 003 |
 | ἑτοιμάζω | 003 |
 | παρασκευή | 004 |
 | διαγορεύω | 004 |
-| ἀμνός | 004 |
 | ἀληθινός | 005 |
 | προφθάνω | 005 |
 | χρύσεος | 006 |
@@ -27,7 +25,6 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | περιζώννυμι | 007 |
 | λέντιον | 007 |
 | πρόθυμος | 007 |
-| ταπείνωσις | 007 |
 | παραφαίνω | 007 |
 | παραδηλόω | 007 |
 | εὔθετος | 008 |
@@ -42,7 +39,6 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | μνεία | 012 |
 | ἐπεῖπον | 013 |
 | ἐκπορεύομαι | 013 |
-| κατεγγυάω | 013 |
 | Γεθσημανή | 013 |
 | παραιτέομαι | 014 |
 | βουλητός | 015 |
@@ -55,7 +51,7 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 
 ## New forms
 
-72 forms of lemmas met in an earlier chapter are met here for the first time.
+73 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -69,6 +65,7 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | Εὐαγγελιστοῦ | εὐαγγελιστής | 001 |
 | Γαλιλαίᾳ | Γαλιλαία | 002 |
 | σμικρὰ | μικρός | 002 |
+| Ἄννᾳ | Ἄννας | 002 |
 | ναὶ | καί | 002 |
 | γνωστὸς | γνωστός | 002 |
 | ἱεροῖς | ἱερός | 002 |
@@ -77,11 +74,11 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | ἐκνήσατο | κτάομαι | 002 |
 | ὥριστο | ὁρίζω | 003 |
 | δέον | δεῖ | 004 |
-| ὂν | εἰμί | 004 |
 | ἑσπέραν | ἑσπέρα | 004 |
 | νόμος | νόμος | 004 |
 | θύεσθαι | θύω | 004 |
 | μέλλοντι | μέλλω | 005 |
+| ἀμνῷ | ἀμνός | 005 |
 | τύπον | τύπος | 005 |
 | πληρῶσαι | πληρόω | 005 |
 | νομικοῦ | νομικός | 005 |

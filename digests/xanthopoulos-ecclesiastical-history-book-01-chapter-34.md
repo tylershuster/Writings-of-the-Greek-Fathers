@@ -4,7 +4,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-54 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+52 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -15,7 +15,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | ἀνάξιος | 002 |
 | ὀλιγόπιστος | 002 |
 | κατακρύπτω | 003 |
-| θεηγόρος | 004 |
 | διάλειμμα | 004 |
 | οἷόσπερ | 005 |
 | ζέω | 006 |
@@ -34,7 +33,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | διήγημα | 013 |
 | ἐπιπολάζω | 013 |
 | παρεισδύω | 013 |
-| ἐνίημι | 013 |
 | καταστέλλω | 014 |
 | ἐπιφθέγγομαι | 014 |
 | ἐμπήγνυμι | 016 |
@@ -65,7 +63,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 
 ## New forms
 
-119 forms of lemmas met in an earlier chapter are met here for the first time.
+121 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -82,6 +80,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | συντετμημένου | συντέμνω | 001 |
 | διδόντος | δίδωμι | 001 |
 | παραθεῖναι | παρατίθημι | 002 |
+| θεηγόρος | θεηγόρος | 004 |
 | θερμοτέραις | θερμός | 005 |
 | ἐκκαιομέναις | ἐκκαίω | 005 |
 | ὀπτάνεται | ὀπτάνομαι | 005 |
@@ -118,8 +117,8 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | διαφερομένοις | διαφέρω | 013 |
 | μέσοις | μέσος | 013 |
 | στὰς | ἵστημι | 013 |
+| ἐνίησι | ἐνίημι | 013 |
 | σύνηθες | συνήθης | 014 |
-| ἀνεὶς | ἀνίημι | 015 |
 | ψηλαφᾷν | ψηλαφάω | 015 |
 | διελύετο | διαλύω | 015 |
 | πληροφορῶν | πληροφορέω | 016 |
@@ -180,6 +179,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | μυσοις | μέσος | 034 |
 | ἔθους | ἔθος | 034 |
 | Διδύμῳ | Δίδυμος | 035 |
+| ἐνιεὶς | ἐνίημι | 035 |
 | ἀσφαλεῖς | ἀσφαλής | 035 |
 | χεῖράς | χείρ | 035 |
 | παρεδείκνυ | παραδείκνυμι | 035 |

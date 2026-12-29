@@ -4,7 +4,7 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-94 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+92 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -87,10 +87,8 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | ἕλκος | 039 |
 | βρύω | 039 |
 | ἀσυμπαθής | 039 |
-| πλούσιος | 039 |
 | κάμινος | 039 |
 | δρόσος | 039 |
-| τελώνης | 040 |
 | τύπτω | 040 |
 | στῆθος | 040 |
 | ταπεινόω | 040 |
@@ -105,7 +103,7 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 
 ## New forms
 
-88 forms of lemmas met in an earlier chapter are met here for the first time.
+90 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -179,9 +177,11 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | καλῆς | καλός | 038 |
 | ἀδικίας | ἀδικία | 038 |
 | Λάζαρος | Λάζαρος | 039 |
+| πλούσιος | πλούσιος | 039 |
 | μέσῃ | μέσος | 039 |
 | φλογὶ | φλόξ | 039 |
 | αἰτῶν | αἰτέω | 039 |
+| τελώνης | τελώνης | 040 |
 | ἀνοίγων | ἀνοίγω | 040 |
 | Φαρισαῖος | Φαρισαῖος | 041 |
 | κενῷ | κενός | 041 |

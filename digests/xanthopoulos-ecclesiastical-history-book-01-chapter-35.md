@@ -4,7 +4,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-51 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+50 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -58,11 +58,10 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | διαπέτομαι | 024 |
 | ἐγκαίρως | 025 |
 | ἐπαληθεύω | 025 |
-| ἐκδέχομαι | 026 |
 
 ## New forms
 
-80 forms of lemmas met in an earlier chapter are met here for the first time.
+81 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -146,6 +145,7 @@ Covers sentences 000-026, 518 Greek words. This part is written by `tools/update
 | ζήσεταί | ζάω | 026 |
 | ἀναστήσεται | ἀνίστημι | 026 |
 | ἀφθάρτῳ | ἄφθαρτος | 026 |
+| ἐκδεχόμενος | ἐκδέχομαι | 026 |
 
 ## Constructions met
 - Genitives absolute for the Lord's actions round a passive main verb: τοῦ Ἰησοῦ ἐπιστάντος ... ἐγκελευομένου, πλῆθος ... εἵλκετο (003), with a result clause ὡς μηδ᾽ ... ἱκανῶς ἔχειν.

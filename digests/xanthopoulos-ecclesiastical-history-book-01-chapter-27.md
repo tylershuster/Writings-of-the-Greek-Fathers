@@ -4,7 +4,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-83 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+82 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -49,7 +49,6 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | πῶλος | 014 |
 | ὑποζύγιον | 014 |
 | χερουβικός | 014 |
-| πύλη | 014 |
 | εἰσελαύνω | 014 |
 | εἰσόδιος | 015 |
 | σχεδιάζω | 015 |
@@ -94,7 +93,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 
 ## New forms
 
-118 forms of lemmas met in an earlier chapter are met here for the first time.
+119 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -131,7 +130,6 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | Λαζάρου | Λάζαρος | 008 |
 | ἐκδεδώκασιν | ἐκδίδωμι | 008 |
 | τχοφῆς | τροφή | 009 |
-| ἁπτόμενος | ἅπτω | 009 |
 | ἀδελφὴ | ἀδελφή | 010 |
 | πολυτίμῳ | πολύτιμος | 010 |
 | ἄλλη | ἄλλος | 011 |
@@ -143,12 +141,14 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | χρωμένη | χράομαι | 012 |
 | δάκρυσι | δάκρυον | 013 |
 | μιγνῦσα | μίγνυμι | 013 |
+| ἁμαρτιῶν | ἁμαρτία | 013 |
 | ἀπηλλάττετο | ἀπαλλάσσω | 013 |
 | σχοῖεν | ἔχω | 014 |
 | Γραφαὶ | γραφή | 014 |
 | θρόνοις | θρόνος | 014 |
 | ἐποχούμενος | ἐποχέομαι | 014 |
 | ἐπιβαίνει | ἐπιβαίνω | 014 |
+| πυλῶν | πύλη | 014 |
 | ὄχλος | ὄχλος | 015 |
 | ἐξαισίῳ | ἐξαίσιος | 015 |
 | κυρίῳ | κύριος | 015 |

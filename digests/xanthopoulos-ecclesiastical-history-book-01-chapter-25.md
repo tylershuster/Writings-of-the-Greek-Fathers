@@ -4,7 +4,7 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-50 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+48 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -28,7 +28,6 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | μύστης | 007 |
 | καταπλήσσω | 007 |
 | σιγή | 007 |
-| τρανός | 008 |
 | διακηρύσσω | 008 |
 | Βηθανία | 009 |
 | κασίγνητος | 009 |
@@ -44,7 +43,6 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | μυδάω | 014 |
 | ὄζω | 014 |
 | τόνος | 014 |
-| σωματικός | 014 |
 | ἀπορρέω | 014 |
 | σύμπηξις | 014 |
 | εὐχή | 015 |
@@ -65,7 +63,6 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 
 | Form | Lemma | First at |
 |---|---|---|
-| φίλον | φίλος | 000 |
 | θαύματος | θαῦμα | 000 |
 | ἄριστον | ἄριστος | 001 |
 | ἐναργέστατον | ἐναργής | 001 |
@@ -88,10 +85,10 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | διομιλούμενοι | διομιλέω | 006 |
 | σταυροῦ | σταυρός | 006 |
 | ἀλίγον | ὀλίγος | 006 |
-| ὑπερφυὲς | ὑπερφυής | 007 |
 | λογιζόμενοι | λογίζομαι | 007 |
 | νεκρῶν | νεκρός | 008 |
 | ἐθεάσαννο | θεάομαι | 008 |
+| τρανότερον | τρανός | 008 |
 | ὁρμώμενον | ὁρμάω | 009 |
 | Μαρίας | Μαρία | 009 |
 | διηκόνουν | διακονέω | 009 |
@@ -109,6 +106,7 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | λίθον | λίθος | 013 |
 | αἴρειν | αἴρω | 013 |
 | δεινὸν | δεινός | 014 |
+| σωματικῆς | σωματικός | 014 |
 | ἐπικαλεσάμενος | ἐπικαλέω | 015 |
 | ζῶν | ζάω | 016 |
 | φίλῳ | φίλος | 016 |

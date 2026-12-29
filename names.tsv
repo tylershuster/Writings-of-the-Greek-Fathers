@@ -1,6 +1,6 @@
 greek	english	exception	identification	first_occurrence
 Χριστός	Christ	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-000
-Ἡρώδης	Herod	biblical	Herod the Great; Herod Antipas, tetrarch of Galilee, at chapters 19, 20 and 30	xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-000
+Ἡρώδης	Herod	biblical	Herod the Great; Herod Antipas, tetrarch of Galilee, at chapters 18, 19, 20 and 30	xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-000
 Ἰησοῦς	Jesus	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-001
 Ναζαρέτ	Nazareth	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-001
 Βηθλεέμ	Bethlehem	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-003
@@ -71,7 +71,7 @@ greek	english	exception	identification	first_occurrence
 Σύρος	Syrian	english-usage	a Syrian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Ζώσιμος	Zosimos		Zosimos, historian; printed Ζωσιμου	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Πρίσκος	Priskos		Priskos of Panion, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
-Ἰωάννης	John	english-usage	John of Epiphaneia here; John of Damascus at sentence 079; John the apostle and evangelist (chapters 21, 33, 34, 35 and 39); John the Baptist (chapters 8, 14, 19, 20, 21 and 23)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
+Ἰωάννης	John	english-usage	John of Epiphaneia here; John of Damascus at sentence 079; John the apostle and evangelist (chapters 21, 33, 34, 35 and 39); John the Baptist (chapters 8, 14, 18, 19, 20, 21 and 23)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Προκόπιος	Prokopios		Prokopios of Caesarea, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Καισάρεια	Caesarea	english-usage	Caesarea in Palestine	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Ἀγαθίας	Agathias		Agathias, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
@@ -120,14 +120,14 @@ greek	english	exception	identification	first_occurrence
 Βασίλισκος	Basiliskos		Basiliskos, usurper	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
 Δίκορος	Dikoros		epithet of the emperor Anastasios I	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
 Ἀναστάσιος	Anastasios		Anastasios I at sentence 072; Anastasios II at 077	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
-Πέτρος	Peter	biblical	Peter the Fuller and Peter Mongos at sentence 073; another Peter at 077; Peter the apostle (chapters 21, 24, 25, 33, 34 and 35)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
+Πέτρος	Peter	biblical	Peter the Fuller and Peter Mongos at sentence 073; another Peter at 077; Peter the apostle (chapters 18, 21, 24, 25, 33, 34 and 35)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Κναφεύς	Knapheus		Peter the Fuller, patriarch of Antioch	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Μόγγος	Mongos		Peter Mongos, patriarch of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Τιμόθεος	Timothy	english-usage	Timothy Ailouros, patriarch of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Αἴλουρος	Ailouros		epithet of Timothy of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Ἰουστινιανός	Justinian	english-usage	Justinian I at sentence 074; Justinian II at 077	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-074
 Βελλισάριος	Belisarios		Belisarios, general; printed Βελλισάριον	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-074
-Τιβέριος	Tiberius	english-usage	Tiberius II, emperor (chapter 1); Tiberius, emperor 14-37 (chapter 40, sentence 013)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
+Τιβέριος	Tiberius	english-usage	Tiberius II, emperor (chapter 1); Tiberius, emperor 14-37 (chapters 18 and 40)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
 Μαυρίκιος	Maurice	english-usage	Maurice, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
 Ὁρμίσδας	Hormisdas		Hormizd IV, Persian king	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
 Χοσρόης	Chosroes		Chosroes II, Persian king	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
@@ -254,7 +254,7 @@ greek	english	exception	identification	first_occurrence
 Ἰταλία	Italy		the country to which Augustus went in S083	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-083
 Ἀσία	Asia		the region to which Antony went in S083	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-083
 Μαριάμμη	Mariamne		Mariamne I, daughter of Aristobulus and wife of Herod the Great; S083	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-083
-Λυσανίας	Lysanias		Lysanias, who held his father's principality in S086	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-086
+Λυσανίας	Lysanias		Lysanias, who held his father's principality in S086; Lysanias, tetrarch of Abilene (chapter 18; Luke 3:1)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-086
 Πάκορος	Pacorus		Pacorus, the Parthian prince persuaded in S086	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-086
 Φαρνάβαζος	Pharnazes		Pharnazes, the Parthian commander persuaded in S086	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-086
 Μινναῖος	Minnaius		Minnaius, father of Philippion; S085 τῷ Μινναίου	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-085
@@ -262,7 +262,7 @@ greek	english	exception	identification	first_occurrence
 Ἄκτιον	Actium		Actium; the promontory where Augustus defeated Antony in S094	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-094
 Ἀραδία	Aradia		the place in S094; the other printing has the attested Ἀραβία (n329 flag 206); the plate prints Ἀραδίας	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-094
 Ἰώσηπος	Josephus	english-usage	Flavius Josephus, the Jewish historian; the Greek form is shared with Joseph, the brother of Herod (chapter 6)	xanthopoulos-ecclesiastical-history-book-01-chapter-10-sentence-000
-Πιλᾶτος	Pilate	biblical	Pontius Pilate, prefect of Judaea	xanthopoulos-ecclesiastical-history-book-01-chapter-39-sentence-008
+Πιλᾶτος	Pilate	biblical	Pontius Pilate, prefect of Judaea	xanthopoulos-ecclesiastical-history-book-01-chapter-16-sentence-000
 Λάζαρος	Lazarus	biblical	Lazarus of Bethany, raised on the fourth day (John 11); the beggar of the parable (chapter 26)	xanthopoulos-ecclesiastical-history-book-01-chapter-25-sentence-000
 Ματθαῖος	Matthew	biblical	the apostle and evangelist	xanthopoulos-ecclesiastical-history-book-01-chapter-21-sentence-021
 Βηθανία	Bethany	biblical	the village on the Mount of Olives	xanthopoulos-ecclesiastical-history-book-01-chapter-25-sentence-009
@@ -332,10 +332,10 @@ greek	english	exception	identification	first_occurrence
 Ἰωάννα	Joanna	biblical	one of the women at the tomb (Luke 24:10); here called mother of the sons of Zebedee	xanthopoulos-ecclesiastical-history-book-01-chapter-33-sentence-012
 Μᾶρκος	Mark	biblical	the evangelist	xanthopoulos-ecclesiastical-history-book-01-chapter-26-sentence-019
 Ἐδέμ	Eden	biblical	the place of paradise (Genesis 2:8)	xanthopoulos-ecclesiastical-history-book-01-chapter-31-sentence-016
-Καϊάφας	Caiaphas	biblical	high priest in the year of the Passion	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-000
+Καϊάφας	Caiaphas	biblical	high priest in the year of the Passion	xanthopoulos-ecclesiastical-history-book-01-chapter-18-sentence-001
 Ἰσκαριώτης	Iscariot	biblical	surname of Judas the betrayer	xanthopoulos-ecclesiastical-history-book-01-chapter-21-sentence-025
 Μάλχος	Malchus	biblical	the high priest's servant (John 18:10)	xanthopoulos-ecclesiastical-history-book-01-chapter-30-sentence-008
-Ἄννας	Annas	biblical	high priest, father-in-law of Caiaphas	xanthopoulos-ecclesiastical-history-book-01-chapter-28-sentence-002
+Ἄννας	Annas	biblical	high priest, father-in-law of Caiaphas	xanthopoulos-ecclesiastical-history-book-01-chapter-18-sentence-001
 Πρόκλη	Procla		the wife of Pilate, unnamed in the Gospel	xanthopoulos-ecclesiastical-history-book-01-chapter-30-sentence-022
 Οὐαλέριος	Valerius		Valerius Gratus, governor of Judea under Tiberius before Pilate	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-006
 Γρᾶτος	Gratus		Valerius Gratus, governor of Judea under Tiberius before Pilate	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-006
@@ -354,7 +354,7 @@ greek	english	exception	identification	first_occurrence
 Κανᾶ	Cana	biblical	Cana of Galilee	xanthopoulos-ecclesiastical-history-book-01-chapter-24-sentence-008
 Ἰάειρος	Jairus	biblical	the ruler of the synagogue whose daughter was raised	xanthopoulos-ecclesiastical-history-book-01-chapter-24-sentence-022
 Ναΐν	Nain	biblical	the city of the widow (Luke 7)	xanthopoulos-ecclesiastical-history-book-01-chapter-24-sentence-029
-Ἀνδρέας	Andrew	biblical	the apostle, brother of Peter	xanthopoulos-ecclesiastical-history-book-01-chapter-21-sentence-016
+Ἀνδρέας	Andrew	biblical	the apostle, brother of Peter	xanthopoulos-ecclesiastical-history-book-01-chapter-18-sentence-023
 Βηθσαϊδά	Bethsaida	biblical	the city of Andrew, Peter and Philip (John 1:44)	xanthopoulos-ecclesiastical-history-book-01-chapter-21-sentence-018
 Βαρθολομαῖος	Bartholomew	biblical	the apostle	xanthopoulos-ecclesiastical-history-book-01-chapter-21-sentence-020
 Κανανίτης	Canaanite	biblical	surname of Simon the apostle (Matthew 10:4)	xanthopoulos-ecclesiastical-history-book-01-chapter-21-sentence-022
@@ -366,3 +366,4 @@ greek	english	exception	identification	first_occurrence
 Γαλλίαι	Gauls	english-usage	the provinces of Gaul	xanthopoulos-ecclesiastical-history-book-01-chapter-20-sentence-025
 Μαχαιροῦς	Machaerus	english-usage	the fortress east of the Dead Sea where John the Baptist was killed	xanthopoulos-ecclesiastical-history-book-01-chapter-20-sentence-031
 Θηβαΐς	Thebaid		the district of Thebes in Upper Egypt	xanthopoulos-ecclesiastical-history-book-01-chapter-19-sentence-032
+Ἰορδάνειος	of the Jordan		adjective from Ἰορδάνης, the river Jordan	xanthopoulos-ecclesiastical-history-book-01-chapter-18-sentence-015

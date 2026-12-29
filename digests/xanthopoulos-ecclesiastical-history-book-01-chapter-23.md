@@ -53,7 +53,7 @@ Covers sentences 000-012, 319 Greek words. This part is written by `tools/update
 
 ## New forms
 
-56 forms of lemmas met in an earlier chapter are met here for the first time.
+51 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -63,7 +63,6 @@ Covers sentences 000-012, 319 Greek words. This part is written by `tools/update
 | κύησις | κύησις | 001 |
 | γέννησις | γέννησις | 001 |
 | ἀνατροφὴ | ἀνατροφή | 001 |
-| βάπτισμα | βάπτισμα | 001 |
 | πειρασμοὶ | πειρασμός | 001 |
 | πεῖνα | πεῖνα | 001 |
 | ἀγωνία | ἀγωνία | 001 |
@@ -91,13 +90,10 @@ Covers sentences 000-012, 319 Greek words. This part is written by `tools/update
 | συμβολικῶν | συμβολικός | 008 |
 | δώρων | δῶρον | 008 |
 | μαρτυρία | μαρτυρία | 008 |
-| μείζων | μέγας | 008 |
 | καταῤῥαγεῖσα | καταρρήγνυμι | 008 |
-| φωνὴ | φωνή | 008 |
 | Πατρικὴ | πατρικός | 008 |
-| περιστερᾶς | περιστερά | 008 |
-| εἴδει | εἶδος | 008 |
 | ἕλκον | ἕλκω | 008 |
+| βαπτιζόμενον | βαπτίζω | 008 |
 | διεξιέναι | διέξειμι | 010 |
 | παρούσης | πάρειμι | 010 |
 | ἐστίν | εἰμί | 010 |
@@ -112,7 +108,6 @@ Covers sentences 000-012, 319 Greek words. This part is written by `tools/update
 | ἐξαισίοις | ἐξαίσιος | 012 |
 | στηρίζων | στηρίζω | 012 |
 | θεότητα | θεότης | 012 |
-| ἐπιστώσατο | πιστόω | 012 |
 
 ## Constructions met
 - ὅτι μέν ... ὅτι δέ: two object clauses put before the one verb of proving, παρίστησι, with the proofs as its subjects (001, 007-008).

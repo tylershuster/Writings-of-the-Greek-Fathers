@@ -4,7 +4,7 @@ Covers sentences 000-033, 595 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-81 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+79 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -31,12 +31,10 @@ Covers sentences 000-033, 595 Greek words. This part is written by `tools/update
 | ὑπόνοια | 010 |
 | ἐρώτησις | 012 |
 | ἐπιλέγω | 012 |
-| ἀναγγέλλω | 012 |
 | αὐτουργός | 012 |
 | ὑποδείκνυμι | 013 |
 | ἔπαινος | 013 |
 | ὑπεροχή | 013 |
-| προσμαρτυρέω | 013 |
 | γεννητός | 014 |
 | ἀνακηρύττω | 014 |
 | κολακεία | 015 |
@@ -92,13 +90,12 @@ Covers sentences 000-033, 595 Greek words. This part is written by `tools/update
 
 ## New forms
 
-106 forms of lemmas met in an earlier chapter are met here for the first time.
+104 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | κηρύξων | κηρύσσω | 000 |
 | προῆλθε | προέρχομαι | 000 |
-| σώματι | σῶμα | 001 |
 | ζῶσι | ζάω | 001 |
 | παρουσίαν | παρουσία | 001 |
 | ἐκήρυξεν | κηρύσσω | 001 |
@@ -110,14 +107,11 @@ Covers sentences 000-033, 595 Greek words. This part is written by `tools/update
 | ἔρωτας | ἔρως | 002 |
 | καντὸς | πᾶς | 002 |
 | ἠξίου | ἀξιόω | 002 |
-| Φιλίππου | Φίλιππος | 003 |
 | τἀδελφοῦ | ἀδελφός | 004 |
 | Ἰωσήπῳ | Ἰώσηπος | 004 |
 | ἐφεῖται | ἐφίημι | 005 |
-| ποιεῖν | ποιέω | 005 |
 | ἀπολιποῦσι | ἀπολείπω | 005 |
 | πρόνοιαν | πρόνοια | 006 |
-| ὥστ᾽ | ὥστε | 006 |
 | ἀναστῆσαι | ἀνίστημι | 006 |
 | ἀνίει | ἀνίημι | 007 |
 | ἀκούων | ἀκούω | 008 |
@@ -135,12 +129,14 @@ Covers sentences 000-033, 595 Greek words. This part is written by `tools/update
 | μείζω | μέγας | 011 |
 | σημεῖα | σημεῖον | 012 |
 | ἔλεγεν | λέγω | 012 |
+| ἀναγγέλλειν | ἀναγγέλλω | 012 |
 | Ἰωάννῃ | Ἰωάννης | 012 |
 | βεβαίῳ | βέβαιος | 013 |
 | βουλόμενος | βούλομαι | 013 |
 | παρεστῶσι | παρίστημι | 013 |
 | τἀληθὲς | ἀληθής | 013 |
 | ποιεῖται | ποιέω | 013 |
+| προσμαρτυρῶν | προσμαρτυρέω | 013 |
 | περισσότερον | περισσός | 014 |
 | μικρότερον | μικρός | 015 |
 | προῄει | πρόειμι | 017 |
