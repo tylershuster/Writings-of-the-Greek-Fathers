@@ -1,0 +1,277 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 2,
+ "chapter": 1,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 2.1",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 2, Chapter 1",
+ "description": "Patrologia Graeca 145, columns 752A-753A. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n380-n381). This chapter is complete: it holds the chapter heading and all fourteen sentences, 000-013. The chapter runs to roughly 344 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:752A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὡς μετὰ τὴν τοῦ Κυρίου ἀνάληψιν{ἀνάληψις|noun-accusative-feminine-singular|Ascension, taking up} Ματθίας{Ματθίας|noun-nominative-masculine-singular|Matthias} ἀντὶ{ἀντί|preposition|in place of [with the genitive]} Ἰούδα{Ἰούδας|noun-genitive-masculine-singular|Judas} τῷ τῶν δώδεκα{δώδεκα|numeral|twelve} ἀποστόλων{ἀπόστολος|noun-genitive-masculine-plural|apostles} συγκατελέχθη{συγκαταλέγω|verb-aorist-passive-indicative-third-person-singular|was enrolled among} χορῷ.{χορός|noun-dative-masculine-singular|choir, company}",
+   "english": "How after the Ascension of the Lord Matthias, in place of Judas, was enrolled in the choir of the twelve apostles.",
+   "reasoning": "The chapter heading. τῷ ... χορῷ is the dative with the prefix of συγκατελέχθη.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 1.12.3, has the same verb of Matthias, «τὸν ἀντὶ Ἰούδα τοῖς ἀποστόλοις συγκαταλεγέντα»."
+    ],
+    [
+     "textual",
+     "A stray stroke stands beside the breathing of ἀντὶ on the plate."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:752A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰδίᾳ{ἰδίᾳ|adverb|separately, by themselves} μὲν οὖν ὅσα γ᾽ ἐχρῆν{χρή|verb-imperfect-active-indicative-third-person-singular|it was needful} περί τε θεολογίας{θεολογία|noun-genitive-feminine-singular|theology, discourse about God} καὶ τῆς ἀρχαιότητος{ἀρχαιότης|noun-genitive-feminine-singular|antiquity} τοῦ καθ᾽ ἡμᾶς δόγματος·{δόγμα|noun-genitive-neuter-singular|doctrine}",
+   "english": "Separately, then, as much as was needful concerning theology and the antiquity of our doctrine;",
+   "reasoning": "001 to 005 are one period, a summary of Book 1; its main verb, διεξήλθομεν, comes at the end of 005 and governs ὅσα. With ἐχρῆν an infinitive such as \"to say\" is understood.",
+   "notes": [
+    [
+     "source",
+     "The summary follows the preface to Book 2 of Eusebios, Ecclesiastical History: what had to be set out beforehand on the theology of the Word, the antiquity of the doctrines and of the evangelical way of life, the appearing of Christ, the passion and the choosing of the apostles."
+    ],
+    [
+     "latin",
+     "Lang: 'Primo libro, quae opus fuit, de Verbi divinitate, et doctrinae Christianae antiquissima origine'."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:752A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἔτι δὲ ὡς σύγχρονος{σύγχρονος|adjective-nominative-feminine-singular|contemporary} ἦν ἡ κατὰ τὸ Εὐαγγέλιον πολιτεία{πολιτεία|noun-nominative-feminine-singular|way of life} τῷ κόσμῳ, παρὰ τῶν πάλαι{πάλαι|adverb|of old} σκιωδῶς{σκιωδῶς|adverb|in shadow, typically} θεοφιλῶν{θεοφιλής|adjective-genitive-masculine-plural|God-loving} ἐνεργουμένη{ἐνεργέω|participle-present-middle-passive-nominative-feminine-singular|being practised, being worked} ἀνδρῶν·",
+   "english": "and further, how the way of life according to the Gospel was contemporary with the world, being practised in shadow by the God-loving men of old;",
+   "reasoning": "σκιωδῶς stands inside the phrase τῶν πάλαι ... θεοφιλῶν ... ἀνδρῶν but goes with ἐνεργουμένη, as Lang takes it.",
+   "notes": [
+    [
+     "source",
+     "The matter of Book 1, chapter 5."
+    ],
+    [
+     "latin",
+     "Lang: 'a veteribus Deo dilectis hominibus, quasi per umbram frequentatum'."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:752A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ὡς αἱ κλήσεις{κλῆσις|noun-nominative-feminine-plural|titles, calls} τοῦ Σωτῆρος{σωτήρ|noun-genitive-masculine-singular|Saviour} ἡμῶν δι᾽ αἰδοῦς{αἰδώς|noun-genitive-feminine-singular|reverence [δι᾽ αἰδοῦς ἄγω: to hold in reverence]} ἤγοντο καὶ τοῖς παλαιοῖς·{παλαιός|adjective-dative-masculine-plural|those of old [substantive]}",
+   "english": "and how the titles of our Saviour were held in reverence by those of old also;",
+   "reasoning": "δι᾽ αἰδοῦς ἄγω is an idiom, to hold in reverence; τοῖς παλαιοῖς is a dative of the agent.",
+   "notes": [
+    [
+     "source",
+     "The matter of Book 1, chapter 4."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:752A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ περὶ τῆς ἄνωθεν{ἄνωθεν|adverb|from the beginning, from above} ἐς αὐτὸν Ἡρώδην{Ἡρώδης|noun-accusative-masculine-singular|Herod} κατιούσης{κάτειμι|participle-present-active-genitive-feminine-singular|coming down} ἀρχῆς·",
+   "english": "and concerning the rule that came down from the beginning to Herod himself;",
+   "reasoning": "ἀρχῆς is rule, not beginning: the succession of those who ruled the Jews.",
+   "notes": [
+    [
+     "source",
+     "The matter of Book 1, chapter 6."
+    ],
+    [
+     "latin",
+     "Lang: 'quomodo Judaeorum regnum jam inde ab initio ad Herodem usque sit deductum'."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:752A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ναὶ{ναί|particle|yes [ναὶ μὴν καί: yes, and also]} μὴν καὶ περὶ τῆς εἰς γῆν{γῆ|noun-accusative-feminine-singular|earth} ἐπιφανείας{ἐπιφάνεια|noun-genitive-feminine-singular|appearing} τοῦ Σωτῆρος{σωτήρ|noun-genitive-masculine-singular|Saviour} Χριστοῦ, τῆς τε πολιτείας{πολιτεία|noun-genitive-feminine-singular|way of life} καὶ ἀγωγῆς,{ἀγωγή|noun-genitive-feminine-singular|conduct} καὶ τῆς τῶν ἀποστόλων{ἀπόστολος|noun-genitive-masculine-plural|apostles} ἐκλογῆς,{ἐκλογή|noun-genitive-feminine-singular|choosing} οὐ μὴν δὲ ἀλλὰ καὶ περὶ τοῦ βαπτίσματος,{βάπτισμα|noun-genitive-neuter-singular|baptism} καὶ τοῦ θείου{θεῖος|adjective-genitive-neuter-singular|divine} πάθους{πάθος|noun-genitive-neuter-singular|passion} αὐτοῦ, καὶ τῆς ἀναστάσεως,{ἀνάστασις|noun-genitive-feminine-singular|resurrection} καὶ εἰς οὐρανοὺς αὖθις{αὖθις|adverb|again} ἀνόδου{ἄνοδος|noun-genitive-feminine-singular|ascent} τούτου καὶ ἀποκαταστάσεως,{ἀποκατάστασις|noun-genitive-feminine-singular|restoration} ἐν τῷ πρώτῳ{πρῶτος|adjective-dative-masculine-singular|first} διεξήλθομεν{διεξέρχομαι|verb-aorist-active-indicative-first-person-plural|we went through} τόμῳ.{τόμος|noun-dative-masculine-singular|tome}",
+   "english": "yes, and also concerning the appearing of Christ the Saviour upon earth, and his way of life and conduct, and the choosing of the apostles; and moreover concerning the baptism also, and his divine passion, and the resurrection, and his ascent again into the heavens and restoration, we went through in the first tome.",
+   "reasoning": "τούτου is taken with both ἀνόδου and ἀποκαταστάσεως, which share one preposition and have no article: Christ is restored to the place from which he came. The alternative is Lang's, who makes the last a separate subject, the restoration of the world.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'et reditu ejus in coelos, denique de restitutione mundi exposuimus'. The Greek has no word for 'of the world'."
+    ],
+    [
+     "textual",
+     "A stray acute stands before μὴν on the plate."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:752B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ἑξῆς{ἑξῆς|adverb|next} δ᾽ ἂν εἴη τὰ μετὰ τὴν ἀνάληψιν{ἀνάληψις|noun-accusative-feminine-singular|Ascension, taking up} τοῦ Σωτῆρος{σωτήρ|noun-genitive-masculine-singular|Saviour} γεγενημένα{γίγνομαι|participle-perfect-middle-passive-accusative-neuter-plural|things that came to pass} συντεμόντας{συντέμνω|participle-aorist-active-accusative-masculine-plural|cutting short} διαδραμεῖν,{διατρέχω|infinitive-aorist-active|to run through} Πράξεσι{Πράξεις|noun-dative-feminine-plural|Acts} τῶν ἀποστόλων{ἀπόστολος|noun-genitive-masculine-plural|apostles} ἐμφιλοχωροῦντας,{ἐμφιλοχωρέω|participle-present-active-accusative-masculine-plural|dwelling upon [with the dative]} ὅπη{ὅπη|adverb|where} τε καὶ ὅπως ὁ σωτήριος{σωτήριος|adjective-nominative-masculine-singular|saving} λόγος τὴν οἰκουμένην{οἰκουμένη|noun-accusative-feminine-singular|the inhabited world} διέδραμε,{διατρέχω|verb-aorist-active-indicative-third-person-singular|ran through} τάς τε καθ᾽ ἕκαστον{ἕκαστος|pronoun-accusative-masculine-singular|each} αὐτῶν τοῦ Πνεύματος ἐνεργείας·{ἐνέργεια|noun-accusative-feminine-plural|operations}",
+   "english": "Next it would be <span class=\"supplied\">for us</span> to run through, cutting them short, the things that came to pass after the Ascension of the Saviour, dwelling upon the Acts of the apostles: where and how the saving word ran through the inhabited world, and the operations of the Spirit in each of them;",
+   "reasoning": "The accusatives συντεμόντας and ἐμφιλοχωροῦντας agree with an unexpressed \"us\", the subject of διαδραμεῖν. Πράξεσι is printed with a capital and is taken as the title of the book; the alternative is Lang's, the deeds of the apostles. The indirect questions and ἐνεργείας depend on διαδραμεῖν.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'rebus apostolorum gestis suaviter immorantes'."
+    ],
+    [
+     "source",
+     "Eusebios, preface to Book 2: «ἤδη καὶ τὰ μετὰ τὴν ἀνάληψιν αὐτοῦ διασκεψώμεθα»."
+    ],
+    [
+     "textual",
+     "The marks over ἂν and εἴη are filled with ink on the plate."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:752B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ οἵῳ{οἷος|pronoun-dative-neuter-singular|what manner of} καὶ οὗτοι τέλει{τέλος|noun-dative-neuter-singular|end} χρησάμενοι,{χράομαι|participle-aorist-middle-nominative-masculine-plural|having met with, having used} τὰς ἐξ ἐθνῶν κατεστήσαντο{καθίστημι|verb-aorist-middle-indicative-third-person-plural|established} Ἐκκλησίας,{ἐκκλησία|noun-accusative-feminine-plural|Churches} ἑτέροις{ἕτερος|adjective-dative-masculine-plural|to others} τὰς αὐτῶν καταλιπόντες{καταλείπω|participle-aorist-active-nominative-masculine-plural|having left} διαδοχὰς,{διαδοχή|noun-accusative-feminine-plural|successions} τὰ μὲν ἐκ τῶν θείων{θεῖος|adjective-genitive-neuter-plural|divine} γραμμάτων{γράμμα|noun-genitive-neuter-plural|writings, scriptures} ἐρανιζόμενοι,{ἐρανίζω|participle-present-middle-nominative-masculine-plural|gathering up} τὰ δὲ καὶ ἐξ ἄλλων ἱστορικῶν{ἱστορικός|adjective-genitive-masculine-plural|historians [substantive]} ποριζόμενοι,{πορίζω|participle-present-middle-nominative-masculine-plural|procuring} ὡς ἐν τοῖς τόποις γενόμενοι{γίγνομαι|participle-aorist-middle-nominative-masculine-plural|having come to be} λέξομεν·{λέγω|verb-future-active-indicative-first-person-plural|we shall say}",
+   "english": "and what manner of end these also met with, who established the Churches from the nations and left their successions to others: gathering up some things out of the divine writings, and procuring others from other historians also, as we shall say when we have come to the places.",
+   "reasoning": "The Greek puts the question in the participle, οἵῳ τέλει χρησάμενοι, and makes κατεστήσαντο the finite verb; the English turns this about. The subject of the first half is the apostles, of ἐρανιζόμενοι and ποριζόμενοι the author, as λέξομεν shows; the nominatives no longer agree with the accusatives of 006.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, preface to Book 2: «τὰ μὲν ἐκ τῶν θείων παρασημαινόμενοι γραμμάτων, τὰ δ᾽ ἔξωθεν προσιστοροῦντες»."
+    ],
+    [
+     "latin",
+     "Lang: 'ut sese quisque locus dabit, afferemus', as each place shall offer itself."
+    ],
+    [
+     "textual",
+     "The breathing of οὗτοι is lost on the plate, and a stray stroke stands over ἐν. The plate prints αὐτῶν with a smooth breathing, and it is kept."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:752B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τοίνυν{τοίνυν|particle|then, so then} τῶν θείων{θεῖος|adjective-genitive-masculine-plural|divine} καὶ ἱερῶν{ἱερός|adjective-genitive-masculine-plural|sacred} μυστηπόλων{μυστηπόλος|noun-genitive-masculine-plural|celebrants of the mysteries} ἀπὸ τοῦ Ἐλαιῶνος{Ἐλαιών|noun-genitive-masculine-singular|Olivet} ὀπίσω{ὀπίσω|adverb|back} ἀναστραφέντων{ἀναστρέφω|participle-aorist-passive-genitive-masculine-plural|having returned} εἰς τὸν ἐν τῇ Σιὼν{Σιών|noun-dative-feminine-singular|Zion} οἶκον{οἶκος|noun-accusative-masculine-singular|house} Ἰωάννου τοῦ Εὐαγγελιστοῦ,{εὐαγγελιστής|noun-genitive-masculine-singular|Evangelist} ὅπου δὴ καὶ τὴν Θεοτόκον,{Θεοτόκος|noun-accusative-feminine-singular|Theotokos, God-bearer [subject of ἔχειν]} πρὸς τοῦ παρθένου{παρθένος|noun-genitive-masculine-singular|virgin [of a man]} καὶ μαθητοῦ{μαθητής|noun-genitive-masculine-singular|disciple} φυλαττομένην,{φυλάσσω|participle-present-middle-passive-accusative-feminine-singular|being guarded} ἄχρι{ἄχρι|preposition|until [with the genitive]} δὴ καὶ τῆς ζωηφόρου{ζωηφόρος|adjective-genitive-feminine-singular|life-bearing} αὐτῆς τελευτῆς{τελευτή|noun-genitive-feminine-singular|end, death} λόγος ἀρχαῖος{ἀρχαῖος|adjective-nominative-masculine-singular|ancient} τὴν διατριβὴν{διατριβή|noun-accusative-feminine-singular|sojourn, dwelling} ἔχειν ἔτι κρατεῖ·{κρατέω|verb-present-active-indicative-third-person-singular|prevails}",
+   "english": "So then, when the divine and sacred celebrants of the mysteries had returned back from Olivet to the house in Zion of John the Evangelist, where indeed, an ancient account still prevails, the Theotokos also had her dwelling, guarded by the virgin and disciple, until her life-bearing end;",
+   "reasoning": "008 and 009 are one period: the genitives absolute, ἀναστραφέντων here and προσανεχόντων in 009, lead up to ᾤετο. τὴν Θεοτόκον ... ἔχειν is an accusative and infinitive after λόγος κρατεῖ. τοῦ παρθένου καὶ μαθητοῦ, under one article, is John.",
+   "notes": [
+    [
+     "scripture",
+     "The return from the mount called Olivet to the upper room is Acts 1:12-13; the care of the mother of Jesus by the disciple is John 19:26-27."
+    ],
+    [
+     "historical",
+     "The house of John in Zion is told of in Book 1, chapter 28 (002), where he buys it from Annas."
+    ],
+    [
+     "textual",
+     "The marks over ἄχρι are worn on the plate."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:752C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "δεήσει{δέησις|noun-dative-feminine-singular|supplication} τε καὶ προσευχῇ{προσευχή|noun-dative-feminine-singular|prayer} προσανεχόντων{προσανέχω|participle-present-active-genitive-masculine-plural|holding on to, devoting themselves to} μετὰ μικρὸν{μικρός|adjective-accusative-neuter-singular|a little [μετὰ μικρόν: after a little]} ὡσεὶ{ὡσεί|adverb|about} ρκʹ{ρκʹ|numeral|120 [the letter numeral]} ἠθροισμένων,{ἀθροίζω|participle-perfect-middle-passive-genitive-masculine-plural|having been gathered} Πέτρος{Πέτρος|noun-nominative-masculine-singular|Peter} δημηγορῶν{δημηγορέω|participle-present-active-nominative-masculine-singular|speaking to the assembly} πρῶτος, τὸν δωδέκατον{δωδέκατος|adjective-accusative-masculine-singular|twelfth} ἀριθμὸν{ἀριθμός|noun-accusative-masculine-singular|number} τῆς ἀποστολικῆς{ἀποστολικός|adjective-genitive-feminine-singular|apostolic} ἐκλογῆς{ἐκλογή|noun-genitive-feminine-singular|choosing} ἀναπληροῦν{ἀναπληρόω|infinitive-present-active|to fill up} ᾤετο{οἶμαι|verb-imperfect-middle-passive-indicative-third-person-singular|thought} δεῖν·{δεῖ|infinitive-present-active|to be needful}",
+   "english": "and as they were holding on to supplication and prayer, about a hundred and twenty having been gathered after a little, Peter, the first to speak to the assembly, thought that the twelfth number of the apostolic choosing ought to be filled up.",
+   "reasoning": "The main clause of the period. πρῶτος is predicative with δημηγορῶν. δωδέκατον ἀριθμὸν is the place of the twelfth, or the full number of twelve; Lang takes the second, duodenarium numerum.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 1:14-22: the prayer and supplication, the number of names, about an hundred and twenty, and the speech of Peter."
+    ],
+    [
+     "textual",
+     "The breathing of προσευχῇ falls at the turn of the page, προσ- on n380 and ευχῇ on n381, where it is lost; ὡσεὶ has lost its breathing and accent. The attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:753A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ δὴ τοὺς λόγῳ καὶ ἔργῳ διαφανεῖς{διαφανής|adjective-accusative-masculine-plural|distinguished, manifest} ἐκ τῶν ἑβδομήκοντα,{ἑβδομήκοντα|numeral|seventy} δύο δὲ ἦσαν οὗτοι, προΐστα{προΐστημι|verb-imperfect-active-indicative-third-person-singular|set forward} ἑκάτερον,{ἑκάτερος|pronoun-accusative-masculine-singular|each of two} ὥσθ᾽{ὥστε|conjunction|so that} ἕνα τούτων ἀντὶ{ἀντί|preposition|in place of [with the genitive]} Ἰούδα,{Ἰούδας|noun-genitive-masculine-singular|Judas} ὃς τὸν οἰκεῖον{οἰκεῖος|adjective-accusative-masculine-singular|his own} παρεδίδου{παραδίδωμι|verb-imperfect-active-indicative-third-person-singular|handed over, betrayed} Διδάσκαλον, τὸν τόπον τῆς διακονίας{διακονία|noun-genitive-feminine-singular|ministry} μεταλαχεῖν.{μεταλαγχάνω|infinitive-aorist-active|to receive by lot a share in}",
+   "english": "And so he set forward those out of the seventy who were distinguished in word and deed, and these were two, each of them, so that one of these, in place of Judas, who handed over his own Teacher, should receive by lot the place of the ministry.",
+   "reasoning": "προΐστα is the imperfect of the later by-form προϊστάω. ἑκάτερον is in apposition to τοὺς ... διαφανεῖς, and δύο δὲ ἦσαν οὗτοι is a parenthesis.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 1:23-25. There the company set forward the two; here Peter does."
+    ],
+    [
+     "source",
+     "That Matthias and the other were of the seventy is in Eusebios, Ecclesiastical History 1.12.3."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:753A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰοῦστος{Ἰοῦστος|noun-nominative-masculine-singular|Justus} δὲ καὶ Ματθίας{Ματθίας|noun-nominative-masculine-singular|Matthias} οἱ ἐπιλεγέντες{ἐπιλέγω|participle-aorist-passive-nominative-masculine-plural|chosen} ἦσαν.",
+   "english": "And those chosen were Justus and Matthias.",
+   "reasoning": "The participle with the article is the subject; the two names are the predicate.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 1:23, where the first is Joseph called Barsabas, who was surnamed Justus."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:753A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἱερῶν{ἱερός|adjective-genitive-masculine-plural|sacred} δὲ κλήρων{κλῆρος|noun-genitive-masculine-plural|lots} εὐχῇ{εὐχή|noun-dative-feminine-singular|prayer} τῇ προσηκούσῃ{προσήκω|participle-present-active-dative-feminine-singular|fitting} γεγενημένων,{γίγνομαι|participle-perfect-middle-passive-genitive-masculine-plural|having been made} ὥστε δὴ τὸν ἀποχρῶντα{ἀποχράω|participle-present-active-accusative-masculine-singular|sufficient} τῇ διακονίᾳ{διακονία|noun-dative-feminine-singular|ministry} τοῦ λόγου ψήφῳ{ψῆφος|noun-dative-feminine-singular|vote} τῇ ἄνωθεν{ἄνωθεν|adverb|from above} τεκμηρίῳ{τεκμήριον|noun-dative-neuter-singular|sure token} δή τινι ἐκφανῆ{ἐκφανής|adjective-accusative-masculine-singular|manifest} γε εἶναι, ὁ κλῆρος{κλῆρος|noun-nominative-masculine-singular|lot} ἐπὶ Ματθίαν{Ματθίας|noun-accusative-masculine-singular|Matthias} ἐχώρει·{χωρέω|verb-imperfect-active-indicative-third-person-singular|went}",
+   "english": "And when sacred lots had been cast with the fitting prayer, so that the one sufficient for the ministry of the word might be manifest by the vote from above, as by some sure token, the lot went to Matthias;",
+   "reasoning": "κλήρων ... γεγενημένων is a genitive absolute. ψήφῳ is the instrument of ἐκφανῆ, and τεκμηρίῳ δή τινι stands in apposition to it.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 1:24-26. The ministry of the word is the phrase of Acts 6:4."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:753A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ εὐθὺς τὸν ἅγιον ἐπλήρου{πληρόω|verb-imperfect-active-indicative-third-person-singular|made full} χορὸν,{χορός|noun-accusative-masculine-singular|choir, company} τῇ δωδεκάδι{δωδεκάς|noun-dative-feminine-singular|company of twelve} τῶν ἀποστόλων{ἀπόστολος|noun-genitive-masculine-plural|apostles} ἐναρίθμιος{ἐναρίθμιος|adjective-nominative-masculine-singular|numbered among} καταστὰς{καθίστημι|participle-aorist-active-nominative-masculine-singular|having become} ταῖς τῶν χειρῶν{χείρ|noun-genitive-feminine-plural|hands} ἐπιθέσεσι.{ἐπίθεσις|noun-dative-feminine-plural|layings-on}",
+   "english": "and straightway he made the holy choir full, having become numbered among the company of twelve of the apostles by the layings-on of hands.",
+   "reasoning": "The subject passes from the lot to Matthias, with whom καταστὰς agrees.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 1:26, where he is numbered with the eleven apostles. Acts has no laying on of hands here; it has one for the seven at 6:6."
+    ],
+    [
+     "textual",
+     "Stray marks stand beside the breathing of ἐπλήρου and over τῇ on the plate."
+    ]
+   ]
+  }
+ ]
+}

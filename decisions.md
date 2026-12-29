@@ -1453,3 +1453,15 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - 019: the two versions differed at οἱ δέ. The draft made them a second group of readers who dispute the historians. The second pass and Lang make them a second group of historians, answering οἱ μέν in 018, with ἔχουσιν in 021 for their verb. This is adopted. ἐῤῥωμένον is clear on the plate and not garbled: τὸ μὴ ἐῤῥωμένον is 'the unsoundness'.
 - What follows from 019 is corrected in the same period. 018: the reasoning on οἱ μέν. 020: φρανῆσαι is a misprint for φρονῆσαι, 'to think', not a form of φράζω, 'to speak', and παραλελοιπότες is a participle, not a main verb. 021: 'not even so', of the historians of 019; τῶν καθ᾽ ἡμᾶς is 'those of our side', not 'those after us'; γραφή is their writing, as in Lang.
 - Parses corrected: ἐῤῥωμένον, ἀντίπαλον and καταστῆναι (019), φρανῆσαι (020), διενιστάμενοι (021).
+
+## 2026-12-29 — n380–n381 (Book 2, chapter 1, sentences 000–013)
+
+- Book 2 begins. The title of the second tome, «Νικηφόρου Καλλίστου Ξανθοπούλου Ἐκκλησιαστικῆς ἱστορίας τόμος Β´», stands across the head of n380 with its Latin. It is not numbered as a sentence.
+- Chapter 1 opens at 752A in the right column of n380 and ends at 753A in the left column of n381. The contents list gave 751–754; the row is corrected. Margin letters: on n380, A beside the number of the chapter, B beside «πάθους αὐτοῦ, καὶ τῆς ἀναστάσεως», C beside «τοῦ παρθένου καὶ μαθητοῦ»; on n381, A at the first line, B beside the number of chapter 2.
+- There is no page draft of n380 or n381, and so no flags to settle. The local models were not run: the memory was held by a reading model that another session had started. The Greek was read line by line on enlarged images of the plates, and then compared word by word with the Open Greek and Latin OCR; every difference was an error of the OCR. `pages.tsv` records only the models' transcriptions and is unchanged.
+- The attested form is given where a letter or mark is lost or worn, with a note: ἂν and εἴη (006), οὗτοι (007), ἄχρι (008), προσευχῇ and ὡσεὶ (009). Stray strokes are noted at 000, 005, 007 and 013.
+- αὐτῶν (007) is kept with the smooth breathing of the plate and both OCRs.
+- 005: ἀποκαταστάσεως is taken of Christ, with τούτου, and not of the world, as Lang has it. 006: Πράξεσι, with its capital, is taken as the title of the book, where Lang has the deeds of the apostles. Both are probable.
+- 001–007 follow the preface to Book 2 of Eusebios, Ecclesiastical History, compared with 1.12.3 also in the text of the Greek Wikisource.
+- Θεοτόκος is 'Theotokos', as in chapters 7, 8 and 33. μυστηπόλος is 'celebrant of the mysteries'; διακονία, of the apostles' office, 'ministry'; παραδίδωμι, of Judas, 'hand over'.
+- Names: added Ἐλαιών (Olivet, as the King James Version at Acts 1:12) and Ἰοῦστος. Identifications extended: Ἰωάννης, Πέτρος, Ἰούδας, Ματθίας.

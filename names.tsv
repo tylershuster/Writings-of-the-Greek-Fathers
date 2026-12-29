@@ -71,7 +71,7 @@ greek	english	exception	identification	first_occurrence
 Σύρος	Syrian	english-usage	a Syrian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Ζώσιμος	Zosimos		Zosimos, historian; printed Ζωσιμου	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Πρίσκος	Priskos		Priskos of Panion, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
-Ἰωάννης	John	english-usage	John of Epiphaneia here; John of Damascus at sentence 079; John the apostle and evangelist (chapters 21, 33, 34, 35 and 39); John the Baptist (chapters 8, 14, 18, 19, 20, 21 and 23)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
+Ἰωάννης	John	english-usage	John of Epiphaneia here; John of Damascus at sentence 079; John the apostle and evangelist (chapters 21, 33, 34, 35 and 39, and book 2 chapter 1); John the Baptist (chapters 8, 14, 18, 19, 20, 21 and 23)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Προκόπιος	Prokopios		Prokopios of Caesarea, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Καισάρεια	Caesarea	english-usage	Caesarea in Palestine; Caesarea in Cappadocia, formerly Mazaca (chapter 17)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Ἀγαθίας	Agathias		Agathias, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
@@ -120,7 +120,7 @@ greek	english	exception	identification	first_occurrence
 Βασίλισκος	Basiliskos		Basiliskos, usurper	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
 Δίκορος	Dikoros		epithet of the emperor Anastasios I	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
 Ἀναστάσιος	Anastasios		Anastasios I at sentence 072; Anastasios II at 077	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
-Πέτρος	Peter	biblical	Peter the Fuller and Peter Mongos at sentence 073; another Peter at 077; Peter the apostle (chapters 18, 21, 24, 25, 33, 34 and 35)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
+Πέτρος	Peter	biblical	Peter the Fuller and Peter Mongos at sentence 073; another Peter at 077; Peter the apostle (chapters 18, 21, 24, 25, 33, 34 and 35, and book 2 chapter 1)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Κναφεύς	Knapheus		Peter the Fuller, patriarch of Antioch	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Μόγγος	Mongos		Peter Mongos, patriarch of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Τιμόθεος	Timothy	english-usage	Timothy Ailouros, patriarch of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
@@ -172,7 +172,7 @@ greek	english	exception	identification	first_occurrence
 Ἕλλην	Greek	english-usage	a Greek	xanthopoulos-ecclesiastical-history-book-01-chapter-04-sentence-027
 Βηθλεεμίτης	Bethlehemite	biblical	an inhabitant of Bethlehem	xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-002
 Ἑβραϊκός	Hebrew	english-usage	adjective, used substantively of the Hebrew records	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-000
-Ἰούδας	Judah	biblical	the son of Jacob and the tribe; written Judas for the son of Joseph, one of the twelve, brother of James (chapters 21 and 33), and for Judas Iscariot (chapters 21 and 30)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-000
+Ἰούδας	Judah	biblical	the son of Jacob and the tribe; written Judas for the son of Joseph, one of the twelve, brother of James (chapters 21 and 33), and for Judas Iscariot (chapters 21 and 30, and book 2 chapter 1)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-000
 Σωτήρ	Saviour	biblical	of Christ	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-001
 Μωυσῆς	Moses	biblical	the lawgiver	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-004
 Ἑβραος	Hebrew	biblical	the people of the Hebrews	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-009
@@ -203,7 +203,7 @@ greek	english	exception	identification	first_occurrence
 Τωβίας	Tobias		the name of the father of the expelled sons	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
 Ἡλιουπολίτης	Helioupolis		the district name, dative of the region	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-025
 Βακχίδης	Bacchides		the governor who served the impiety	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-027
-Ματθίας	Matthias		the father of Judas the Maccabee	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-028
+Ματθίας	Matthias		the father of Judas the Maccabee; Matthias chosen an apostle in place of Judas Iscariot (book 2 chapter 1)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-028
 Ἀσσαμωναῖος	Hasmonaean		of the family of Mattathias	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-028
 Μωδεεὶμ	Modein		the village of Matthias	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-028
 Ῥώμη	Rome		the city	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-029
@@ -389,3 +389,5 @@ greek	english	exception	identification	first_occurrence
 Θρᾴκη	Thrace	english-usage	the country	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-027
 Τιβερία	Tiberia		a city in Thrace, named for Tiberius	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-027
 Καππαδόκης	Cappadocian	english-usage	a man of Cappadocia	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-028
+Ἐλαιών	Olivet	biblical	the Mount of Olives, by Jerusalem; Acts 1:12	xanthopoulos-ecclesiastical-history-book-02-chapter-01-sentence-008
+Ἰοῦστος	Justus	biblical	Joseph called Barsabas, surnamed Justus, of the seventy; Acts 1:23	xanthopoulos-ecclesiastical-history-book-02-chapter-01-sentence-011
