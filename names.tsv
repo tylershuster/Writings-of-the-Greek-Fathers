@@ -390,7 +390,7 @@ greek	english	exception	identification	first_occurrence
 Τιβερία	Tiberia		a city in Thrace, named for Tiberius	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-027
 Καππαδόκης	Cappadocian	english-usage	a man of Cappadocia	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-028
 Ἐλαιών	Olivet	biblical	the Mount of Olives, by Jerusalem; Acts 1:12	xanthopoulos-ecclesiastical-history-book-02-chapter-01-sentence-008
-Ἰοῦστος	Justus	biblical	Joseph called Barsabas, surnamed Justus, of the seventy; Acts 1:23	xanthopoulos-ecclesiastical-history-book-02-chapter-01-sentence-011
+Ἰοῦστος	Justus	biblical	Joseph called Barsabas, surnamed Justus, of the seventy; Acts 1:23; Justus of Tiberias, the historian (book 2 chapter 18)	xanthopoulos-ecclesiastical-history-book-02-chapter-01-sentence-011
 Ἐλαμίτης	Elamite	biblical	a man of Elam; Acts 2:9	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-006
 Φρύξ	Phrygian	biblical	a man of Phrygia; Acts 2:10 has the country	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-006
 Ἰωήλ	Joel	biblical	the prophet	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-008
@@ -485,11 +485,11 @@ greek	english	exception	identification	first_occurrence
 Αὖδος	Audos		called the son of Abgar; Ἄβδος son of Abdos in Eusebios	xanthopoulos-ecclesiastical-history-book-02-chapter-07-sentence-019
 Τερτυλλιανός	Tertullian	english-usage	the Latin writer of Carthage, author of the Apology	xanthopoulos-ecclesiastical-history-book-02-chapter-08-sentence-000
 Γάϊος	Gaius	english-usage	Gaius, called Caligula, emperor 37-41	xanthopoulos-ecclesiastical-history-book-02-chapter-09-sentence-000
-Ἀγρίππας	Agrippa	english-usage	Herod Agrippa the first, king of Judaea; the Herod of Acts 12	xanthopoulos-ecclesiastical-history-book-02-chapter-09-sentence-002
+Ἀγρίππας	Agrippa	english-usage	Herod Agrippa the first, king of Judaea; the Herod of Acts 12; Agrippa the second, his son (book 2 chapter 18)	xanthopoulos-ecclesiastical-history-book-02-chapter-09-sentence-002
 Πλάτων	Plato	english-usage	the philosopher; the Greek form is shared with Platon of Sakkoudion (chapter 1)	xanthopoulos-ecclesiastical-history-book-02-chapter-09-sentence-010
 Πυθαγόρας	Pythagoras		the philosopher	xanthopoulos-ecclesiastical-history-book-02-chapter-09-sentence-010
 Ἀλεξανδρεύς	Alexandrian	english-usage	a man of Alexandria in Egypt	xanthopoulos-ecclesiastical-history-book-02-chapter-09-sentence-017
-Ἀπίων	Apion		the ambassador of the Greeks of Alexandria to Gaius	xanthopoulos-ecclesiastical-history-book-02-chapter-09-sentence-017
+Ἀπίων	Apion		the grammarian, ambassador of the Greeks of Alexandria to Gaius	xanthopoulos-ecclesiastical-history-book-02-chapter-09-sentence-017
 Σεϊανός	Sejanus	english-usage	the minister of Tiberius	xanthopoulos-ecclesiastical-history-book-02-chapter-09-sentence-029
 Οὐεσπασιανός	Vespasian	english-usage	Vespasian, emperor 69-79, who began the siege of Jerusalem	xanthopoulos-ecclesiastical-history-book-02-chapter-10-sentence-023
 Ὀλυμπιάς	Olympiad	english-usage	a span of four years from one Olympic games to the next	xanthopoulos-ecclesiastical-history-book-02-chapter-10-sentence-026
@@ -506,3 +506,8 @@ greek	english	exception	identification	first_occurrence
 Ἱεραπολίτης	of Hierapolis		a man of Hierapolis in Phrygia; here Papias	xanthopoulos-ecclesiastical-history-book-02-chapter-15-sentence-006
 Γένεσις	Genesis	biblical	the first book of Moses	xanthopoulos-ecclesiastical-history-book-02-chapter-17-sentence-003
 Ἔξοδος	Exodus	biblical	the second book of Moses	xanthopoulos-ecclesiastical-history-book-02-chapter-17-sentence-021
+Μακκαβαϊκός	of the Maccabees	english-usage	adjective, of the books of the Maccabees	xanthopoulos-ecclesiastical-history-book-02-chapter-18-sentence-003
+Ἀρταξέρξης	Artaxerxes	biblical	the king of the Persians after Xerxes	xanthopoulos-ecclesiastical-history-book-02-chapter-18-sentence-016
+Ξέρξης	Xerxes	english-usage	the king of the Persians	xanthopoulos-ecclesiastical-history-book-02-chapter-18-sentence-016
+Τιβεριεύς	of Tiberias	biblical	said of Justus, the historian	xanthopoulos-ecclesiastical-history-book-02-chapter-18-sentence-026
+Θουκυδίδης	Thucydides	english-usage	the historian	xanthopoulos-ecclesiastical-history-book-02-chapter-18-sentence-035

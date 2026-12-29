@@ -1,0 +1,699 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 2,
+ "chapter": 18,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 2.18",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 2, Chapter 18",
+ "description": "Patrologia Graeca 145, columns 800A-801D. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n404-n405). This chapter is complete: it holds the chapter heading and all forty-two sentences, 000-041. The chapter runs to roughly 642 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:800A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ τῶν συγγραμμάτων{σύγγραμμα|noun-genitive-neuter-plural|writings} τοῦ φιλαλήθους{φιλαλήθης|adjective-genitive-masculine-singular|truth-loving} Ἰωσήπου·{Ἰώσηπος|noun-genitive-masculine-singular|Josephus} καὶ οἷος{οἷος|adjective-nominative-masculine-singular|what sort of} ἦν καὶ οὗτος.",
+   "english": "On the writings of the truth-loving Josephus; and what sort of man he also was.",
+   "reasoning": "The chapter heading. καὶ οὗτος: he also, as Philo in chapter 17.",
+   "notes": [
+    [
+     "source",
+     "The chapter follows Eusebios, Ecclesiastical History 3.9.1-3.10.11. The comparison of Josephus with Thucydides and with Philo (035-039) is not in Eusebios."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:800B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Κατὰ δὲ τοὺς αὐτοὺς χρόνους{χρόνος|noun-accusative-masculine-plural|times} μικρὸν{μικρός|adjective-accusative-neuter-singular|a little} ὕστερον{ὕστερος|adjective-accusative-neuter-singular|later [as an adverb]} καὶ Ἰώσηπος{Ἰώσηπος|noun-nominative-masculine-singular|Josephus} ἐγνωρίζετο,{γνωρίζω|verb-imperfect-middle-passive-indicative-third-person-singular|was becoming known} ἀνὴρ καὶ οὗτος Ἑβραῖος{Ἑβραῖος|noun-nominative-masculine-singular|Hebrew} μὲν γένος,{γένος|noun-accusative-neuter-singular|race} καὶ ἐξ ἱερέων{ἱερεύς|noun-genitive-masculine-plural|priests} ὢν,{εἰμί|participle-present-active-nominative-masculine-singular|being} τοσοῦτον{τοσοῦτος|adjective-accusative-neuter-singular|so much} δὲ διαπρέψας{διαπρέπω|participle-aorist-active-nominative-masculine-singular|having excelled} ἐν τοῖς μαθήμασιν,{μάθημα|noun-dative-neuter-plural|studies} ὡς καὶ τὴν Ἑλλάδα{Ἑλλάς|noun-accusative-feminine-singular|Greek} γλῶσσαν{γλῶσσα|noun-accusative-feminine-singular|tongue} καὶ πάτριον{πάτριος|adjective-accusative-feminine-singular|of the fathers} εἰς ἄκρον{ἄκρον|noun-accusative-neuter-singular|height} ἀσκῆσαι.{ἀσκέω|infinitive-aorist-active|to practise}",
+   "english": "And in the same times, a little later, Josephus also was becoming known, a man who was himself also a Hebrew by race, and of priests, and who had so excelled in studies as to practise to the height both the Greek tongue and that of the fathers.",
+   "reasoning": "ὡς with the infinitive gives the result, after τοσοῦτον. γένος is an accusative of respect.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.9.1-2."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:800B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ πολλὰ{πολύς|adjective-accusative-neuter-plural|many} μὲν καὶ οὗτος συγγράμματα{σύγγραμμα|noun-accusative-neuter-plural|writings} καταλέλοιπεν·{καταλείπω|verb-perfect-active-indicative-third-person-singular|has left behind}",
+   "english": "And this man also has left behind many writings;",
+   "reasoning": "He also, as Philo.",
+   "notes": []
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:800B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οὗ φασι{φημί|verb-present-active-indicative-third-person-plural|they say} καὶ τὰ Μακκαβαϊκὰ{Μακκαβαϊκός|adjective-accusative-neuter-plural|of the Maccabees} συγγράμματα{σύγγραμμα|noun-accusative-neuter-plural|writings} εἶναι, καὶ μάλιστα{μάλιστα|adverb|most of all} τὸν Περὶ τοῦ αὐτοκράτορος{αὐτοκράτωρ|noun-genitive-masculine-singular|sovereign} λογισμοῦ.{λογισμός|noun-genitive-masculine-singular|reasoning}",
+   "english": "whose, they say, are also the writings of the Maccabees, and most of all that On the Sovereign Reasoning.",
+   "reasoning": "οὗ is a genitive of the author with εἶναι.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.6: «Περὶ αὐτοκράτορος λογισμοῦ, ὅ τινες Μακκαβαϊκὸν ἐπέγραψαν». The book is the one now called 4 Maccabees; Eusebios does not give Josephus the other books of the Maccabees."
+    ],
+    [
+     "lexical",
+     "αὐτοκράτωρ is emperor elsewhere; in the title it is said of reason that rules itself."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:800B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐν εἴκοσι{εἴκοσι|numeral|twenty} μὲν οὖν λόγοις τὰ τῆς Ἀρχαιολογίας{Ἀρχαιολογία|noun-genitive-feminine-singular|Antiquities} ἅπαντα{ἅπας|adjective-accusative-neuter-plural|all} διεξέρχεται.{διεξέρχομαι|verb-present-middle-passive-indicative-third-person-singular|goes through}",
+   "english": "In twenty books, then, he goes through all the things of the Antiquities.",
+   "reasoning": "The article with the genitive: the things of.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.9.3: «πᾶσαν τὴν Ἰουδαϊκὴν ἀρχαιολογίαν ἐν ὅλοις εἴκοσι κατατέθειται συγγράμμασιν»."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:800B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἑπτὰ δὲ αὐτῷ Εἰς τὴν Ἱεροσολύμων{Ἱεροσόλυμα|noun-genitive-neuter-plural|Jerusalem} συντάττονται{συντάσσω|verb-present-middle-passive-indicative-third-person-plural|are composed} ἅλωσιν·{ἅλωσις|noun-accusative-feminine-singular|capture}",
+   "english": "And seven are composed by him On the Capture of Jerusalem;",
+   "reasoning": "αὐτῷ is a dative of agent.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.9.3: «τὴν δ’ ἱστορίαν τοῦ κατ’ αὐτὸν Ῥωμαϊκοῦ πολέμου ἐν ἑπτά». The work is the Jewish War."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:800B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οὓς λόγος ἔχει καὶ τὸν Καίσαρα{Καῖσαρ|noun-accusative-masculine-singular|Caesar} Τῖτον{Τίτος|noun-accusative-masculine-singular|Titus} ἰδίαις γεγραφότα{γράφω|participle-perfect-active-accusative-masculine-singular|having written} χερσὶ, δημοσιεύεσθαι{δημοσιεύω|infinitive-present-middle-passive|to be published} πανταχοῦ{πανταχοῦ|adverb|everywhere} προστάξαι,{προστάσσω|infinitive-aorist-active|to have commanded} καὶ τῇ ἐν Ῥώμῃ{Ῥώμη|noun-dative-feminine-singular|Rome} τῶν βιβλίων{βιβλίον|noun-genitive-neuter-plural|books} ἀναθέσει{ἀνάθεσις|noun-dative-feminine-singular|setting up} καταλεγῆναι.{καταλέγω|infinitive-aorist-passive|to be enrolled}",
+   "english": "which, as the account has it, Titus Caesar also, having written them with his own hands, commanded to be published everywhere, and to be enrolled in the setting up of the books in Rome.",
+   "reasoning": "λόγος ἔχει takes an accusative with the infinitive.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.9.2 and 3.10.11. In the words of Josephus at 032 Titus marks the books with his own hand; he does not write them."
+    ],
+    [
+     "historical",
+     "The setting up of the books in Rome is the public library; Eusebios, Ecclesiastical History 3.9.2 has «βιβλιοθήκης ἀξιωθῆναι»."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:800B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Συντάττονται{συντάσσω|verb-present-middle-passive-indicative-third-person-plural|are composed} δὲ αὐτῷ καὶ ἕτεροι δύο λόγοι{λόγος|noun-nominative-masculine-plural|books} Περὶ ἀρχαιότητος,{ἀρχαιότης|noun-genitive-feminine-singular|antiquity} ἐν οἷς Ἑβραίους{Ἑβραῖος|noun-accusative-masculine-plural|Hebrews} πρώτους{πρῶτος|adjective-accusative-masculine-plural|first} εἶναι πάντων φησὶ, καὶ τὰς παρ᾽ αὐτοῖς ἀρχαιοτέρας{ἀρχαῖος|adjective-accusative-feminine-plural|more ancient} γραφάς.{γραφή|noun-accusative-feminine-plural|writings}",
+   "english": "And two other books also are composed by him On Antiquity, in which he says that the Hebrews are first of all, and the writings among them more ancient.",
+   "reasoning": "An accusative with the infinitive after φησί; εἶναι is understood again in the second part.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.9.4: «τὰ Περὶ τῆς Ἰουδαίων ἀρχαιότητος». The work is Against Apion."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:800C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἔτι δὲ καὶ ἀντιῤῥήσεις{ἀντίρρησις|noun-accusative-feminine-plural|refutations} Πρὸς Ἀπίωνα{Ἀπίων|noun-accusative-masculine-singular|Apion} τὸν γραμματικὸν{γραμματικός|noun-accusative-masculine-singular|grammarian} κατὰ Ἰουδαίων τηνικάδε{τηνικάδε|adverb|at that time} συντάξαντα{συντάσσω|participle-aorist-active-accusative-masculine-singular|having composed} λόγους πεποίηται,{ποιέω|verb-perfect-middle-passive-indicative-third-person-singular|has made} καὶ πρὸς ἄλλους,{ἄλλος|adjective-accusative-masculine-plural|others} οἳ διαβάλλειν{διαβάλλω|infinitive-present-active|to accuse} τὰ πάτρια{πάτριος|adjective-accusative-neuter-plural|of the fathers} τοῦ Ἰουδαίων ἐπεχείρησαν{ἐπιχειρέω|verb-aorist-active-indicative-third-person-plural|attempted} ἔθνους.{ἔθνος|noun-genitive-neuter-singular|nation}",
+   "english": "And further he has made refutations also, Against Apion the grammarian, who at that time had composed books against the Jews, and against others, who attempted to accuse the customs of the fathers of the nation of the Jews.",
+   "reasoning": "πεποίηται is a middle with an active sense.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.9.4: «ἐν οἷς καὶ ἀντιρρήσεις πρὸς Ἀπίωνα τὸν γραμματικόν». There the refutations are part of the two books on antiquity, not a further work."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:800C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Τούτων δ᾽ ἐν τῷ προτέρῳ{πρότερος|adjective-dative-masculine-singular|former} λόγῳ τὸν ἀρισμὸν{ἀριθμός|noun-accusative-masculine-singular|number [for ἀριθμόν]} τῆς παλαιᾶς{παλαιός|adjective-genitive-feminine-singular|old} τῶν ἐνδιαθήκων{ἐνδιάθηκος|adjective-genitive-feminine-plural|canonical} γραφῶν{γραφή|noun-genitive-feminine-plural|Scriptures} τίθησί{τίθημι|verb-present-active-indicative-third-person-singular|sets down} τινα τὰ παρ᾽ Ἑβραίοις{Ἑβραῖος|noun-dative-masculine-plural|Hebrews} ἀναντίῤῥητα,{ἀναντίρρητος|adjective-accusative-neuter-plural|indisputable} ὡς ἂν ἐξ ἀρχαίας{ἀρχαῖος|adjective-genitive-feminine-singular|ancient} παραδόσεως{παράδοσις|noun-genitive-feminine-singular|tradition} αὐτοῖς ῥήμασι{ῥῆμα|noun-dative-neuter-plural|words} διὰ τούτων διδάσκων.{διδάσκω|participle-present-active-nominative-masculine-singular|teaching}",
+   "english": "And in the former book of these he sets down the number of the canonical Scriptures of the Old <span class=\"supplied\">Testament</span>, certain ones that are indisputable among the Hebrews, teaching as from ancient tradition, in the very words that follow.",
+   "reasoning": "τινα is translated as the indefinite, in apposition to the number, as both printings accent it. The alternative is the question word of Eusebios: which are the ones indisputable among the Hebrews. διὰ τούτων points forward to the quotation.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.9.5: «τὸν ἀριθμὸν τῆς λεγομένης παλαιᾶς τῶν ἐνδιαθήκων γραφῶν τίθησι, τίνα τὰ παρ’ Ἑβραίοις ἀναντίρρητα»."
+    ],
+    [
+     "lexical",
+     "ἐνδιάθηκος is belonging to the Testament, διαθήκη."
+    ],
+    [
+     "textual",
+     "The plate prints ἀρισμὸν, a misprint for ἀριθμὸν, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:800C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Λέγει οὖν, ὡς Οὐ μυριάδες{μυριάς|noun-nominative-feminine-plural|myriads} βιλλίων{βιβλίον|noun-genitive-neuter-plural|books [for βιβλίων]} εἰσὶ παρ᾽ ἡμῖν ἀσυμφώνων{ἀσύμφωνος|adjective-genitive-neuter-plural|discordant} καὶ μαχομένων·{μάχομαι|participle-present-middle-passive-genitive-neuter-plural|fighting}",
+   "english": "He says, then, that There are not myriads of books among us, discordant and fighting with one another;",
+   "reasoning": "ὡς introduces direct speech.",
+   "notes": [
+    [
+     "source",
+     "010-022 are Josephus, Against Apion 1.38-42, as given by Eusebios, Ecclesiastical History 3.10.1-5."
+    ],
+    [
+     "textual",
+     "The plate prints βιλλίων, a misprint for βιβλίων, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:800C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "δύο δὲ μόνα{μόνος|adjective-nominative-neuter-plural|only} πρὸς τοῖς εἴκοσι{εἴκοσι|numeral|twenty} βιβλία·{βιβλίον|noun-nominative-neuter-plural|books}",
+   "english": "but only two books in addition to the twenty;",
+   "reasoning": "The verb to be is understood from 010.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.1."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:800C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "οἷς τὰ τοῦ παντὸς ἔχοντα{ἔχω|participle-present-active-nominative-neuter-plural|having} χρόνον τὴν ἀναγραφὴν{ἀναγραφή|noun-accusative-feminine-singular|record} τὰ δικαίως{δικαίως|adverb|justly} θεῖα{θεῖος|adjective-nominative-neuter-plural|divine} πεπιστευμένα.{πιστεύω|participle-perfect-middle-passive-nominative-neuter-plural|believed}",
+   "english": "to which belong those that have the record of all time, those justly believed to be divine.",
+   "reasoning": "οἷς τὰ is taken as a dative of possession with the verb to be understood, and χρόνον as χρόνου. The alternative is that οἷς τά is a slip, and that the words only describe the twenty-two books, as in Eusebios.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.1: «τοῦ παντὸς ἔχοντα χρόνου τὴν ἀναγραφήν, τὰ δικαίως θεῖα πεπιστευμένα»."
+    ],
+    [
+     "textual",
+     "Both printings have οἷς τὰ and χρόνον; the genitive χρόνου is needed with παντός."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:800C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ τούτων πέντε{πέντε|numeral|five} μὲν ἔστι{εἰμί|verb-present-active-indicative-third-person-singular|are} τὰ Μωϋσέως·{Μωυσῆς|noun-genitive-masculine-singular|Moses}",
+   "english": "And of these, five are those of Moses;",
+   "reasoning": "A neuter plural subject with a singular verb.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.2."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:800C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἃ τούς τε νόμους περιέχει,{περιέχω|verb-present-active-indicative-third-person-singular|contain} καὶ τὴν τῆς ἀνθρωπογονίας{ἀνθρωπογονία|noun-genitive-feminine-singular|birth of mankind} παράδοσιν{παράδοσις|noun-accusative-feminine-singular|tradition} μέχρι{μέχρι|preposition|until [with the genitive]} τῆς αὐτοῦ τελευτῆς.{τελευτή|noun-genitive-feminine-singular|death}",
+   "english": "which contain both the laws, and the tradition of the birth of mankind until his own death.",
+   "reasoning": "A neuter plural subject with a singular verb.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.2."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:800C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὗτος ὁ χρόνος{χρόνος|noun-nominative-masculine-singular|time} ἀπολείπει{ἀπολείπω|verb-present-active-indicative-third-person-singular|falls short of [with the genitive]} τρισχιλίων{τρισχίλιοι|numeral|three thousand} ὀλίγῳ{ὀλίγος|adjective-dative-neuter-singular|a little} ἐτῶν.{ἔτος|noun-genitive-neuter-plural|years}",
+   "english": "This time falls short of three thousand years by a little.",
+   "reasoning": "ὀλίγῳ is a dative of the measure of difference.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.2 has «ὀλίγον»."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:800D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀπὸ δὲ τῆς Μωσέως{Μωσῆς|noun-genitive-masculine-singular|Moses} τελευτῆς{τελευτή|noun-genitive-feminine-singular|death} μέχρι{μέχρι|preposition|until [with the genitive]} τῆς Ἀρταξέρξου,{Ἀρταξέρξης|noun-genitive-masculine-singular|Artaxerxes} τοῦ μετὲ{μετά|preposition|after [with the accusative; for μετά]} Ξέρξην{Ξέρξης|noun-accusative-masculine-singular|Xerxes} Περσῶν{Πέρσης|noun-genitive-masculine-plural|Persians} βασιλέως οἱ μετὰ Μωϋσῆν{Μωυσῆς|noun-accusative-masculine-singular|Moses} προφῆται τὰ κατ᾽ αὐτοὺς πραχθέντα{πράσσω|participle-aorist-passive-accusative-neuter-plural|done} συνέγραψαν{συγγράφω|verb-aorist-active-indicative-third-person-plural|wrote} ἐν τρισὶ καὶ δέκα{δέκα|numeral|ten} βιβλίοις.{βιβλίον|noun-dative-neuter-plural|books}",
+   "english": "And from the death of Moses until that of Artaxerxes, who was king of the Persians after Xerxes, the prophets after Moses wrote the things done in their times in thirteen books.",
+   "reasoning": "With τῆς Ἀρταξέρξου the word death is understood. κατ᾽ αὐτούς: in their own times.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.3."
+    ],
+    [
+     "textual",
+     "The plate prints μετὲ, a misprint for μετὰ, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:800D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Αἱ δὲ λοιπαὶ{λοιπός|adjective-nominative-feminine-plural|remaining} τέσσαρες{τέσσαρες|numeral|four} ὕμνους{ὕμνος|noun-accusative-masculine-plural|hymns} εἰς τὸν Θεὸν, καὶ τοῖς ἀνθρώποις ὑποθήκας{ὑποθήκη|noun-accusative-feminine-plural|precepts} τοῦ βίου{βίος|noun-genitive-masculine-singular|life} περιέχουσιν.{περιέχω|verb-present-active-indicative-third-person-plural|contain}",
+   "english": "And the remaining four contain hymns to God, and precepts of life for men.",
+   "reasoning": "The feminine αἱ λοιπαί has βίβλοι, books, understood.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.3."
+    ],
+    [
+     "textual",
+     "The sentence passes from plate n404 to n405, and from 800D to 801A, after εἰς."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:801A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀπὸ δὲ Ἀρταξέρξου{Ἀρταξέρξης|noun-genitive-masculine-singular|Artaxerxes} μέχρι{μέχρι|preposition|until [with the genitive]} τοῦ καθ᾽ ἡμᾶς χρόνου γέγραπται{γράφω|verb-perfect-middle-passive-indicative-third-person-singular|have been written} μὲν ἕκαστα·",
+   "english": "And from Artaxerxes until the time in which we live, all the several things have been written;",
+   "reasoning": "A neuter plural subject with a singular verb. ὁ καθ᾽ ἡμᾶς χρόνος: our own time.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.4."
+    ]
+   ]
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:801A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "πίστεως δὲ οὐχ ὁμοίας{ὅμοιος|adjective-genitive-feminine-singular|like} ἠξίωται{ἀξιόω|verb-perfect-middle-passive-indicative-third-person-singular|have been held worthy of [with the genitive]} τοῖς πρὸ{πρό|preposition|before [with the genitive]} αὐτῶν, διὰ τὸ μὴ γενέσθαι τὴν τῶν προφητῶν ἀκριβῆ{ἀκριβής|adjective-accusative-feminine-singular|exact} διαδοχήν.{διαδοχή|noun-accusative-feminine-singular|succession}",
+   "english": "but they have not been held worthy of a like faith with those before them, because the exact succession of the prophets did not come about.",
+   "reasoning": "ὁμοίας takes the dative τοῖς πρὸ αὐτῶν. The infinitive with the article after διά gives the cause.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.4."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:801A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Δῆλον{δῆλος|adjective-nominative-neuter-singular|clear} δ᾽ ἐστὶ πῶς ἡμεῖς{ἐγώ|pronoun-nominative-masculine-plural|we} ἔργῳ πρόσιμεν{πρόσειμι|verb-present-active-indicative-first-person-plural|approach [with the dative]} τοῖς ἰδίοις γράμμασι·{γράμμα|noun-dative-neuter-plural|writings}",
+   "english": "And it is clear how in deed we approach our own writings;",
+   "reasoning": "An indirect question after δῆλον.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.5: «δῆλον δ’ ἐστὶν ἔργῳ πῶς ἡμεῖς πρόσιμεν τοῖς ἰδίοις γράμμασιν». There ἔργῳ goes with δῆλον, clear in deed."
+    ]
+   ]
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:801A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τοσούτου{τοσοῦτος|adjective-genitive-masculine-singular|so long} γὰρ αἰῶνος ἤδη παρῳχηκότος,{παροίχομαι|participle-perfect-active-genitive-masculine-singular|having gone by} οὔτε προσθεῖναί{προστίθημι|infinitive-aorist-active|to add} τις οὔτε ἀφελεῖν{ἀφαιρέω|infinitive-aorist-active|to take away} ἀπ᾽{ἀπό|preposition|from [with the genitive]} αὐτῶν οὔτε μεταθεῖναι{μετατίθημι|infinitive-aorist-active|to change} τετόλμηκε.{τολμάω|verb-perfect-active-indicative-third-person-singular|has dared}",
+   "english": "for though so long an age has already gone by, no one has dared either to add, or to take away from them, or to change.",
+   "reasoning": "A genitive absolute with a concessive sense.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.5."
+    ],
+    [
+     "scripture",
+     "Compare Deuteronomy 4:2 and 12:32, neither to add nor to take away."
+    ]
+   ]
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:801A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Πᾶσι δὲ σύμφυτόν{σύμφυτος|adjective-nominative-neuter-singular|inborn} ἐστιν ἐκ πρώτης{πρῶτος|adjective-genitive-feminine-singular|first} γενέσεως{γένεσις|noun-genitive-feminine-singular|birth} Ἰουδαίοις τὸ νομίζειν{νομίζω|infinitive-present-active|to think} αὐτὰ{αὐτός|pronoun-accusative-neuter-plural|them} θεῖα{θεῖος|adjective-accusative-neuter-plural|divine} δόγματα,{δόγμα|noun-accusative-neuter-plural|doctrines} καὶ τούτοις ἐπιμένειν,{ἐπιμένω|infinitive-present-active|to abide by [with the dative]} καὶ ὑπὲρ αὐτῶν, εἰ δέοι,{δεῖ|verb-present-active-optative-third-person-singular|there should be need} θνήσκειν{θνῄσκω|infinitive-present-active|to die} ἡδέως.{ἡδέως|adverb|gladly}",
+   "english": "And in all Jews it is inborn from their first birth to think them divine doctrines, and to abide by them, and to die gladly for them, if there should be need.",
+   "reasoning": "The infinitives with τό are the subject. εἰ with the optative gives a possible case.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.5 has «θεοῦ δόγματα», doctrines of God. The words of Josephus end here."
+    ]
+   ]
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:801A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Πρὸς δὲ τῷ τέλει{τέλος|noun-dative-neuter-singular|end} τῆς κʹ{εἴκοσι|numeral|twentieth} ἀρχαιολογίας{Ἀρχαιολογία|noun-genitive-feminine-singular|Antiquities} ἐμφαίνει{ἐμφαίνω|verb-present-active-indicative-third-person-singular|shows} ἐν τέσσαρσι{τέσσαρες|numeral|four} συγγράψαι{συγγράφω|infinitive-aorist-active|to have written} βιβλίοις{βιβλίον|noun-dative-neuter-plural|books} Περὶ Θεοῦ, ὅσαι{ὅσος|adjective-nominative-feminine-plural|as many as} πάτριαι{πάτριος|adjective-nominative-feminine-plural|of the fathers} δόξαι,{δόξα|noun-nominative-feminine-plural|opinions} καὶ περὶ τῆς οὐσίας{οὐσία|noun-genitive-feminine-singular|substance} αὐτοῦ, καὶ περὶ τῶν νόμων·",
+   "english": "And at the end of the twentieth <span class=\"supplied\">book</span> of the Antiquities he shows that he has written in four books On God, as many opinions as are of the fathers, and on his substance, and on the laws;",
+   "reasoning": "An infinitive after ἐμφαίνει, with the same subject.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.7, from Josephus, Antiquities 20.268. There Josephus had chosen to write the four books; «ὡς ἂν προῃρημένος ἐν τέτταρσιν συγγράψαι βιβλίοις». No such work is known."
+    ]
+   ]
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:801A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "διὰ τί κατ᾽ αὐτοὺς τὰ μὲν ἔξεστι{ἔξεστι|verb-present-active-indicative-third-person-singular|it is permitted} πράττειν,{πράσσω|infinitive-present-active|to do} τὰ δὲ κεκώλμται.{κωλύω|verb-perfect-middle-passive-indicative-third-person-singular|have been forbidden [for κεκώλυται]}",
+   "english": "why according to them it is permitted to do some things, and others have been forbidden.",
+   "reasoning": "τὰ μέν … τὰ δέ: some things … others. The question depends on the laws of 023.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.7."
+    ],
+    [
+     "textual",
+     "The plate prints κεκώλμται, a misprint for κεκώλυται, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "025",
+   "patrologia_graeca": "145:801A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ ἄλλα δὲ αὐτῷ σπουδασθῆναι{σπουδάζω|infinitive-aorist-passive|to have been earnestly worked at} ὁ αὐτὸς ἐν τοῖς αὐτοῦ καταλέγει{καταλέγω|verb-present-active-indicative-third-person-singular|recounts} συγγράμμασιν.{σύγγραμμα|noun-dative-neuter-plural|writings}",
+   "english": "And the same man recounts in his writings that other things also were earnestly worked at by him.",
+   "reasoning": "An accusative with the infinitive after καταλέγει. αὐτῷ is a dative of agent.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.7."
+    ]
+   ]
+  },
+  {
+   "number": "026",
+   "patrologia_graeca": "145:801B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐν δὲ δῷ{ὁ|article-dative-neuter-singular|the [for τῷ]} τῆς Ἀρχαιολογίας{Ἀρχαιολογία|noun-genitive-feminine-singular|Antiquities} τέλει{τέλος|noun-dative-neuter-singular|end} διαβάλλων{διαβάλλω|participle-present-active-nominative-masculine-singular|accusing} Ἰοῦστον{Ἰοῦστος|noun-accusative-masculine-singular|Justus} Τιβεριέα{Τιβεριεύς|noun-accusative-masculine-singular|of Tiberias} τινὰ κατὰ τοὺς αὐτοὺς αὐτῷ καιροὺς{καιρός|noun-accusative-masculine-plural|times} μὴ ἀληθῆ{ἀληθής|adjective-accusative-neuter-plural|true} γεγραφότα,{γράφω|participle-perfect-active-accusative-masculine-singular|having written} σὺν πολλαῖς{πολύς|adjective-dative-feminine-plural|many} καὶ ἄλλαις ἃς{ὅς|pronoun-accusative-feminine-plural|which} ἐπάγει{ἐπάγω|verb-present-active-indicative-third-person-singular|brings against} τούτῳ εὐθύνας{εὔθυνα|noun-accusative-feminine-plural|charges} καὶ αὐταῖς λέξεσι{λέξις|noun-dative-feminine-plural|words} ταῦτα φησίν·",
+   "english": "And at the end of the Antiquities, accusing a certain Justus of Tiberias of having written untrue things about the same times as he, with many other charges also which he brings against this man, he says this too in these very words;",
+   "reasoning": "αὐτῷ goes with τοὺς αὐτούς, the same as he. εὐθύνας is drawn into the case of the relative.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.8. The words that follow are from the Life of Josephus, which Eusebios, Ecclesiastical History 3.10.8 also puts at the end of the Antiquities."
+    ],
+    [
+     "textual",
+     "The plate prints δῷ, a misprint for τῷ, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "027",
+   "patrologia_graeca": "145:801B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὐ μὴν ἐγώ σοι{σύ|pronoun-dative-masculine-singular|you} τὸν αὐτὸν τρόπον{τρόπος|noun-accusative-masculine-singular|manner} περὶ τῆς ἐμαυτοῦ{ἐμαυτοῦ|pronoun-genitive-masculine-singular|my own} γρφῆς{γραφή|noun-genitive-feminine-singular|writing [for γραφῆς]} ἔδεισα·{δείδω|verb-aorist-active-indicative-first-person-singular|feared}",
+   "english": "I, however, did not fear in the same manner as you about my own writing;",
+   "reasoning": "σοι goes with τὸν αὐτόν, the same as you. τὸν αὐτὸν τρόπον is an adverbial accusative.",
+   "notes": [
+    [
+     "source",
+     "027-033 are Josephus, Life 361-364, as given by Eusebios, Ecclesiastical History 3.10.9-11."
+    ],
+    [
+     "textual",
+     "The plate prints γρφῆς, a misprint for γραφῆς, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "028",
+   "patrologia_graeca": "145:801B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἀλλ᾽ αὐτοῖς ἐπέδωκα{ἐπιδίδωμι|verb-aorist-active-indicative-first-person-singular|gave} τοῖς αὐτοκράτορσι{αὐτοκράτωρ|noun-dative-masculine-plural|emperors} τὰ βιβλία,{βιβλίον|noun-accusative-neuter-plural|books} μονονοὺ{μονονού|adverb|all but} τῶν ἔργων ἤδη βλεπομένων.{βλέπω|participle-present-middle-passive-genitive-neuter-plural|being seen}",
+   "english": "but I gave the books to the emperors themselves, when the deeds were all but already being seen.",
+   "reasoning": "A genitive absolute. The deeds were so recent that they were almost before the eyes.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.9."
+    ],
+    [
+     "historical",
+     "The emperors are Vespasian and Titus."
+    ],
+    [
+     "textual",
+     "The plate has two accents on ἐπέδωκα and none on τὰ; the attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "029",
+   "patrologia_graeca": "145:801B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Συνῄδειν{σύνοιδα|verb-pluperfect-active-indicative-first-person-singular|was conscious} γὰρ ἐμαυτῷ{ἐμαυτοῦ|pronoun-dative-masculine-singular|myself} τετηρηκότι{τηρέω|participle-perfect-active-dative-masculine-singular|having kept} τὴν τῆς ἀληθείας{ἀλήθεια|noun-genitive-feminine-singular|truth} παράδοσιν·{παράδοσις|noun-accusative-feminine-singular|tradition}",
+   "english": "For I was conscious to myself of having kept the tradition of the truth;",
+   "reasoning": "A dative participle with σύνοιδα ἐμαυτῷ.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.9."
+    ],
+    [
+     "lexical",
+     "παράδοσις is a handing down; here and at 033 it is the handing down of the truth in the history."
+    ]
+   ]
+  },
+  {
+   "number": "030",
+   "patrologia_graeca": "145:801B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐφ᾽ ᾗ μαρτυρίας{μαρτυρία|noun-genitive-feminine-singular|witness} τεύξεσθαι{τυγχάνω|infinitive-future-middle|to obtain [with the genitive]} προσδοκήσας,{προσδοκάω|participle-aorist-active-nominative-masculine-singular|having expected} οὐ διήμαρτον.{διαμαρτάνω|verb-aorist-active-indicative-first-person-singular|missed}",
+   "english": "and having expected to obtain witness for it, I did not miss.",
+   "reasoning": "A relative clause, translated with and … for it.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.9."
+    ]
+   ]
+  },
+  {
+   "number": "031",
+   "patrologia_graeca": "145:801B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ ἄλλοις δὲ πολλοῖς ἐπέδωκα{ἐπιδίδωμι|verb-aorist-active-indicative-first-person-singular|gave} τὴν ἱστορίαν,{ἱστορία|noun-accusative-feminine-singular|history} ὧν ἔνιοι{ἔνιοι|adjective-nominative-masculine-plural|some} καὶ παρατετυχήκεσαν{παρατυγχάνω|verb-pluperfect-active-indicative-third-person-plural|had been present at [with the dative]} τῷ πολέμῳ,{πόλεμος|noun-dative-masculine-singular|war} καθάπερ{καθάπερ|adverb|just as} βασιλεὺς Ἀγρίππας,{Ἀγρίππας|noun-nominative-masculine-singular|Agrippa} καί τινες αὐτοῦ τῶν συγγενῶν.{συγγενής|adjective-genitive-masculine-plural|kinsmen}",
+   "english": "And to many others also I gave the history, some of whom had also been present at the war, as King Agrippa, and some of his kinsmen.",
+   "reasoning": "A partitive genitive with ἔνιοι and with τινες.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.10."
+    ],
+    [
+     "historical",
+     "Agrippa the second, son of the Herod Agrippa of Acts 12."
+    ]
+   ]
+  },
+  {
+   "number": "032",
+   "patrologia_graeca": "145:801B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ μὲν γὰρ αὐτοκράτωρ{αὐτοκράτωρ|noun-nominative-masculine-singular|emperor} Τῖτος{Τίτος|noun-nominative-masculine-singular|Titus} οὕτως ἐκ μόνων{μόνος|adjective-genitive-neuter-plural|only} αὐτῶν ἐβουλέθη{βούλομαι|verb-aorist-passive-indicative-third-person-singular|wished [for ἐβουλήθη]} τὴν γνῶσιν{γνῶσις|noun-accusative-feminine-singular|knowledge} τοῖς ἀνθρώποις παραδοῦναι{παραδίδωμι|infinitive-aorist-active|to hand down} τῶν πράξεων,{πρᾶξις|noun-genitive-feminine-plural|deeds} ὥστε χαράξας{χαράσσω|participle-aorist-active-nominative-masculine-singular|having marked} τῇ αὐτοῦ χειρὶ τὰ βιβλία,{βιβλίον|noun-accusative-neuter-plural|books} δημοσιεύεσθαι{δημοσιεύω|infinitive-present-middle-passive|to be published} προσέταξεν·{προστάσσω|verb-aorist-active-indicative-third-person-singular|commanded}",
+   "english": "For the emperor Titus so wished to hand down the knowledge of the deeds to men from them only, that, having marked the books with his own hand, he commanded them to be published;",
+   "reasoning": "ὥστε with the indicative gives the result, after οὕτως.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.11."
+    ],
+    [
+     "textual",
+     "The plate prints ἐβουλέθη, a misprint for ἐβουλήθη, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "033",
+   "patrologia_graeca": "145:801C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὁ δὲ βασιλεὺς Ἀγρίππας{Ἀγρίππας|noun-nominative-masculine-singular|Agrippa} ξʹ{ἑξήκοντα|numeral|sixty} καὶ βʹ{δύο|numeral|two} ἔγραψεν{γράφω|verb-aorist-active-indicative-third-person-singular|wrote} ἐπιστολὰς,{ἐπιστολή|noun-accusative-feminine-plural|letters} τῇ τῆς ἀληθείας{ἀλήθεια|noun-genitive-feminine-singular|truth} παραδόσει{παράδοσις|noun-dative-feminine-singular|tradition} μαρτυρῶν.{μαρτυρέω|participle-present-active-nominative-masculine-singular|bearing witness}",
+   "english": "and King Agrippa wrote sixty-two letters, bearing witness to the tradition of the truth.",
+   "reasoning": "The number is written with letters.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.11. The words of Josephus end here."
+    ]
+   ]
+  },
+  {
+   "number": "034",
+   "patrologia_graeca": "145:801C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀφ᾽ ὧν καὶ δύο παρατίθησι.{παρατίθημι|verb-present-active-indicative-third-person-singular|sets beside}",
+   "english": "Of which he also sets two beside <span class=\"supplied\">this</span>.",
+   "reasoning": "The subject is Josephus.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.11: «Ἀφ’ ὧν καὶ δύο παρατίθησιν»."
+    ]
+   ]
+  },
+  {
+   "number": "035",
+   "patrologia_graeca": "145:801C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Τοσοῦτον{τοσοῦτος|adjective-accusative-neuter-singular|so much} δὲ τῷ συγγραφικῷ{συγγραφικός|adjective-dative-masculine-singular|of a historian} χαρακτῆρι{χαρακτήρ|noun-dative-masculine-singular|style} ἀνθεῖ,{ἀνθέω|verb-present-active-indicative-third-person-singular|blooms} τὸν Θουκυδίδην{Θουκυδίδης|noun-accusative-masculine-singular|Thucydides} μιμούμενος,{μιμέομαι|participle-present-middle-passive-nominative-masculine-singular|imitating} ὡς μηδένα{μηδείς|pronoun-accusative-masculine-singular|no one} τὸ ἐξ ἐκείνου ἐᾶσαι{ἐάω|infinitive-aorist-active|to let} τὸ πρωτεῖον{πρωτεῖον|noun-accusative-neuter-singular|first place} κληρώσασθαι,{κληρόω|infinitive-aorist-middle|to obtain} ταῖς καιναῖς{καινός|adjective-dative-feminine-plural|new} ἀεὶ{ἀεί|adverb|always} χαίρων{χαίρω|participle-present-active-nominative-masculine-singular|rejoicing} τῶν ὑποθέσεων,{ὑπόθεσις|noun-genitive-feminine-plural|subjects} καὶ μετ᾽ εὐκολίας{εὐκολία|noun-genitive-feminine-singular|ease} πάσης·",
+   "english": "And he so blooms in the style of a historian, imitating Thucydides, as to let no one obtain the first place after that man, always rejoicing in new subjects, and with all ease;",
+   "reasoning": "τὸ ἐξ ἐκείνου is taken as an adverb, next after Thucydides. The alternative is to take it with τὸ πρωτεῖον: the first place which comes from him.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'ut neminem in ea laude primas ferre patiatur'; he leaves out τὸ ἐξ ἐκείνου."
+    ]
+   ]
+  },
+  {
+   "number": "036",
+   "patrologia_graeca": "145:801C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "μὴ τοῦ τῆς τέχνης{τέχνη|noun-genitive-feminine-singular|art} τόνου{τόνος|noun-genitive-masculine-singular|strain} χαλῶν,{χαλάω|participle-present-active-nominative-masculine-singular|slackening [with the genitive]} ἠπίως{ἠπίως|adverb|gently} μάλα{μάλα|adverb|very} καὶ ἱλαρῶς{ἱλαρῶς|adverb|cheerfully} διέρχεται,{διέρχομαι|verb-present-middle-passive-indicative-third-person-singular|goes through} ὑπερφυῶς{ὑπερφυῶς|adverb|marvellously} ἐκφράζων,{ἐκφράζω|participle-present-active-nominative-masculine-singular|describing} κἀν{ἐν|preposition|and in [καὶ ἐν, by crasis]} τῷ δημηγορεῖν{δημηγορέω|infinitive-present-active|to speak to the assembly} ἁβρυνόμενος.{ἁβρύνω|participle-present-middle-passive-nominative-masculine-singular|being splendid}",
+   "english": "not slackening the strain of the art, he goes through very gently and cheerfully, describing marvellously, and being splendid in speaking to the assembly.",
+   "reasoning": "The infinitive with the article after ἐν.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'nihil de artis vigore remittens'."
+    ]
+   ]
+  },
+  {
+   "number": "037",
+   "patrologia_graeca": "145:801C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ μὲν οὖν Φίλων{Φίλων|noun-nominative-masculine-singular|Philo} τῇ φιλοσοφίᾳ{φιλοσοφία|noun-dative-feminine-singular|philosophy} φαίνεττι{φαίνω|verb-present-middle-passive-indicative-third-person-singular|appears [for φαίνεται]} τὸ πλέον{πολύς|adjective-accusative-neuter-singular|more [comparative, as an adverb]} ἐσχολακώς·{σχολάζω|participle-perfect-active-nominative-masculine-singular|having devoted himself to [with the dative]}",
+   "english": "Philo, then, appears to have devoted himself for the more part to philosophy;",
+   "reasoning": "φαίνεται with a participle.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints φαίνεττι, a misprint for φαίνεται, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "038",
+   "patrologia_graeca": "145:801C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰώσηπος{Ἰώσηπος|noun-nominative-masculine-singular|Josephus} δὲ τῶν τῆς ῥητορείας{ῥητορεία|noun-genitive-feminine-singular|rhetoric} ὀργίων{ὄργια|noun-genitive-neuter-plural|sacred rites} ἔοικε{ἔοικα|verb-perfect-active-indicative-third-person-singular|seems} πλεῖον{πολύς|adjective-accusative-neuter-singular|more [comparative, as an adverb]} μετεσχηκέναι·{μετέχω|infinitive-perfect-active|to have partaken of [with the genitive]}",
+   "english": "but Josephus seems to have partaken more of the sacred rites of rhetoric;",
+   "reasoning": "An infinitive after ἔοικε.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'oratorum sacra'."
+    ]
+   ]
+  },
+  {
+   "number": "039",
+   "patrologia_graeca": "145:801C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "κἀκεῖνος{ἐκεῖνος|pronoun-nominative-masculine-singular|and that man [καὶ ἐκεῖνος, by crasis]} μὲν πρὸς Πλάτωνα{Πλάτων|noun-accusative-masculine-singular|Plato} ἀφορᾷν,{ἀφοράω|infinitive-present-active|to look toward} οὗτος δὲ πρὸς τὸν Θουκυδίδην.{Θουκυδίδης|noun-accusative-masculine-singular|Thucydides}",
+   "english": "and that man <span class=\"supplied\">seems</span> to look toward Plato, but this one toward Thucydides.",
+   "reasoning": "The infinitive depends on ἔοικε in 038.",
+   "notes": []
+  },
+  {
+   "number": "040",
+   "patrologia_graeca": "145:801D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀλλὰ τὰ μὲν κατὰ Φίλωνα{Φίλων|noun-accusative-masculine-singular|Philo} καὶ Ἰώσηπον{Ἰώσηπος|noun-accusative-masculine-singular|Josephus} ἐν τούτοις.",
+   "english": "But let the things about Philo and Josephus rest in these <span class=\"supplied\">words</span>.",
+   "reasoning": "The verb is left out.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 3.10.11 closes in the same way: «ἀλλὰ τὰ μὲν κατὰ τοῦτον ταύτῃ πη δεδηλώσθω»."
+    ]
+   ]
+  },
+  {
+   "number": "041",
+   "patrologia_graeca": "145:801D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἡμεῖς{ἐγώ|pronoun-nominative-masculine-plural|we} δὲ πάλιν ἐπὶ τὴν ἀκολουθίαν{ἀκολουθία|noun-accusative-feminine-singular|sequence} τῶν ἀποστολικῶν{ἀποστολικός|adjective-genitive-feminine-plural|apostolic} ἐπανέλθωμεν{ἐπανέρχομαι|verb-aorist-active-subjunctive-first-person-plural|let us return} πράξεων,{πρᾶξις|noun-genitive-feminine-plural|deeds} ἐν ἐπιτόμῳ{ἐπίτομος|adjective-dative-neuter-singular|brief} αὐτὰς διερχόμενοι.{διέρχομαι|participle-present-middle-passive-nominative-masculine-plural|going through}",
+   "english": "And let us return again to the sequence of the apostolic deeds, going through them in brief.",
+   "reasoning": "A hortatory subjunctive.",
+   "notes": [
+    [
+     "source",
+     "Chapter 19 takes up the Acts of the Apostles again, from Acts 12:25."
+    ]
+   ]
+  }
+ ]
+}
