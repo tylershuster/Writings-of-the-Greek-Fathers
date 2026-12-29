@@ -14,8 +14,8 @@ A survey of which volumes of the Patrologia Graeca already exist in English is a
 https://tylershuster.github.io/Writings-of-the-Greek-Fathers/existing-translations/
 
 The same pages are at https://z.fust.us/writings-of-the-greek-fathers/, where the
-translator can sign in and write a translation of each sentence in a fourth
-column; see [Publishing to Cloudflare](#publishing-to-cloudflare).
+translator can sign in, study the Greek and write a translation of each sentence;
+see [Studying a chapter](#studying-a-chapter).
 
 A workflow checks every chapter and rebuilds the contents page on each push.
 To do the same by hand, run the three scripts in `tools/` named in `CONVENTIONS.md`.
@@ -110,17 +110,43 @@ in about half a minute.
 Greek; without the downloads, as in CI, it tests the rules only. See
 `phase-0-findings.md`, 2026-12-08 and 2026-12-09.
 
+## Studying a chapter
+
+At z.fust.us/writings-of-the-greek-fathers a chapter becomes a study view once the
+translator signs in:
+
+- The project's English is covered. The translator writes their own beside the
+  Greek, and it saves itself. "Compare" uncovers the project's translation under it
+  and opens the reasoning.
+- A Greek word opens in the panel under the scan. Its lemma, parse and gloss are
+  uncovered one at a time, then the entries of `names.tsv` and `glossary.tsv` and
+  every other place in the work where the word is annotated. Once the parse is
+  uncovered, the words of the sentence that share its case, gender and number are
+  marked.
+- A word whose gloss was uncovered is underlined as one being learnt, in every
+  chapter, until it is marked as known. The words the project counts as known
+  (`known-lemmas.tsv`) are not marked.
+- "Words of this chapter" lists the words not yet marked as known, the commonest in
+  the work first.
+- "Mark the verbs" colours the finite verbs, participles and infinitives.
+- "Keys" in the page head lists the keys: a chapter can be worked through without
+  the pointer.
+
 ## Publishing to Cloudflare
 
 `tools/build_site.py` writes `site/`: the pages, with the script and stylesheet of
-the fourth column added to each chapter. A Worker serves it at
-z.fust.us/writings-of-the-greek-fathers. The rest of z.fust.us belongs to another
-Worker, `print`; this one's routes run before it.
+the study view added to each chapter, and `words.json`, the index of every annotated
+word. With the Morpheus parser in `references/` (see above) the index also has the
+parses of the known words; without it they are published with a lemma only.
+
+A Worker serves the site at z.fust.us/writings-of-the-greek-fathers. The rest of
+z.fust.us belongs to another Worker, `print`; this one's routes run before it.
 
 The pages are public. The translations are not: Cloudflare Access protects
 `own-translations/`, and the Worker (`cloudflare/worker.js`) checks Access's
 signature again before it reads or writes the D1 database. Each translation is
-kept under the sentence's identifier and the email address signed in.
+kept under the sentence's identifier and the email address signed in, and each word
+marked under its lemma and that address.
 
 Wrangler must be signed in to the account that holds the zone fust.us. To publish:
 
@@ -132,7 +158,8 @@ npm install
 npm run deploy
 ```
 
-Nothing is published by a push; run this again after chapters change. The
+This also applies any new file of `cloudflare/migrations/` to the database, after
+asking. Nothing is published by a push; run this again after chapters change. The
 translations are in the database, so publishing does not touch them. To save a copy:
 
 ```sh

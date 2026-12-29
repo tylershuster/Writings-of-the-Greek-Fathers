@@ -4,7 +4,7 @@
   "description": "Publishes the site to z.fust.us/writings-of-the-greek-fathers. See README.md, Publishing to Cloudflare.",
   "scripts": {
     "site": "python3 tools/build_site.py",
-    "deploy": "python3 tools/build_site.py && wrangler deploy"
+    "deploy": "python3 tools/build_site.py && wrangler d1 migrations apply writings-of-the-greek-fathers --remote && wrangler deploy"
   },
   "dependencies": {
     "jose": "^6.3.1"

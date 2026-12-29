@@ -127,11 +127,12 @@ names in the survey of existing translations (section 13).
 - No scripts are required to read a file. One optional script, `scans.js`,
   keeps the scan column on the place in the plate where the sentence being read
   begins; without it the scan column scrolls by hand.
-- The pages published on Cloudflare have a fourth column, in which the translator,
-  once signed in, writes a translation of each sentence. `tools/build_site.py` adds
-  its script and stylesheet to the published copies only; the chapter files here do
-  not name them. What is written there is kept in a database under the sentence's
-  identifier. It is not part of the chapter file and does not change its status.
+- The pages published on Cloudflare have a study view, in which the translator, once
+  signed in, writes a translation of each sentence before seeing the project's, and
+  looks up and marks its words. `tools/build_site.py` adds its script and stylesheet
+  to the published copies only; the chapter files here do not name them. What is
+  written there is kept in a database under the sentence's identifier or the word's
+  lemma. It is not part of the chapter file and does not change its status.
 - Greek is Unicode NFC, polytonic, with Migne's accents and breathings.
 
 ### Note types (`data-type`)
@@ -298,7 +299,8 @@ translation.
 | `scans/` | Page images, OCR, readings and transcription drafts downloaded or written by `tools/transcribe_page.py`; ignored by git |
 | `references/` | The Morpheus parser, the Open Greek and Latin texts and the Liddell-Scott-Jones lexicon, downloaded as `README.md` says, and the forms counted from them; ignored by git, as their licences differ from the project's |
 | `tools/build_site.py` | Writes `site/`, the files published on Cloudflare; ignored by git |
-| `cloudflare/` | The Worker that keeps the translator's own translations, its database table, and the script and stylesheet of their column |
+| `tools/build_word_index.py` | Builds the word index of the study view from the chapter files, `names.tsv`, `glossary.tsv` and the Morpheus parser; run by `tools/build_site.py` |
+| `cloudflare/` | The Worker that keeps the translator's own translations and word list, its database tables, and the script and stylesheet of the study view |
 | `wrangler.jsonc`, `package.json` | Publishing to Cloudflare; see `README.md` |
 | `.github/workflows/check-and-build.yml` | Runs the checker, the digest and word-count writer, the contents page builder, the survey builder and the version stamp on every push to main and every pull request |
 | `status.tsv` | Every chapter: PG columns, stage, word count, hours spent |

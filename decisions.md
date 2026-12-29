@@ -1585,3 +1585,11 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Probable: 013, whether μετὰ μικρὸν goes with the coming of the calamity or with the place in the book.
 - Renderings: νεωτεροποιία 'uprising' (022); στάσις 'revolt' where it stands beside battles (023); δίκη 'justice' as a power that comes upon men (011, 024, 027), 'penalty' where it is paid (028); ἐπίτροπος 'governor' (005), as at 1.16.005; δείκηλον 'likeness' (009), since εἰκών is 'image'; κορβανᾶς is kept as a word, 'korbanas' (015).
 - Names: Vespasian and Olympiad are added. Identifications extended: Τιβέριος, Μαρία.
+
+## 2026-12-29: the fourth column becomes a study view
+
+- On the pages published on Cloudflare the translator's own translation now stands in the English column, over the project's, which stays covered until they compare (CONVENTIONS.md section 4). This is the "attempt before reveal" of PLAN.md. A saved translation records when it was first compared.
+- Lemma, parse and gloss are uncovered one at a time in a panel, instead of together under the pointer, so that each can be recalled first.
+- The translator marks the words they know. The list is theirs, is kept in the database, and does not change `known-lemmas.tsv` or the annotation. Lemmas in `known-lemmas.tsv` are not marked: only their hard forms are annotated.
+- The parses shown for words left unannotated come from Morpheus and are labelled so. They are not written into the chapter files.
+- No lexicon entry is published: the licence of the Liddell-Scott-Jones files in `references/` differs from the project's. The panel links to Logeion.
