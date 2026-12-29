@@ -4,12 +4,11 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-88 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+86 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | πληροφορέω | 000 |
-| θεότης | 000 |
 | θεοσημία | 001 |
 | μήτοι | 001 |
 | ἡλιακός | 003 |
@@ -18,7 +17,6 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | ἀναμετρέω | 003 |
 | πειθώ | 004 |
 | εὐπαράδεκτος | 004 |
-| παχύς | 004 |
 | συντείνω | 005 |
 | βιβλίον | 005 |
 | ἀφήγησις | 006 |
@@ -99,7 +97,7 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 
 ## New forms
 
-69 forms of lemmas met in an earlier chapter are met here for the first time.
+71 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -129,6 +127,7 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | ῥᾴδιά | ῥᾴδιος | 004 |
 | πιστεύεσθαι | πιστεύω | 004 |
 | φρονοῦσι | φρονέω | 004 |
+| παχυτέροις | παχύς | 004 |
 | Ἐὰν | ἐάν | 005 |
 | γράφηται | γράφω | 005 |
 | χωρήσειν | χωρέω | 005 |
@@ -167,6 +166,7 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | τρεφόμενοι | τρέφω | 025 |
 | θαυμαστῶς | θαυμαστός | 025 |
 | μόνου | μόνος | 026 |
+| μαθητῶν | μαθητής | 026 |
 | ἀθρόαν | ἀθρόος | 027 |
 | γαλήνην | γαλήνη | 027 |
 | ὁρᾷ | ὁράω | 029 |

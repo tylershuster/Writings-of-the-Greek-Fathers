@@ -4,7 +4,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-134 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+127 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -54,10 +54,8 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ἀναβολή | 015 |
 | βλάσφημος | 015 |
 | κόρση | 016 |
-| ῥάπισμα | 016 |
 | ἐμπτυσμός | 016 |
 | ἐμπαροινέω | 016 |
-| διαυγάζω | 016 |
 | πεδάω | 016 |
 | προκάθημαι | 017 |
 | βῆμα | 017 |
@@ -106,12 +104,10 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | παίω | 033 |
 | ῥαπίζω | 034 |
 | σιαγών | 034 |
-| γέλως | 034 |
 | μυκτήρ | 034 |
 | ὦμος | 035 |
 | κρανίον | 037 |
 | ἀναρτάω | 037 |
-| ἧλος | 037 |
 | πείρω | 037 |
 | κακοῦργος | 038 |
 | κολάζω | 038 |
@@ -122,8 +118,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ἔνδον | 040 |
 | διψάω | 042 |
 | ταχύς | 043 |
-| ὄξος | 043 |
-| χολή | 043 |
 | συγκεράννυμι | 043 |
 | προσάγω | 043 |
 | ἄνυδρος | 044 |
@@ -134,7 +128,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | παρατίθημι | 046 |
 | ἀπαιωρέω | 046 |
 | πλευρά | 047 |
-| λόγχη | 047 |
 | διορύσσω | 047 |
 | θίξις | 048 |
 | ἐκβλύζω | 048 |
@@ -145,7 +138,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 
 ## New forms
 
-146 forms of lemmas met in an earlier chapter are met here for the first time.
+152 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -194,6 +187,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ἀλλ᾽ | ἄλλος | 016 |
 | ἄττα | τις | 016 |
 | πρωΐας | πρωΐα | 016 |
+| διαυγαζούσης | διαυγάζω | 016 |
 | χεῖρας | χείρ | 016 |
 | ἄγουσιν | ἄγω | 016 |
 | ἡμέρα | ἡμέρα | 017 |
@@ -245,6 +239,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | βυσιλεὺς | βασιλεύς | 032 |
 | τὴι | ὁ | 033 |
 | ἐπεκρότοφν | ἐπικροτέω | 033 |
+| γέλωτι | γέλως | 034 |
 | παραζευγνύοντες | παραζεύγνυμι | 034 |
 | ἐπυνθάνοντο | πυνθάνομαι | 034 |
 | Προφήνευσον | προφητεύω | 034 |
@@ -259,6 +254,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | κατέλαβον | καταλαμβάνω | 037 |
 | σταυρὸς | σταυρός | 037 |
 | κατεπήγνυτο | καταπήγνυμι | 037 |
+| ἥλοις | ἧλος | 037 |
 | παριόντων | πάρειμι | 037 |
 | λογίζοιτο | λογίζομαι | 038 |
 | λῃστὰς | λῃστής | 038 |
@@ -271,12 +267,15 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ὑπερώφθη | ὑπεροράω | 041 |
 | ἅπαντα | ἅπας | 042 |
 | ἐπιλέγει | ἐπιλέγω | 042 |
+| χολῇ | χολή | 043 |
 | πέτρα | πέτρα | 044 |
 | μέλι | μέλι | 045 |
+| χολὴν | χολή | 045 |
 | ἀφίει | ἀφίημι | 046 |
 | ἱκανοῦ | ἱκανός | 046 |
 | στρατιωτῶν | στρατιώτης | 047 |
 | χαριζόμενος | χαρίζομαι | 047 |
+| λόγχῃ | λόγχη | 047 |
 | παραδόξως | παράδοξος | 048 |
 | φόβῳ | φόβος | 049 |
 | μόνη | μόνος | 049 |

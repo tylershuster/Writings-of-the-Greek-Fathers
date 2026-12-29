@@ -4,7 +4,7 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-62 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+61 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -45,7 +45,6 @@ Covers sentences 000-037, 777 Greek words. This part is written by `tools/update
 | ὀστέον | 017 |
 | προσχράομαι | 017 |
 | ἀναφής | 018 |
-| ὅλως | 019 |
 | ἀλλοιόω | 019 |
 | παράκλητος | 020 |
 | ἐπιπνέω | 020 |

@@ -1,0 +1,278 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 23,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.23",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 23",
+ "description": "Patrologia Graeca 145, column 704A-D. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, page n356). This chapter is complete: it holds the chapter heading and all thirteen sentences, 000-012. The chapter runs to roughly 319 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:704A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τίνα{τίς|pronoun-nominative-neuter-plural|which} τῶν ἐν τῷ Εὐαγγελίῳ{εὐαγγέλιον|noun-dative-neuter-singular|Gospel} ἔργων ἄνθρωποι{ἄνθρωπος|noun-nominative-masculine-plural|man [for ἄνθρωπον, accusative singular]} τέλειον{τέλειος|adjective-accusative-masculine-singular|perfect} ἐμφαίνουσι{ἐμφαίνω|verb-present-active-indicative-third-person-plural|show} τὸν Χριστόν· τίνα{τίς|pronoun-nominative-neuter-plural|which} δὲ πάλιν Θεὸν τέλειον.{τέλειος|adjective-accusative-masculine-singular|perfect}",
+   "english": "Which of the works in the Gospel show Christ as perfect man; and which again as perfect God.",
+   "reasoning": "The chapter heading, two indirect questions with one verb. τέλειον is predicate to τὸν Χριστόν with ἄνθρωπον, for which the plate prints ἄνθρωποι, and again with Θεὸν.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'Quænam opera in Evangelio descripta, Christum perfectum hominem, quæ item perfectum Deum esse declarent'."
+    ],
+    [
+     "textual",
+     "The plate prints ἄνθρωποι, a misprint for ἄνθρωπον, as τέλειον and the parallel Θεὸν τέλειον require (n356 flags, word 7). It sets ἔργων with a second accent, a circumflex on ω, and πάλιν without its accent; the attested forms are given (words 6 and 14)."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:704A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀλλ᾽ ὅτι μὲν ἄνθρωπος τέλειος{τέλειος|adjective-nominative-masculine-singular|perfect} τὴν φύσιν{φύσις|noun-accusative-feminine-singular|nature [accusative of respect: by nature]} ὁ Κύριος, ἐκτὸς{ἐκτός|preposition|outside, free from [with the genitive]} δηλαδὴ{δηλαδή|adverb|that is to say, of course} τῶν τῆς φύσεως{φύσις|noun-genitive-feminine-singular|nature} μολυσμάτων,{μόλυσμα|noun-genitive-neuter-plural|defilements} παρίστησι{παρίστημι|verb-present-active-indicative-third-person-singular|sets before us, proves} σαφῶς{σαφῶς|adverb|clearly} ἡ ἐννεάμηνος{ἐννεάμηνος|adjective-nominative-feminine-singular|of nine months} κύησις,{κύησις|noun-nominative-feminine-singular|bearing in the womb} ἡ γέννησις,{γέννησις|noun-nominative-feminine-singular|birth} ἡ ἀνατροφὴ,{ἀνατροφή|noun-nominative-feminine-singular|rearing} τὸ βάπτισμα,{βάπτισμα|noun-nominative-neuter-singular|baptism} οἱ πειρασμοὶ,{πειρασμός|noun-nominative-masculine-plural|temptations} ἡ πεῖνα,{πεῖνα|noun-nominative-feminine-singular|hunger} ἡ δίψα,{δίψα|noun-nominative-feminine-singular|thirst} ὁ κόπος,{κόπος|noun-nominative-masculine-singular|weariness, toil} τὸ δάκρυον,{δάκρυον|noun-nominative-neuter-singular|tear} ἡ ἀγωνία,{ἀγωνία|noun-nominative-feminine-singular|agony} ὁ ὕπνος,{ὕπνος|noun-nominative-masculine-singular|sleep} ἡ ἀκηδία,{ἀκηδία|noun-nominative-feminine-singular|heaviness of spirit} καὶ ὅσα φυσικὰ{φυσικός|adjective-nominative-neuter-plural|natural} τοῖς ἀνθρώποις πάθη{πάθος|noun-nominative-neuter-plural|passions} καὶ ἀδιάβλητα·{ἀδιάβλητος|adjective-nominative-neuter-plural|blameless}",
+   "english": "Now that the Lord is perfect man by nature, free, that is, from the defilements of nature, is clearly proved by the nine months' bearing in the womb, the birth, the rearing, the baptism, the temptations, the hunger, the thirst, the weariness, the tear, the agony, the sleep, the heaviness, and all the passions that <span class=\"supplied\">are</span> natural to men and blameless;",
+   "reasoning": "001-003 form one period, divided at the raised points; its verb παρίστησι stands here, singular with the first of its many subjects. The ὅτι clause is its object, put first for the contrast with ὅτι δὲ in 007; the English turns the verb to the passive to keep that order. The verb 'to be' is understood in the ὅτι clause and with ὅσα.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'quod perfectus natura homo Dominus sit, citra tamen naturæ inquinationem et sordes'. He gives κόπος by two words, 'labores, fatigationes', and ἀκηδία by 'tædium'."
+    ],
+    [
+     "scripture",
+     "The places meant: the birth and rearing, Luke 2:7, 40, 51-52; the baptism, Matthew 3:13-16; the temptations and the hunger, Matthew 4:1-3; the weariness and thirst, John 4:6-7 and 19:28; the tear, John 11:35; the agony, Luke 22:44; the sleep, Matthew 8:24; the heaviness, Matthew 26:37 (ἀδημονεῖν). That he was free of defilement: Hebrews 4:15."
+    ],
+    [
+     "source",
+     "Natural and blameless passions (φυσικὰ καὶ ἀδιάβλητα πάθη) is the term of John of Damascus, Exposition of the Orthodox Faith 3.20, who lists hunger, thirst, weariness, tears and the agony among them."
+    ],
+    [
+     "textual",
+     "The plate sets ἀνθρώποις with a second accent on its first letter; the attested form is given (n356 flags, word 63)."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:704A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "πρὸς{πρός|preposition|besides [with the dative]} τούτοις τὰ ῥαπίσματα,{ῥάπισμα|noun-nominative-neuter-plural|slaps} τὰ κολαφίσματα,{κολάφισμα|noun-nominative-neuter-plural|buffetings} αἱ μάστιγες,{μάστιξ|noun-nominative-feminine-plural|scourges} οἱ ἀνειδισμοὶ,{ὀνειδισμός|noun-nominative-masculine-plural|reproaches [for ὀνειδισμοὶ]} οἱ γέλωτες,{γέλως|noun-nominative-masculine-plural|laughter} τὰ ἐμπτύσματα,{ἔμπτυσμα|noun-nominative-neuter-plural|spittings} ὁ μυκτηρισμὸς,{μυκτηρισμός|noun-nominative-masculine-singular|sneering} ἡ χλεύη,{χλεύη|noun-nominative-feminine-singular|mockery} καὶ τὰ λοιπά·{λοιπός|adjective-nominative-neuter-plural|rest}",
+   "english": "besides these the slaps, the buffetings, the scourges, the reproaches, the laughter, the spittings, the sneering, the mockery, and the rest;",
+   "reasoning": "The second member of the period: further subjects of παρίστησι (001).",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 26:67 (they spat in his face, buffeted him, and struck him with their palms) and 27:26-31, 39-44; Luke 22:63 and 23:35 (ἐξεμυκτήριζον). The reproaches: Psalm 68:10 (69:9), taken up at Romans 15:3."
+    ],
+    [
+     "textual",
+     "The plate prints ἀνειδισμοὶ, a misprint for ὀνειδισμοὶ (n356 flags, word 76). The last letter of χλεύη is broken; the attested form is given (word 84)."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:704A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "πρὸς{πρός|adverb|besides [πρὸς δὲ: and besides]} δὲ ὁ σταυμὸς,{σταυρός|noun-nominative-masculine-singular|cross [for σταυρὸς]} οἱ ἧλοι,{ἧλος|noun-nominative-masculine-plural|nails} ὄξος,{ὄξος|noun-nominative-neuter-singular|vinegar} χολὴ,{χολή|noun-nominative-feminine-singular|gall} λόγχη,{λόγχη|noun-nominative-feminine-singular|spear} καὶ τὸ τελευταῖον,{τελευταῖος|adjective-accusative-neuter-singular|last [adverbial: at the last]} θάνατος, κηδεία{κηδεία|noun-nominative-feminine-singular|funeral} τε καὶ ταφή.{ταφή|noun-nominative-feminine-singular|burial}",
+   "english": "and besides, the cross, the nails, vinegar, gall, a spear, and at the last death, and funeral and burial.",
+   "reasoning": "The last member of the period: the remaining subjects of παρίστησι (001). πρὸς δὲ is adverbial.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'præterea crux, clavi, acetum, fel, lancea: postrema denique, mors, funus, et sepultura'."
+    ],
+    [
+     "scripture",
+     "The vinegar and gall, Matthew 27:34, 48; the nails, John 20:25; the spear, John 19:34; the burial, John 19:38-42."
+    ],
+    [
+     "textual",
+     "The plate prints σταυμὸς, a misprint for σταυρὸς (n356 flags, word 91). The breathing of ἧλοι is run together with its accent; the attested form is given (word 93)."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:704A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ ταῦτα μὲν τοῖς μαθηταῖς{μαθητής|noun-dative-masculine-plural|disciples [dative of agent]} τηνικάδε{τηνικάδε|adverb|at that time} ἑωρᾶτο{ὁράω|verb-imperfect-middle-passive-indicative-third-person-singular|were seen} εἰς πίσιωσιν{πίστωσις|noun-accusative-feminine-singular|confirmation [for πίστωσιν]} τῆς σαρκός·",
+   "english": "And these things were seen at that time by the disciples, for confirmation of the flesh;",
+   "reasoning": "ταῦτα, a neuter plural, is subject of the singular ἑωρᾶτο, with τοῖς μαθηταῖς as dative of agent. 004-008 are joined by raised points; ταῦτα μὲν here is answered by πᾶσι δὲ in 005.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'a discipulis tum, ad confirmandam carnis ejus fidem, sunt spectata'."
+    ],
+    [
+     "textual",
+     "The plate prints πί-σιωσιν across the line, a misprint for πίστωσιν (n356 flags, word 113)."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:704B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "πᾶσι δὲ τοῖς ἐσεξῆς{ἐφεξῆς|adverb|in order, after [for ἐφεξῆς; with τοῖς, those who came after]} ἡ τῶν θείων{θεῖος|adjective-genitive-neuter-plural|divine} Εὐτγγελίων{εὐαγγέλιον|noun-genitive-neuter-plural|Gospels [for Εὐαγγελίων]} παριστάνει{παριστάνω|verb-present-active-indicative-third-person-singular|sets before} γραφή·{γραφή|noun-nominative-feminine-singular|writing}",
+   "english": "but to all those who came after the writing of the divine Gospels sets <span class=\"supplied\">them</span> forth;",
+   "reasoning": "The object of παριστάνει is ταῦτα, understood from 004. παριστάνω is the later present of παρίστημι.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'posteris autem ex ordine omnibus, ea sacrorum Evangeliorum scripta exhibent atque repræsentant'."
+    ],
+    [
+     "textual",
+     "The plate prints ἐσεξῆς, a misprint for ἐφεξῆς (n356 flags, word 119), and Εὐτγγελίων, a misprint for Εὐαγγελίων (word 123)."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:704B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ταῦτα μὲν, ὅτι τέλειος{τέλειος|adjective-nominative-masculine-singular|perfect} ἄνθρωπος ὁ Σωτήρ·{Σωτήρ|noun-nominative-masculine-singular|Saviour}",
+   "english": "and these things <span class=\"supplied\">show</span> that the Saviour <span class=\"supplied\">is</span> perfect man;",
+   "reasoning": "A summing up of 001-005 without a verb; one of showing is understood from παρίστησι (001), as Lang supplies it. μὲν is answered by ὅτι δὲ in 007.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'Itaque hæc omnia, Servatorem verum esse hominem, satis indicant'."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:704B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ὅτι δὲ ὁ αὐτὸς καὶ Θεὸς τέλειος,{τέλειος|adjective-nominative-masculine-singular|perfect} σογχύσεως{σύγχυσις|noun-genitive-feminine-singular|confusion [for συγχύσεως]} δίχα{δίχα|preposition|without [with the genitive]} καὶ φυρμοῦ,{φυρμός|noun-genitive-masculine-singular|mingling} ἀδιαιρέτως{ἀδιαιρέτως|adverb|undividedly} τῇ ἑαυτοῦ ὑποστάσει{ὑπόστασις|noun-dative-feminine-singular|hypostasis} τὴν ἀνθρωπίνην{ἀνθρώπινος|adjective-accusative-feminine-singular|human} προσελάβετο{προσλαμβάνω|verb-aorist-middle-indicative-third-person-singular|took to himself} φύσιν,{φύσις|noun-accusative-feminine-singular|nature} καὶ τὰ ἰδιώματα{ἰδίωμα|noun-accusative-neuter-plural|properties} ταύτης προσῳκειώσατο,{προσοικειόω|verb-aorist-middle-indicative-third-person-singular|made his own} μηδ᾽ ὅλως{ὅλως|adverb|at all} ἐν αἰσχύνης{αἰσχύνη|noun-genitive-feminine-singular|shame} λόγῳ{λόγος|noun-dative-masculine-singular|account [ἐν ... λόγῳ: in the account of, as]} πτιούμενος.{ποιέω|participle-present-middle-nominative-masculine-singular|reckoning [for ποιούμενος]}",
+   "english": "but that the same <span class=\"supplied\">is</span> also perfect God, <span class=\"supplied\">and</span> without confusion and mingling took to himself undividedly in his own hypostasis the human nature, and made its properties his own, not at all reckoning as a matter of shame",
+   "reasoning": "The ὅτι clause is the object of παρίστησι in 008, the main verb. Confidence probable: the plate has a period after the participle, which then lacks its object; the sense runs on, and καὶ ὅσα ... ἀδιάβλητα in 008 is taken as that object, as Lang takes it. The alternative, a full stop here, leaves the ὅτι clause without a main verb and makes the birth from a virgin prove the human passions. The words 'without confusion and mingling' are taken with the taking of the nature; they could also go with 'perfect God'.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'extra confusionem et contaminationem omnem (ut qui ad subsistentiam suam divinam, humanam inseparabili modo naturam susceperit, peculiaresque ejus naturæ conditiones sibi proprias reddiderit, neque dedecere se quicunque illi sunt naturales et irreprehensibiles affectus putaverit) manifesto declarat'."
+    ],
+    [
+     "source",
+     "The adverbs recall the definition of the Council of Chalcedon (451), that the two natures are known without confusion and without division (ἀσυγχύτως ... ἀδιαιρέτως)."
+    ],
+    [
+     "textual",
+     "The plate prints σογχύσεως, a misprint for συγχύσεως (n356 flags, word 141), and πτιούμενος, a misprint for ποιούμενος (word 163). In ὑποστάσει it sets a final ς within the word; the regular σ is given. The period after πτιούμενος is kept as printed."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:704B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Καὶ ὅσα ταύτῃ{οὗτος|pronoun-dative-feminine-singular|this [the human nature]} πρόσεστι{πρόσειμι|verb-present-active-indicative-third-person-singular|belong to} πάθη{πάθος|noun-nominative-neuter-plural|passions} φυσικά{φυσικός|adjective-nominative-neuter-plural|natural} τε καὶ ἀδιάβλητα,{ἀδιάβλητος|adjective-nominative-neuter-plural|blameless} σαφέστατα{σαφῶς|adverb|most clearly [superlative]} παρίστητι{παρίστημι|verb-present-active-indicative-third-person-singular|sets before us, proves [for παρίστησι]} πρῶτον{πρῶτον|adverb|first} ἡ ἄσπορος{ἄσπορος|adjective-nominative-feminine-singular|without seed} ἐκ παρθένου{παρθένος|noun-genitive-feminine-singular|virgin} γέννησις,{γέννησις|noun-nominative-feminine-singular|birth} καὶ ἡ ἐπ᾽ αὐτῇ δοξολογία{δοξολογία|noun-nominative-feminine-singular|giving of glory} τῆς οὐρανίου{οὐράνιος|adjective-genitive-feminine-singular|heavenly} καὶ ἀγγελικῆς{ἀγγελικός|adjective-genitive-feminine-singular|angelic} στρατιᾶς,{στρατιά|noun-genitive-feminine-singular|host} ἀστὴρ{ἀστήρ|noun-nominative-masculine-singular|star} ποδηγῶν{ποδηγέω|participle-present-active-nominative-masculine-singular|guiding} Μάγους,{μάγος|noun-accusative-masculine-plural|Magi} καὶ ἡ ἐκείνων μετὰ συμβολικῶν{συμβολικός|adjective-genitive-neuter-plural|symbolic} δώρων{δῶρον|noun-genitive-neuter-plural|gifts} προσκύνησιν,{προσκύνησις|noun-nominative-feminine-singular|worship [for προσκύνησις]} καὶ ἡ ἐπὶ τὸ βάπτισμα{βάπτισμα|noun-accusative-neuter-singular|baptism} μαρτυρία{μαρτυρία|noun-nominative-feminine-singular|witness} τοῦ Ἰωάννου, καὶ ἡ μείζων{μέγας|adjective-nominative-feminine-singular|greater [comparative]} αὖθις{αὖθις|adverb|in turn} αὐτῆς, ἡ τῶν οὐρανῶν{οὐρανός|noun-genitive-masculine-plural|heavens} ἀνεῳγότων{ἀνοίγω|participle-perfect-active-genitive-masculine-plural|standing open [genitive absolute]} καταῤῥαγεῖσα{καταρρήγνυμι|participle-aorist-passive-nominative-feminine-singular|having broken forth} φωνὴ{φωνή|noun-nominative-feminine-singular|voice} Πατρικὴ,{πατρικός|adjective-nominative-feminine-singular|of the Father} καὶ τὸ περιστερᾶς{περιστερά|noun-genitive-feminine-singular|dove} ἐν εἴδει{εἶδος|noun-dative-neuter-singular|form} ἐκεῖθεν{ἐκεῖθεν|adverb|from there} ἐφιπτάμενον{ἐφίπταμαι|participle-present-middle-nominative-neuter-singular|flying upon} Πνεῦμα, τὴν φωνὴν{φωνή|noun-accusative-feminine-singular|voice} ὥσπερ{ὥσπερ|adverb|as it were} ἕλκον{ἕλκω|participle-present-active-nominative-neuter-singular|drawing} ἐπὶ τὸν βαπτιζόμενον.{βαπτίζω|participle-present-middle-passive-accusative-masculine-singular|being baptized}",
+   "english": "even all the natural and blameless passions that belong to it: <span class=\"supplied\">this</span> is most clearly proved first by the birth without seed from a virgin, and the giving of glory over it by the heavenly and angelic host, a star guiding Magi, and their worship with symbolic gifts, and the witness of John at the baptism, and the <span class=\"supplied\">witness</span> in turn greater than it, the voice of the Father that broke forth when the heavens stood open, and the Spirit flying from there upon <span class=\"supplied\">him</span> in the form of a dove, drawing the voice, as it were, to the one being baptized,",
+   "reasoning": "The first words complete 007; then comes the main verb of the period, παρίστησι, whose object is the ὅτι clause of 007 and whose subjects are the wonders listed; the English turns it to the passive, as in 001. Confidence probable: the join across the printed period is an inference from the sense and from Lang; see 007. αὐτῆς is the witness of John. The voice is described further in 009.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'eaque longe sublimior, quæ cœlis apertis prorupit, paterna vox: et qui inde in columbæ specie super ipsum descendit Spiritus, vocem eam in eum qui baptizabatur peculiariter trahens'."
+    ],
+    [
+     "scripture",
+     "The birth, Matthew 1:18-25 and Luke 1:34-35; the host, Luke 2:13-14; the star, the Magi and the gifts, Matthew 2:1-11; the witness of John, Matthew 3:11-14 and John 1:29-34; the heavens opened, the Spirit as a dove, and the voice, Matthew 3:16-17. The greater witness: John 5:36."
+    ],
+    [
+     "textual",
+     "The plate prints παρίστητι, a misprint for παρίστησι (n356 flags, word 174), and προσκύνησιν, a misprint for the nominative προσκύνησις (word 200). The iota subscript of ταύτῃ does not show; the attested form is given. The first σ of ἀστὴρ is broken (word 191)."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:704C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Υἱὸν ἀγαπητὸν{ἀγαπητός|adjective-accusative-masculine-singular|beloved} εἶναι τοῦτον βροντήσασα{βροντάω|participle-aorist-active-nominative-feminine-singular|having thundered} ἄνωθεν·{ἄνωθεν|adverb|from above}",
+   "english": "<span class=\"supplied\">the voice</span> having thundered from above that this one is a beloved Son;",
+   "reasoning": "The feminine βροντήσασα agrees with φωνὴ Πατρικὴ in 008, though the plate has a period between them; it governs the accusative and infinitive.",
+   "notes": [
+    [
+     "latin",
+     "Lang joins it to the voice: 'Filium dilectum cœlitus intonans'."
+    ],
+    [
+     "scripture",
+     "Matthew 3:17 (οὗτός ἐστιν ὁ υἱός μου ὁ ἀγαπητός), turned into indirect speech. For thunder and the voice from heaven: John 12:28-29."
+    ],
+    [
+     "textual",
+     "The period before Υἱὸν is kept as printed; the sense calls for a comma."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:704C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τἆλλα{ἄλλος|adjective-nominative-neuter-plural|the rest [τὰ ἄλλα]} ἃ κατὰ μέρος{μέρος|noun-accusative-neuter-singular|part [κατὰ μέρος: one by one]} διεξιέναι{διέξειμι|infinitive-present-active|to go through} οὐ τῆς παρούσης{πάρειμι|participle-present-active-genitive-feminine-singular|present} πραγματείας{πραγματεία|noun-genitive-feminine-singular|work [predicate genitive with ἐστίν: belongs to]} ἐστίν.",
+   "english": "and the rest, which it does not belong to the present work to go through one by one.",
+   "reasoning": "τἆλλα closes the list of subjects of παρίστησι (008). In the relative clause ἐστίν takes the infinitive as subject and a genitive of what it belongs to.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'et alia multa, quæ sigillatim recensere præsentis operis non est'."
+    ],
+    [
+     "textual",
+     "On the plate the mark over the α of τἆλλα is a circumflex without the coronis; the attested form is given (n356 flags, word 243)."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:704C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἱκανὰ{ἱκανός|adjective-nominative-neuter-plural|sufficient} μὲν οὖν καὶ ταῦτα τοῖς ἐντελῶς{ἐντελῶς|adverb|completely} ὁρᾷν δυναμένοις{δύναμαι|participle-present-middle-dative-masculine-plural|being able} εἰς πίστωσιν{πίστωσις|noun-accusative-feminine-singular|confirmation} τῆς θεότητος·{θεότης|noun-genitive-feminine-singular|godhead}",
+   "english": "Now even these things <span class=\"supplied\">are</span> sufficient, for those able to see completely, for confirmation of the godhead;",
+   "reasoning": "The verb 'to be' is understood with ἱκανὰ. μὲν is answered by ἵνα δὲ in 012; the two members form one period, whose main verb is ἐπιστώσατο (012).",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'Satis porro ea quæ dicta sunt, divinitatis ejus fidem fecerint illis, qui perspicere eam et intelligere solide possint'."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:704C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ἵνα δὲ καὶ ὁ παχὺς{παχύς|adjective-nominative-masculine-singular|gross, dull} καὶ ὡσανεὶ{ὡσανεί|adverb|as it were} ἐν σκότῳ{σκότος|noun-dative-masculine-singular|darkness} κείμενος{κεῖμαι|participle-present-middle-nominative-masculine-singular|lying} κόσμος διαυγασθῇ,{διαυγάζω|verb-aorist-passive-subjunctive-third-person-singular|might be filled with light} καὶ τὸ μέγα τῆς ὑπεραπείρου{ὑπεράπειρος|adjective-genitive-feminine-singular|more than boundless} φιλανθρωπίας{φιλανθρωπία|noun-genitive-feminine-singular|love for mankind} φῶς{φῶς|noun-accusative-neuter-singular|light} οἱ ἐν ζόφῳ{ζόφος|noun-dative-masculine-singular|gloom} κείμενοι{κεῖμαι|participle-present-middle-nominative-masculine-plural|lying} καταθεωρήσωσι,{καταθεωρέω|verb-aorist-active-subjunctive-third-person-plural|might behold} καὶ ὁ πλοῦτος{πλοῦτος|noun-nominative-masculine-singular|riches} γνωρισθῇ{γνωρίζω|verb-aorist-passive-subjunctive-third-person-singular|might be made known} τῆς χρηστότητος,{χρηστότης|noun-genitive-feminine-singular|goodness} καὶ σημείοις τε καὶ τάρασιν{τέρας|noun-dative-neuter-plural|prodigies [for τέρασιν]} ἐξαισίοις,{ἐξαίσιος|adjective-dative-neuter-plural|extraordinary} φωτίζων{φωτίζω|participle-present-active-nominative-masculine-singular|enlightening} τε ὁμοῦ{ὁμοῦ|adverb|at once} καὶ στηρίζων{στηρίζω|participle-present-active-nominative-masculine-singular|making firm} τῇ πίστει,{πίστις|noun-dative-feminine-singular|faith} ἐκφανῆ{ἐκφανής|adjective-accusative-feminine-singular|manifest [predicate]} καὶ διὰ τούτων ὁ θεάνθρωπος{θεάνθρωπος|noun-nominative-masculine-singular|God-man} Λόγος{Λόγος|noun-nominative-masculine-singular|Word} τὴν αὐτοῦ θεότητα{θεότης|noun-accusative-feminine-singular|godhead} ἐπιστώσατο.{πιστόω|verb-aorist-middle-indicative-third-person-singular|made sure}",
+   "english": "but in order that the world also, gross and lying, as it were, in darkness, might be filled with light, and those lying in gloom might behold the great light of the more than boundless love for mankind, and the riches of his goodness might be made known, by signs also and extraordinary prodigies, at once enlightening <span class=\"supplied\">men</span> and making <span class=\"supplied\">them</span> firm in the faith, the God-man Word made sure his own godhead, manifest through these also.",
+   "reasoning": "Three purpose clauses after ἵνα, then the main clause with ἐπιστώσατο. ἐκφανῆ is predicate to θεότητα, and διὰ τούτων takes up the signs and prodigies. Confidence probable: καὶ σημείοις τε καὶ τέρασιν is taken with the main clause; it could be taken with γνωρισθῇ instead, 'and might be made known by signs', but Lang too gives the prodigies to the main clause.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'prodigiis et miraculis longe maximis edendis, fidem hominum luculentius adaugens et confirmans, magisque magis per ea Deus idemque homo Verbum divinitatem suam comprobavit'."
+    ],
+    [
+     "scripture",
+     "The great light to those in darkness: Isaiah 9:2 and Matthew 4:16. The riches of his goodness (ὁ πλοῦτος τῆς χρηστότητος): Romans 2:4. Signs and prodigies: Acts 2:22."
+    ],
+    [
+     "textual",
+     "The plate prints τάρασιν, a misprint for τέρασιν (n356 flags, word 300). The mark after χρηστότητος sits below the line and a small καὶ follows; it is read as a comma whose tail is broken."
+    ]
+   ]
+  }
+ ]
+}

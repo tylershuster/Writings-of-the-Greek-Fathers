@@ -31,13 +31,12 @@ Covers sentences 000-013, 276 Greek words. This part is written by `tools/update
 
 ## New forms
 
-43 forms of lemmas met in an earlier chapter are met here for the first time.
+42 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | Ἄννα | Ἄννας | 000 |
 | Εἰδέναι | οἶδα | 001 |
-| Γραφὴ | γραφή | 001 |
 | τελέσαι | τελέω | 001 |
 | Σωτῆρα | Σωτήρ | 001 |
 | λειτουργίας | λειτουργία | 001 |

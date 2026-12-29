@@ -36,11 +36,10 @@ Covers sentences 000-013, 287 Greek words. This part is written by `tools/update
 
 ## New forms
 
-43 forms of lemmas met in an earlier chapter are met here for the first time.
+42 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
-| τελευταῖον | τελευταῖος | 000 |
 | ἀνελήφθη | ἀναλαμβάνω | 000 |
 | ἐκάθισεν | καθίζω | 000 |
 | ὑψηλὸν | ὑψηλός | 001 |

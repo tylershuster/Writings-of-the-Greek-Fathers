@@ -4,7 +4,7 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-49 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+48 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -51,7 +51,6 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | παραιτέομαι | 014 |
 | βουλητός | 015 |
 | ποτήριον | 015 |
-| ὕπνος | 016 |
 | ῥᾴθυμος | 016 |
 | ἀμηγέπη | 016 |
 | καταπίπτω | 016 |
@@ -60,7 +59,7 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 
 ## New forms
 
-76 forms of lemmas met in an earlier chapter are met here for the first time.
+78 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -134,7 +133,9 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | ἀνθρώπινον | ἀνθρώπινος | 014 |
 | εἴγε | εἰ | 015 |
 | παρελθεῖν | παρέρχομαι | 015 |
+| ὕπνου | ὕπνος | 016 |
 | κάρῳ | κάρος | 016 |
+| βεβαπτισμένοι | βαπτίζω | 016 |
 | τύχοι | τυγχάνω | 016 |
 | διδάσκαλος | διδάσκαλος | 017 |
 | Πέτρῳ | Πέτρος | 017 |

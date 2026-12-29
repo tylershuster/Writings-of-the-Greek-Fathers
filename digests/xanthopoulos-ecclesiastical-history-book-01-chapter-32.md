@@ -4,7 +4,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-101 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+100 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -13,7 +13,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | μετεωρίζω | 002 |
 | ἐπισπάω | 002 |
 | λατομέω | 004 |
-| κηδεία | 005 |
 | ἀλόη | 006 |
 | συμφυράω | 006 |
 | σινδών | 006 |
@@ -112,13 +111,12 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New forms
 
-117 forms of lemmas met in an earlier chapter are met here for the first time.
+114 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | γεγενημένων | γίνομαι | 000 |
 | σημείων | σημεῖον | 000 |
-| θάνατος | θάνατος | 001 |
 | γωνίᾳ | γωνία | 001 |
 | ἀποκρύφῳ | ἀπόκρυφος | 001 |
 | ὁρώντων | ὁράω | 002 |
@@ -133,7 +131,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | νεκρὸν | νεκρός | 006 |
 | δραστικώτερυν | δραστικός | 006 |
 | προσγένοιντο | προσγίνομαι | 006 |
-| ταφὴ | ταφή | 007 |
 | πιστὸν | πιστός | 007 |
 | ἐπισήμοις | ἐπίσημος | 007 |
 | τόποις | τόπος | 007 |
@@ -161,7 +158,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | καθαρὰν | καθαρός | 013 |
 | κεκτημένοις | κτάομαι | 013 |
 | σαφῆ | σαφής | 013 |
-| ἐπιστώσατο | πιστόω | 013 |
 | λοιπαῖς | λοιπός | 014 |
 | μʹ | τεσσαράκοντα | 015 |
 | ὑπερφυέσι | ὑπερφυής | 016 |

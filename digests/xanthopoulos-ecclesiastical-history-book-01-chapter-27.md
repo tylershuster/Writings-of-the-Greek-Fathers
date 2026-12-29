@@ -4,7 +4,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-92 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+91 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -40,7 +40,6 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | καταδιαίνω | 010 |
 | πορνεία | 011 |
 | συζάω | 011 |
-| ἐκτός | 011 |
 | ὁλκή | 011 |
 | καταρρέω | 011 |
 | ἐνταφιασμός | 011 |
@@ -103,7 +102,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 
 ## New forms
 
-117 forms of lemmas met in an earlier chapter are met here for the first time.
+115 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -194,7 +193,6 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | πάντως | πᾶς | 028 |
 | ἀριδηλότατον | ἀρίδηλος | 028 |
 | φυσικὴ | φυσικός | 029 |
-| ἑωρᾶτο | ὁράω | 029 |
 | ἑκατέρα | ἑκάτερος | 030 |
 | ἑαυτῇ | ἑαυτοῦ | 030 |
 | ἐνήργει | ἐνεργέω | 030 |
@@ -207,7 +205,6 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | ἑκάστῃ | ἕκαστος | 032 |
 | ἔπραττον | πράσσω | 032 |
 | μεταδίδοται | μεταδίδωμι | 033 |
-| φυσικὰ | φυσικός | 033 |
 | Λόγῳ | Λόγος | 033 |
 | ᾘνίττετο | αἰνίσσομαι | 034 |
 | συκῆ | συκῆ | 034 |

@@ -97,21 +97,18 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 
 ## New forms
 
-166 forms of lemmas met in an earlier chapter are met here for the first time.
+163 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | ἧττον | ἥσσων | 001 |
-| μαρτυρία | μαρτυρία | 001 |
 | Πισταὶ | πιστός | 002 |
 | αὗται | οὗτος | 002 |
 | ἄρσεν | ἄρσην | 003 |
 | ἐνεργοῦν | ἐνεργέω | 004 |
-| ἐστὶν | εἰμί | 004 |
 | εὐθεῖς | εὐθύς | 005 |
 | ἔδοξαν | δοκέω | 005 |
 | πιστοὶ | πιστός | 005 |
-| κόσμος | κόσμος | 005 |
 | ἐζωγρήθη | ζωγρέω | 005 |
 | φέροντες | φέρω | 005 |
 | γυναῖκες | γυνή | 006 |

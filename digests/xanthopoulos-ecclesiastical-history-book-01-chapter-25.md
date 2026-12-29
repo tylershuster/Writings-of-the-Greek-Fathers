@@ -4,14 +4,13 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-59 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+56 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | μεταμόρφωσις | 000 |
 | Λάζαρος | 000 |
 | κράτιστος | 001 |
-| πίστωσις | 001 |
 | ἄνοδος | 001 |
 | ἀλλαγή | 001 |
 | αὐτόπτης | 002 |
@@ -27,7 +26,6 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | ἐμφανής | 005 |
 | συμπάρειμι | 006 |
 | πορεία | 006 |
-| σταυρός | 006 |
 | περαίνω | 006 |
 | μύστης | 007 |
 | καταπλήσσω | 007 |
@@ -46,7 +44,6 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | κοιμάω | 012 |
 | περικλείω | 013 |
 | ἐλεεινός | 013 |
-| δάκρυον | 013 |
 | ἐπιλέγω | 013 |
 | διακελεύομαι | 013 |
 | μυδάω | 014 |
@@ -77,7 +74,6 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | φίλον | φίλος | 000 |
 | θαύματος | θαῦμα | 000 |
 | ἄριστον | ἄριστος | 001 |
-| θεότητος | θεότης | 001 |
 | ἐναργέστατον | ἐναργής | 001 |
 | ὄρος | ὄρος | 001 |
 | θεοειδὲς | θεοειδής | 001 |
@@ -94,6 +90,7 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | Μωϋσῆς | Μωυσῆς | 005 |
 | ἀποστὰς | ἀφίστημι | 005 |
 | διομιλούμενοι | διομιλέω | 006 |
+| σταυροῦ | σταυρός | 006 |
 | ἀλίγον | ὀλίγος | 006 |
 | ὑπερφυὲς | ὑπερφυής | 007 |
 | λογιζόμενοι | λογίζομαι | 007 |
@@ -107,12 +104,12 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | ἀμύνειν | ἀμύνω | 010 |
 | εἶναί | εἰμί | 011 |
 | διωμιλεῖτο | διομιλέω | 011 |
-| μαθηταῖς | μαθητής | 011 |
 | φάναι | φημί | 012 |
 | χαίρειν | χαίρω | 012 |
 | τάφῳ | τάφος | 013 |
 | τεταρταῖος | τεταρταῖος | 013 |
 | ἐφίσταται | ἐφίστημι | 013 |
+| δάκρυσιν | δάκρυον | 013 |
 | αἴρειν | αἴρω | 013 |
 | δεινὸν | δεινός | 014 |
 | ἐπικαλεσάμενος | ἐπικαλέω | 015 |

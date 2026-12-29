@@ -1355,3 +1355,14 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - The letter numeral ληʹ (015) is lemmatised as the number words and translated in words.
 - κόφινος is rendered 'basket' (024) and σπυρίς 'hamper' (025), to keep apart the two words of the Gospels.
 - Names: Κανᾶ, Ἰάειρος and Ναΐν are entered. Πέτρος is extended to this chapter.
+
+## 2026-12-29 — n356 (chapter 23, sentences 000–012)
+
+- Chapter 23 lies wholly in column 704, the right column of n356: its heading is at 704A at the top of the plate, and it ends at 704D above the heading of chapter 24. The contents list gave 703 as its first column; 703 is Lang's Latin, and the row is corrected. Margin letters, from the gutter fragments of the column crop: A beside the heading, B between «ταῦτα μὲν τοῖς μαθηταῖς» and «σιωσιν τῆς σαρκός», C beside «εἴδει ἐκεῖθεν ἐφιπτάμενον».
+- Kept as the plate clearly prints them, each with a textual note: ἄνθρωποι for ἄνθρωπον (000), ἀνειδισμοὶ for ὀνειδισμοὶ (002), σταυμὸς for σταυρὸς (003), πίσιωσιν for πίστωσιν (004), ἐσεξῆς for ἐφεξῆς and Εὐτγγελίων for Εὐαγγελίων (005), σογχύσεως for συγχύσεως and πτιούμενος for ποιούμενος (007), παρίστητι for παρίστησι and προσκύνησιν for προσκύνησις (008), τάρασιν for τέρασιν (012).
+- The periods after πτιούμενος (007) and βαπτιζόμενον (008) are kept and divide the sentences, though the sense runs on across both; the English carries it on, and the notes say so.
+- The attested form is given where a letter or mark is lost, broken or wrongly set, with a note: ἔργων and πάλιν (000), ἀνθρώποις (001), χλεύη (002), ἧλοι (003), ὑποστάσει (007), ταύτῃ and ἀστὴρ (008), τἆλλα (010). A comma is given after χρηστότητος (012), where the mark sits below the line and a small letter follows.
+- Corrected from the plate: προσῳκειώσατο (007), ὁρᾷν (011).
+- πάθη φυσικὰ καὶ ἀδιάβλητα is rendered 'natural and blameless passions' (001, 008), the term of John of Damascus, Exposition 3.20.
+- No scripture is quoted word for word; the places meant are in scripture notes.
+- Names: Ἰωάννης (the Baptist) is extended to this chapter.
