@@ -4,7 +4,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-89 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+86 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -17,10 +17,8 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | ζωόω | 003 |
 | παράδεισος | 003 |
 | αἴτιος | 003 |
-| θεαρχικός | 004 |
 | ἐγγύς | 004 |
 | αἰχμαλωτίζω | 004 |
-| Σατανᾶς | 004 |
 | ἄφεσις | 004 |
 | σκοτίζω | 004 |
 | ἀπιστία | 004 |
@@ -88,7 +86,6 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | ὑγρότης | 027 |
 | διατήκω | 027 |
 | θέλησις | 029 |
-| ἐνέργεια | 029 |
 | ἀκοινώνητος | 031 |
 | θεαρχία | 033 |
 | ἀσθένημα | 033 |
@@ -100,7 +97,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 
 ## New forms
 
-114 forms of lemmas met in an earlier chapter are met here for the first time.
+117 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -118,7 +115,10 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | πιστεῦσαι | πιστεύω | 003 |
 | ἠνέσχοντο | ἀνέχω | 003 |
 | ἀνασῶσαι | ἀνασῴζω | 003 |
+| θεαρχικώτατον | θεαρχικός | 004 |
 | Λόγον | Λόγος | 004 |
+| εὐαγγελίσασθαι | εὐαγγελίζω | 004 |
+| Σατανᾷ | Σατανᾶς | 004 |
 | κηρῦξαι | κηρύσσω | 004 |
 | ἀναλάμψαι | ἀναλάμπω | 004 |
 | καλέσαι | καλέω | 005 |
@@ -179,7 +179,6 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | εὐχῆς | εὐχή | 024 |
 | Ἱκανῇ | ἱκανός | 025 |
 | ἐπανήκων | ἐπανήκω | 025 |
-| οἰκεῖον | οἰκεῖος | 025 |
 | ἀποκλίνει | ἀποκλίνω | 025 |
 | ἐκείνῃ | ἐκεῖνος | 026 |
 | ἔσχατα | ἔσχατος | 026 |
@@ -190,6 +189,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | πάντως | πᾶς | 028 |
 | ἀριδηλότατον | ἀρίδηλος | 028 |
 | φυσικὴ | φυσικός | 029 |
+| ἐνέργεια | ἐνέργεια | 029 |
 | ἑκατέρα | ἑκάτερος | 030 |
 | ἑαυτῇ | ἑαυτοῦ | 030 |
 | ἐνήργει | ἐνεργέω | 030 |

@@ -1,0 +1,647 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 1,
+ "chapter": 21,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 1.21",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 1, Chapter 21",
+ "description": "Patrologia Graeca 145, columns 696A-697B. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n352-n353). This chapter is complete: it holds the chapter heading and all thirty-four sentences, 000-033. The chapter runs to roughly 536 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:696A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ τοῦ πειρασμοῦ{πειρασμός|noun-genitive-masculine-singular|temptation} τοῦ Σωτῆρος,{Σωτήρ|noun-genitive-masculine-singular|Saviour} καὶ περὶ τῆς ἐκλογῆς{ἐκλογή|noun-genitive-feminine-singular|choosing} τῶν ιβ΄{δώδεκα|numeral|twelve} καὶ ο΄{ἑβδομήκοντα|numeral|seventy} μαθητῶν· καὶ περὶ τοῦ εὐαγγελικοῦ{εὐαγγελικός|adjective-genitive-neuter-singular|of the Gospel} κηρύγματος.{κήρυγμα|noun-genitive-neuter-singular|preaching}",
+   "english": "On the temptation of the Saviour; and on the choosing of the twelve and the seventy disciples; and on the preaching of the Gospel.",
+   "reasoning": "The chapter heading, three members with περί. The numbers are written as numeral letters.",
+   "notes": []
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:696A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ μὲν οὖν Ἰωάννης οὕτω καὶ τοῖς ἐν ᾅδου{ᾅδης|noun-genitive-masculine-singular|Hades [ἐν ᾅδου: in the house of Hades]} πρόδρομος{πρόδρομος|noun-nominative-masculine-singular|forerunner} ἵετο,{ἵημι|verb-imperfect-middle-indicative-third-person-singular|was hastening} καὶ τοῖς ἐκεῖσε{ἐκεῖσε|adverb|there} τὴν παρουσίαν{παρουσία|noun-accusative-feminine-singular|coming} κηρύξων{κηρύσσω|participle-future-active-nominative-masculine-singular|to proclaim [purpose]} Χριστοῦ.",
+   "english": "John, then, was thus hastening as forerunner to those in Hades also, to proclaim to those there too the coming of Christ.",
+   "reasoning": "'Thus' looks back to the death of the Baptist, told in chapter 20. The future participle gives the purpose. μὲν is answered by δὲ in 002.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'Itaque Joannes etiam iis qui apud inferos erant, præcursor advenit, præsentiam ibi quoque Christi annuntians'."
+    ],
+    [
+     "textual",
+     "The plate sets ἵετο with a smooth breathing; the attested form is given (n352 flags, word 76)."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:696B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰησοῦς δὲ τῷ θείῳ{θεῖος|adjective-dative-neuter-singular|divine} Πνεύματι μονώτατος{μόνος|adjective-nominative-masculine-singular|all alone [superlative]} εἰς τὴν ἔρημον{ἔρημος|noun-accusative-feminine-singular|wilderness} ἤγετο·{ἄγω|verb-imperfect-middle-passive-indicative-third-person-singular|was being led}",
+   "english": "But Jesus was being led by the divine Spirit, all alone, into the wilderness;",
+   "reasoning": "The dative τῷ θείῳ Πνεύματι is of the agent with the passive. 002-003 form one period.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 4:1; Luke 4:1."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:696B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ δὴ ἐκεῖσε{ἐκεῖσε|adverb|there} σχολάζων{σχολάζω|participle-present-active-nominative-masculine-singular|giving himself to quiet} ἄσιτος{ἄσιτος|adjective-nominative-masculine-singular|without food} καθάπαξ{καθάπαξ|adverb|altogether} νύκτας{νύξ|noun-accusative-feminine-plural|nights} καὶ ἡμέρας ἐτέλεσε{τελέω|verb-aorist-active-indicative-third-person-singular|completed} μ΄,{τεσσαράκοντα|numeral|forty} τῇ προσευχῇ{προσευχή|noun-dative-feminine-singular|prayer} καὶ τῇ κατὰ νοῦν{νοῦς|noun-accusative-masculine-singular|mind} θεωρίᾳ{θεωρία|noun-dative-feminine-singular|contemplation} τρεφόμενός{τρέφω|participle-present-middle-passive-nominative-masculine-singular|being nourished} τε καὶ στηριζόμενος.{στηρίζω|participle-present-middle-passive-nominative-masculine-singular|being made firm}",
+   "english": "and there, giving himself to quiet, altogether without food, he completed forty nights and days, nourished and made firm by prayer and by the contemplation of the mind.",
+   "reasoning": "νύκτας καὶ ἡμέρας is the object of ἐτέλεσε; the number is written as a numeral letter.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'atque ibi otio pietatis vacans, jejunus prorsus dies noctesque quadraginta continuas persistit'."
+    ],
+    [
+     "scripture",
+     "Matthew 4:2; Luke 4:2."
+    ],
+    [
+     "textual",
+     "The plate sets καθάπαξ with a second accent on its first syllable; the attested form is given (n352 flags, words 99 and 100)."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:696B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὰ προσήκοντα{προσήκω|participle-present-active-accusative-neuter-plural|things belonging to} δὲ τῇ φύσει{φύσις|noun-dative-feminine-singular|nature} παθὼν,{πάσχω|participle-aorist-active-nominative-masculine-singular|having suffered} ἅτε{ἅτε|particle|inasmuch as [with a participle]} δὴ πείνῃ{πεῖνα|noun-dative-feminine-singular|hunger} σχεθεὶς,{ἔχω|participle-aorist-passive-nominative-masculine-singular|having been held} ἑκὼν{ἑκών|adjective-nominative-masculine-singular|willingly} ἀνίετο{ἀνίημι|verb-imperfect-middle-indicative-third-person-singular|was yielding himself} τῷ πειράζοντι,{πειράζω|participle-present-active-dative-masculine-singular|tempter} ὃς καὶ νοητῶς{νοητῶς|adverb|noetically} τῷ θείῳ{θεῖος|adjective-dative-masculine-singular|divine} προσβάλλων{προσβάλλω|participle-present-active-nominative-masculine-singular|attacking [with the dative]} νοῒ,{νοῦς|noun-dative-masculine-singular|mind} τὴν πεῖραν{πεῖρα|noun-accusative-feminine-singular|trial} προσῆγε·{προσάγω|verb-imperfect-active-indicative-third-person-singular|was bringing upon}",
+   "english": "And having suffered the things that belong to nature, since he was held by hunger, he was willingly yielding himself to the tempter, who, attacking the divine mind noetically also, was bringing the trial upon <span class=\"supplied\">him</span>;",
+   "reasoning": "004-007 form one period of statements with imperfects. That he hungered is the proof of his nature, and that he yielded willingly guards his godhead.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'Cum autem naturæ congruenti affectione afficeretur, fameque percelleretur, sua sponte oppugnandum se tentatori permisit'."
+    ],
+    [
+     "scripture",
+     "He was afterward an hungred, and the tempter came to him: Matthew 4:2-3."
+    ],
+    [
+     "textual",
+     "The plate prints νοὶ without the marks of separation over ι; the attested form is given (n352 flags, word 137)."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:696B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "καὶ τοῖς τρισὶ καὶ ἐπικρατεστέροις{ἐπικρατής|adjective-dative-neuter-plural|more powerful [comparative]} τῶν παθῶν{πάθος|noun-genitive-neuter-plural|passions} προσγυμνάζων,{προσγυμνάζω|participle-present-active-nominative-masculine-singular|exercising with} πρώτῳ{πρῶτος|adjective-dative-neuter-singular|first} μὲν, Εἴπερ,{εἴπερ|conjunction|if indeed} φησὶν, ὡς ὑπέλαβον,{ὑπολαμβάνω|verb-aorist-active-indicative-first-person-singular|I supposed} υἱὸς εἶ{εἰμί|verb-present-active-indicative-second-person-singular|you are} τοῦ Θεοῦ, μεταποιηθῆναι{μεταποιέω|infinitive-aorist-passive|to be changed} τοὺς λίθους{λίθος|noun-accusative-masculine-plural|stones} εἰς ἄρτους{ἄρτος|noun-accusative-masculine-plural|loaves} κέλευε·{κελεύω|verb-present-active-imperative-second-person-singular|command}",
+   "english": "and exercising <span class=\"supplied\">him</span> with the three more powerful of the passions, with the first he says, 'If indeed, as I supposed, you are the Son of God, command the stones to be changed into loaves';",
+   "reasoning": "Confidence probable: the subject is the tempter, προσγυμνάζων is taken as 'exercising him with', and πρώτῳ as agreeing with one of the three passions; Lang takes the participle as 'having engaged with three passions' and πρώτῳ as 'first'. The three passions are the love of the belly here, and vainglory in 009; the second is not named.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'cum tribus, eisque potentissimis congressus affectibus, primum quidem: Si filius (inquit) Dei es, ita ut suspicor, jube in panes verti lapides istos'."
+    ],
+    [
+     "scripture",
+     "Matthew 4:3; Luke 4:3. The words are the author's; the plate sets them in spaced type as a quotation."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:696B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "αὖθις{αὖθις|adverb|next, again} δ᾽ ἐπὶ τὸ πτερύγιον{πτερύγιον|noun-accusative-neuter-singular|pinnacle} ἀνῆγε{ἀνάγω|verb-imperfect-active-indicative-third-person-singular|was leading up} τοῦ ἱεροῦ,{ἱερόν|noun-genitive-neuter-singular|temple} καὶ βάλλειν{βάλλω|infinitive-present-active|to cast} ἑαυτὸν κάτω{κάτω|adverb|down} ἐνεκελεύετο·{ἐγκελεύω|verb-imperfect-middle-indicative-third-person-singular|was bidding}",
+   "english": "and next he was leading <span class=\"supplied\">him</span> up to the pinnacle of the temple, and bidding <span class=\"supplied\">him</span> cast himself down;",
+   "reasoning": "The second temptation, in the order of Matthew.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 4:5-6; Luke 4:9."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:696B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τὸν κίνδυνον{κίνδυνος|noun-accusative-masculine-singular|danger} ἥκιστα{ἥκιστα|adverb|least of all} ὑφορᾶσθαι{ὑφοράω|infinitive-present-middle|to view with suspicion} προσυπετίθει.{προσυποτίθημι|verb-imperfect-active-indicative-third-person-singular|was suggesting besides}",
+   "english": "and he was suggesting besides that <span class=\"supplied\">he</span> should not in the least look with misgiving on the danger.",
+   "reasoning": "ἥκιστα, least of all, has the force of a strong negative. The end of the period begun in 004.",
+   "notes": []
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:696B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εἶτ᾽{εἶτα|adverb|then} εὐθὺς καὶ τὴν προφητείαν{προφητεία|noun-accusative-feminine-singular|prophecy} προῆγε{προάγω|verb-imperfect-active-indicative-third-person-singular|was bringing forward} κατάλληλον.{κατάλληλος|adjective-accusative-feminine-singular|fitting [predicate]}",
+   "english": "Then straightway he was also bringing forward the prophecy as fitting the case.",
+   "reasoning": "The adjective stands outside the article and noun, as a predicate.",
+   "notes": [
+    [
+     "scripture",
+     "The prophecy is Psalm 90:11-12 (91:11-12), He shall give his angels charge concerning thee, quoted by the tempter at Matthew 4:6."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:696C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπὶ τούτοις καὶ τῇ κενοδοξίᾳ{κενοδοξία|noun-dative-feminine-singular|vainglory} ἑλεῖν{αἱρέω|infinitive-aorist-active|to take, capture} σπουδάζων,{σπουδάζω|participle-present-active-nominative-masculine-singular|being eager} πάσας ὑπεδείκνυ{ὑποδείκνυμι|verb-imperfect-active-indicative-third-person-singular|was showing} τὰς βασιλείας·",
+   "english": "After these things, being eager to take <span class=\"supplied\">him</span> by vainglory also, he was showing <span class=\"supplied\">him</span> all the kingdoms;",
+   "reasoning": "The third temptation. 009-010 form one period.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'inanis quoque gloriæ cupiditate eum capere studet, et cuncta ei regna ostendit'."
+    ],
+    [
+     "scripture",
+     "Matthew 4:8; Luke 4:5."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:696C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ δοῦναι{δίδωμι|infinitive-aorist-active|to give} τούτῳ ταύτας καθυπισχνεῖτο,{καθυπισχνέομαι|verb-imperfect-middle-indicative-third-person-singular|was promising} εἰ πεσὼν{πίπτω|participle-aorist-active-nominative-masculine-singular|having fallen down} αὐτὸν προσκυνήσειε,{προσκυνέω|verb-aorist-active-optative-third-person-singular|should worship} πειράζων{πειράζω|participle-present-active-nominative-masculine-singular|making trial of} τὴν ἐπίδειξιν{ἐπίδειξις|noun-accusative-feminine-singular|showing forth} τῆς θεότητος.{θεότης|noun-genitive-feminine-singular|godhead}",
+   "english": "and he was promising to give him these, if he should fall down and worship him, making trial of the showing forth of the godhead.",
+   "reasoning": "The last clause gives the aim of all three temptations: to make him show whether he was God.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'periculum scilicet faciens exhibendæ declarandæque divinitatis'."
+    ],
+    [
+     "scripture",
+     "Matthew 4:9; Luke 4:6-7."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:696C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὡς δ᾽ ἐπὶ πᾶσιν ἀνθίστατο{ἀνθίστημι|verb-imperfect-middle-indicative-third-person-singular|was withstanding} τῷ πειράζοντι,{πειράζω|participle-present-active-dative-masculine-singular|tempter} τὰς γραφικὰς{γραφικός|adjective-accusative-feminine-plural|of Scripture} μαρτυρίας{μαρτυρία|noun-accusative-feminine-plural|testimonies} παραδεικνὺς,{παραδείκνυμι|participle-present-active-nominative-masculine-singular|pointing out} ὀπίσω{ὀπίσω|adverb|behind} τε τὸν Σατανᾶν{Σατανᾶς|noun-accusative-masculine-singular|Satan} ἔπεμπε,{πέμπω|verb-imperfect-active-indicative-third-person-singular|was sending} καὶ νικηφόρος{νικηφόρος|adjective-nominative-masculine-singular|bearing victory} ἐκεῖθεν{ἐκεῖθεν|adverb|from there} κατῄει,{κάτειμι|verb-imperfect-active-indicative-third-person-singular|was coming down} οὐ κατὰ τῶν εἰρημένων{λέγω|participle-perfect-middle-passive-genitive-neuter-plural|things that have been told} μόνον,{μόνον|adverb|only} ἀλλὰ καὶ κατὰ πάσης τῆς προσβολῆς{προσβολή|noun-genitive-feminine-singular|assault} ἐκείνου τῷ ἀνθρωπίνῳ{ἀνθρώπινος|adjective-dative-neuter-singular|human} μέρει{μέρος|noun-dative-neuter-singular|part} κρείττων{κρείττων|adjective-nominative-masculine-singular|stronger [comparative]} γενόμενος·{γίγνομαι|participle-aorist-middle-nominative-masculine-singular|having become}",
+   "english": "But when he withstood the tempter in all things, pointing out the testimonies of Scripture, he was both sending Satan behind him, and coming down from there bearing victory, not over the things told only, but over that one's every assault also, having become the stronger in his human part;",
+   "reasoning": "κατὰ with the genitive, 'against', goes with the thought of victory in νικηφόρος. It is by the human part that he conquers, which is the point of the temptation. 011-014 form one period.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'humana conditione superior', which can also be read as above the human condition. The Greek dative is of that in which he is the stronger."
+    ],
+    [
+     "scripture",
+     "Three times he answers with what is written: Matthew 4:4, 7, 10. Get thee behind me, Satan: Luke 4:8."
+    ],
+    [
+     "textual",
+     "The plate has κρείττων and γενόμενος (n352 flags, words 251 and 252), where the page draft had χρείττων and γινόμενος."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:696C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὅλαις{ὅλος|adjective-dative-feminine-plural|whole, all} δ᾽ οὖν καὶ ταῖς ἐνεργείαις{ἐνέργεια|noun-dative-feminine-plural|operations} καὶ δυνάμεσι{δύναμις|noun-dative-feminine-plural|powers} τοῦ θείου{θεῖος|adjective-genitive-neuter-singular|divine} Πνεύματος συγκροτούμενος,{συγκροτέω|participle-present-middle-passive-nominative-masculine-singular|being supported} ἀγγέλων τε δορυφορίαις{δορυφορία|noun-dative-feminine-plural|attendance of guards} ὡς προσῆκον{προσήκω|participle-present-active-accusative-neuter-singular|being fitting [accusative absolute]} διακονούμενος,{διακονέω|participle-present-middle-passive-nominative-masculine-singular|being ministered to} τὴν μὲν ἔρημον{ἔρημος|noun-accusative-feminine-singular|wilderness} ααταλείπει,{καταλείπω|verb-present-active-indicative-third-person-singular|leaves [for καταλείπει]} ταῖς δὲ πόλεσι{πόλις|noun-dative-feminine-plural|cities} τῆς Ἰουδαίας{Ἰουδαία|noun-genitive-feminine-singular|Judaea} καὶ Γαλιλαίας ἔπεισι·{ἔπειμι|verb-present-active-indicative-third-person-singular|comes to}",
+   "english": "and so, supported also by all the operations and powers of the divine Spirit, and ministered to, as was fitting, by angels in attendance as guards, he leaves the wilderness and comes to the cities of Judaea and Galilee;",
+   "reasoning": "The narrative passes to the present tense. The pair μὲν ... δὲ sets the wilderness against the cities.",
+   "notes": [
+    [
+     "scripture",
+     "Angels came and ministered unto him: Matthew 4:11. Jesus returned in the power of the Spirit into Galilee: Luke 4:14."
+    ],
+    [
+     "textual",
+     "The plate prints ααταλείπει, a misprint for καταλείπει (n352 flags, word 274). It sets Ἰουδαίας with a second accent and a broken ς; the attested form is given (word 279)."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:696C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τῷ ἔθνει{ἔθνος|noun-dative-neuter-singular|nation} παντὶ τοῦ Ἰσραὴλ ἐπιδημῶν,{ἐπιδημέω|participle-present-active-nominative-masculine-singular|sojourning among} μετανοεῖν{μετανοέω|infinitive-present-active|to repent} παρηγγύα·{παρεγγυάω|verb-imperfect-active-indicative-third-person-singular|was charging}",
+   "english": "and sojourning among all the nation of Israel, he was charging <span class=\"supplied\">them</span> to repent;",
+   "reasoning": "The dative goes with ἐπιδημῶν and is to be understood again with παρηγγύα.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 4:17; Mark 1:15."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:696C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "παρεῖναι{πάρειμι|infinitive-present-active|to be present} γὰρ, καὶ ἤδη ἐπὶ θύραις{θύρα|noun-dative-feminine-plural|doors} εἶναέ{εἰμί|infinitive-present-active|to be [for εἶναι]} τὴν τῶν οὐρανῶν{οὐρανός|noun-genitive-masculine-plural|heavens} εὐηγγελίζετο{εὐαγγελίζω|verb-imperfect-middle-indicative-third-person-singular|was bringing good tidings} βασιλείας.{βασιλεία|noun-accusative-feminine-singular|kingdom [for βασιλείαν]}",
+   "english": "for he was bringing the good tidings that the kingdom of the heavens was present, and was already at the doors.",
+   "reasoning": "The accusative and infinitive depends on εὐηγγελίζετο. The end of the period begun in 011.",
+   "notes": [
+    [
+     "scripture",
+     "The kingdom of heaven is at hand: Matthew 4:17. At the doors: Matthew 24:33."
+    ],
+    [
+     "textual",
+     "The plate prints εἶναέ, a misprint for εἶναι (n352 flags, word 298), and βασιλείας, where the article τὴν requires βασιλείαν, the form of the second OCR (word 303)."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:696D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀρχὴν{ἀρχή|noun-accusative-feminine-singular|beginning} δ᾽ ἐντεῦθεν{ἐντεῦθεν|adverb|from this} τοῦ Εὐαγγελίου ὑποβαλόμενος{ὑποβάλλω|participle-aorist-middle-nominative-masculine-singular|having laid down} ὁ θεαρχικὸς{θεαρχικός|adjective-nominative-masculine-singular|most divine} Λόγος,{Λόγος|noun-nominative-masculine-singular|Word} οἷόν{οἷος|adverb|as [οἷόν τινα: as it were]} τινα τῆς κοινῆς{κοινός|adjective-genitive-feminine-singular|common} φύσεως{φύσις|noun-genitive-feminine-singular|nature} ἀκροθίνια{ἀκροθίνιον|noun-accusative-neuter-plural|choice offerings} καὶ ἱερὰς{ἱερός|adjective-accusative-feminine-plural|sacred} ἀπαρχὰς,{ἀπαρχή|noun-accusative-feminine-plural|firstfruits} οὐ μετὰ πλεῖστον{πολύς|adjective-accusative-masculine-singular|very long [superlative]} τοῦ κηρύγματος{κήρυγμα|noun-genitive-neuter-singular|preaching} χρόνον τὴν δωδεκάδα{δωδεκάς|noun-accusative-feminine-singular|company of twelve} τῶν θείων{θεῖος|adjective-genitive-masculine-plural|divine} ἐπιλέγεται{ἐπιλέγω|verb-present-middle-indicative-third-person-singular|chooses for himself} μαθητῶν, οὓς καὶ ἀποστόλους{ἀπόστολος|noun-accusative-masculine-plural|apostles} κατά τι γέρας{γέρας|noun-accusative-neuter-singular|privilege of honour} ἐξαίρετον{ἐξαίρετος|adjective-accusative-neuter-singular|choice, special} κατωνόμασε.{κατονομάζω|verb-aorist-active-indicative-third-person-singular|named}",
+   "english": "And having from this laid down the beginning of the Gospel, the most divine Word, not a very long time after the preaching, chooses for himself, as it were certain choice offerings and sacred firstfruits of our common nature, the twelve of the divine disciples, whom he also named apostles, by way of a certain special privilege of honour.",
+   "reasoning": "ἀκροθίνια and ἀπαρχὰς are in apposition to δωδεκάδα: the twelve are the first and best offered from the whole of mankind.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'quasi quibusdam communis naturæ sacris primitiis primordiisque jactis', taking the firstfruits with the laying of the beginning."
+    ],
+    [
+     "scripture",
+     "He chose twelve, whom also he named apostles: Luke 6:13. Firstfruits: James 1:18."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:696D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ δῆτ᾽{δῆτα|particle|indeed, then} Ἀνδρέας{Ἀνδρέας|noun-nominative-masculine-singular|Andrew} μὲν πρώτιστος,{πρώτιστος|adjective-nominative-masculine-singular|the very first} ἅτε{ἅτε|particle|inasmuch as [with a participle]} δὴ τῷ Προδρόμῳ{πρόδρομος|noun-dative-masculine-singular|Forerunner} τελέσας{τελέω|participle-aorist-active-nominative-masculine-singular|having been enrolled [with εἰς: having belonged to the class of]} εἰς μαθητὴν, καὶ τὰ περὶ Ἰησοῦ παρ᾽ ἐκείνου πρὸς ἀκρίβειαν{ἀκρίβεια|noun-accusative-feminine-singular|exactness [πρὸς ἀκρίβειαν: exactly]} ἠνωτισμένος,{ἐνωτίζομαι|participle-perfect-middle-nominative-masculine-singular|having given ear to} σύναμα{σύναμα|adverb|together with [with the dative]} Πέτρῳ τῷ ἀδελφῷ{ἀδελφός|noun-dative-masculine-singular|brother} τὸν πατέρα καὶ τὸ πλοῖον,{πλοῖον|noun-accusative-neuter-singular|boat} καὶ ἄλλο εἴ τι προσῆν{πρόσειμι|verb-imperfect-active-indicative-third-person-singular|belonged to} αὐτοῖς διαῤῥίψαντες,{διαρρίπτω|participle-aorist-active-nominative-masculine-plural|having cast away} πρόσεισιν.{πρόσειμι|verb-present-active-indicative-third-person-singular|comes to}",
+   "english": "And Andrew indeed is the very first: having been enrolled as a disciple with the Forerunner, and having given ear exactly, from him, to the things concerning Jesus, together with Peter his brother he comes to <span class=\"supplied\">him</span>, having cast away their father and the boat and whatever else belonged to them.",
+   "reasoning": "The verb is singular with Ἀνδρέας, and the participle διαῤῥίψαντες plural, for the two brothers. The two verbs written alike, προσῆν from εἰμί and πρόσεισιν from εἶμι, are distinct.",
+   "notes": [
+    [
+     "historical",
+     "The Gospels name the father and the ship in the call of James and John (Matthew 4:22); of Peter and Andrew they say that they left their nets (Matthew 4:20)."
+    ],
+    [
+     "latin",
+     "Lang: 'Horum Andreas primus, utpote a Præcursore in disciplinam cooptatus, a quo etiam de rebus Christi accurate edoctus fuerat'."
+    ],
+    [
+     "scripture",
+     "John 1:35-42; Matthew 4:18-20."
+    ],
+    [
+     "textual",
+     "The breathing of ἠνωτισμένος is not clear on the plate, and its ω is broken, which the page draft read as ιω; the attested form is given (n352 flags, word 362)."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:696D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εἶτα{εἶτα|adverb|then} Ἰάκωβος{Ἰάκωβος|noun-nominative-masculine-singular|James} καὶ Ἰωάννης, οἱ τῷ Ζεβεδαίῳ{Ζεβεδαῖος|noun-dative-masculine-singular|Zebedee} γεννηθέντες,{γεννάω|participle-aorist-passive-nominative-masculine-plural|having been born} οὓς καὶ υἱοὺς{υἱός|noun-accusative-masculine-plural|sons} βροντῆς{βροντή|noun-genitive-feminine-singular|thunder} ἐπωνόμασιν,{ἐπονομάζω|verb-aorist-active-indicative-third-person-singular|surnamed [for ἐπωνόμασεν]} ἐπίσης{ἐπίσης|adverb|likewise} καὶ οὗτοι διαπραξάμενοι,{διαπράσσω|participle-aorist-middle-nominative-masculine-plural|having acted} πατέρα τε καὶ πλοῖον{πλοῖον|noun-accusative-neuter-singular|boat} ἀφέντες,{ἀφίημι|participle-aorist-active-nominative-masculine-plural|having left} κατόπιν{κατόπιν|adverb|behind, after} εἵποντο.{ἕπομαι|verb-imperfect-middle-indicative-third-person-plural|were following}",
+   "english": "Then James and John, who were born to Zebedee, whom he also surnamed sons of thunder, these too having acted likewise, left father and boat and were following after <span class=\"supplied\">him</span>.",
+   "reasoning": "οὗτοι takes up the two names after the relative clause.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 4:21-22. Boanerges, which is, The sons of thunder: Mark 3:17."
+    ],
+    [
+     "textual",
+     "The plate prints ἐπωνόμασιν, a misprint for ἐπωνόμασεν (n352 flags, word 392), and the breathing of εἵποντο is blotted; the attested form of the latter is given. The sentence passes from plate n352 to n353, and from 696D to 697A, after ἐπίσης καὶ."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:697A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Φίλιππος{Φίλιππος|noun-nominative-masculine-singular|Philip} ἐπὶ τούτοις ἀπὸ Βηθσαϊσδὰ{Βηθσαϊδά|noun-genitive-feminine-singular|Bethsaida [for Βηθσαϊδὰ]} ἐγγειτόνων{γείτων|noun-genitive-masculine-plural|neighbours [ἐκ γειτόνων, written as one word: next door to]} τὴν οἴκησιν{οἴκησις|noun-accusative-feminine-singular|dwelling} ἔχων{ἔχω|participle-present-active-nominative-masculine-singular|having} Ἀνδρέᾳ{Ἀνδρέας|noun-dative-masculine-singular|Andrew} καὶ Πέτρῳ, μαθητὴς{μαθητής|noun-nominative-masculine-singular|disciple} ἐχρημάτιζεν.{χρηματίζω|verb-imperfect-active-indicative-third-person-singular|was bearing the name of}",
+   "english": "After these Philip, from Bethsaida, who had his dwelling next to Andrew and Peter, was bearing the name of disciple.",
+   "reasoning": "ἐγγειτόνων is ἐκ γειτόνων run into one word, with the κ made like the γ that follows; it takes the dative of the person who is the neighbour.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'Philippus quoque a Bethzaida, vicinam Andreæ et Petro domum habens'."
+    ],
+    [
+     "scripture",
+     "Now Philip was of Bethsaida, the city of Andrew and Peter: John 1:44."
+    ],
+    [
+     "textual",
+     "The plate prints Βηθσαϊσδὰ, a misprint for Βηθσαϊδὰ (n353 flags, word 14)."
+    ]
+   ]
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:697A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἔπειτα{ἔπειτα|adverb|next} Θωμᾶς{Θωμᾶς|noun-nominative-masculine-singular|Thomas} ὁ καὶ Δίδυμες{Δίδυμος|noun-nominative-masculine-singular|Didymus [for Δίδυμος]} κεκλημένος{καλέω|participle-perfect-middle-passive-nominative-masculine-singular|called} παρείπετο.{παρέπομαι|verb-imperfect-middle-indicative-third-person-singular|was accompanying}",
+   "english": "Next Thomas, who was called Didymus also, was accompanying <span class=\"supplied\">him</span>.",
+   "reasoning": "The article with the participle gives the second name.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 10:3; John 11:16."
+    ],
+    [
+     "textual",
+     "The plate prints Δίδυμες, a misprint for Δίδυμος (n353 flags, word 28)."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:697A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἕβδομος{ἕβδομος|adjective-nominative-masculine-singular|seventh} ὁ Βαρθολομαῖος{Βαρθολομαῖος|noun-nominative-masculine-singular|Bartholomew} συνῆν{σύνειμι|verb-imperfect-active-indicative-third-person-singular|was with} αὐτῷ·",
+   "english": "Seventh, Bartholomew was with him;",
+   "reasoning": "The seventh by the count of 016-020: Andrew, Peter, James, John, Philip, Thomas, Bartholomew.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 10:3."
+    ]
+   ]
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:697A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ Ματθαῖος{Ματθαῖος|noun-nominative-masculine-singular|Matthew} ὁ ἐκ τελωνίου{τελώνιον|noun-genitive-neuter-singular|custom house} πρὸς{πρός|preposition|besides [with the dative]} τούτοις.",
+   "english": "and Matthew, the one from the custom house, <span class=\"supplied\">was</span> besides these.",
+   "reasoning": "συνῆν (020) is understood.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 9:9 and 10:3."
+    ]
+   ]
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:697A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Σίμων{Σίμων|noun-nominative-masculine-singular|Simon} ἐπὶ τούτοις ὁ Κανανίτης,{Κανανίτης|noun-nominative-masculine-singular|Canaanite} καὶ ὁ τοῦ Ἀλφαίου{Ἀλφαῖος|noun-genitive-masculine-singular|Alphaeus} υἱὸς Ἰάκωνος·{Ἰάκωβος|noun-nominative-masculine-singular|James [for Ἰάκωβος]}",
+   "english": "After these <span class=\"supplied\">was</span> Simon the Canaanite, and James the son of Alphaeus;",
+   "reasoning": "The verb is again understood. 022-024 form one period.",
+   "notes": [
+    [
+     "lexical",
+     "Κανανίτης is rendered as in the King James Version. The surname is held to come from the Aramaic for zealous, as Luke has Zelotes (Luke 6:15), and not from Canaan."
+    ],
+    [
+     "scripture",
+     "Matthew 10:3-4; Mark 3:18."
+    ],
+    [
+     "textual",
+     "The plate prints Ἰάκωνος, a misprint for Ἰάκωβος (n353 flags, word 53)."
+    ]
+   ]
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:697A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ἐν οἷς καὶ Ἰούδας,{Ἰούδας|noun-nominative-masculine-singular|Judas} ἀδελφὸς{ἀδελφός|noun-nominative-masculine-singular|brother} μὲν Ἰακώβου,{Ἰάκωβος|noun-genitive-masculine-singular|James} ὃς ἐπεκλήθη{ἐπικαλέω|verb-aorist-passive-indicative-third-person-singular|was surnamed} καὶ Ἀδελφόθεος·{ἀδελφόθεος|noun-nominative-masculine-singular|Brother of God}",
+   "english": "among whom also <span class=\"supplied\">was</span> Judas, brother of James, who was also surnamed Brother of God;",
+   "reasoning": "Confidence probable: the relative ὃς is taken with the nearer name, James, whose usual title in the Greek Church is ὁ Ἀδελφόθεος; it could also be taken with Judas, as Lang's 'qui' allows. The English keeps the same order.",
+   "notes": [
+    [
+     "historical",
+     "Migne prints a footnote at Alphaeus' son: this James is other than James the brother of the Lord, first bishop of Jerusalem and author of the epistle. The brothers of the Lord are named at Matthew 13:55: James, Joses, Simon and Judas."
+    ],
+    [
+     "latin",
+     "Lang: 'Judas Jacobi germanus, qui frater Domini cognominatus est'."
+    ],
+    [
+     "scripture",
+     "Judas the brother of James: Luke 6:16; Jude 1. James the Lord's brother: Galatians 1:19."
+    ],
+    [
+     "textual",
+     "The letter ο of Ἀδελφόθεος that bears the accent is broken; the attested form is given (n353 flags, word 64)."
+    ]
+   ]
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:697A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τοῦ μνήστορος{μνήστωρ|noun-genitive-masculine-singular|betrothed man} δὲ καὶ ἄμφω{ἄμφω|pronoun-nominative-masculine-dual|both} παῖδες{παῖς|noun-nominative-masculine-plural|sons} ἤστην.{εἰμί|verb-imperfect-active-indicative-third-person-dual|were}",
+   "english": "and both were sons of the betrothed.",
+   "reasoning": "The betrothed is Joseph, and the two are James and Judas of 023. The verb is dual with ἄμφω, though παῖδες is plural.",
+   "notes": [
+    [
+     "historical",
+     "That the brothers of the Lord were sons of Joseph by an earlier marriage is the common Greek tradition; chapter 33 names a daughter of his, Mary (009), and calls Judas son of Joseph, one of the twelve (011)."
+    ],
+    [
+     "latin",
+     "Lang: 'uterque autem sponsi, Josephi scilicet, filii fuere'."
+    ]
+   ]
+  },
+  {
+   "number": "025",
+   "patrologia_graeca": "145:697A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὕστατος{ὕστατος|adjective-nominative-masculine-singular|last} δὲ καὶ δωδέκατος{δωδέκατος|adjective-nominative-masculine-singular|twelfth} Ἰούδας{Ἰούδας|noun-nominative-masculine-singular|Judas} ὁ καὶ Ἰσκαριώτης{Ἰσκαριώτης|noun-nominative-masculine-singular|Iscariot} καλούμενος.{καλέω|participle-present-middle-passive-nominative-masculine-singular|called}",
+   "english": "And last and twelfth <span class=\"supplied\">was</span> Judas, who was called Iscariot also.",
+   "reasoning": "The verb 'to be' is understood.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 10:4."
+    ],
+    [
+     "textual",
+     "The plate sets δὲ without its accent; the attested form is given (n353 flags, word 73)."
+    ]
+   ]
+  },
+  {
+   "number": "026",
+   "patrologia_graeca": "145:697A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ αὖθις{αὖθις|adverb|in turn, again} ἑτέρους{ἕτερος|pronoun-accusative-masculine-plural|others} ἐπιλέγεται{ἐπιλέγω|verb-present-middle-indicative-third-person-singular|chooses for himself} ἑβδομήκοντα·{ἑβδομήκοντα|numeral|seventy}",
+   "english": "And again he chooses for himself others, seventy;",
+   "reasoning": "026-027 form one period.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 10:1."
+    ]
+   ]
+  },
+  {
+   "number": "027",
+   "patrologia_graeca": "145:697A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οὓς καὶ αὐτοὺς ἀνὰ{ἀνά|preposition|by [distributive]} δύο ἐπὶ πᾶσαν πόλιν καὶ χώραν{χώρα|noun-accusative-feminine-singular|country} πρὸ{πρό|preposition|before [with the genitive]} προσώπου αὐτοῦ ἔπεμπεν,{πέμπω|verb-imperfect-active-indicative-third-person-singular|was sending} ὅπου δὴ καὶ αὐτὸς ἐς{εἰς|preposition|to [ἐς ὕστερον: afterwards]} ὕστερον{ὕστερος|adjective-accusative-neuter-singular|later} ἀπέρχεσθαι{ἀπέρχομαι|infinitive-present-middle|to go away} ἔμελλε.{μέλλω|verb-imperfect-active-indicative-third-person-singular|was about to}",
+   "english": "whom also he was sending, two by two, before his face to every city and country, where he himself also was about to go afterwards.",
+   "reasoning": "αὐτοὺς repeats the relative, in the manner of the Greek of the Gospels.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 10:1, close to the words of the Gospel, which has τόπον, place, for χώραν, and ἔρχεσθαι for ἀπέρχεσθαι."
+    ]
+   ]
+  },
+  {
+   "number": "028",
+   "patrologia_graeca": "145:697A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Τούτους δὴ τοὺς δώδεκά{δώδεκα|numeral|twelve} τε καὶ ο΄{ἑβδομήκοντα|numeral|seventy} ὁ Κύριος προσεταιρισάμενος,{προσεταιρίζομαι|participle-aorist-middle-nominative-masculine-singular|having taken as companions} καὶ ἑαυτῷ προσήκειν{προσήκω|infinitive-present-active|to belong to} κατ᾽ ἐκλογὴν,{ἐκλογή|noun-accusative-feminine-singular|choice} ὑπηρέταις{ὑπηρέτης|noun-dative-masculine-plural|servants} πιστοῖς{πιστός|adjective-dative-masculine-plural|faithful} ἐχρῆτο,{χράομαι|verb-imperfect-middle-indicative-third-person-singular|was using [with the dative]} καὶ συνεργοῖς{συνεργός|noun-dative-masculine-plural|fellow-workers} τοῦ Εὐαγγελίου·",
+   "english": "These twelve and seventy, then, the Lord, having taken <span class=\"supplied\">them</span> as companions and to belong to himself by choice, was using as faithful servants and as fellow-workers of the Gospel;",
+   "reasoning": "028-030 form one period. Confidence probable: the infinitive προσήκειν has no verb of its own, and is taken as the purpose or result of προσεταιρισάμενος; a second participle, such as 'having judged', may have dropped out.",
+   "notes": [
+    [
+     "latin",
+     "Lang gives two participles and no infinitive: 'Hisce duodecim et septuaginta Dominus in societatem arctiorem accitis atque delectis, fidelibus utebatur ministris, Evangeliique cooperariis'."
+    ],
+    [
+     "scripture",
+     "Fellow-workers: 1 Corinthians 3:9; Colossians 4:11."
+    ]
+   ]
+  },
+  {
+   "number": "029",
+   "patrologia_graeca": "145:697B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐκοινώνει{κοινωνέω|verb-imperfect-active-indicative-third-person-singular|was sharing} τε τούτοις ἠρέμα{ἠρέμα|adverb|gently, little by little} τῶν ἀποῤῥήτων{ἀπόρρητος|adjective-genitive-feminine-plural|secret, not to be spoken} καὶ θεουργῶν{θεουργός|adjective-genitive-feminine-plural|working the things of God} τελετῶν,{τελετή|noun-genitive-feminine-plural|mystic rites} προβιβάζων{προβιβάζω|participle-present-active-nominative-masculine-singular|leading forward} εἰς τελειότητα·{τελειότης|noun-accusative-feminine-singular|perfection}",
+   "english": "and he was sharing with them, little by little, the secret mystic rites that work the things of God, leading <span class=\"supplied\">them</span> forward to perfection;",
+   "reasoning": "κοινωνέω takes the dative of the person and the genitive of the thing shared.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'sensimque cum eis arcana, ineffabilia deificaque prorsus communicabat sacra, magis magisque eos ad perfectionem producens'."
+    ],
+    [
+     "lexical",
+     "θεουργός and τελετή are words of Dionysius the Areopagite for the sacraments and the deeds of God they carry."
+    ],
+    [
+     "scripture",
+     "Unto you it is given to know the mystery of the kingdom of God: Mark 4:11."
+    ]
+   ]
+  },
+  {
+   "number": "030",
+   "patrologia_graeca": "145:697B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καί γε τούτοις ὡς οἰκείοις{οἰκεῖος|adjective-dative-masculine-plural|his own} παισὶ{παῖς|noun-dative-masculine-plural|children} χρώμενος,{χράομαι|participle-present-middle-nominative-masculine-singular|treating [with the dative]} οὕτω διῄει{δίειμι|verb-imperfect-active-indicative-third-person-singular|was going through} πᾶσαν πόλιν καὶ χώραν.{χώρα|noun-accusative-feminine-singular|country}",
+   "english": "and indeed treating them as his own children, he was thus going through every city and country.",
+   "reasoning": "The end of the period begun in 028.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'non aliter atque propriis filiis eis utens'."
+    ],
+    [
+     "scripture",
+     "He went throughout every city and village, and the twelve were with him: Luke 8:1; Matthew 9:35."
+    ]
+   ]
+  },
+  {
+   "number": "031",
+   "patrologia_graeca": "145:697B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ πρῶτον μὲν τὸ δοκοῦν{δοκέω|participle-present-active-accusative-neuter-singular|seeming} οἰκεῖον{οἰκεῖος|adjective-accusative-neuter-singular|his own} ἔθνος τὸν Ἰσραὴλ περιήρχετο·{περιέρχομαι|verb-imperfect-middle-indicative-third-person-singular|was going about}",
+   "english": "And first he was going about the nation that seemed his own, Israel;",
+   "reasoning": "031-033 form one period. Israel is in apposition to the nation. Those afar off are set against it in 033.",
+   "notes": [
+    [
+     "scripture",
+     "The lost sheep of the house of Israel: Matthew 10:6 and 15:24. His own: John 1:11."
+    ],
+    [
+     "textual",
+     "The accent of οἰκεῖον is worn to a point on the plate; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "032",
+   "patrologia_graeca": "145:697B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ γὰρ ἐχρῆν{χρή|verb-imperfect-active-indicative-third-person-singular|it was needful} τὸν εὖ{εὖ|adverb|well} πράττειν{πράσσω|infinitive-present-active|to do} ἀρχόμενον{ἄρχω|participle-present-middle-accusative-masculine-singular|beginning} τοῖς οἰκείοις{οἰκεῖος|adjective-dative-masculine-plural|his own} πρῶτα{πρῶτος|adverb|first} τὰς κρηπῖδας{κρηπίς|noun-accusative-feminine-plural|foundations} τούτου καταβαλέσθαι·{καταβάλλω|infinitive-aorist-middle|to lay down}",
+   "english": "for it was needful that he who was beginning to do good should first lay the foundations of this for his own;",
+   "reasoning": "τούτου is the doing of good. εὖ πράττειν commonly means 'to fare well'; here it is the active 'to do good', as the foundations show.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'Æquum quippe erat, bene atque benigne facere incipientem, primum apud familiares suos benignitatis jacere fundamenta'."
+    ],
+    [
+     "textual",
+     "The plate sets τὰς without its accent; the attested form is given (n353 flags, word 175)."
+    ]
+   ]
+  },
+  {
+   "number": "033",
+   "patrologia_graeca": "145:697B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "εἶθ᾽{εἶτα|adverb|then} οὕτω καὶ τοὺς πόῤῥωθεν{πόρρωθεν|adverb|from afar} ἐπιφθάνειν{ἐπιφθάνω|infinitive-present-active|to reach} τὴν χάριν ὑπερχεομένην{ὑπερχέω|participle-present-middle-passive-accusative-feminine-singular|overflowing} καὶ ἐπιβλύζουσαν.{ἐπιβλύζω|participle-present-active-accusative-feminine-singular|gushing forth}",
+   "english": "and that then the grace, overflowing and gushing forth, should thus reach those from afar also.",
+   "reasoning": "The infinitive still depends on ἐχρῆν (032). Confidence probable: both τοὺς πόῤῥωθεν and τὴν χάριν are accusative, and either may be the subject; the figure of water that overflows is taken to show that it is the grace that reaches the far off. The alternative is that those from afar should come to the grace.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'sic deinceps eos quoque qui remotiores essent, in exuberantem ac redundantem recipere gratiam', keeping Christ as the subject."
+    ],
+    [
+     "scripture",
+     "Those afar off, the nations: Ephesians 2:13, 17; Acts 2:39."
+    ]
+   ]
+  }
+ ]
+}

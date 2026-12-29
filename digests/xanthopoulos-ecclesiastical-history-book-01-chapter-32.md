@@ -4,7 +4,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-98 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+97 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -37,7 +37,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | ἀμφίβολος | 012 |
 | ἀποδοκιμάζω | 012 |
 | ἀμφιβολία | 013 |
-| ὑποδείκνυμι | 013 |
 | ἔκκριτος | 015 |
 | ὀπτάνομαι | 015 |
 | ξενίζω | 016 |
@@ -143,7 +142,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | κατιδεῖν | καθοράω | 010 |
 | ὑψηλῆς | ὑψηλός | 012 |
 | βασκάνοις | βάσκανος | 012 |
-| πεῖραν | πεῖρα | 012 |
 | ἅγιον | ἅγιος | 012 |
 | παραδίδοσθαι | παραδίδωμι | 012 |
 | καθεστάναι | καθίστημι | 012 |
@@ -155,6 +153,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | καθαρὰν | καθαρός | 013 |
 | κεκτημένοις | κτάομαι | 013 |
 | σαφῆ | σαφής | 013 |
+| ὑπέδειξέ | ὑποδείκνυμι | 013 |
 | λοιπαῖς | λοιπός | 014 |
 | μʹ | τεσσαράκοντα | 015 |
 | ἐξαίρων | ἐξαίρω | 016 |

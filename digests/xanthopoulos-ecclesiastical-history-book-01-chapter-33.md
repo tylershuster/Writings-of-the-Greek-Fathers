@@ -4,7 +4,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-84 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+83 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -25,7 +25,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | Μαγδαληνή | 010 |
 | Χαναναῖος | 010 |
 | σύζυγος | 011 |
-| Ἰάκωβος | 011 |
 | Ἰωσῆς | 011 |
 | Ἰωάννα | 012 |
 | ἔνδυμα | 013 |
@@ -95,7 +94,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 
 ## New forms
 
-163 forms of lemmas met in an earlier chapter are met here for the first time.
+162 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -148,7 +147,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | δηλοῦν | δηλόω | 015 |
 | Σάββατα | σάββατον | 015 |
 | Ἑβραίοις | Ἑβραῖος | 016 |
-| ἡμέρας | ἡμέρα | 016 |
 | καλεῖν | καλέω | 016 |
 | ἑβδομάδος | ἑβδομάς | 016 |
 | περίοδον | περίοδος | 016 |

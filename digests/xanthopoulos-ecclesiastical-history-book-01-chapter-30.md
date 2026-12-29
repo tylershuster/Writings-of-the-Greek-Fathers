@@ -4,13 +4,12 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-126 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+123 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | προδοσία | 000 |
 | συνέδριον | 001 |
-| Ἰσκαριώτης | 001 |
 | φιλαργυρία | 001 |
 | ῥητός | 001 |
 | κοινωνός | 001 |
@@ -77,7 +76,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ἔγκλημα | 023 |
 | ἀποπέμπω | 024 |
 | καθοσίωσις | 027 |
-| ἐνωτίζομαι | 029 |
 | δίφρος | 029 |
 | ἐκκυλίω | 029 |
 | φιλαρχέω | 029 |
@@ -118,7 +116,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | διψάω | 042 |
 | ταχύς | 043 |
 | συγκεράννυμι | 043 |
-| προσάγω | 043 |
 | ἄνυδρος | 044 |
 | ῥέω | 044 |
 | πηγάζω | 044 |
@@ -137,11 +134,10 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 
 ## New forms
 
-150 forms of lemmas met in an earlier chapter are met here for the first time.
+148 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
-| παθῶν | πάθος | 000 |
 | Καϊάφᾳ | Καϊάφας | 001 |
 | κῷ | ὁ | 001 |
 | πονηρῷ | πονηρός | 001 |
@@ -158,8 +154,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | χαῖρον | χαίρω | 002 |
 | ἁπτόμενοι | ἅπτω | 003 |
 | χερσί | χείρ | 003 |
-| σχεθεὶς | ἔχω | 005 |
-| ἤγετο | ἄγω | 005 |
 | δυσχεραίνων | δυσχεραίνω | 005 |
 | ἕλκουσιν | ἕλκω | 006 |
 | ἑλκύσαντι | ἕλκω | 007 |
@@ -266,9 +260,11 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ἅπαντα | ἅπας | 042 |
 | ἐπιλέγει | ἐπιλέγω | 042 |
 | χολῇ | χολή | 043 |
+| προσάγουσιν | προσάγω | 043 |
 | πέτρα | πέτρα | 044 |
 | μέλι | μέλι | 045 |
 | χολὴν | χολή | 045 |
+| προσῆγον | προσάγω | 045 |
 | ἀφίει | ἀφίημι | 046 |
 | ἱκανοῦ | ἱκανός | 046 |
 | στρατιωτῶν | στρατιώτης | 047 |
@@ -277,7 +273,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | παραδόξως | παράδοξος | 048 |
 | μόνη | μόνος | 049 |
 | φιλούμανος | φιλέω | 049 |
-| μαθητὴς | μαθητής | 049 |
 | νεκρώσεως | νέκρωσις | 049 |
 | θεωροῦντες | θεωρέω | 049 |
 | ζῶντος | ζάω | 050 |

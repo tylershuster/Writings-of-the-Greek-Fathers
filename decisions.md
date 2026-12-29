@@ -1385,3 +1385,14 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Θεόν τε καὶ (046) is translated as printed; a second member, 'and perfect man', is probably lost, as Lang's Latin has it.
 - No scripture is quoted word for word; the places meant are in scripture notes.
 - No new names.
+
+## 2026-12-29 — n352–n353 (chapter 21, sentences 000–033)
+
+- Chapter 21 opens at 696A in the right column of n352, below the end of chapter 20, and ends at 697B in the left column of n353, above the heading of chapter 22. The contents list gave 695–698, and the row is corrected. Margin letters, from the gutter fragments of the column crops: on n352, A at the first line, B beside «δρομος ἵετο», C beside «γε κατάλληλον», D beside «γὰρ, καὶ ἤδη ἐπὶ θύραις»; on n353, A at the first line, B beside «τε καὶ ο΄ ὁ Κύριος».
+- Kept as the plate clearly prints them, each with a textual note: ααταλείπει for καταλείπει (012), εἶναέ for εἶναι and βασιλείας for βασιλείαν (014), ἐπωνόμασιν for ἐπωνόμασεν (017), Βηθσαϊσδὰ for Βηθσαϊδὰ (018), Δίδυμες for Δίδυμος (019), Ἰάκωνος for Ἰάκωβος (022).
+- The attested form is given where a letter or mark is lost, broken or wrongly set, with a note: ἵετο (001), καθάπαξ (003), νοῒ (004), Ἰουδαίας (012), ἠνωτισμένος (016), εἵποντο (017), Ἀδελφόθεος (023), δὲ (025), οἰκεῖον (031), τὰς (032).
+- Corrected from the plate: παθὼν and ἑκὼν (004), αὖθις (006), κρείττων γενόμενος (011), Ἕβδομος (020), διῄει (030).
+- προσήκειν (028) has no verb of its own; it is translated as the purpose of προσεταιρισάμενος, and the loss of a participle is allowed for in the reasoning.
+- νοητῶς is rendered 'noetically', θεαρχικός 'most divine', τελεταί 'mystic rites' and θεουργός 'working the things of God'. Κανανίτης is 'Canaanite', as in the King James Version, with a note on the meaning.
+- No scripture is quoted word for word; the places meant are in scripture notes.
+- Names: added Ἀνδρέας, Βηθσαϊδά, Βαρθολομαῖος, Κανανίτης, Ἀλφαῖος. First occurrences moved to this chapter: Ματθαῖος, Θωμᾶς, Δίδυμος, Ζεβεδαῖος, Ἰάκωβος, Ἰσκαριώτης, Σατανᾶς. Identifications extended: Ἰωάννης, Πέτρος, Ἰούδας, Σίμων, Φίλιππος, Ἰάκωβος.

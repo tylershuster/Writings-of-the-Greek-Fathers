@@ -4,7 +4,7 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-55 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+51 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -15,10 +15,8 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | ἀλλαγή | 001 |
 | αὐτόπτης | 002 |
 | ἴχνος | 002 |
-| Ζεβεδαῖος | 002 |
 | ἀναλάμπω | 003 |
 | περιαυγάζω | 004 |
-| ᾅδης | 005 |
 | πυθμήν | 005 |
 | χορηγός | 005 |
 | Ἠλίας | 005 |
@@ -35,7 +33,6 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | Βηθανία | 009 |
 | κασίγνητος | 009 |
 | Μάρθα | 009 |
-| διακονέω | 009 |
 | θνῄσκω | 010 |
 | σύγγονος | 010 |
 | ὑποσημαίνω | 010 |
@@ -44,7 +41,6 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | κοιμάω | 012 |
 | περικλείω | 013 |
 | ἐλεεινός | 013 |
-| ἐπιλέγω | 013 |
 | διακελεύομαι | 013 |
 | μυδάω | 014 |
 | ὄζω | 014 |
@@ -66,7 +62,7 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 
 ## New forms
 
-56 forms of lemmas met in an earlier chapter are met here for the first time.
+60 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -81,6 +77,7 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | πρῶτοι | πρῶτος | 002 |
 | κατηξιώθησαν | καταξιόω | 002 |
 | Πέτρος | Πέτρος | 002 |
+| Ζεβεδαίου | Ζεβεδαῖος | 002 |
 | υἱοί | υἱός | 002 |
 | Προσευχομένου | προσεύχομαι | 003 |
 | εἶδος | εἶδος | 003 |
@@ -98,6 +95,7 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | ἐθεάσαννο | θεάομαι | 008 |
 | ὁρμώμενον | ὁρμάω | 009 |
 | Μαρίας | Μαρία | 009 |
+| διηκόνουν | διακονέω | 009 |
 | ἐγγίζοντος | ἐγγίζω | 010 |
 | πέμψασαι | πέμπω | 010 |
 | ἀμύνειν | ἀμύνω | 010 |
@@ -108,6 +106,8 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | τεταρταῖος | τεταρταῖος | 013 |
 | ἐφίσταται | ἐφίστημι | 013 |
 | δάκρυσιν | δάκρυον | 013 |
+| ἐπιλεγουσῶν | ἐπιλέγω | 013 |
+| λίθον | λίθος | 013 |
 | αἴρειν | αἴρω | 013 |
 | δεινὸν | δεινός | 014 |
 | ἐπικαλεσάμενος | ἐπικαλέω | 015 |
@@ -120,10 +120,10 @@ Covers sentences 000-021, 341 Greek words. This part is written by `tools/update
 | θέαμα | θέαμα | 017 |
 | λυθεὶς | λύω | 018 |
 | σπαργάνων | σπάργανον | 018 |
-| ἵετο | ἵημι | 018 |
 | κτεῖναι | κτείνω | 019 |
 | ποιουμένων | ποιέω | 019 |
 | μελέτην | μελέτη | 019 |
+| ἀφεὶς | ἀφίημι | 019 |
 | καλεῖται | καλέω | 020 |
 | ξένων | ξένος | 021 |
 

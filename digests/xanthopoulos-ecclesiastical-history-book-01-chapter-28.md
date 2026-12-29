@@ -4,13 +4,12 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-47 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+45 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | δεῖπνον | 000 |
 | νιπτήρ | 000 |
-| προσευχή | 000 |
 | κτῆσις | 002 |
 | ἀπεμπολάω | 002 |
 | Ἄννας | 002 |
@@ -41,7 +40,6 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | ἄμπελος | 010 |
 | εὐχαριστία | 011 |
 | ἁγιασμός | 011 |
-| παρεγγυάω | 011 |
 | μνεία | 012 |
 | ἐπεῖπον | 013 |
 | ἐκπορεύομαι | 013 |
@@ -58,11 +56,12 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 
 ## New forms
 
-74 forms of lemmas met in an earlier chapter are met here for the first time.
+72 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | μυστικοῦ | μυστικός | 000 |
+| προσευχῆς | προσευχή | 000 |
 | ηὐτρέπισται | εὐτρεπίζω | 001 |
 | οἰκία | οἰκία | 001 |
 | φασιν | φημί | 001 |
@@ -102,7 +101,6 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | ἔθνη | ἔθνος | 008 |
 | ὑπαινισσόμενον | ὑπαινίσσομαι | 009 |
 | εὐαγγελιζομένων | εὐαγγελίζω | 009 |
-| εἶτ᾽ | εἶτα | 010 |
 | μυστικὴν | μυστικός | 010 |
 | παραδοῦναι | παραδίδωμι | 010 |
 | ἄρτῳ | ἄρτος | 010 |
@@ -112,15 +110,14 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | μεταδοὺς | μεταδίδωμι | 011 |
 | ἀληθῶς | ἀληθής | 011 |
 | αἷμα | αἷμα | 011 |
+| παρεγγυησάμενος | παρεγγυάω | 011 |
 | μετασχεῖν | μετέχω | 011 |
 | διαφέροντα | διαφέρω | 011 |
-| πράττειν | πράσσω | 012 |
 | ἀκραιφνῆ | ἀκραιφνής | 012 |
 | μυστικῶν | μυστικός | 013 |
 | θιασώτας | θιασώτης | 013 |
 | μυήσας | μυέω | 013 |
 | ἀπόῤῥητα | ἀπόρρητος | 013 |
-| παρουσίαν | παρουσία | 013 |
 | καινήν | καινός | 013 |
 | διεξελθὼν | διεξέρχομαι | 013 |
 | ἅμ᾽ | ἅμα | 013 |
@@ -133,7 +130,6 @@ Covers sentences 000-017, 416 Greek words. This part is written by `tools/update
 | κάρῳ | κάρος | 016 |
 | βεβαπτισμένοι | βαπτίζω | 016 |
 | τύχοι | τυγχάνω | 016 |
-| Πέτρῳ | Πέτρος | 017 |
 | θερμοτέρῳ | θερμός | 017 |
 | κινδύνοις | κίνδυνος | 017 |
 

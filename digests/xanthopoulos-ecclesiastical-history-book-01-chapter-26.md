@@ -4,7 +4,7 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-100 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+98 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -81,7 +81,6 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | ἀκαρπία | 035 |
 | ξηραίνω | 035 |
 | εὕρεσις | 036 |
-| γείτων | 036 |
 | ἄσωτος | 037 |
 | συμπαθής | 037 |
 | οἰκονόμος | 038 |
@@ -105,22 +104,19 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | μερισμός | 042 |
 | αἰνιγματώδης | 044 |
 | παραπλέκω | 044 |
-| κήρυγμα | 044 |
 | ἀτελής | 045 |
 | μυέω | 045 |
 
 ## New forms
 
-91 forms of lemmas met in an earlier chapter are met here for the first time.
+88 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | ἄκαιρον | ἄκαιρος | 001 |
 | ἴσως | ἴσος | 001 |
 | συντόμῳ | σύντομος | 001 |
-| εἰρημένων | λέγω | 001 |
 | Ματθαίῳ | Ματθαῖος | 002 |
-| πεσὼν | πίπτω | 002 |
 | λʹ | τριάκοντα | 003 |
 | ἀναφυεὶς | ἀναφύω | 004 |
 | ἀξιούμενος | ἀξιόω | 004 |
@@ -161,7 +157,6 @@ Covers sentences 000-045, 502 Greek words. This part is written by `tools/update
 | συγγράφει | συγγράφω | 024 |
 | ἐκτίθησι | ἐκτίθημι | 025 |
 | ποιλά | πολύς | 027 |
-| παθὼν | πάσχω | 027 |
 | ἀφεθεὶς | ἀφίημι | 027 |
 | φιλεῖν | φιλέω | 028 |
 | περιπεσὼν | περιπίπτω | 029 |

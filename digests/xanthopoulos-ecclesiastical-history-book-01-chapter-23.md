@@ -4,15 +4,13 @@ Covers sentences 000-012, 319 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-46 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+43 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | ἐκτός | 001 |
 | μόλυσμα | 001 |
 | ἐννεάμηνος | 001 |
-| πειρασμός | 001 |
-| πεῖνα | 001 |
 | δίψα | 001 |
 | κόπος | 001 |
 | δάκρυον | 001 |
@@ -46,7 +44,6 @@ Covers sentences 000-012, 319 Greek words. This part is written by `tools/update
 | ἐφίπταμαι | 008 |
 | βροντάω | 009 |
 | ἐντελῶς | 011 |
-| θεότης | 011 |
 | παχύς | 012 |
 | σκότος | 012 |
 | διαυγάζω | 012 |
@@ -57,7 +54,7 @@ Covers sentences 000-012, 319 Greek words. This part is written by `tools/update
 
 ## New forms
 
-54 forms of lemmas met in an earlier chapter are met here for the first time.
+57 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -69,6 +66,8 @@ Covers sentences 000-012, 319 Greek words. This part is written by `tools/update
 | γέννησις | γέννησις | 001 |
 | ἀνατροφὴ | ἀνατροφή | 001 |
 | βάπτισμα | βάπτισμα | 001 |
+| πειρασμοὶ | πειρασμός | 001 |
+| πεῖνα | πεῖνα | 001 |
 | ἀγωνία | ἀγωνία | 001 |
 | φυσικὰ | φυσικός | 001 |
 | πάθη | πάθος | 001 |
@@ -114,6 +113,7 @@ Covers sentences 000-012, 319 Greek words. This part is written by `tools/update
 | τάρασιν | τέρας | 012 |
 | ἐξαισίοις | ἐξαίσιος | 012 |
 | στηρίζων | στηρίζω | 012 |
+| θεότητα | θεότης | 012 |
 | ἐπιστώσατο | πιστόω | 012 |
 
 ## Constructions met

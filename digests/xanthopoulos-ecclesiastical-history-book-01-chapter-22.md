@@ -4,11 +4,10 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-124 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+123 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
-| εὐαγγελικός | 000 |
 | συγκληρονόμος | 000 |
 | τοιγαροῦν | 001 |
 | εὐεργεσία | 001 |
@@ -135,10 +134,11 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 
 ## New forms
 
-139 forms of lemmas met in an earlier chapter are met here for the first time.
+136 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
+| εὐαγγελικῆς | εὐαγγελικός | 000 |
 | ἐντολῶν | ἐντολή | 000 |
 | θεωρίας | θεωρία | 000 |
 | θείαν | θεῖος | 000 |
@@ -147,7 +147,6 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | θεοειδεῖς | θεοειδής | 000 |
 | γινόμενοι | γίγνομαι | 000 |
 | θεωρουμένης | θεωρέω | 001 |
-| Λόγος | Λόγος | 001 |
 | ὑγιοῦς | ὑγιής | 001 |
 | νόμοις | νόμος | 001 |
 | ὑπερφυέσι | ὑπερφυής | 001 |
@@ -181,7 +180,6 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | ἔμοιγε | ἔγωγε | 009 |
 | φαίνεται | φαίνω | 009 |
 | σκοπῷ | σκοπός | 009 |
-| προσήκοντα | προσήκω | 009 |
 | ἀναγκαῖόν | ἀναγκαῖος | 010 |
 | ἑκάστου | ἕκαστος | 011 |
 | πράγματος | πρᾶγμα | 011 |
@@ -198,7 +196,6 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | ὄντες | ὄντως | 015 |
 | ἀνθρωπίνῃ | ἀνθρώπινος | 015 |
 | ἐφεῖται | ἐφίημι | 015 |
-| Εὐαγγελίου | εὐαγγέλιον | 015 |
 | προσιόντα | πρόσειμι | 015 |
 | ὁμοιοῦν | ὁμοιόω | 015 |
 | ἀναδεῖξαι | ἀναδείκνυμι | 016 |
@@ -235,7 +232,6 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | διατηροῦντας | διατηρέω | 031 |
 | ἁμαρτάνειν | ἁμαρτάνω | 031 |
 | δύνασθαι | δύναμαι | 031 |
-| τελειότητα | τελειότης | 031 |
 | ἀνθρώπῳ | ἄνθρωπος | 031 |
 | πάρεστιν | πάρειμι | 031 |
 | ἡγεμὼν | ἡγεμών | 032 |
@@ -252,12 +248,12 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | πόῤῥω | πόρρω | 037 |
 | μετιών | μέτειμι | 037 |
 | ἀῤῥήτων | ἄρρητος | 038 |
-| θεωρίᾳ | θεωρία | 038 |
 | τοιοῦτος | τοιοῦτος | 040 |
 | ἴσῳ | ἴσος | 040 |
 | προτίθησι | προτίθημι | 040 |
 | ἄδηλά | ἄδηλος | 041 |
 | θεωρῶν | θεωρέω | 041 |
+| εὐαγγελικῶν | εὐαγγελικός | 042 |
 | φάναι | φημί | 042 |
 | φιλοσόφους | φιλόσοφος | 043 |
 | ἀποστολικὸν | ἀποστολικός | 043 |

@@ -4,7 +4,7 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-84 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+83 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -58,7 +58,6 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | κράσπεδον | 020 |
 | ῥύσις | 020 |
 | ἑκατόνταρχος | 021 |
-| κίνδυνος | 021 |
 | Ἰάειρος | 022 |
 | θυγάτριον | 022 |
 | λυτρόω | 022 |
@@ -95,7 +94,7 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 
 ## New forms
 
-70 forms of lemmas met in an earlier chapter are met here for the first time.
+72 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -152,6 +151,7 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | λαθραίᾳ | λαθραῖος | 020 |
 | αἵματος | αἷμα | 020 |
 | προσδοκωμένου | προσδοκάω | 021 |
+| κινδύνου | κίνδυνος | 021 |
 | ῥυόμενος | ῥύομαι | 021 |
 | θανάτου | θάνατος | 022 |
 | ποικίλων | ποικίλος | 023 |
@@ -159,6 +159,7 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | πνευμάτων | πνεῦμα | 023 |
 | ἀποπνιγομένῃ | ἀποπνίγω | 023 |
 | ὕδασιν | ὕδωρ | 023 |
+| ἄρτοι | ἄρτος | 024 |
 | τρέφοντες | τρέφω | 024 |
 | τρεφόμενοι | τρέφω | 025 |
 | θαυμαστῶς | θαυμαστός | 025 |
