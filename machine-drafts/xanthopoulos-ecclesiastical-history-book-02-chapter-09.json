@@ -1,0 +1,679 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 2,
+ "chapter": 9,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 2.9",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 2, Chapter 9",
+ "description": "Patrologia Graeca 145, columns 777A-780C. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n393-n394). This chapter is complete: it holds the chapter heading and all thirty-nine sentences, 000-038. The chapter runs to roughly 645 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:777A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὡς Γάϊος{Γάϊος|noun-nominative-masculine-singular|Gaius} τὸν Τιβέριον{Τιβέριος|noun-accusative-masculine-singular|Tiberius} διαδέχεται·{διαδέχομαι|verb-present-middle-passive-indicative-third-person-singular|succeeds} καὶ περὶ τῆς εἰς αὐτὸν πρεσβείας{πρεσβεία|noun-genitive-feminine-singular|embassy} τοῦ Φίλωνος·{Φίλων|noun-genitive-masculine-singular|Philo} καὶ οἷα περὶ αὐτοῦ Φίλων{Φίλων|noun-nominative-masculine-singular|Philo} τε καὶ Ἰώσηπος{Ἰώσηπος|noun-nominative-masculine-singular|Josephus} ἱστοροῦσι·{ἱστορέω|verb-present-active-indicative-third-person-plural|record} καὶ ὡς ἐντεῦθεν{ἐντεῦθεν|adverb|thence} ἡ κατὰ τῶν Ἰουδαίων Ῥωμαίοις{Ῥωμαῖος|noun-dative-masculine-plural|Romans} ἤρξατο{ἄρχω|verb-aorist-middle-indicative-third-person-singular|began} λύσσα.{λύσσα|noun-nominative-feminine-singular|frenzy}",
+   "english": "That Gaius succeeds Tiberius; and on the embassy of Philo to him; and what things Philo and Josephus record about him; and that thence began the frenzy of the Romans against the Jews.",
+   "reasoning": "The chapter heading. Ῥωμαίοις is a dative of the persons concerned.",
+   "notes": [
+    [
+     "source",
+     "The chapter follows Eusebios, Ecclesiastical History 2.4.1-2.6.2."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:777B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Δύο δὲ πρὸς τοῖς εἴκοσι{εἴκοσι|numeral|twenty} καὶ ἡμίσει{ἥμισυς|adjective-dative-masculine-singular|half} Τιβέριος{Τιβέριος|noun-nominative-masculine-singular|Tiberius} βασιλεύσας{βασιλεύω|participle-aorist-active-nominative-masculine-singular|having reigned} ἐνιαυτοῖς,{ἐνιαυτός|noun-dative-masculine-plural|years} τῷ υἱῷ Γαΐῳ{Γάϊος|noun-dative-masculine-singular|Gaius} τὸ κράτος{κράτος|noun-accusative-neuter-singular|power} τελευτῶν{τελευτάω|participle-present-active-nominative-masculine-singular|dying} ἐπαφίησιν.{ἐπαφίημι|verb-present-active-indicative-third-person-singular|leaves to}",
+   "english": "And Tiberius, having reigned for twenty-two years and a half, dying, leaves the power to his son Gaius.",
+   "reasoning": "πρὸς with the dative is: in addition to. ἐνιαυτοῖς is a dative of the time taken.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.4.1, where the years are about twenty-two, and Gaius is not called a son."
+    ],
+    [
+     "historical",
+     "Gaius, called Caligula, was the grandson of Tiberius by adoption."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:777B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐκεῖνος δ᾽ εὐθὺς Ἀγρίππᾳ{Ἀγρίππας|noun-dative-masculine-singular|Agrippa} τὸ διάδημα{διάδημα|noun-accusative-neuter-singular|diadem} περιθέμενος,{περιτίθημι|participle-aorist-middle-nominative-masculine-singular|having put round} βασιλέα τῆς Ἰουδαίας{Ἰουδαία|noun-genitive-feminine-singular|Judaea} ἀνεῖπε·{ἀνεῖπον|verb-aorist-active-indicative-third-person-singular|proclaimed}",
+   "english": "And he, at once having put the diadem upon Agrippa, proclaimed him king of Judaea;",
+   "reasoning": "ἐκεῖνος is Gaius. The middle περιθέμενος has the sense of the active here, with Ἀγρίππᾳ as the one crowned.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.4.1: «τῆς Ἰουδαίων ἀρχῆς Ἀγρίππᾳ τὸ διάδημα περιτίθησιν»."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:777B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τήν τε Φιλίππου{Φίλιππος|noun-genitive-masculine-singular|Philip} καὶ Λυσανίου{Λυσανίας|noun-genitive-masculine-singular|Lysanias} τετραρχίαν{τετραρχία|noun-accusative-feminine-singular|tetrarchy} τέως{τέως|adverb|for the while} αὐτῷ ἐγχειρίζει.{ἐγχειρίζω|verb-present-active-indicative-third-person-singular|commits}",
+   "english": "and for the while he commits to him the tetrarchy of Philip and Lysanias.",
+   "reasoning": "τέως looks forward to the further gift in 004.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.4.1."
+    ],
+    [
+     "textual",
+     "The plate sets Φιλίππου with a second accent; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:777B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Μετ᾽ οὐ πολὺ δὲ καὶ τὴν Ἡρώδου,{Ἡρώδης|noun-genitive-masculine-singular|Herod} ὃς τὸν Ἰωάννην ἀπέκτεινεν,{ἀποκτείνω|verb-aorist-active-indicative-third-person-singular|killed} ἀρχὴν{ἀρχή|noun-accusative-feminine-singular|rule} ἐπιδίδωσιν·{ἐπιδίδωμι|verb-present-active-indicative-third-person-singular|gives besides}",
+   "english": "And not long after he gives him besides also the rule of Herod, who killed John;",
+   "reasoning": "Herod is the tetrarch, Antipas, and John is the Baptist.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.4.1, where Herod is called the one of the time of the passion of the Saviour."
+    ],
+    [
+     "scripture",
+     "Matthew 14:10 and Mark 6:27, the beheading of John."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:777B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐκεῖνον σύναμα{σύναμα|preposition|together with [with the dative]} τῇ Ἡρωδιάδι{Ἡρωδιάς|noun-dative-feminine-singular|Herodias} τῇ γυναικὶ{γυνή|noun-dative-feminine-singular|wife} ἀϊδίῳ{ἀΐδιος|adjective-dative-feminine-singular|everlasting} πρὸς ἑσπέραν{ἑσπέρα|noun-accusative-feminine-singular|evening, west} ζημιώσας{ζημιόω|participle-aorist-active-nominative-masculine-singular|having punished} φυγῇ{φυγή|noun-dative-feminine-singular|exile} πλείστων{πολύς|adjective-genitive-feminine-plural|very many [superlative]} ἕνεκεν{ἕνεκα|preposition|for the sake of [with the genitive]} αἰτιῶν,{αἰτία|noun-genitive-feminine-plural|causes} ὡς καὶ Ἰωσήπῳ{Ἰώσηπος|noun-dative-masculine-singular|Josephus} δοκεῖ.",
+   "english": "having punished him, together with Herodias his wife, with everlasting exile toward the west, on account of very many causes, as it seems to Josephus also.",
+   "reasoning": "ἐκεῖνον is Herod. The subject is still Gaius.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.4.1, who also names Josephus as witness; see Josephus, Jewish Antiquities 18.252."
+    ],
+    [
+     "latin",
+     "Lang: 'perpetuo in occidente exilio mulctato'."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:777B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Κατὰ δὲ τούτους τοὺς χρόνσυς{χρόνος|noun-accusative-masculine-plural|times [for χρόνους]} καὶ Φίλων{Φίλων|noun-nominative-masculine-singular|Philo} ἀνεγνωρίζετο,{ἀναγνωρίζω|verb-imperfect-middle-passive-indicative-third-person-singular|was recognized} ἀνὴρ, οὐ μόνον παρ᾽ ἡμῖν, ἀλλὰ καὶ τοῖς θύραθεν{θύραθεν|adverb|outside} ἐν φιλοσοφίᾳ{φιλοσοφία|noun-dative-feminine-singular|philosophy} ἐπίσημος.{ἐπίσημος|adjective-nominative-masculine-singular|notable}",
+   "english": "And in these times Philo also was recognized, a man notable in philosophy, not only among us, but also to those outside.",
+   "reasoning": "Those outside are the Greeks, who are not of the faith.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.4.2."
+    ],
+    [
+     "textual",
+     "The plate prints χρόνσυς, a misprint for χρόνους, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:777B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὰ μὲν οὖν πάτρια{πάτριος|adjective-accusative-neuter-plural|of the fathers} τούτῳ Ἑβραῖος{Ἑβραῖος|noun-nominative-masculine-singular|Hebrew} ἦν, διαφανὴς{διαφανής|adjective-nominative-masculine-singular|distinguished} δὲ τῶν ἐπ᾽ Ἀλεξανδρείος{Ἀλεξάνδρεια|noun-genitive-feminine-singular|Alexandria [for Ἀλεξανδρείας]} καὶ τῶν ἐν τέλει.{τέλος|noun-dative-neuter-singular|office}",
+   "english": "As to the things of his fathers, then, he was a Hebrew, and distinguished among those at Alexandria and those in office.",
+   "reasoning": "The sentence begins with τούτῳ, for him, and goes on in the nominative, Ἑβραῖος and διαφανὴς, as if with οὗτος.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.4.2: «τῶν δ᾽ ἐπ᾽ Ἀλεξανδρείας ἐν τέλει διαφανῶν οὐδενὸς χείρων»."
+    ],
+    [
+     "textual",
+     "The plate prints Ἀλεξανδρείος, a misprint for Ἀλεξανδρείας, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:777B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὅσος{ὅσος|adjective-nominative-masculine-singular|how great} μὲν οὖν πόνος{πόνος|noun-nominative-masculine-singular|labour} περὶ τὰ πάτρια{πάτριος|adjective-accusative-neuter-plural|of the fathers} μαθήματα,{μάθημα|noun-accusative-neuter-plural|studies} καὶ πηλίκος{πηλίκος|adjective-nominative-masculine-singular|of what measure} αὐτῷ καταβέβληται,{καταβάλλω|verb-perfect-middle-passive-indicative-third-person-singular|has been laid down} δῆλος{δῆλος|adjective-nominative-masculine-singular|plain} αὐτοῖς καθίσταται{καθίστημι|verb-present-middle-passive-indicative-third-person-singular|is made} πράγμασιν·{πρᾶγμα|noun-dative-neuter-plural|deeds}",
+   "english": "How great a labour, then, and of what measure, has been laid down by him upon the studies of his fathers, is made plain by the deeds themselves;",
+   "reasoning": "αὐτῷ is a dative of the agent with the perfect passive. δῆλος agrees with πόνος, where English has it of the whole question.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.4.3: «ἔργῳ πᾶσι δῆλος»."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:777C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οἷος{οἷος|adjective-nominative-masculine-singular|what sort of} δὲ καὶ περὶ τὰ ἐλευθέρια{ἐλευθέριος|adjective-accusative-neuter-plural|liberal} τῆς ἔξω{ἔξω|adverb|outside} φιλοσοφίας{φιλοσοφία|noun-genitive-feminine-singular|philosophy} μαθήματα{μάθημα|noun-accusative-neuter-plural|studies} ἦν, τί χρὴ{χρή|verb-present-active-indicative-third-person-singular|it is necessary} καὶ λέγειν;",
+   "english": "and what sort of man he was also in the liberal studies of the philosophy outside, why is it necessary even to say?",
+   "reasoning": "The philosophy outside is that of the Greeks, as in 006.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.4.3: «τὰ φιλόσοφα δὲ καὶ ἐλευθέρια τῆς ἔξωθεν παιδείας»."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:777C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὴν γὰρ κατὰ Πλάτωνα{Πλάτων|noun-accusative-masculine-singular|Plato} καὶ Πυθαγόραν{Πυθαγόρας|noun-accusative-masculine-singular|Pythagoras} ἀγωγὴν{ἀγωγή|noun-accusative-feminine-singular|way of life} ἐς ἄκρον{ἄκρον|noun-accusative-neuter-singular|height} ἐζηλωκὼς,{ζηλόω|participle-perfect-active-nominative-masculine-singular|having emulated} τοὺς καθ᾽ ἑαυτὸν ἅπαντας{ἅπας|adjective-accusative-masculine-plural|all} διενεγκεῖν{διαφέρω|infinitive-aorist-active|to surpass} λέγεται.{λέγω|verb-present-middle-passive-indicative-third-person-singular|is said}",
+   "english": "For having emulated to the height the way of life according to Plato and Pythagoras, he is said to have surpassed all those of his own time.",
+   "reasoning": "τοὺς καθ᾽ ἑαυτὸν are those who lived in his time.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.4.3: «διενεγκεῖν ἅπαντας τοὺς καθ᾽ ἑαυτὸν ἱστορεῖται»."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:777C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τούτῳ τοίνυν{τοίνυν|particle|then} καὶ τὰ κατὰ Γάϊον{Γάϊος|noun-accusative-masculine-singular|Gaius} Ἰουδαίοις συμβάντα{συμβαίνω|participle-aorist-active-accusative-neuter-plural|having befallen} ἐν πέντε{πέντε|numeral|five} βιβλίοις{βιβλίον|noun-dative-neuter-plural|books} ἱστόρηται,{ἱστορέω|verb-perfect-middle-passive-indicative-third-person-singular|are recorded} ἐν οἷς τὴν ἐκείνου τῶν φρενῶν{φρήν|noun-genitive-feminine-plural|wits} ἔκστασιν{ἔκστασις|noun-accusative-feminine-singular|standing outside, loss} διεξέρχεται,{διεξέρχομαι|verb-present-middle-passive-indicative-third-person-singular|goes through} μυρία{μυρίος|adjective-accusative-neuter-plural|numberless} περὶ τὴν ἀρχὴν{ἀρχή|noun-accusative-feminine-singular|rule} ἐνυβρίσαντος·{ἐνυβρίζω|participle-aorist-active-genitive-masculine-singular|having committed outrages}",
+   "english": "By him, then, the things that befell the Jews under Gaius are also recorded in five books, in which he goes through the loss of wits of that man, who committed numberless outrages in his rule;",
+   "reasoning": "τούτῳ is a dative of the agent, of Philo. ἐκείνου and ἐνυβρίσαντος are Gaius. ἔκστασις with τῶν φρενῶν is a standing outside the wits.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.5.1: «τὴν Γαΐου διεξιὼν φρενοβλάβειαν»."
+    ],
+    [
+     "latin",
+     "Lang: 'vesanam ejus dementiam'."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:777C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἔτι δὲ καὶ τὰς ἐπ᾽ αὐτοῦ δυσπραγίας{δυσπραγία|noun-accusative-feminine-plural|misfortunes} τῶν Ἰουδαίων·",
+   "english": "and further also the misfortunes of the Jews under him;",
+   "reasoning": "The accusative goes on from διεξέρχεται in 011.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.5.1: «τάς τε κατ᾽ αὐτὸν Ἰουδαίων ταλαιπωρίας»."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:777C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "δι᾽ οὓς κἀκεῖνος{ἐκεῖνος|pronoun-nominative-masculine-singular|he also [καὶ ἐκεῖνος, by crasis]} πρεσβεύων{πρεσβεύω|participle-present-active-nominative-masculine-singular|being an ambassador} εἰς Ῥώμην{Ῥώμη|noun-accusative-feminine-singular|Rome} ἧκε·{ἥκω|verb-imperfect-active-indicative-third-person-singular|came}",
+   "english": "on account of whom he also came to Rome as an ambassador;",
+   "reasoning": "οὓς are the Jews, and κἀκεῖνος is Philo.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.5.1."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:777C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ὡς ἐκείνῳ παραστὰς{παρίστημι|participle-aorist-active-nominative-masculine-singular|having stood before} ὑπὲρ τῶν πατρίων{πάτριος|adjective-genitive-neuter-plural|of the fathers} ἐθῶν,{ἔθος|noun-genitive-neuter-plural|customs} γέλωτος{γέλως|noun-genitive-masculine-singular|laughter} οὐδέν τι πλέον{πολύς|adjective-accusative-neuter-singular|more [comparative, as an adverb]} ἠνέγκατο,{φέρω|verb-aorist-middle-indicative-third-person-singular|bore away} μικροῦ{μικρός|adjective-genitive-neuter-singular|little} δεῖν{δέω|infinitive-present-active|to want} καὶ τὸ ζῇν{ζάω|infinitive-present-active|to live} κινδυνεύσας{κινδυνεύω|participle-aorist-active-nominative-masculine-singular|having been in danger} ἀποβαλεῖν·{ἀποβάλλω|infinitive-aorist-active|to lose}",
+   "english": "and how, having stood before that man on behalf of the customs of his fathers, he bore away nothing more than laughter, having almost been in danger of losing even his life;",
+   "reasoning": "The clause with ὡς depends on διεξέρχεται in 011. μικροῦ δεῖν is an infinitive standing apart: almost.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.5.1: «οὐδέν τι πλέον γέλωτος καὶ διασυρμῶν ἀπηνέγκατο»."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:777C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καθὰ{καθά|conjunction|just as} δήπου{δήπου|particle|no doubt} τῶν ἱστορῶν{ἱστορία|noun-genitive-feminine-plural|histories [for ἱστοριῶν]} τῆς ὀκτωκαιδεκάτης{ὀκτωκαιδέκατος|adjective-genitive-feminine-singular|eighteenth} πρὸς τῷ τέλει{τέλος|noun-dative-neuter-singular|end} καὶ Ἰώσηπος{Ἰώσηπος|noun-nominative-masculine-singular|Josephus} μέμνηται.{μιμνῄσκω|verb-perfect-middle-passive-indicative-third-person-singular|makes mention}",
+   "english": "just as Josephus also no doubt makes mention, near the end of the eighteenth of his Histories.",
+   "reasoning": "ἱστορίας is understood with τῆς ὀκτωκαιδεκάτης.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.5.2. The work is the Jewish Antiquities of Josephus, 18.257-260."
+    ],
+    [
+     "textual",
+     "The plate prints ἱστορῶν, a misprint for ἱστοριῶν, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:777C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Στάσεως{στάσις|noun-genitive-feminine-singular|strife} γὰρ, φησὶν, ἐν Ἀλεξανδρείᾳ{Ἀλεξάνδρεια|noun-dative-feminine-singular|Alexandria} γενομένης{γίγνομαι|participle-aorist-middle-genitive-feminine-singular|having arisen} Ἰουδαίων τε οἳ ἐνοικοῦσι{ἐνοικέω|verb-present-active-indicative-third-person-plural|dwell in} καὶ Ἑλλήνων,{Ἕλλην|noun-genitive-masculine-plural|Greeks} τρεῖς{τρεῖς|numeral|three} ἀφ᾽ ἑκατέρας{ἑκάτερος|adjective-genitive-feminine-singular|each of two} τῆς στάσεως{στάσις|noun-genitive-feminine-singular|strife} πρεσβευταὶ{πρεσβευτής|noun-nominative-masculine-plural|ambassadors} αἱρεθέντες,{αἱρέω|participle-aorist-passive-nominative-masculine-plural|chosen} παρῆσαν{πάρειμι|verb-imperfect-active-indicative-third-person-plural|were present} ὡς τὸν Γάϊον·{Γάϊος|noun-accusative-masculine-singular|Gaius}",
+   "english": "For when a strife, he says, had arisen in Alexandria between the Jews who dwell there and the Greeks, three ambassadors, chosen from each side of the strife, were present before Gaius;",
+   "reasoning": "A genitive absolute. ὡς is a preposition here: to a person. The words of Josephus run from here to 024.",
+   "notes": [
+    [
+     "source",
+     "Almost word for word from Eusebios, Ecclesiastical History 2.5.2, who quotes Josephus, Jewish Antiquities 18.257."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:777D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ἦν γὰρ τῶν Ἀλεξανδρέων{Ἀλεξανδρεύς|noun-genitive-masculine-plural|Alexandrians} πρέσβεων{πρέσβυς|noun-genitive-masculine-plural|ambassadors} εἷς Ἀπίων,{Ἀπίων|noun-nominative-masculine-singular|Apion} ὃς πολλὰ{πολύς|adjective-accusative-neuter-plural|many things} εἰς τοὺς Ἰουδαίους{Ἰουδαῖος|noun-accusative-masculine-plural|Jews} ἐβλασφήμησεν·{βλασφημέω|verb-aorist-active-indicative-third-person-singular|blasphemed}",
+   "english": "for indeed one of the ambassadors of the Alexandrians was Apion, who blasphemed much against the Jews;",
+   "reasoning": "To blaspheme is here to speak evil of men.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Eusebios, Ecclesiastical History 2.5.3."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:777D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἄλλα τε λέγων,{λέγω|participle-present-active-nominative-masculine-singular|saying} καὶ ὡς τῶν Καίσαρος{Καῖσαρ|noun-genitive-masculine-singular|Caesar} περιορῷεν{περιοράω|verb-present-active-optative-third-person-plural|were overlooking [with the genitive]} τιμῶν.{τιμή|noun-genitive-feminine-plural|honours}",
+   "english": "saying both other things, and that they were overlooking the honours of Caesar.",
+   "reasoning": "The optative is that of reported speech after a past tense.",
+   "notes": [
+    [
+     "source",
+     "Word for word, in another order, from Eusebios, Ecclesiastical History 2.5.3."
+    ]
+   ]
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:777D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Πάντων γὰρ ὅσοι{ὅσος|adjective-nominative-masculine-plural|as many as} τῇ ἀρχῇ{ἀρχή|noun-dative-feminine-singular|rule} Ῥωμαίων{Ῥωμαῖος|noun-genitive-masculine-plural|Romans} ὑποτελεῖς,{ὑποτελής|adjective-nominative-masculine-plural|tributary} βωμοὺς{βωμός|noun-accusative-masculine-plural|altars} τῷ Γαΐῳ{Γάϊος|noun-dative-masculine-singular|Gaius} καὶ νεὼς{νεώς|noun-accusative-masculine-plural|temples} ἱδρυμένων,{ἱδρύω|participle-perfect-middle-passive-genitive-masculine-plural|having set up} τά τε ἄλλα ἐν πᾶσιν αὐτοὺς ὥσπερ{ὥσπερ|conjunction|just as} τοὺς θεοὺς{θεός|noun-accusative-masculine-plural|gods} δεχομένων,{δέχομαι|participle-present-middle-passive-genitive-masculine-plural|receiving} μόνους{μόνος|adjective-accusative-masculine-plural|alone} τούσδε{ὅδε|pronoun-accusative-masculine-plural|these} ἄδοξον{ἄδοξος|adjective-accusative-neuter-singular|inglorious} ἡγεῖσθαι{ἡγέομαι|infinitive-present-middle-passive|to hold, consider} ἀνδριᾶσι{ἀνδριάς|noun-dative-masculine-plural|statues} τιμᾷν,{τιμάω|infinitive-present-active|to honour} καὶ ὅρκιον{ὅρκιον|noun-accusative-neuter-singular|oath} αὐτοῦ τοὔνομα{ὄνομα|noun-accusative-neuter-singular|name [τὸ ὄνομα, by crasis]} ποιεῖσθαι.{ποιέω|infinitive-present-middle-passive|to make}",
+   "english": "For while all, as many as <span class=\"supplied\">are</span> tributary to the rule of the Romans, have set up altars and temples to Gaius, and in all other things receive them just as the gods, these alone hold it inglorious to honour <span class=\"supplied\">him</span> with statues, and to make his name an oath.",
+   "reasoning": "A genitive absolute, then the words of Apion in the infinitive. To make his name an oath is to swear by it.",
+   "notes": [
+    [
+     "source",
+     "Almost word for word from Eusebios, Ecclesiastical History 2.5.3, where the singular stands, αὐτὸν, receive him."
+    ],
+    [
+     "textual",
+     "αὐτοὺς, them, is in both printings and is kept, though only Gaius has been named. The plate sets τά with a grave accent and ἱδρυμένων with a smooth breathing; the attested forms are given. The sentence passes from plate n393 to n394, and from 777D to 780A, after ἐν."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:780A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Πολλὰ{πολύς|adjective-accusative-neuter-plural|many} δὲ καὶ χαλεπὰ{χαλεπός|adjective-accusative-neuter-plural|grievous} Ἀπίωνος{Ἀπίων|noun-genitive-masculine-singular|Apion} εἰρηκότος,{λέγω|participle-perfect-active-genitive-masculine-singular|having said} ὑφ᾽ ὧν ἀρθῆναι{αἴρω|infinitive-aorist-passive|to be stirred up} ἤλπιζε{ἐλπίζω|verb-imperfect-active-indicative-third-person-singular|was hoping} τὸν Γάϊον,{Γάϊος|noun-accusative-masculine-singular|Gaius} καὶ εἰκὸς{εἰκός|adjective-nominative-neuter-singular|likely} ἦν, Φίλων{Φίλων|noun-nominative-masculine-singular|Philo} ὁ προεστὼς{προΐστημι|participle-perfect-active-nominative-masculine-singular|standing at the head of [with the genitive]} τῶν Ἰουδαίων τῆς πρεσβείας,{πρεσβεία|noun-genitive-feminine-singular|embassy} ἀνὴρ τὰ πάντα ἔνδοξος,{ἔνδοξος|adjective-nominative-masculine-singular|glorious} Ἀλεξάνδρου{Ἀλέξανδρος|noun-genitive-masculine-singular|Alexander} τε τοῦ Ἀλαβάρχου{ἀλαβάρχης|noun-genitive-masculine-singular|alabarch} ἀδελφὸς{ἀδελφός|noun-nominative-masculine-singular|brother} ὢν,{εἰμί|participle-present-active-nominative-masculine-singular|being} καὶ φιλοσοφίας{φιλοσοφία|noun-genitive-feminine-singular|philosophy} οὐκ ἄπειρος,{ἄπειρος|adjective-nominative-masculine-singular|unversed in [with the genitive]} οἷός{οἷος|adjective-nominative-masculine-singular|able [with τε and the infinitive]} τε ἦν ἐπ᾽ ἀπολογίᾳ{ἀπολογία|noun-dative-feminine-singular|defence} χωρεῖν{χωρέω|infinitive-present-active|to proceed} τῶν κατηγορημένων.{κατηγορέω|participle-perfect-middle-passive-genitive-neuter-plural|charged}",
+   "english": "And when Apion had said many grievous things, by which he was hoping that Gaius would be stirred up, and it was likely, Philo, who stood at the head of the embassy of the Jews, a man glorious in all things, being both the brother of Alexander the Alabarch and not unversed in philosophy, was able to proceed to a defence against the things charged.",
+   "reasoning": "A genitive absolute, then the main clause with οἷός τε ἦν. καὶ εἰκὸς ἦν is an aside. τὰ πάντα is an accusative of respect.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Eusebios, Ecclesiastical History 2.5.4."
+    ],
+    [
+     "lexical",
+     "The alabarch was a chief magistrate among the Jews of Alexandria."
+    ]
+   ]
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:780A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Διακλείει{διακλείω|verb-present-active-indicative-third-person-singular|shuts out} δὲ αὐτὸν Γάϊος,{Γάϊος|noun-nominative-masculine-singular|Gaius} κελεύσας{κελεύω|participle-aorist-active-nominative-masculine-singular|having commanded} ἐκποδὼν{ἐκποδών|adverb|out of the way} ἀπελθεῖν·{ἀπέρχομαι|infinitive-aorist-active|to depart}",
+   "english": "But Gaius shuts him out, having commanded him to depart out of the way;",
+   "reasoning": "αὐτὸν is Philo.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Eusebios, Ecclesiastical History 2.5.5."
+    ],
+    [
+     "textual",
+     "The marks over Γάϊος are run together on the plate; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:780A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "περιοργής{περιοργής|adjective-nominative-masculine-singular|very wrathful} τε ὢν,{εἰμί|participle-present-active-nominative-masculine-singular|being} φανερὸς{φανερός|adjective-nominative-masculine-singular|manifest} ἦν ἐργασόμενός{ἐργάζομαι|participle-future-middle-nominative-masculine-singular|about to work} τι δεινὸν{δεινός|adjective-accusative-neuter-singular|terrible} αὐτούς.",
+   "english": "and being very wrathful, he was manifestly about to work something terrible upon them.",
+   "reasoning": "αὐτούς are the Jews. The verb has two accusatives, of the thing done and of the persons.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Eusebios, Ecclesiastical History 2.5.5."
+    ]
+   ]
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:780A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ δὲ Φίλων{Φίλων|noun-nominative-masculine-singular|Philo} ἔξεισι{ἔξειμι|verb-present-active-indicative-third-person-singular|goes out} περιυβρισμένος·{περιυβρίζω|participle-perfect-middle-passive-nominative-masculine-singular|treated with outrage}",
+   "english": "And Philo goes out, treated with outrage;",
+   "reasoning": "The present is that of vivid telling.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Eusebios, Ecclesiastical History 2.5.5."
+    ]
+   ]
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:780A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ φησὶ πρὸς τοὺς Ἰουδαίους{Ἰουδαῖος|noun-accusative-masculine-plural|Jews} οἳ περὶ αὐτὸν ἦσαν, ὡς χρὴ{χρή|verb-present-active-indicative-third-person-singular|it is necessary} θαῤῥεῖν,{θαρρέω|infinitive-present-active|to take courage} Γαΐου{Γάϊος|noun-genitive-masculine-singular|Gaius} λόγῳ μὲν αὐτοῖς ὠργισμένου,{ὀργίζω|participle-perfect-middle-passive-genitive-masculine-singular|angry} ἔργῳ δὲ ἤδη τοῦ Θεοῦ ἀντιπαρεξάγοντος.{ἀντιπαρεξάγω|participle-present-active-genitive-masculine-singular|marching out against}",
+   "english": "and he says to the Jews who were about him, that it is necessary to take courage, since in word Gaius is angry with them, but in deed God is already marching out against <span class=\"supplied\">him</span>.",
+   "reasoning": "Two genitives absolute, set against each other by λόγῳ μὲν and ἔργῳ δὲ.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.5.5, where it is Gaius who marches out against God: «ἔργῳ δὲ ἤδη τὸν θεὸν ἀντιπαρεξάγοντος»."
+    ],
+    [
+     "latin",
+     "Lang: 'Deum adversus ipsum jam adjutorem adesse'."
+    ],
+    [
+     "textual",
+     "The plate sets ἤδη with a second accent; the attested form is given. The closing quotation mark of the plate stands here."
+    ]
+   ]
+  },
+  {
+   "number": "025",
+   "patrologia_graeca": "145:780A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐν τούτοις μὲν ὁ Ἰώσηπος.{Ἰώσηπος|noun-nominative-masculine-singular|Josephus}",
+   "english": "In these words Josephus <span class=\"supplied\">speaks</span>.",
+   "reasoning": "The verb is understood.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.5.6: «Ταῦτα ὁ Ἰώσηπος»."
+    ]
+   ]
+  },
+  {
+   "number": "026",
+   "patrologia_graeca": "145:780A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ἀλλὰ καὶ αὐτὸς Φίλων{Φίλων|noun-nominative-masculine-singular|Philo} τὰ κατὰ μέρος{μέρος|noun-accusative-neuter-singular|part} γενόμενα διεξέρχεται{διεξέρχομαι|verb-present-middle-passive-indicative-third-person-singular|goes through} τῇ πρεσβείᾳ.{πρεσβεία|noun-dative-feminine-singular|embassy}",
+   "english": "But Philo himself also goes through, part by part, the things that happened in the embassy.",
+   "reasoning": "τῇ πρεσβείᾳ is taken with γενόμενα, of the embassy itself, as Lang takes it. It could also be the book of that name, in which Philo goes through these things, as in Eusebios.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.5.6: «αὐτὸς δὲ ὁ Φίλων ἐν ᾗ συνέγραψεν Πρεσβείᾳ». The book is the Embassy to Gaius."
+    ],
+    [
+     "latin",
+     "Lang: 'quæ in legatione illa acciderunt, commemorat'."
+    ]
+   ]
+  },
+  {
+   "number": "027",
+   "patrologia_graeca": "145:780B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὰ μὲν οὖν ἄλλα παρήσω·{παρίημι|verb-future-active-indicative-first-person-singular|I will pass over}",
+   "english": "The other things, then, I will pass over;",
+   "reasoning": "The speaker is the author, in the footsteps of Eusebios.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.5.6: «ὧν τὰ πλεῖστα παρείς»."
+    ]
+   ]
+  },
+  {
+   "number": "028",
+   "patrologia_graeca": "145:780B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐκεῖνα{ἐκεῖνος|pronoun-accusative-neuter-plural|those things} δὲ μόνα{μόνος|adjective-accusative-neuter-plural|alone} δώσω{δίδωμι|verb-future-active-indicative-first-person-singular|I will give} τῷ λόγῳ, δι᾽ ὧν ἐσεῖται{εἰμί|verb-future-middle-indicative-third-person-singular|will be} σαφῆ,{σαφής|adjective-nominative-neuter-plural|clear} ὅσα οὐ πάνυ{πάνυ|adverb|very} πόῤῥω{πόρρω|adverb|far off} Ἰουδαίοις ἐπισυνέβη,{ἐπισυμβαίνω|verb-aorist-active-indicative-third-person-singular|befell} ὧν εἰς Χριστὸν τετολμήκασιν{τολμάω|verb-perfect-active-indicative-third-person-plural|have dared} ἕνεκα.{ἕνεκα|preposition|on account of [with the genitive]}",
+   "english": "but those alone I will give to the account, through which it will be clear how many things befell the Jews not very long after, on account of what they have dared against Christ.",
+   "reasoning": "ὧν ... ἕνεκα stands for ἕνεκα τούτων ἃ. πόῤῥω is said of time.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.5.6: «τῶν κατὰ τοῦ Χριστοῦ τετολμημένων ἕνεκεν Ἰουδαίοις συμβεβηκότων»."
+    ]
+   ]
+  },
+  {
+   "number": "029",
+   "patrologia_graeca": "145:780B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἱστορεῖ{ἱστορέω|verb-present-active-indicative-third-person-singular|records} μὲν οὖν πρῶτον ἐπὶ Τιβερίου{Τιβέριος|noun-genitive-masculine-singular|Tiberius} Σεϊανόν{Σεϊανός|noun-accusative-masculine-singular|Sejanus} τινα πλεῖστα{πολύς|adjective-accusative-neuter-plural|very much [superlative]} καὶ μέγιστα{μέγας|adjective-accusative-neuter-plural|greatest [superlative]} παρὰ βασιλεῖ δυνάμενον,{δύναμαι|participle-present-middle-passive-accusative-masculine-singular|having power} σπουδήν{σπουδή|noun-accusative-feminine-singular|earnest effort} τινα πλείστην{πολύς|adjective-accusative-feminine-singular|very great [superlative]} εἰσάγοντα,{εἰσάγω|participle-present-active-accusative-masculine-singular|bringing in} ἄρδην{ἄρδην|adverb|utterly} ἅπαν{ἅπας|adjective-accusative-neuter-singular|whole} τὸ Ἰουδαίων ἔθνος ἐξαφανίζειν·{ἐξαφανίζω|infinitive-present-active|to make to vanish}",
+   "english": "He records, then, first, that under Tiberius a certain Sejanus, who had very much and the greatest power with the king, was bringing in a very great and earnest effort to make the whole nation of the Jews vanish utterly;",
+   "reasoning": "The participles εἰσάγοντα and, in 030, διαπεπραγμένον stand in reported speech after ἱστορεῖ. The king is the emperor.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.5.7: «ἄρδην τὸ πᾶν ἔθνος ἀπολέσθαι σπουδὴν εἰσαγηοχέναι». See Philo, Embassy to Gaius 159-161."
+    ],
+    [
+     "textual",
+     "The plate sets δυνάμενον and εἰσάγοντα each with a second mark; the attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "030",
+   "patrologia_graeca": "145:780B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τὸν ἐπὶ τῆς Ἰουδαίας{Ἰουδαία|noun-genitive-feminine-singular|Judaea} Πιλᾶτον,{Πιλᾶτος|noun-accusative-masculine-singular|Pilate} καθ᾽ ὃν τὰ τοῦ Σωτῆρος{σωτήρ|noun-genitive-masculine-singular|Saviour} ἡμῶν ἐτολμήθη,{τολμάω|verb-aorist-passive-indicative-third-person-singular|were dared} ἔτι τοῦ ἐν Ἱεροσολύμοις{Ἱεροσόλυμα|noun-dative-neuter-plural|Jerusalem} ἱεροῦ{ἱερόν|noun-genitive-neuter-singular|temple} καθεστῶτος,{καθίστημι|participle-perfect-active-genitive-neuter-singular|standing} ξένον{ξένος|adjective-accusative-neuter-singular|strange} τι καὶ ἄηθες{ἀήθης|adjective-accusative-neuter-singular|unwonted} παρὰ τὰ ἐκείνοις θέσμια{θέσμιος|adjective-accusative-neuter-plural|ordinances} διαπράξασθαι,{διαπράσσω|infinitive-aorist-middle|to accomplish} εἰς μέγα τε ταραχῆς{ταραχή|noun-genitive-feminine-singular|disturbance} αὐτοὺς ἐμβαλεῖν{ἐμβάλλω|infinitive-aorist-active|to cast into} διαπεπραγμένον.{διαπράσσω|participle-perfect-middle-passive-accusative-masculine-singular|having brought about}",
+   "english": "and that Pilate, who was over Judaea, in whose time the things done to our Saviour were dared, while the temple in Jerusalem was still standing, accomplished something strange and unwonted, contrary to their ordinances, having brought it about to cast them into a great disturbance.",
+   "reasoning": "τὰ τοῦ Σωτῆρος are the things that befell him. ἔτι ... καθεστῶτος is a genitive absolute. εἰς μέγα ταραχῆς is literally into a great measure of disturbance.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.5.7: «τὰ μέγιστα αὐτοὺς ἀναταράξαι». See Philo, Embassy to Gaius 299-305."
+    ]
+   ]
+  },
+  {
+   "number": "031",
+   "patrologia_graeca": "145:780B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Μετὰ δὲ τὸν Τιβέριον{Τιβέριος|noun-accusative-masculine-singular|Tiberius} ἱστορεῖ{ἱστορέω|verb-present-active-indicative-third-person-singular|records} Γάϊον{Γάϊος|noun-accusative-masculine-singular|Gaius} διαδεξάμενον{διαδέχομαι|participle-aorist-middle-accusative-masculine-singular|having succeeded to} τὴν ἀρχὴν,{ἀρχή|noun-accusative-feminine-singular|rule} πολλὰ{πολύς|adjective-accusative-neuter-plural|many} μὲν καὶ εἰς πολλοὺς καὶ ἄλλα ἐνυβρίσαι{ἐνυβρίζω|infinitive-aorist-active|to commit outrages} μυρία·{μυρίος|adjective-accusative-neuter-plural|numberless}",
+   "english": "And after Tiberius he records that Gaius, having succeeded to the rule, committed many outrages upon many, and numberless others;",
+   "reasoning": "The subject of ἱστορεῖ is Philo.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.6.1."
+    ]
+   ]
+  },
+  {
+   "number": "032",
+   "patrologia_graeca": "145:780B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐπέκεινα{ἐπέκεινα|preposition|beyond [with the genitive]} δὲ πάντων τὸ Ἰουδαίων ἔθνος τὰ μέγιστα{μέγας|adjective-accusative-neuter-plural|greatest [superlative]} καταβλάψαι.{καταβλάπτω|infinitive-aorist-active|to harm}",
+   "english": "but that beyond all he harmed the nation of the Jews most greatly.",
+   "reasoning": "Reported speech still, after ἱστορεῖ in 031. τὰ μέγιστα is adverbial.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.6.1: «πάντων δὲ μάλιστα τὸ πᾶν Ἰουδαίων ἔθνος οὐ σμικρὰ καταβλάψαι»."
+    ]
+   ]
+  },
+  {
+   "number": "033",
+   "patrologia_graeca": "145:780C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἃ διὰ τῶν αὐτοῦ φωνῶν πάντας{πᾶς|adjective-accusative-masculine-plural|all} εἰδέναι{οἶδα|infinitive-perfect-active|to know} κάλλιον{καλός|adjective-accusative-neuter-singular|better [comparative]} ἥγημαι·{ἡγέομαι|verb-perfect-middle-passive-indicative-first-person-singular|I hold, consider}",
+   "english": "Which things I hold it better for all to know through his own words;",
+   "reasoning": "The perfect of ἡγέομαι has the sense of the present. αὐτοῦ is Philo.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.6.1: «διὰ τῶν αὐτοῦ καταμαθεῖν φωνῶν»."
+    ],
+    [
+     "textual",
+     "The plate sets ἥγημαι with a smooth breathing; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "034",
+   "patrologia_graeca": "145:780C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "γράφει{γράφω|verb-present-active-indicative-third-person-singular|writes} γὰρ κατὰ λέξιν{λέξις|noun-accusative-feminine-singular|word} οὕτω·",
+   "english": "for he writes, word for word, in this way;",
+   "reasoning": "The words of Philo follow, 035-038.",
+   "notes": []
+  },
+  {
+   "number": "035",
+   "patrologia_graeca": "145:780C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τοσαύτη{τοσοῦτος|adjective-nominative-feminine-singular|so great} μὲν οὖν τις ἡ τοῦ Γαΐου{Γάϊος|noun-genitive-masculine-singular|Gaius} περὶ τὸ ἦθος{ἦθος|noun-accusative-neuter-singular|character} ἦν ἀνωμαλία{ἀνωμαλία|noun-nominative-feminine-singular|unevenness} πρὸς ἅπαντας,{ἅπας|adjective-accusative-masculine-plural|all} διαφερόντως{διαφερόντως|adverb|especially} δὲ περὶ τὸ Ἰουδαίων γένος,{γένος|noun-accusative-neuter-singular|race} ᾧ χαλεπῶς{χαλεπῶς|adverb|grievously} ἀπεχθανόμενος,{ἀπεχθάνομαι|participle-present-middle-passive-nominative-masculine-singular|being at enmity with [with the dative]} τὰς μὲν ἐν ταῖς ἄλλαις πόλεσι{πόλις|noun-dative-feminine-plural|cities} προσευχὰς{προσευχή|noun-accusative-feminine-plural|houses of prayer} ἀπὸ τῶν κατὰ Ἀλεξάνδρειαν{Ἀλεξάνδρεια|noun-accusative-feminine-singular|Alexandria} ἀρξάμενος{ἄρχω|participle-aorist-middle-nominative-masculine-singular|having begun} σφετερίζεται,{σφετερίζω|verb-present-middle-passive-indicative-third-person-singular|makes his own} καταπλήσας{καταπίμπλημι|participle-aorist-active-nominative-masculine-singular|having filled} εἰκόνων{εἰκών|noun-genitive-feminine-plural|images} καὶ ἀνδριάντων{ἀνδριάς|noun-genitive-masculine-plural|statues} τῆς ἰδίας{ἴδιος|adjective-genitive-feminine-singular|own} μορφῆς·{μορφή|noun-genitive-feminine-singular|form}",
+   "english": "So great, then, was the unevenness of Gaius in his character toward all, and especially about the race of the Jews; being grievously at enmity with which, he makes his own the houses of prayer in the other cities, having begun from those in Alexandria, having filled them with images and statues of his own form;",
+   "reasoning": "τὰς μὲν is answered by τὸν δ᾽ in 037.",
+   "notes": [
+    [
+     "source",
+     "Almost word for word from Eusebios, Ecclesiastical History 2.6.2, who quotes Philo, Embassy to Gaius 346."
+    ],
+    [
+     "lexical",
+     "προσευχή is a prayer, and so also the house where the Jews pray."
+    ]
+   ]
+  },
+  {
+   "number": "036",
+   "patrologia_graeca": "145:780C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ὁ γὰρ ἑτέρων{ἕτερος|adjective-genitive-masculine-plural|others} ἀνατιθέντων{ἀνατίθημι|participle-present-active-genitive-masculine-plural|dedicating} ἐφιεὶς,{ἐφίημι|participle-present-active-nominative-masculine-singular|permitting} αὐτὸς ἵδρυε{ἱδρύω|verb-imperfect-active-indicative-third-person-singular|was setting up} δυνάμει·{δύναμις|noun-dative-feminine-singular|power, effect}",
+   "english": "for he who, when others were dedicating <span class=\"supplied\">them</span>, permitted it, was himself in effect setting <span class=\"supplied\">them</span> up;",
+   "reasoning": "Taken so: to permit it was as good as to do it, and δυνάμει, in power, is in effect. Lang takes ἐφιεὶς as desiring, and δυνάμει as by force.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.6.2: «ὁ γὰρ ἑτέρων ἀνατιθέντων ἐφιείς, αὐτὸς ἱδρύετο δυνάμει»."
+    ],
+    [
+     "latin",
+     "Lang: 'ipse vi occupabat'."
+    ]
+   ]
+  },
+  {
+   "number": "037",
+   "patrologia_graeca": "145:780C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τὸν δ᾽ ἐν τῇ ἱερᾷ{ἱερός|adjective-dative-feminine-singular|holy} πόλει νεὼν,{νεώς|noun-accusative-masculine-singular|temple} ὃς λοιπὸν{λοιπός|adjective-accusative-neuter-singular|for the rest [as an adverb]} ἦν ἄψαυστος,{ἄψαυστος|adjective-nominative-masculine-singular|untouched} ἀσυλίας{ἀσυλία|noun-genitive-feminine-singular|inviolability} ἠξιωμένος{ἀξιόω|participle-perfect-middle-passive-nominative-masculine-singular|counted worthy of [with the genitive]} τῆς πάσης, μεθηρμόζετο{μεθαρμόζω|verb-imperfect-middle-passive-indicative-third-person-singular|was refitting} καὶ μετεσκημάτιζεν{μετασχηματίζω|verb-imperfect-active-indicative-third-person-singular|was refashioning [for μετεσχημάτιζεν]} εἰς οἰκεῖνν{οἰκεῖος|adjective-accusative-neuter-singular|own [for οἰκεῖον]} ἱερόν·{ἱερόν|noun-accusative-neuter-singular|temple}",
+   "english": "and the temple in the holy city, which for the rest was untouched, being counted worthy of all inviolability, he was refitting and refashioning into a temple of his own;",
+   "reasoning": "The imperfects are of what he was attempting.",
+   "notes": [
+    [
+     "source",
+     "Almost word for word from Eusebios, Ecclesiastical History 2.6.2, where λοιπὸς stands, the one left untouched."
+    ],
+    [
+     "historical",
+     "Gaius ordered his statue to be set up in the temple, and died before it was done."
+    ],
+    [
+     "textual",
+     "The plate prints μετεσκημάτιζεν and οἰκεῖνν, misprints for μετεσχημάτιζεν and οἰκεῖον, the forms of the other printing. The fourth vowel of μεθηρμόζετο is blotted, and ἱερόν has a smooth breathing; the attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "038",
+   "patrologia_graeca": "145:780C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἵνα Διὸς{Ζεύς|noun-genitive-masculine-singular|Zeus} ἐπιφανοῦς,{ἐπιφανής|adjective-genitive-masculine-singular|illustrious, manifest} νέου{νέος|adjective-genitive-masculine-singular|new} θεοῦ, χρηματίζῃ{χρηματίζω|verb-present-active-subjunctive-third-person-singular|might be called} Γαΐου.{Γάϊος|noun-genitive-masculine-singular|Gaius}",
+   "english": "so that it might be called <span class=\"supplied\">the temple</span> of Zeus the Illustrious, a new god, Gaius.",
+   "reasoning": "The genitives are of the owner of the temple, and all are said of Gaius.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.6.2: «ἵνα Διὸς Ἐπιφανοῦς Νέου χρηματίζῃ Γαΐου», of Gaius, the new Zeus Epiphanes; the word god is not there."
+    ],
+    [
+     "lexical",
+     "ἐπιφανής is also manifest, and is a title of a god who shows himself."
+    ],
+    [
+     "latin",
+     "Lang: 'Jovis id illustris, novi Dei, Caii, nominari jubens'."
+    ]
+   ]
+  }
+ ]
+}

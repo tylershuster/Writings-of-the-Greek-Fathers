@@ -1559,3 +1559,16 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Probable: 012, whose decision; 013, whether providence put this into the mind of Tiberius or took it into its own.
 - δόγμα is 'decree' in 009 and 'doctrine' in 005 and 010, as in earlier chapters. βουλή is 'council' of the senate (003, 006) and σύγκλητος 'senate'; βασιλεύς stays 'king' though the emperor is meant (009). φοιτητής is 'pupil' (018), apart from μαθητής 'disciple'. παραδοξοποιία is 'working of marvels' (018), as παραδοξοποιός is 'marvel-working' at 2.07.001. κοινόω is 'share' (003) and ἀνακοινόω 'communicate' (010).
 - Names: Tertullian is added. The identification of Τιβέριος is extended.
+
+## 2026-12-29 — n393–n394 (Book 2, chapter 9, sentences 000–038)
+
+- Chapter 9 opens at 777A on n393, below the end of chapter 8, and ends at 780C on n394, above the last lines of Lang's Latin. The Greek columns are 777 and 780. Margin letters on n393: B beside «Δύο δὲ πρὸς τοῖς εἴκοσι», C beside «καταβέβληται, δῆλος», D beside «Ἰουδαίων τε οἳ ἐνοικοῦσι»; on n394, A at the first line, B between «Φίλων τὰ κατὰ μέρος» and «πρεσβείᾳ. Τὰ μὲν οὖν», taken with the second, C beside «καταβλάψαι. Ἃ διὰ».
+- There is no page draft of these plates. The Greek was read on enlarged images of the plates and compared word by word with the Open Greek and Latin OCR of both pages, and at the doubtful places with the Princeton copy (njp.32101077773149, pages 498–499) and, for n393, the Cornell copy (coo.31924054870500, page 396). The Cornell page for n394 is missing from the repository.
+- Misprints of the plate kept in the text, with a note: χρόνσυς for χρόνους (006), Ἀλεξανδρείος for Ἀλεξανδρείας (007), ἱστορῶν for ἱστοριῶν (015), μετεσκημάτιζεν for μετεσχημάτιζεν and οἰκεῖνν for οἰκεῖον (037).
+- The attested form is given where a mark or letter is worn or wrongly set: Φιλίππου (003), τά and ἱδρυμένων (019), Γάϊος (021), ἤδη (024), δυνάμενον and εἰσάγοντα (029), ἥγημαι (033), μεθηρμόζετο and ἱερόν (037).
+- αὐτοὺς (019) is in both printings and is kept, 'receive them', though Eusebios has αὐτὸν.
+- Sources: the whole follows Eusebios, Ecclesiastical History 2.4.1–2.6.2, compared in the Perseus edition. 016–024 are Josephus, Jewish Antiquities 18.257–260, and 035–038 Philo, Embassy to Gaius 346, both as Eusebios quotes them, with small changes. The places of Josephus and Philo are cited from the margin of that edition and from the numbering in common use; their own texts were not compared.
+- Where the author departs from Eusebios, a note says so: Gaius called the son of Tiberius (001), God marching out against Gaius where Eusebios has Gaius marching out against God (024), 'a new god' added in the title of the temple (038).
+- Probable: 026, whether τῇ πρεσβείᾳ is the embassy or the book of that name; 036, whether δυνάμει is in effect or by force.
+- 'King' stays for βασιλεύς where the emperor is meant (029). στάσις is 'strife' (016), as at 1.06.023. προσευχή is 'house of prayer' (035). ἐπιφανής is 'Illustrious' in the title of Zeus (038). θέσμιος is 'ordinance' (030), as θεσμός is at 2.08.020.
+- Names: Gaius, Agrippa, Plato, Pythagoras, Alexandrian, Apion and Sejanus are added. Πλάτων has a second row, 'Plato' for the philosopher, beside 'Platon' of Sakkoudion. Identifications extended: Τιβέριος, Ἡρώδης, Λυσανίας, Ἀλέξανδρος.

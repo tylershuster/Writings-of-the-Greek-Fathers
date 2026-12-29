@@ -1,6 +1,6 @@
 greek	english	exception	identification	first_occurrence
 Χριστός	Christ	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-000
-Ἡρώδης	Herod	biblical	Herod the Great; Herod Antipas, tetrarch of Galilee, at chapters 18, 19, 20 and 30	xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-000
+Ἡρώδης	Herod	biblical	Herod the Great; Herod Antipas, tetrarch of Galilee, at chapters 18, 19, 20 and 30, and book 2 chapter 9	xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-000
 Ἰησοῦς	Jesus	biblical	Jesus the son of Nave (chapter 4); Jesus the son of Josedech and four later high priests (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-001
 Ναζαρέτ	Nazareth	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-001
 Βηθλεέμ	Bethlehem	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-003
@@ -29,7 +29,7 @@ greek	english	exception	identification	first_occurrence
 Βάρδας	Bardas		Caesar under Michael III	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
 Βασίλειος ὁ Μακεδών	Basil the Macedonian	english-usage	Basil I, emperor 867-886	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
 Λέων ὁ Σοφός	Leo the Wise	english-usage	Leo VI, emperor 886-912	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
-Ἀλέξανδρος	Alexander	english-usage	son of Leo VI; Alexander Janneas (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
+Ἀλέξανδρος	Alexander	english-usage	son of Leo VI; Alexander Janneas (book 2 chapter 4); Alexander the Alabarch, brother of Philo (book 2 chapter 9)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
 Φώτιος	Photios		Patriarch of Constantinople	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
 Ἰγνάτιος	Ignatios		Patriarch of Constantinople	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
 Εὐθύμιος	Euthymios		Patriarch of Constantinople	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
@@ -127,7 +127,7 @@ greek	english	exception	identification	first_occurrence
 Αἴλουρος	Ailouros		epithet of Timothy of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Ἰουστινιανός	Justinian	english-usage	Justinian I at sentence 074; Justinian II at 077	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-074
 Βελλισάριος	Belisarios		Belisarios, general; printed Βελλισάριον	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-074
-Τιβέριος	Tiberius	english-usage	Tiberius II, emperor (chapter 1); Tiberius, emperor 14-37 (chapters 16, 17, 18 and 40; book 2 chapter 8)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
+Τιβέριος	Tiberius	english-usage	Tiberius II, emperor (chapter 1); Tiberius, emperor 14-37 (chapters 16, 17, 18 and 40; book 2 chapters 8 and 9)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
 Μαυρίκιος	Maurice	english-usage	Maurice, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
 Ὁρμίσδας	Hormisdas		Hormizd IV, Persian king	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
 Χοσρόης	Chosroes		Chosroes II, Persian king	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-075
@@ -254,7 +254,7 @@ greek	english	exception	identification	first_occurrence
 Ἰταλία	Italy		the country to which Augustus went in S083	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-083
 Ἀσία	Asia		the region to which Antony went in S083; μικρὰ Ἀσία, Asia Minor (chapter 17)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-083
 Μαριάμμη	Mariamne		Mariamne I, daughter of Aristobulus and wife of Herod the Great; S083	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-083
-Λυσανίας	Lysanias		Lysanias, who held his father's principality in S086; Lysanias, tetrarch of Abilene (chapter 18; Luke 3:1)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-086
+Λυσανίας	Lysanias		Lysanias, who held his father's principality in S086; Lysanias, tetrarch of Abilene (chapter 18 and book 2 chapter 9; Luke 3:1)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-086
 Πάκορος	Pacorus		Pacorus, the Parthian prince persuaded in S086	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-086
 Φαρνάβαζος	Pharnazes		Pharnazes, the Parthian commander persuaded in S086	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-086
 Μινναῖος	Minnaius		Minnaius, father of Philippion; S085 τῷ Μινναίου	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-085
@@ -484,3 +484,10 @@ greek	english	exception	identification	first_occurrence
 Θαδδαῖος	Thaddaeus	biblical	one of the seventy, sent to Edessa; the name is that of the apostle at Matthew 10:3	xanthopoulos-ecclesiastical-history-book-02-chapter-07-sentence-000
 Αὖδος	Audos		called the son of Abgar; Ἄβδος son of Abdos in Eusebios	xanthopoulos-ecclesiastical-history-book-02-chapter-07-sentence-019
 Τερτυλλιανός	Tertullian	english-usage	the Latin writer of Carthage, author of the Apology	xanthopoulos-ecclesiastical-history-book-02-chapter-08-sentence-000
+Γάϊος	Gaius	english-usage	Gaius, called Caligula, emperor 37-41	xanthopoulos-ecclesiastical-history-book-02-chapter-09-sentence-000
+Ἀγρίππας	Agrippa	english-usage	Herod Agrippa the first, king of Judaea; the Herod of Acts 12	xanthopoulos-ecclesiastical-history-book-02-chapter-09-sentence-002
+Πλάτων	Plato	english-usage	the philosopher; the Greek form is shared with Platon of Sakkoudion (chapter 1)	xanthopoulos-ecclesiastical-history-book-02-chapter-09-sentence-010
+Πυθαγόρας	Pythagoras		the philosopher	xanthopoulos-ecclesiastical-history-book-02-chapter-09-sentence-010
+Ἀλεξανδρεύς	Alexandrian	english-usage	a man of Alexandria in Egypt	xanthopoulos-ecclesiastical-history-book-02-chapter-09-sentence-017
+Ἀπίων	Apion		the ambassador of the Greeks of Alexandria to Gaius	xanthopoulos-ecclesiastical-history-book-02-chapter-09-sentence-017
+Σεϊανός	Sejanus	english-usage	the minister of Tiberius	xanthopoulos-ecclesiastical-history-book-02-chapter-09-sentence-029
