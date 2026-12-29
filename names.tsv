@@ -1,7 +1,7 @@
 greek	english	exception	identification	first_occurrence
 Χριστός	Christ	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-000
 Ἡρώδης	Herod	biblical	Herod the Great; Herod Antipas, tetrarch of Galilee, at chapters 18, 19, 20 and 30	xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-000
-Ἰησοῦς	Jesus	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-001
+Ἰησοῦς	Jesus	biblical	Jesus the son of Nave (chapter 4); Jesus the son of Josedech and four later high priests (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-001
 Ναζαρέτ	Nazareth	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-001
 Βηθλεέμ	Bethlehem	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-003
 Βαλαάμ	Balaam	biblical	the seer of Numbers 22-24	xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-010
@@ -23,18 +23,18 @@ greek	english	exception	identification	first_occurrence
 Ταράσιος	Tarasios		Patriarch of Constantinople	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-080
 Μιχαήλ	Michael	english-usage	Michael I Rangabe (080); Michael III (082-083)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-080
 Μεθόδιος	Methodios		Patriarch of Constantinople	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-081
-Θεόφιλος	Theophilos		emperor 829-842	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-081
+Θεόφιλος	Theophilos		emperor 829-842; the high priest, son of Ananus (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-081
 Θεοδώρα	Theodora		mother of Michael III	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-082
 Νικόλαος	Nicholas	english-usage	Nicholas I, pope	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
 Βάρδας	Bardas		Caesar under Michael III	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-083
 Βασίλειος ὁ Μακεδών	Basil the Macedonian	english-usage	Basil I, emperor 867-886	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
 Λέων ὁ Σοφός	Leo the Wise	english-usage	Leo VI, emperor 886-912	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
-Ἀλέξανδρος	Alexander	english-usage	son of Leo VI	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
+Ἀλέξανδρος	Alexander	english-usage	son of Leo VI; Alexander Janneas (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
 Φώτιος	Photios		Patriarch of Constantinople	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
 Ἰγνάτιος	Ignatios		Patriarch of Constantinople	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
 Εὐθύμιος	Euthymios		Patriarch of Constantinople	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-084
 Μωσῆς	Moses	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-02-sentence-015
-Ἀβραάμ	Abraham	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-02-sentence-016
+Ἀβραάμ	Abraham	biblical	written Abraham also for Amram, the son of Kohath (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-02-sentence-016
 Δανιήλ	Daniel	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-03-sentence-021
 Ῥωμαῖος	Roman	english-usage		xanthopoulos-ecclesiastical-history-book-01-chapter-03-sentence-019
 Ἡσαΐος	Isaiah	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-04-sentence-022
@@ -199,21 +199,21 @@ greek	english	exception	identification	first_occurrence
 Ἀντίοχος	Antiochus		the name of kings of Syria; the city of Antiochus is Antioch in Syria (chapter 17)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
 Ἐπιφανής	Epiphanes		epithet of Antiochus IV	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
 Συρία	Syria		the country and kingdom	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
-Ὀνίας	Onias		the high priest	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
+Ὀνίας	Onias		the high priest; six high priests of the name, and Onias who built the temple in Egypt (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
 Τωβίας	Tobias		the name of the father of the expelled sons	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-023
 Ἡλιουπολίτης	Helioupolis		the district name, dative of the region	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-025
 Βακχίδης	Bacchides		the governor who served the impiety	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-027
-Ματθίας	Matthias		the father of Judas the Maccabee; Matthias chosen an apostle in place of Judas Iscariot (book 2 chapter 1)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-028
+Ματθίας	Matthias		the father of Judas the Maccabee; Matthias chosen an apostle in place of Judas Iscariot (book 2 chapter 1); three later high priests (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-028
 Ἀσσαμωναῖος	Hasmonaean		of the family of Mattathias	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-028
 Μωδεεὶμ	Modein		the village of Matthias	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-028
 Ῥώμη	Rome		the city	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-029
-Ἰωνάθης	Jonathan		the brother and successor of Judas	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
+Ἰωνάθης	Jonathan		the brother and successor of Judas; Jonathan the son of Ananus, high priest (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
 Τρύφων	Tryphon		the governor and usurper	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
-Σίμων	Simon		the son of Mattathias, called Thasi; Simon Peter the apostle (chapters 34 and 35); Simon the Canaanite, the apostle (chapter 21); Simon the high priest, son of Camethus (chapter 29); Simon the leper of Bethany (chapter 27); Simon the son of Joseph (book 2 chapter 3)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
+Σίμων	Simon		the son of Mattathias, called Thasi; Simon Peter the apostle (chapters 34 and 35); Simon the Canaanite, the apostle (chapter 21); Simon the high priest, son of Camethus (chapter 29); Simon the leper of Bethany (chapter 27); Simon the son of Joseph (book 2 chapter 3); three earlier high priests, and Simon the son of Boethos (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
 Κενδεβαῖος	Cendebeus		the general of the king	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
-Ὑρκανός	Hyrcanus		the name of John Hyrcanus; the plate prints Ὑρκαν- with kappa, the older spelling Ὑρχαν- also occurs	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-036
-Ἀριστόβουλος	Aristobulus		Aristobulus; the elder son, the first to put on the diadem	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-040
-Ἀντίγονος	Antigonus		Antigonus; a son, brother of Aristobulus	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-040
+Ὑρκανός	Hyrcanus		the name of John Hyrcanus; the plate prints Ὑρκαν- with kappa, the older spelling Ὑρχαν- also occurs; Hyrcanus the son of Janneas (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-036
+Ἀριστόβουλος	Aristobulus		Aristobulus; the elder son, the first to put on the diadem; Aristobulus the brother of Mariamme, high priest (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-040
+Ἀντίγονος	Antigonus		Antigonus; a son, brother of Aristobulus; Antigonus the last of the Hasmonaean high priests (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-040
 Λάθουρος	Lathurus		Lathurus; the epiclete (surname) of Ptolemy, son of Cleopatra	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-047
 Σαλίνη	Salina		Salina, wife of Alexander Jannaeus, also called Alexandra; the plate prints the dative Σαλίνῃ	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-048
 Ἀλέξανδρα	Alexandra		Alexandra (= Salome Alexandra), queen; the feminine form beside Ἀλέξανδρος, wife of Alexander Jannaeus	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-048
@@ -237,7 +237,7 @@ greek	english	exception	identification	first_occurrence
 Ἀραβία	Arabia		Arabia; the region from which Antipater took his wife	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-071
 Κύπρις	Cypros		Cypros; the wife of Antipater and mother of Herod; the plate prints the accusative Κύπριν in S071	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-071
 Φασάηλος	Phasael		Phasael; the brother of Herod the Great; the plate prints the acute on the alpha	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-071
-Ἰώσηπος	Joseph		Joseph; the brother of Herod the Great; also the first name of the high priest Caiaphas (chapter 29)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-071
+Ἰώσηπος	Joseph		Joseph; the brother of Herod the Great; also the first name of the high priest Caiaphas (chapter 29); the high priest Joseph, and Joseph the son of Kame (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-071
 Φερώρας	Pheroras		Pheroras; the brother of Herod the Great	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-071
 Ἀντώνιος	Antony	english-usage	Mark Antony; the genitive Ἀντωνίου in S074	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-074
 Ἰόνιος	Ionian		the Ionian (sea); the plate prints the masculine accusative τὸν Ἰόνιον in S074	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-074
@@ -245,7 +245,7 @@ greek	english	exception	identification	first_occurrence
 Φιλιππίων	Philippion		uncertain; as printed in S076 in the periphrasis Φιλιππίων ὁ Πτολεμαίου	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-076
 Μιθριδάτης	Mithridates		Mithridates; the king fought by Caesar in S078	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-078
 Γαλιλαία	Galilee	biblical	the region; the province over which Antipater appointed Herod	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-080
-Ἐζεκίας	Hezekiah		the arch-robber killed by Herod in S081	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-081
+Ἐζεκίας	Hezekiah		the arch-robber killed by Herod in S081; Hezekiah the king of Judah (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-081
 Ἰούλιος	Julius		the gens name of Caesar; S082 Ἰουλίου Καίσαρος	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-082
 Βροῦτος	Brutus		Decimus Brutus or Marcus Junius Brutus; one of the killers of Caesar in S082	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-082
 Ἀπάμεια	Apamea		the city in Syria; the forces around Apamea in S082	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-082
@@ -272,7 +272,7 @@ greek	english	exception	identification	first_occurrence
 Ναθαναήλ	Nathanael	biblical	the disciple of Cana (John 21:2)	xanthopoulos-ecclesiastical-history-book-01-chapter-35-sentence-000
 Τιβεριάς	Tiberias	biblical	the city on the lake of Galilee; the sea of Tiberias (chapter 35)	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-027
 Ζεβεδαῖος	Zebedee	biblical	the father of James and John	xanthopoulos-ecclesiastical-history-book-01-chapter-21-sentence-017
-Ἰωακείμ	Joachim	biblical	the father of Mary, husband of Anna	xanthopoulos-ecclesiastical-history-book-01-chapter-07-sentence-000
+Ἰωακείμ	Joachim	biblical	the father of Mary, husband of Anna; written Joiakim for the high priest, the son of Jesus (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-07-sentence-000
 Ἄννα	Anna	biblical	the mother of Mary, wife of Joachim	xanthopoulos-ecclesiastical-history-book-01-chapter-07-sentence-000
 Ἐλισάβετ	Elizabeth	biblical	the mother of John the Baptist	xanthopoulos-ecclesiastical-history-book-01-chapter-08-sentence-000
 Γαβριήλ	Gabriel	biblical	the archangel	xanthopoulos-ecclesiastical-history-book-01-chapter-08-sentence-001
@@ -339,10 +339,10 @@ greek	english	exception	identification	first_occurrence
 Πρόκλη	Procla		the wife of Pilate, unnamed in the Gospel	xanthopoulos-ecclesiastical-history-book-01-chapter-30-sentence-022
 Οὐαλέριος	Valerius		Valerius Gratus, governor of Judea under Tiberius before Pilate	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-006
 Γρᾶτος	Gratus		Valerius Gratus, governor of Judea under Tiberius before Pilate	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-006
-Ἄνανος	Ananus		high priest, the Annas of the Gospels, in the form of the name Josephus uses	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-006
+Ἄνανος	Ananus		high priest, the Annas of the Gospels, in the form of the name Josephus uses; his son of the same name, who slew James (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-006
 Ἰσμάηλος	Ishmael		high priest, son of Phabi	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-006
-Φαβί	Phabi		father of the high priest Ishmael; indeclinable	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-006
-Ἐλεάζαρος	Eleazar		high priest, son of Ananus	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-008
+Φαβί	Phabi		father of the high priest Ishmael; indeclinable; also father of the high priest Jesus (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-006
+Ἐλεάζαρος	Eleazar		high priest, son of Ananus; the high priest under whom Herod died (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-008
 Κάμεθος	Camethus		father of the high priest Simon	xanthopoulos-ecclesiastical-history-book-01-chapter-29-sentence-009
 Σιών	Zion	biblical	the hill of Jerusalem, where John the Evangelist is said to have had his house	xanthopoulos-ecclesiastical-history-book-01-chapter-27-sentence-005
 Γεθσημανή	Gethsemane	biblical	the place of the prayer before the Passion	xanthopoulos-ecclesiastical-history-book-01-chapter-28-sentence-013
@@ -396,7 +396,7 @@ greek	english	exception	identification	first_occurrence
 Ἰωήλ	Joel	biblical	the prophet	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-008
 Ἀνανίας	Ananias	biblical	the husband of Sapphira; Acts 5:1	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-016
 Σάπφειρα	Sapphira	biblical	the wife of Ananias; Acts 5:1	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-016
-Γαμαλιήλ	Gamaliel	biblical	the Pharisee, of the council; Acts 5:34	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-028
+Γαμαλιήλ	Gamaliel	biblical	the Pharisee, of the council; Acts 5:34; the father of the high priest Jesus (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-028
 Θευδᾶς	Theudas	biblical	the leader of a rising; Acts 5:36	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-031
 Ἑλληνιστής	Grecian	biblical	a Greek-speaking Jew; Acts 6:1. Kept apart from Ἕλλην, Greek	xanthopoulos-ecclesiastical-history-book-02-chapter-02-sentence-034
 Εὐώδιος	Evodios		Evodios, first bishop of Antioch	xanthopoulos-ecclesiastical-history-book-02-chapter-03-sentence-000
@@ -404,7 +404,60 @@ greek	english	exception	identification	first_occurrence
 Πόρτος	Portus		the harbour town of Rome	xanthopoulos-ecclesiastical-history-book-02-chapter-03-sentence-052
 Ἀγγαῖος	Haggai	biblical	the brother of Zacharias and father of Salome, according to Hippolytos; not the prophet	xanthopoulos-ecclesiastical-history-book-02-chapter-03-sentence-053
 Βαραχίας	Barachias	biblical	the father of Zacharias; Matthew 23:35	xanthopoulos-ecclesiastical-history-book-02-chapter-03-sentence-053
-Ἐσθήρ	Esther	biblical	a daughter of Joseph, according to Hippolytos	xanthopoulos-ecclesiastical-history-book-02-chapter-03-sentence-054
+Ἐσθήρ	Esther	biblical	a daughter of Joseph, according to Hippolytos; Esther the queen (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-02-chapter-03-sentence-054
 Θάμαρ	Thamar	biblical	a daughter of Joseph, according to Hippolytos; the form of Matthew 1:3	xanthopoulos-ecclesiastical-history-book-02-chapter-03-sentence-054
 Κασώπαρ	Kasopar		a Persian king, not identified	xanthopoulos-ecclesiastical-history-book-02-chapter-03-sentence-060
 Σόβη	Sobe		the mother of Elizabeth, according to Hippolytos	xanthopoulos-ecclesiastical-history-book-02-chapter-03-sentence-061
+Λευΐ	Levi	biblical	the son of Jacob	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-002
+Καάθ	Kohath	biblical	the son of Levi	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-003
+Ἐλεάζαρ	Eleazar	biblical	the son of Aaron; the high priest under Ptolemy II at 036	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-008
+Φινεές	Phinehas	biblical	the son of Eleazar	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-009
+Ἐλιέζερ	Eliezer	biblical	high priest; Abishua in 1 Chronicles 6:4	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-010
+Βοχί	Bukki	biblical	high priest; 1 Chronicles 6:5	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-011
+Ὀζεί	Uzzi	biblical	high priest; 1 Chronicles 6:5	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-012
+Ἠλεί	Eli	biblical	the priest of 1 Samuel; kept apart from Ἡλεί, Heli	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-013
+Ἀχιτώβ	Ahitub	biblical	high priest; 1 Samuel 14:3	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-014
+Ἀβιμέλεχ	Ahimelech	biblical	the priest whom Saul slew; the Septuagint form of the name	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-016
+Ἀβιάθαρ	Abiathar	biblical	the son of Ahimelech	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-017
+Σαδώκ	Zadok	biblical	high priest under Solomon	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-018
+Ἀχιμάας	Ahimaaz	biblical	the son of Zadok	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-019
+Ἀζαρίας	Azariah	biblical	high priest; 1 Chronicles 6:9	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-020
+Ἰωράμ	Joram		high priest, not in Scripture	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-020
+Ἰωδᾶς	Jehoiada	biblical	the high priest who slew Athaliah	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-021
+Γοδολία	Athaliah	biblical	the queen of Judah; Γοθολία in the Septuagint	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-022
+Ἀξιωράμ	Axioram		high priest	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-023
+Φαδαῖος	Phadaios		high priest	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-024
+Σουδαῖος	Soudaios		high priest	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-025
+Ἰκοῦλος	Ikoulos		high priest	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-026
+Ἰωάθαμος	Joathamos		high priest	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-027
+Οὐρίας	Urijah	biblical	high priest under Ahaz; 2 Kings 16:10	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-028
+Ἄχαζ	Ahaz	biblical	the king of Judah	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-028
+Νηρί	Neri		high priest	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-029
+Ἰωᾶς	Joash	biblical	a high priest, not the king of the name	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-029
+Σελμά	Selma		high priest; compare Shallum in 1 Chronicles 6:13	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-029
+Χελκίας	Hilkiah	biblical	high priest under Josiah	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-029
+Ἰωσίας	Josiah	biblical	the king of Judah	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-029
+Σαρέας	Seraiah	biblical	high priest; 1 Chronicles 6:14	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-030
+Ἰωσεδέκ	Josedech	biblical	high priest; the form of Haggai 1:1	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-030
+Ζοροβάβελ	Zerubbabel	biblical	the leader of the return	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-031
+Ἐλιασήφ	Eliashib	biblical	high priest; Nehemiah 12:10	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-033
+Ἰωάχας	Joachas		high priest; Joiada in Nehemiah 12:10	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-034
+Μαρδοχαῖος	Mordecai	biblical	the kinsman of Esther	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-034
+Ἰωάννας	Joannas		high priest	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-035
+Ἰαδαῖος	Jaddua	biblical	high priest; Nehemiah 12:11	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-035
+Γαριζίν	Gerizim	biblical	the mountain of the Samaritan temple	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-035
+Ἑλλάς	Greek	english-usage	as an adjective, of the tongue	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-036
+Μανάσσης	Manasses		high priest	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-037
+Ἄλκιμος	Alkimos		high priest under Antiochus Eupator	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-040
+Μακκαβαῖος	Maccabee	english-usage	the byname of Judas	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-042
+Ἰωνάθαν	Jonathan		the brother of Judas the Maccabee; written Ἰωνάθης in book 1 chapter 6	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-043
+Ἰαννέας	Janneas		Alexander Jannaeus	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-047
+Ἀνάηλος	Anaelos		high priest under Herod; Ananel in Josephus	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-050
+Ἰώζαρος	Jozaros		high priest; Joazar in Josephus	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-056
+Σεέ	See		the father of the high priest Jesus	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-058
+Βοηθός	Boethos		the father of the high priest Simon; the plate prints Βοητοῦ	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-062
+Ἡλιναῖος	Elinaios		high priest	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-063
+Καμή	Kame		the father of the high priest Joseph	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-064
+Κλαύδιος	Claudius	english-usage	the emperor	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-068
+Φιναῖος	Phinaios		the last high priest	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-069
+Τίτος	Titus	english-usage	the son of Vespasian, who took Jerusalem	xanthopoulos-ecclesiastical-history-book-02-chapter-04-sentence-069

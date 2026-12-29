@@ -1,0 +1,1118 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 2,
+ "chapter": 4,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 2.4",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 2, Chapter 4",
+ "description": "Patrologia Graeca 145, columns 761A-764C. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n385-n386). This chapter is complete: it holds the chapter heading and all seventy-two sentences, 000-071. The chapter runs to roughly 633 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:761A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ τῶν παρ᾽ Ἑβραίοις{Ἑβραῖος|noun-dative-masculine-plural|Hebrews} ἀρχιερέων,{ἀρχιερεύς|noun-genitive-masculine-plural|high priests} ὅσοι{ὅσος|pronoun-nominative-masculine-plural|as many as} ἀπὸ Ἀαρὼν{Ἀαρών|noun-genitive-masculine-singular|Aaron} μέχρι{μέχρι|preposition|until [with the genitive]} Ἰακώβου{Ἰάκωβος|noun-genitive-masculine-singular|James} τοῦ πρώτου{πρῶτος|adjective-genitive-masculine-singular|first} Ἱεροσολύμων{Ἱεροσόλυμα|noun-genitive-neuter-plural|Jerusalem} ἐπισκόπου,{ἐπίσκοπος|noun-genitive-masculine-singular|bishop} καὶ αὐτῆς ἁλώσεως{ἅλωσις|noun-genitive-feminine-singular|capture} Ἱερουσαλὴμ{Ἱερουσαλήμ|noun-genitive-feminine-singular|Jerusalem} διεγένοντο.{διαγίγνομαι|verb-aorist-middle-indicative-third-person-plural|continued, went on in succession}",
+   "english": "On the high priests among the Hebrews, as many as continued from Aaron until James, the first bishop of Jerusalem, and the capture itself of Jerusalem.",
+   "reasoning": "The chapter heading. μέχρι governs both Ἰακώβου and ἁλώσεως.",
+   "notes": []
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:761A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐγὼ δὲ καὶ ὅσοι{ὅσος|pronoun-nominative-masculine-plural|as many as} ἀρχιερεῖς ἀρξάμενοι{ἄρχω|participle-aorist-middle-nominative-masculine-plural|having begun} ἀπὸ Ἀαρὼν{Ἀαρών|noun-genitive-masculine-singular|Aaron} ἐς Ἰάκωβον{Ἰάκωβος|noun-accusative-masculine-singular|James} δὴ τοῦτον τὸν ἀδελφὸν τοῦ Κυρίου, καὶ ἄχρις{ἄχρι|preposition|until [with the genitive; ἄχρις οὗ, until the time when]} οὗ ἡ πόλις ἑάλω,{ἁλίσκομαι|verb-aorist-active-indicative-third-person-singular|was taken} τῇ συγγραφῇ{συγγραφή|noun-dative-feminine-singular|writing, history} παραθήσομαι.{παρατίθημι|verb-future-middle-indicative-first-person-singular|I will set beside}",
+   "english": "And I will set beside <span class=\"supplied\">these things</span> in the writing also all the high priests who <span class=\"supplied\">were</span>, beginning from Aaron, down to this same James the brother of the Lord, and until the city was taken.",
+   "reasoning": "ὅσοι ἀρχιερεῖς is a clause without its verb. Ἐγὼ δὲ sets the author against Hippolytos, with whom chapter 3 ends.",
+   "notes": [
+    [
+     "textual",
+     "The plate sets ἑάλω with a second accent; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:761B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τοῦ Ἰακὼβ{Ἰακώβ|noun-genitive-masculine-singular|Jacob} τρίτος{τρίτος|adjective-nominative-masculine-singular|third} παῖς{παῖς|noun-nominative-masculine-singular|son} γέγονεν ὁ Λευΐ·{Λευΐ|noun-nominative-masculine-singular|Levi}",
+   "english": "The third son of Jacob was Levi;",
+   "reasoning": "Τοῦ Ἰακὼβ depends on παῖς.",
+   "notes": [
+    [
+     "scripture",
+     "Genesis 29:34."
+    ],
+    [
+     "textual",
+     "The ο of Τοῦ is broken on the plate."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:761B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τοῦ Λευῒ{Λευΐ|noun-genitive-masculine-singular|Levi} Καάθ·{Καάθ|noun-nominative-masculine-singular|Kohath}",
+   "english": "of Levi, Kohath;",
+   "reasoning": "Son and was are carried over from 002.",
+   "notes": [
+    [
+     "scripture",
+     "Exodus 6:16."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:761B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τοῦ δὲ Καὰθ{Καάθ|noun-genitive-masculine-singular|Kohath} Ἀβραὰμ{Ἀβραάμ|noun-nominative-masculine-singular|Abraham [here for Amram]} ἕτερος,{ἕτερος|adjective-nominative-masculine-singular|other} ἐξ οὗπερ{ὅσπερ|pronoun-genitive-masculine-singular|whom} γίνεται Μωσῆς{Μωσῆς|noun-nominative-masculine-singular|Moses} τε καὶ Ἀαρών.{Ἀαρών|noun-nominative-masculine-singular|Aaron}",
+   "english": "and of Kohath, another Abraham, from whom come both Moses and Aaron.",
+   "reasoning": "The verb is singular with the nearer of its two subjects.",
+   "notes": [
+    [
+     "scripture",
+     "Exodus 6:18-20."
+    ],
+    [
+     "textual",
+     "The son of Kohath is Amram in Exodus 6:18 (Septuagint Ἀμβράμ), as Migne's footnote says; ἕτερος, another, shows that the author himself read Abraham."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:761B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ ὁ μὲν Μωϋσῆς{Μωυσῆς|noun-nominative-masculine-singular|Moses} ἡγεμόνευσε{ἡγεμονεύω|verb-aorist-active-indicative-third-person-singular|led, was leader of [with the genitive]} τῆς τοῦ λαοῦ{λαός|noun-genitive-masculine-singular|people} πορείας{πορεία|noun-genitive-feminine-singular|journey} ἐξ Αἰγύπτου{Αἴγυπτος|noun-genitive-feminine-singular|Egypt} τῷ Ἰσραήὴ·{Ἰσραήλ|noun-dative-masculine-singular|Israel [for Ἰσραήλ]}",
+   "english": "And Moses led for Israel the journey of the people out of Egypt;",
+   "reasoning": "τῷ Ἰσραήλ is a dative of advantage.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints Ἰσραήὴ, a misprint for Ἰσραήλ, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:761B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀαρὼν{Ἀαρών|noun-nominative-masculine-singular|Aaron} δὲ πρῶτος ἀρχιερεὺς{ἀρχιερεύς|noun-nominative-masculine-singular|high priest} ὑπὸ τοῦ ἀδελφοῦ Μωσέως{Μωσῆς|noun-genitive-masculine-singular|Moses} χρίεται.{χρίω|verb-present-middle-passive-indicative-third-person-singular|is anointed}",
+   "english": "and Aaron is anointed first high priest by his brother Moses.",
+   "reasoning": "δὲ answers the μὲν of 005.",
+   "notes": [
+    [
+     "scripture",
+     "Leviticus 8:12."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:761B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Πρῶτος οὖν Ἀαρών·{Ἀαρών|noun-nominative-masculine-singular|Aaron}",
+   "english": "First, then, Aaron;",
+   "reasoning": "The list begins; high priest and was are understood throughout.",
+   "notes": [
+    [
+     "historical",
+     "The list is close to those of Josephus, Antiquities 10.8.6 for the first temple and 20.10 for the whole, and of 1 Chronicles 6:3-15 for the line of Aaron. The author counts the places, and names the tenth ones."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:761B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "δεύτερος{δεύτερος|adjective-nominative-masculine-singular|second} Ἐλεάζαρ·{Ἐλεάζαρ|noun-nominative-masculine-singular|Eleazar}",
+   "english": "second, Eleazar;",
+   "reasoning": "An item of the list.",
+   "notes": [
+    [
+     "scripture",
+     "Numbers 20:28."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:761B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τρίτος{τρίτος|adjective-nominative-masculine-singular|third} Φινεές·{Φινεές|noun-nominative-masculine-singular|Phinehas}",
+   "english": "third, Phinehas;",
+   "reasoning": "An item of the list.",
+   "notes": [
+    [
+     "scripture",
+     "Numbers 25:11-13."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:761B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τέταρτος{τέταρτος|adjective-nominative-masculine-singular|fourth} Ἐλιέζερ·{Ἐλιέζερ|noun-nominative-masculine-singular|Eliezer}",
+   "english": "fourth, Eliezer;",
+   "reasoning": "An item of the list.",
+   "notes": [
+    [
+     "scripture",
+     "In 1 Chronicles 6:4 the son of Phinehas is Abishua."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:761B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "πέμπτος{πέμπτος|adjective-nominative-masculine-singular|fifth} Βοχί·{Βοχί|noun-nominative-masculine-singular|Bukki}",
+   "english": "fifth, Bukki;",
+   "reasoning": "An item of the list.",
+   "notes": [
+    [
+     "scripture",
+     "1 Chronicles 6:5."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:761B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἕκτος{ἕκτος|adjective-nominative-masculine-singular|sixth} Ὀζεί·{Ὀζεί|noun-nominative-masculine-singular|Uzzi}",
+   "english": "sixth, Uzzi;",
+   "reasoning": "An item of the list.",
+   "notes": [
+    [
+     "scripture",
+     "1 Chronicles 6:5."
+    ],
+    [
+     "textual",
+     "The plate has no accent on Ὀζεί; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:761B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἕβδομος{ἕβδομος|adjective-nominative-masculine-singular|seventh} Ἠλεί·{Ἠλεί|noun-nominative-masculine-singular|Eli}",
+   "english": "seventh, Eli;",
+   "reasoning": "An item of the list.",
+   "notes": [
+    [
+     "scripture",
+     "1 Samuel 1:9."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:761B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὄγδοος{ὄγδοος|adjective-nominative-masculine-singular|eighth} Ἀχιτώβ·{Ἀχιτώβ|noun-nominative-masculine-singular|Ahitub}",
+   "english": "eighth, Ahitub;",
+   "reasoning": "An item of the list.",
+   "notes": [
+    [
+     "scripture",
+     "1 Samuel 14:3."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:761B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐφ᾽ οὗ ὁ προφήτης Σαμουὴλ{Σαμουήλ|noun-nominative-masculine-singular|Samuel} προφήτης ἦν ἅμα{ἅμα|adverb|at the same time} καὶ ἱερεὺς,{ἱερεύς|noun-nominative-masculine-singular|priest} καὶ κριτὴς{κριτής|noun-nominative-masculine-singular|judge} τοῦ λαοῦ·{λαός|noun-genitive-masculine-singular|people}",
+   "english": "in whose time the prophet Samuel was at once prophet and priest, and judge of the people;",
+   "reasoning": "ἐπί with the genitive of a person, here and through the chapter, is in the time of.",
+   "notes": [
+    [
+     "scripture",
+     "1 Samuel 7:9 and 7:15."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:761B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἔνατος{ἔνατος|adjective-nominative-masculine-singular|ninth} Ἀβιμέλεχ,{Ἀβιμέλεχ|noun-nominative-masculine-singular|Ahimelech} ὃν ἀνεῖλε{ἀναιρέω|verb-aorist-active-indicative-third-person-singular|slew} Σαοὺλ{Σαοῦλ|noun-nominative-masculine-singular|Saul} μετὰ τῶν ἱερέων{ἱερεύς|noun-genitive-masculine-plural|priests} διὰ τὴν τοῦ Δαυῒδ{Δαυΐδ|noun-genitive-masculine-singular|David} δεξίωσιν·{δεξίωσις|noun-accusative-feminine-singular|welcome}",
+   "english": "ninth, Ahimelech, whom Saul slew with the priests because of the welcome of David;",
+   "reasoning": "τοῦ Δαυῒδ is an objective genitive: David was welcomed.",
+   "notes": [
+    [
+     "scripture",
+     "1 Samuel 21:1-9 and 22:11-19. The Septuagint names the priest Ἀβιμέλεχ, as here; the King James form is given."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:761B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "δέκατος{δέκατος|adjective-nominative-masculine-singular|tenth} Ἀβιάθαρ,{Ἀβιάθαρ|noun-nominative-masculine-singular|Abiathar} ὃς μόνος{μόνος|adjective-nominative-masculine-singular|alone} διασωθεὶς{διασῴζω|participle-aorist-passive-nominative-masculine-singular|having been saved} ἀπὸ τῶν ἀναιρεθέντων{ἀναιρέω|participle-aorist-passive-genitive-masculine-plural|slain} ἱερέων{ἱερεύς|noun-genitive-masculine-plural|priests} παρῆν·{πάρειμι|verb-imperfect-active-indicative-third-person-singular|was present}",
+   "english": "tenth, Abiathar, who alone was present, having been saved out of the slain priests;",
+   "reasoning": "παρῆν has the sense that he was still there; ἀπὸ marks the number he came out of.",
+   "notes": [
+    [
+     "scripture",
+     "1 Samuel 22:20."
+    ],
+    [
+     "latin",
+     "Lang: 'qui unus ex cæsis illis sacerdotibus salvus superfuit'."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:761B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἑνδέκατος{ἑνδέκατος|adjective-nominative-masculine-singular|eleventh} Σαδὼκ,{Σαδώκ|noun-nominative-masculine-singular|Zadok} ἐφ᾽ οὗ ὁ ναὸς{ναός|noun-nominative-masculine-singular|temple} ὑπὸ τοῦ Σολομῶντος{Σολομών|noun-genitive-masculine-singular|Solomon} ᾠκοδομήθη·{οἰκοδομέω|verb-aorist-passive-indicative-third-person-singular|was built}",
+   "english": "eleventh, Zadok, in whose time the temple was built by Solomon;",
+   "reasoning": "An item of the list with a relative clause.",
+   "notes": [
+    [
+     "scripture",
+     "1 Kings 2:35 and 6:1."
+    ]
+   ]
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:761C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "εἶτα{εἶτα|adverb|then} Ἀχιμάας·{Ἀχιμάας|noun-nominative-masculine-singular|Ahimaaz}",
+   "english": "then Ahimaaz;",
+   "reasoning": "He is the twelfth.",
+   "notes": [
+    [
+     "scripture",
+     "1 Chronicles 6:8."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:761C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τρισκαιδέκατος{τρισκαιδέκατος|adjective-nominative-masculine-singular|thirteenth} Ἀζαρίας,{Ἀζαρίας|noun-nominative-masculine-singular|Azariah} Ἰωρὰμ{Ἰωράμ|noun-nominative-masculine-singular|Joram} ἐπὶ τούτῳ·",
+   "english": "thirteenth, Azariah, Joram after him;",
+   "reasoning": "ἐπί with the dative of a person is next after.",
+   "notes": [
+    [
+     "scripture",
+     "Azariah is in 1 Chronicles 6:9; Joram is not in that list."
+    ]
+   ]
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:761C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἔπειτα{ἔπειτα|adverb|next} Ἰωδᾶς,{Ἰωδᾶς|noun-nominative-masculine-singular|Jehoiada} ὃς ἔτη{ἔτος|noun-accusative-neuter-plural|years} ρλʹ{ἑκατὸν τριάκοντα|numeral|a hundred and thirty [the letter numeral, ρ 100 and λ 30]} ἔζησεν·{ζάω|verb-aorist-active-indicative-third-person-singular|lived}",
+   "english": "next Jehoiada, who lived a hundred and thirty years;",
+   "reasoning": "ἔτη is an accusative of duration.",
+   "notes": [
+    [
+     "scripture",
+     "2 Chronicles 24:15, where the same number of years is given; it fixes the man, whose name in the Septuagint is Ἰωδαέ."
+    ]
+   ]
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:761C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οὗτος καὶ τὴν Γοδολίαν{Γοδολία|noun-accusative-feminine-singular|Athaliah} ἐξαλεῖψαι{ἐξαλείφω|infinitive-aorist-active|to blot out} τὸ τοῦ Δαυῒδ{Δαυΐδ|noun-genitive-masculine-singular|David} γένος{γένος|noun-accusative-neuter-singular|race} βουλομένην{βούλομαι|participle-present-middle-passive-accusative-feminine-singular|wishing} ἀνεῖλε·{ἀναιρέω|verb-aorist-active-indicative-third-person-singular|slew}",
+   "english": "this man also slew Athaliah, who wished to blot out the race of David;",
+   "reasoning": "βουλομένην agrees with Γοδολίαν and governs the infinitive.",
+   "notes": [
+    [
+     "scripture",
+     "2 Chronicles 22:10 and 23:14-15. The Septuagint has Γοθολία."
+    ]
+   ]
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:761C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "μετὰ τοῦτον Ἀξιωράμ·{Ἀξιωράμ|noun-nominative-masculine-singular|Axioram}",
+   "english": "after him, Axioram;",
+   "reasoning": "He is the sixteenth.",
+   "notes": [
+    [
+     "historical",
+     "Axioram and the four who follow are not in 1 Chronicles 6. Josephus, Antiquities 10.8.6, has them, in the forms Axioramus, Phideas, Sudeas, Juelus and Jotham in the translation of Whiston."
+    ]
+   ]
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:761C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Φαδαῖος{Φαδαῖος|noun-nominative-masculine-singular|Phadaios} ἐπ᾽ ἐκείνῳ·",
+   "english": "Phadaios after him;",
+   "reasoning": "ἐπ᾽ ἐκείνῳ, as ἐπὶ τούτῳ in 020.",
+   "notes": []
+  },
+  {
+   "number": "025",
+   "patrologia_graeca": "145:761C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ἄλλος Σουδαῖος·{Σουδαῖος|noun-nominative-masculine-singular|Soudaios}",
+   "english": "and another, Soudaios;",
+   "reasoning": "ἄλλος is another high priest, not another of the same name.",
+   "notes": []
+  },
+  {
+   "number": "026",
+   "patrologia_graeca": "145:761C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰκοῦλος{Ἰκοῦλος|noun-nominative-masculine-singular|Ikoulos} ἕτερος·{ἕτερος|adjective-nominative-masculine-singular|other}",
+   "english": "Ikoulos, another;",
+   "reasoning": "ἕτερος, as ἄλλος in 025.",
+   "notes": []
+  },
+  {
+   "number": "027",
+   "patrologia_graeca": "145:761C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ εἰκοστὸς{εἰκοστός|adjective-nominative-masculine-singular|twentieth} Ἰωάθαμος·{Ἰωάθαμος|noun-nominative-masculine-singular|Joathamos}",
+   "english": "and twentieth, Joathamos;",
+   "reasoning": "The count is right from Aaron to this place.",
+   "notes": []
+  },
+  {
+   "number": "028",
+   "patrologia_graeca": "145:761C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὐρίας{Οὐρίας|noun-nominative-masculine-singular|Urijah} ὃς ἐπὶ Ἄχαζ{Ἄχαζ|noun-genitive-masculine-singular|Ahaz} καὶ Ἐζεκίου{Ἐζεκίας|noun-genitive-masculine-singular|Hezekiah} ἱερατεύει·{ἱερατεύω|verb-present-active-indicative-third-person-singular|serves as priest}",
+   "english": "Urijah, who serves as priest in the time of Ahaz and Hezekiah;",
+   "reasoning": "A present for the past.",
+   "notes": [
+    [
+     "scripture",
+     "2 Kings 16:10-16, for Ahaz."
+    ]
+   ]
+  },
+  {
+   "number": "029",
+   "patrologia_graeca": "145:761C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Νηρὶ,{Νηρί|noun-nominative-masculine-singular|Neri} Ἰωᾶς,{Ἰωᾶς|noun-nominative-masculine-singular|Joash} Σελμὰ,{Σελμά|noun-nominative-masculine-singular|Selma} Χελκίας,{Χελκίας|noun-nominative-masculine-singular|Hilkiah} ὃς ἐπὶ Ἰωσίου{Ἰωσίας|noun-genitive-masculine-singular|Josiah} τοῦ εὐσεβοῦς{εὐσεβής|adjective-genitive-masculine-singular|pious} ἱεράτευε·{ἱερατεύω|verb-imperfect-active-indicative-third-person-singular|was serving as priest}",
+   "english": "Neri, Joash, Selma, Hilkiah, who was serving as priest in the time of Josiah the pious;",
+   "reasoning": "The relative clause belongs to Hilkiah alone.",
+   "notes": [
+    [
+     "scripture",
+     "2 Kings 22:4. The father of Hilkiah is Shallum in 1 Chronicles 6:13."
+    ]
+   ]
+  },
+  {
+   "number": "030",
+   "patrologia_graeca": "145:761C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Σαρέας,{Σαρέας|noun-nominative-masculine-singular|Seraiah} Ἰωσεδὲκ,{Ἰωσεδέκ|noun-nominative-masculine-singular|Josedech} ἐφ᾽ οὗ ὁ λαὸς{λαός|noun-nominative-masculine-singular|people} αἰχμάλωτος{αἰχμάλωτος|adjective-nominative-masculine-singular|captive} ὑπὸ τοῦ Ναβουχοδονόζορ{Ναβουχοδονόσορ|noun-genitive-masculine-singular|Nebuchadnezzar} ἤχθη·",
+   "english": "Seraiah, Josedech, in whose time the people was led captive by Nebuchadnezzar;",
+   "reasoning": "αἰχμάλωτος is predicative with ἤχθη.",
+   "notes": [
+    [
+     "scripture",
+     "1 Chronicles 6:14-15."
+    ]
+   ]
+  },
+  {
+   "number": "031",
+   "patrologia_graeca": "145:761C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰησοῦς ὁ Ἰωσεδὲκ,{Ἰωσεδέκ|noun-genitive-masculine-singular|Josedech} ἐφ᾽ οὗ οἱ Ἰουδαῖοι ὑπὸ τῆς αἰχμαλωσίας{αἰχμαλωσία|noun-genitive-feminine-singular|captivity} ὑπὸ Κύρου{Κῦρος|noun-genitive-masculine-singular|Cyrus} ἀνείθησαν,{ἀνίημι|verb-aorist-passive-indicative-third-person-plural|were released} καὶ μετὰ τοῦ Ζοροβάβελ{Ζοροβάβελ|noun-genitive-masculine-singular|Zerubbabel} τοῦ λαοῦ{λαός|noun-genitive-masculine-singular|people} προέστη·{προΐστημι|verb-aorist-active-indicative-third-person-singular|presided over [with the genitive]}",
+   "english": "Jesus the <span class=\"supplied\">son</span> of Josedech, in whose time the Jews were released from the captivity by Cyrus, and he presided over the people with Zerubbabel;",
+   "reasoning": "The relative clause passes into a main clause at καὶ, with Jesus as subject.",
+   "notes": [
+    [
+     "scripture",
+     "Haggai 1:1 and Ezra 3:2, where the King James Version writes Joshua and Jeshua. The Greek name is one, and is written Jesus as in Book 1, chapter 4."
+    ],
+    [
+     "textual",
+     "ὑπὸ τῆς αἰχμαλωσίας is in both printings; ἀπὸ, from, is suspected, and the translation follows it."
+    ]
+   ]
+  },
+  {
+   "number": "032",
+   "patrologia_graeca": "145:761C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰωακεὶμ,{Ἰωακείμ|noun-nominative-masculine-singular|Joiakim} ἐφ᾽ οὗ Ἔσδρας{Ἔσδρας|noun-nominative-masculine-singular|Esdras} ἀνέγνω{ἀναγιγνώσκω|verb-aorist-active-indicative-third-person-singular|read} τοὺς νόμους·",
+   "english": "Joiakim, in whose time Esdras read the laws;",
+   "reasoning": "The laws are the Law of Moses, read aloud to the people.",
+   "notes": [
+    [
+     "scripture",
+     "Nehemiah 12:10 for Joiakim; Nehemiah 8:1-8 for the reading."
+    ]
+   ]
+  },
+  {
+   "number": "033",
+   "patrologia_graeca": "145:761C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τριακοστὸς{τριακοστός|adjective-nominative-masculine-singular|thirtieth} ὁ Ἐλιασήφ·{Ἐλιασήφ|noun-nominative-masculine-singular|Eliashib}",
+   "english": "thirtieth, Eliashib;",
+   "reasoning": "The count is right to this place.",
+   "notes": [
+    [
+     "scripture",
+     "Nehemiah 12:10."
+    ]
+   ]
+  },
+  {
+   "number": "034",
+   "patrologia_graeca": "145:761C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "εἶτα{εἶτα|adverb|then} Ἰωάχας,{Ἰωάχας|noun-nominative-masculine-singular|Joachas} ἐφ᾽ οὗ τὰ κατὰ τὴν Ἐσθὴρ{Ἐσθήρ|noun-accusative-feminine-singular|Esther} καὶ τὸν Μαρδοχαῖον{Μαρδοχαῖος|noun-accusative-masculine-singular|Mordecai} ἐγένοντο·{γίγνομαι|verb-aorist-middle-indicative-third-person-plural|happened}",
+   "english": "then Joachas, in whose time the things concerning Esther and Mordecai happened;",
+   "reasoning": "The verb is plural with a neuter plural subject.",
+   "notes": [
+    [
+     "scripture",
+     "The book of Esther. The son of Eliashib is Joiada in Nehemiah 12:10."
+    ]
+   ]
+  },
+  {
+   "number": "035",
+   "patrologia_graeca": "145:761C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰωάννας,{Ἰωάννας|noun-nominative-masculine-singular|Joannas} ἔπειτα{ἔπειτα|adverb|next} Ἰαδαῖος,{Ἰαδαῖος|noun-nominative-masculine-singular|Jaddua} ἐφ᾽ οὗ ὁ ἐν Γαριζὶν{Γαριζίν|noun-dative-neuter-singular|Gerizim} ᾠκοδομήθη{οἰκοδομέω|verb-aorist-passive-indicative-third-person-singular|was built} ναός·{ναός|noun-nominative-masculine-singular|temple}",
+   "english": "Joannas, next Jaddua, in whose time the temple on Gerizim was built;",
+   "reasoning": "ὁ ἐν Γαριζὶν ... ναός is one phrase, with the verb set inside it.",
+   "notes": [
+    [
+     "scripture",
+     "Nehemiah 12:11 and 12:22 for Jaddua."
+    ],
+    [
+     "source",
+     "Josephus, Antiquities 11.8.2-4, tells the building of the temple on Gerizim under Jaddua."
+    ]
+   ]
+  },
+  {
+   "number": "036",
+   "patrologia_graeca": "145:761D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὀνίας,{Ὀνίας|noun-nominative-masculine-singular|Onias} Σίμων,{Σίμων|noun-nominative-masculine-singular|Simon} Ἐλεάζαρ,{Ἐλεάζαρ|noun-nominative-masculine-singular|Eleazar} ἐφ᾽ οὗ αἱ βίβλοι{βίβλος|noun-nominative-feminine-plural|books} ὑπὸ τῶν οβʹ,{ἑβδομήκοντα δύο|numeral|seventy-two [the letter numeral, ο 70 and β 2]} Πτολεμαίου{Πτολεμαῖος|noun-genitive-masculine-singular|Ptolemy} τοῦ δευτέρου{δεύτερος|adjective-genitive-masculine-singular|second} βουληθέντος,{βούλομαι|participle-aorist-passive-genitive-masculine-singular|having wished} πρὸς τὴν Ἑλλάδα{Ἑλλάς|noun-accusative-feminine-singular|Greek [as an adjective]} μετεβλήθησαν{μεταβάλλω|verb-aorist-passive-indicative-third-person-plural|were turned} γλῶσσαν·{γλῶσσα|noun-accusative-feminine-singular|tongue}",
+   "english": "Onias, Simon, Eleazar, in whose time the books were turned into the Greek tongue by the seventy-two, Ptolemy the second having wished <span class=\"supplied\">it</span>;",
+   "reasoning": "Πτολεμαίου ... βουληθέντος is a genitive absolute.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 12.2, on the translation of the books of the Law under Ptolemy Philadelphos and Eleazar."
+    ],
+    [
+     "textual",
+     "The accent of Πτολεμαίου is lost on the plate; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "037",
+   "patrologia_graeca": "145:761D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Μανάσσης,{Μανάσσης|noun-nominative-masculine-singular|Manasses} Ὀνίας,{Ὀνίας|noun-nominative-masculine-singular|Onias} Σίμων.{Σίμων|noun-nominative-masculine-singular|Simon}",
+   "english": "Manasses, Onias, Simon.",
+   "reasoning": "Three names without a verb.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 12.4.1 and 12.4.10."
+    ]
+   ]
+  },
+  {
+   "number": "038",
+   "patrologia_graeca": "145:761D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τεσσαρακοστὸς{τεσσαρακοστός|adjective-nominative-masculine-singular|fortieth} δ᾽ ἦν Ὀνίας·{Ὀνίας|noun-nominative-masculine-singular|Onias}",
+   "english": "And fortieth was Onias;",
+   "reasoning": "The count is right to this place.",
+   "notes": []
+  },
+  {
+   "number": "039",
+   "patrologia_graeca": "145:761D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰησοῦς ἔπειτα{ἔπειτα|adverb|next} καὶ Ὀνίας{Ὀνίας|noun-nominative-masculine-singular|Onias} ἕτερος,{ἕτερος|adjective-nominative-masculine-singular|other} ἐφ᾽ οὗ τὰ δεινὰ{δεινός|adjective-nominative-neuter-plural|terrible things} ὑπὸ τοῦ Ἐπιφανοῦς{Ἐπιφανής|noun-genitive-masculine-singular|Epiphanes} Ἀντιόχου{Ἀντίοχος|noun-genitive-masculine-singular|Antiochus} τῷ λαῷ{λαός|noun-dative-masculine-singular|people} συνέβη·{συμβαίνω|verb-aorist-active-indicative-third-person-singular|befell}",
+   "english": "Jesus next, and another Onias, in whose time the terrible things befell the people from Antiochus Epiphanes;",
+   "reasoning": "ὑπὸ names the author of what befell.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 12.5.1. This Jesus took the name Jason, and this Onias the name Menelaus."
+    ]
+   ]
+  },
+  {
+   "number": "040",
+   "patrologia_graeca": "145:761D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἄλκιμος,{Ἄλκιμος|noun-nominative-masculine-singular|Alkimos} ὃν κατέστησεν{καθίστημι|verb-aorist-active-indicative-third-person-singular|appointed} ὁ Ἀντίοχος,{Ἀντίοχος|noun-nominative-masculine-singular|Antiochus} μὴ ὄντα{εἰμί|participle-present-active-accusative-masculine-singular|being} ἐκ φυλῆς{φυλή|noun-genitive-feminine-singular|tribe} ἱερατικῆς,{ἱερατικός|adjective-genitive-feminine-singular|priestly} ἀνελὼν{ἀναιρέω|participle-aorist-active-nominative-masculine-singular|having slain} τὸν Ὀνίαν.{Ὀνίας|noun-accusative-masculine-singular|Onias}",
+   "english": "Alkimos, whom Antiochus appointed, though he was not of a priestly tribe, having slain Onias.",
+   "reasoning": "ὄντα agrees with ὃν, ἀνελὼν with Antiochus.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 12.9.7, where the king is Antiochus Eupator, the son of Epiphanes. In 20.10 Alkimos is of the race of Aaron, but not of the house of Onias."
+    ],
+    [
+     "textual",
+     "The sentence passes from plate n385 to n386, and from 761D to 764A, within κατέστησεν."
+    ]
+   ]
+  },
+  {
+   "number": "041",
+   "patrologia_graeca": "145:764A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπὶ τούτου καὶ Ὀνίας{Ὀνίας|noun-nominative-masculine-singular|Onias} ὁ τοῦ Ὀνίου{Ὀνίας|noun-genitive-masculine-singular|Onias} υἱὸς, φυγὼν{φεύγω|participle-aorist-active-nominative-masculine-singular|having fled} εἰς Αἴγυπτον,{Αἴγυπτος|noun-accusative-feminine-singular|Egypt} ναὸν{ναός|noun-accusative-masculine-singular|temple} ὅμοιον{ὅμοιος|adjective-accusative-masculine-singular|like} τῷ ἐν Ἱεροσολύμοις{Ἱεροσόλυμα|noun-dative-neuter-plural|Jerusalem} οἰκοδομεῖ{οἰκοδομέω|verb-present-active-indicative-third-person-singular|builds} ἐν τῷ Ἡλιουπολίτῃ{Ἡλιουπολίτης|noun-dative-masculine-singular|of Helioupolis} νομῷ·{νομός|noun-dative-masculine-singular|district}",
+   "english": "In his time also Onias, the son of Onias, having fled into Egypt, builds a temple like the one in Jerusalem in the district of Helioupolis;",
+   "reasoning": "τούτου is Alkimos. This Onias is not counted in the list.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 13.3.1-3. In Book 1, chapter 6, the author tells the same of Onias the high priest."
+    ]
+   ]
+  },
+  {
+   "number": "042",
+   "patrologia_graeca": "145:764A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "μδʹ{τεσσαρακοστὸς τέταρτος|numeral|forty-fourth [the letter numeral, μ 40 and δ 4]} Ἰούδας{Ἰούδας|noun-nominative-masculine-singular|Judas} ὁ Μακκαβαῖος,{Μακκαβαῖος|noun-nominative-masculine-singular|Maccabee} ἐκ τῶν παίδων{παῖς|noun-genitive-masculine-plural|sons} Ἀσαμωναίου{Ἀσσαμωναῖος|noun-genitive-masculine-singular|Hasmon} ὤν.{εἰμί|participle-present-active-nominative-masculine-singular|being}",
+   "english": "forty-fourth, Judas the Maccabee, being of the sons of Hasmon.",
+   "reasoning": "The count is right with Alkimos as forty-third.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 12.10.6, has the people give Judas the high priesthood at the death of Alkimos."
+    ]
+   ]
+  },
+  {
+   "number": "043",
+   "patrologia_graeca": "145:764A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εἶτα{εἶτα|adverb|then} Ἰωνάθαν{Ἰωνάθαν|noun-nominative-masculine-singular|Jonathan} ὁ ἀδελφός·{ἀδελφός|noun-nominative-masculine-singular|brother}",
+   "english": "Then Jonathan his brother;",
+   "reasoning": "The article stands for the possessive.",
+   "notes": []
+  },
+  {
+   "number": "044",
+   "patrologia_graeca": "145:764A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ Σίμων{Σίμων|noun-nominative-masculine-singular|Simon} ὁ ἀδελφός·{ἀδελφός|noun-nominative-masculine-singular|brother}",
+   "english": "and Simon his brother;",
+   "reasoning": "As 043.",
+   "notes": []
+  },
+  {
+   "number": "045",
+   "patrologia_graeca": "145:764A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰωάννης, ὁ καὶ Ὑρκανός·{Ὑρκανός|noun-nominative-masculine-singular|Hyrcanus}",
+   "english": "John, who is also Hyrcanus;",
+   "reasoning": "ὁ καὶ joins a second name.",
+   "notes": [
+    [
+     "historical",
+     "He is the son of Simon; Book 1, chapter 6."
+    ]
+   ]
+  },
+  {
+   "number": "046",
+   "patrologia_graeca": "145:764A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀριστόβουλος,{Ἀριστόβουλος|noun-nominative-masculine-singular|Aristobulus} ὃς καὶ διάδημα{διάδημα|noun-accusative-neuter-singular|diadem} πρῶτος ἑαυτῷ περιτίθησιν·{περιτίθημι|verb-present-active-indicative-third-person-singular|puts upon}",
+   "english": "Aristobulus, who also is the first to put a diadem upon himself;",
+   "reasoning": "πρῶτος is predicative.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 13.11.1; Book 1, chapter 6, has the same."
+    ]
+   ]
+  },
+  {
+   "number": "047",
+   "patrologia_graeca": "145:764A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰαννέας,{Ἰαννέας|noun-nominative-masculine-singular|Janneas} ὁ καὶ Ἀλέξανδρος·{Ἀλέξανδρος|noun-nominative-masculine-singular|Alexander}",
+   "english": "Janneas, who is also Alexander;",
+   "reasoning": "As 045.",
+   "notes": [
+    [
+     "historical",
+     "Alexander Jannaeus, the brother of Aristobulus."
+    ]
+   ]
+  },
+  {
+   "number": "048",
+   "patrologia_graeca": "145:764A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "πεντηκοστὸς{πεντηκοστός|adjective-nominative-masculine-singular|fiftieth} δ᾽ ἦν Ὑρκανὸς,{Ὑρκανός|noun-nominative-masculine-singular|Hyrcanus} ἐφ᾽ οὗ Πομπήϊος{Πομπήϊος|noun-nominative-masculine-singular|Pompey} ὁ Ῥωμαίων{Ῥωμαῖος|noun-genitive-masculine-plural|Romans} στρατηγὸς,{στρατηγός|noun-nominative-masculine-singular|general} τὴν πόλιν πορθήσας,{πορθέω|participle-aorist-active-nominative-masculine-singular|having sacked} τὰ τοῦ ἱεροῦ{ἱερόν|noun-genitive-neuter-singular|temple} κειμήλια{κειμήλιον|noun-accusative-neuter-plural|treasures} προσαφείλετο·{προσαφαιρέω|verb-aorist-middle-indicative-third-person-singular|took away besides}",
+   "english": "and fiftieth was Hyrcanus, in whose time Pompey the general of the Romans, having sacked the city, took away the treasures of the temple besides;",
+   "reasoning": "πρός in the compound adds this to the sack of the city.",
+   "notes": [
+    [
+     "historical",
+     "Josephus, Antiquities 14.4.4, says that Pompey saw the treasures of the temple and touched none of them."
+    ]
+   ]
+  },
+  {
+   "number": "049",
+   "patrologia_graeca": "145:764A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ναʹ{πεντηκοστὸς πρῶτος|numeral|fifty-first [the letter numeral, ν 50 and α 1]} Ἀντίγονος,{Ἀντίγονος|noun-nominative-masculine-singular|Antigonus} ὃς Πάρθους{Πάρθος|noun-accusative-masculine-plural|Parthians} κατὰ τοῦ ἱεροῦ{ἱερόν|noun-genitive-neuter-singular|temple} ἐπηγάγετο,{ἐπάγω|verb-aorist-middle-indicative-third-person-singular|brought in} κατὰ Ὑρκανοῦ,{Ὑρκανός|noun-genitive-masculine-singular|Hyrcanus} ὑπὸ δὲ Πρώδου{Ἡρώδης|noun-genitive-masculine-singular|Herod [for Ἡρώδου]} τῆς ἱερωσύνης{ἱερωσύνη|noun-genitive-feminine-singular|priesthood} ἐκβάλλεται·{ἐκβάλλω|verb-present-middle-passive-indicative-third-person-singular|is cast out}",
+   "english": "fifty-first, Antigonus, who brought in the Parthians against the temple, against Hyrcanus, and is cast out of the priesthood by Herod;",
+   "reasoning": "κατὰ with the genitive is against in both places; the second gives the enemy he had in view.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 14.13.3-10 and 14.16.4."
+    ],
+    [
+     "textual",
+     "The plate prints Πρώδου with a rough breathing, a misprint for Ἡρώδου, the form of the other printing."
+    ],
+    [
+     "latin",
+     "Lang: 'propter Hyrcani inimicitias'."
+    ]
+   ]
+  },
+  {
+   "number": "050",
+   "patrologia_graeca": "145:764A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "νβʹ{πεντηκοστὸς δεύτερος|numeral|fifty-second [the letter numeral, ν 50 and β 2]} Ἀνάηλος,{Ἀνάηλος|noun-nominative-masculine-singular|Anaelos} ὑπὸ Ἡρώδου{Ἡρώδης|noun-genitive-masculine-singular|Herod} καταστὰς,{καθίστημι|participle-aorist-active-nominative-masculine-singular|having been appointed} οὐ τοῦ ἀρχιερατικοῦ{ἀρχιερατικός|adjective-genitive-neuter-singular|high-priestly} γένους{γένος|noun-genitive-neuter-singular|race} ἦν·",
+   "english": "fifty-second, Anaelos, having been appointed by Herod, was not of the high-priestly race;",
+   "reasoning": "καταστὰς is intransitive, with ὑπὸ for the agent.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 15.2.4, where he is Ananel, from Babylon."
+    ],
+    [
+     "textual",
+     "The accent of καταστὰς is worn on the plate."
+    ]
+   ]
+  },
+  {
+   "number": "051",
+   "patrologia_graeca": "145:764A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀριστόβουλος{Ἀριστόβουλος|noun-nominative-masculine-singular|Aristobulus} ὃν Ἡρώδης{Ἡρώδης|noun-nominative-masculine-singular|Herod} καθίστησι,{καθίστημι|verb-present-active-indicative-third-person-singular|appoints} τὸν Ἀνάηλον{Ἀνάηλος|noun-accusative-masculine-singular|Anaelos} διωσάμενος·{διωθέω|participle-aorist-middle-nominative-masculine-singular|having thrust away}",
+   "english": "Aristobulus, whom Herod appoints, having thrust away Anaelos;",
+   "reasoning": "The nominative is an item of the list, the fifty-third.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 15.3.1. He is the brother of Mariamme, the wife of Herod."
+    ]
+   ]
+  },
+  {
+   "number": "052",
+   "patrologia_graeca": "145:764A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ αὖθις{αὖθις|adverb|again} δολοφονήσας{δολοφονέω|participle-aorist-active-nominative-masculine-singular|having murdered by guile} τὸν Ἀριστόβουλον,{Ἀριστόβουλος|noun-accusative-masculine-singular|Aristobulus} καθίστησι{καθίστημι|verb-present-active-indicative-third-person-singular|appoints} τὸν Ἀνάηλον.{Ἀνάηλος|noun-accusative-masculine-singular|Anaelos}",
+   "english": "and having murdered Aristobulus by guile, he again appoints Anaelos.",
+   "reasoning": "αὖθις is taken with καθίστησι, since Aristobulus was murdered once.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 15.3.3."
+    ]
+   ]
+  },
+  {
+   "number": "053",
+   "patrologia_graeca": "145:764B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τοῦτον δὴ τὸν Ἀνάηλον{Ἀνάηλος|noun-accusative-masculine-singular|Anaelos} Ἰησοῦς ὁ τοῦ Φαβὶ{Φαβί|noun-genitive-masculine-singular|Phabi} διαδέχεται.{διαδέχομαι|verb-present-middle-passive-indicative-third-person-singular|succeeds}",
+   "english": "This Anaelos, then, Jesus the <span class=\"supplied\">son</span> of Phabi succeeds.",
+   "reasoning": "The object stands first, as in the Greek.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 15.9.3."
+    ]
+   ]
+  },
+  {
+   "number": "054",
+   "patrologia_graeca": "145:764B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εἶτα{εἶτα|adverb|then} Σίμων{Σίμων|noun-nominative-masculine-singular|Simon} ὁ Ἡρώδου{Ἡρώδης|noun-genitive-masculine-singular|Herod} κηδεστὴς{κηδεστής|noun-nominative-masculine-singular|kinsman by marriage} γίνεται·",
+   "english": "Then Simon, the kinsman by marriage of Herod, comes to be <span class=\"supplied\">high priest</span>;",
+   "reasoning": "The predicate is understood from the list.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 15.9.3. Simon's daughter Mariamme was married to Herod."
+    ],
+    [
+     "latin",
+     "Lang: 'Simon Herodis socer pontifex fit'."
+    ]
+   ]
+  },
+  {
+   "number": "055",
+   "patrologia_graeca": "145:764B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "μεθ᾽ ὃν Ματθίας·{Ματθίας|noun-nominative-masculine-singular|Matthias}",
+   "english": "after whom, Matthias;",
+   "reasoning": "The verb is understood.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 17.4.2."
+    ]
+   ]
+  },
+  {
+   "number": "056",
+   "patrologia_graeca": "145:764B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "εἶτα{εἶτα|adverb|then} Ἰώσηπος,{Ἰώσηπος|noun-nominative-masculine-singular|Joseph} ὃν Ἰώζαρος{Ἰώζαρος|noun-nominative-masculine-singular|Jozaros} διεδέξατο.{διαδέχομαι|verb-aorist-middle-indicative-third-person-singular|succeeded}",
+   "english": "then Joseph, whom Jozaros succeeded.",
+   "reasoning": "ὃν is the object, Jozaros the subject.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 17.6.4, where the second is Joazar."
+    ]
+   ]
+  },
+  {
+   "number": "057",
+   "patrologia_graeca": "145:764B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἑξηκοστὸς{ἑξηκοστός|adjective-nominative-masculine-singular|sixtieth} δ᾽ ἦν Ἐλεάζαρος,{Ἐλεάζαρος|noun-nominative-masculine-singular|Eleazar} ἐφ᾽ οὗ Ἡρώδης{Ἡρώδης|noun-nominative-masculine-singular|Herod} ἐτελεύτα{τελευτάω|verb-imperfect-active-indicative-third-person-singular|was dying, ending his life} κακῶς·{κακῶς|adverb|miserably}",
+   "english": "And sixtieth was Eleazar, in whose time Herod ended miserably;",
+   "reasoning": "The count is right if Anaelos is counted twice, as fifty-second and fifty-fourth.",
+   "notes": [
+    [
+     "historical",
+     "Josephus, Antiquities 17.13.1, sets Eleazar under Archelaus, after the death of Herod."
+    ]
+   ]
+  },
+  {
+   "number": "058",
+   "patrologia_graeca": "145:764B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰησοῦς ὁ τοῦ Σεὲ,{Σεέ|noun-genitive-masculine-singular|See} μεθ᾽ ὃν Ἄνανος{Ἄνανος|noun-nominative-masculine-singular|Ananus} ὁ τοῦ Καϊάφα{Καϊάφας|noun-genitive-masculine-singular|Caiaphas} πενθερός·{πενθερός|noun-nominative-masculine-singular|father-in-law}",
+   "english": "Jesus the <span class=\"supplied\">son</span> of See, after whom Ananus, the father-in-law of Caiaphas;",
+   "reasoning": "See is the name of a man.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 17.13.1 and 18.2.1."
+    ],
+    [
+     "scripture",
+     "John 18:13, of Annas."
+    ]
+   ]
+  },
+  {
+   "number": "059",
+   "patrologia_graeca": "145:764B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰσμάηλος{Ἰσμάηλος|noun-nominative-masculine-singular|Ishmael} ὁ τοῦ Φαβί·{Φαβί|noun-genitive-masculine-singular|Phabi}",
+   "english": "Ishmael the <span class=\"supplied\">son</span> of Phabi;",
+   "reasoning": "An item of the list.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 18.2.2, quoted in Book 1, chapter 29, for this man and the three who follow."
+    ]
+   ]
+  },
+  {
+   "number": "060",
+   "patrologia_graeca": "145:764B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐλεάζαρος{Ἐλεάζαρος|noun-nominative-masculine-singular|Eleazar} ὁ τοῦ Ἀνάνου,{Ἄνανος|noun-genitive-masculine-singular|Ananus} Σίμων{Σίμων|noun-nominative-masculine-singular|Simon} ὁ Καμίθου.{Κάμεθος|noun-genitive-masculine-singular|Camethus}",
+   "english": "Eleazar the <span class=\"supplied\">son</span> of Ananus, Simon the <span class=\"supplied\">son</span> of Camethus.",
+   "reasoning": "Two items of the list.",
+   "notes": [
+    [
+     "textual",
+     "The comma after Ἀνάνου is worn to a point on the plate; the other printing has it. The plate has Καμέθου in Book 1, chapter 29."
+    ]
+   ]
+  },
+  {
+   "number": "061",
+   "patrologia_graeca": "145:764B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ξζʹ{ἑξηκοστὸς ἕβδομος|numeral|sixty-seventh [the letter numeral, ξ 60 and ζ 7]} ἦν Καϊάφας,{Καϊάφας|noun-nominative-masculine-singular|Caiaphas} ὁ καὶ Ἰώσηπος,{Ἰώσηπος|noun-nominative-masculine-singular|Joseph} ἐφ᾽ οὗ τὸ σωτήριον{σωτήριος|adjective-accusative-neuter-singular|saving} πάθος{πάθος|noun-accusative-neuter-singular|Passion} ὁ Κύριος ἡμῶν ὑπὲρ ἡμῶν κατεδέξατο.{καταδέχομαι|verb-aorist-middle-indicative-third-person-singular|accepted}",
+   "english": "Sixty-seventh was Caiaphas, who is also Joseph, in whose time our Lord accepted the saving Passion for us.",
+   "reasoning": "πάθος is the object, set before its subject.",
+   "notes": [
+    [
+     "historical",
+     "By the names given Caiaphas is the sixty-sixth."
+    ]
+   ]
+  },
+  {
+   "number": "062",
+   "patrologia_graeca": "145:764B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰωνάθη{Ἰωνάθης|noun-nominative-masculine-singular|Jonathan [for Ἰωνάθης]} ὁ Ἀνάνου,{Ἄνανος|noun-genitive-masculine-singular|Ananus} Θεόφιλος{Θεόφιλος|noun-nominative-masculine-singular|Theophilos} ὁ αὐτοῦ ἀδελφὸς,{ἀδελφός|noun-nominative-masculine-singular|brother} Σίμων{Σίμων|noun-nominative-masculine-singular|Simon} ὁ Βοητοῦ,{Βοηθός|noun-genitive-masculine-singular|Boethos} ἑβδομηκοστὸς{ἑβδομηκοστός|adjective-nominative-masculine-singular|seventieth} δὲ πάλιν Ἰωνάθης{Ἰωνάθης|noun-nominative-masculine-singular|Jonathan} ὁ Ἀνάνου·{Ἄνανος|noun-genitive-masculine-singular|Ananus}",
+   "english": "Jonathan the <span class=\"supplied\">son</span> of Ananus, Theophilos his brother, Simon the <span class=\"supplied\">son</span> of Boethos, and seventieth again Jonathan the <span class=\"supplied\">son</span> of Ananus;",
+   "reasoning": "Jonathan is counted twice, as Anaelos is.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 18.4.3, 18.5.3, 19.6.2 and 19.6.4. In the last Jonathan refuses the office when it is offered again."
+    ],
+    [
+     "historical",
+     "The number is right if Caiaphas is the sixty-sixth."
+    ],
+    [
+     "textual",
+     "The plate prints Ἰωνάθη, a misprint for Ἰωνάθης, the form of the other printing. Βοητοῦ, with τ, is in both printings; Josephus has Βοηθός. The comma after it is worn to a point."
+    ]
+   ]
+  },
+  {
+   "number": "063",
+   "patrologia_graeca": "145:764B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "εἶτα{εἶτα|adverb|then} Ματθίας{Ματθίας|noun-nominative-masculine-singular|Matthias} ὁ ἀδελφὸς,{ἀδελφός|noun-nominative-masculine-singular|brother} Ἡλιναῖος·{Ἡλιναῖος|noun-nominative-masculine-singular|Elinaios}",
+   "english": "then Matthias his brother, Elinaios;",
+   "reasoning": "Elinaios is a name of its own in the list, not in apposition to Matthias.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 19.6.4 and 19.8.1."
+    ]
+   ]
+  },
+  {
+   "number": "064",
+   "patrologia_graeca": "145:764B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰώσηπός{Ἰώσηπος|noun-nominative-masculine-singular|Joseph} τε ὁ τοῦ Καμή·{Καμή|noun-genitive-masculine-singular|Kame}",
+   "english": "and Joseph the <span class=\"supplied\">son</span> of Kame;",
+   "reasoning": "τε joins him to those before.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 20.1.3."
+    ]
+   ]
+  },
+  {
+   "number": "065",
+   "patrologia_graeca": "145:764B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἄνανος{Ἄνανος|noun-nominative-masculine-singular|Ananus} Ἀνάνου,{Ἄνανος|noun-genitive-masculine-singular|Ananus} ὃς Ἰάκωβον{Ἰάκωβος|noun-accusative-masculine-singular|James} τὸν τοῦ Κυρίου ἀδελφὸν καὶ πρῶτον ἱεράρχην{ἱεράρχης|noun-accusative-masculine-singular|hierarch} τῶν Ἱεροσολύμων{Ἱεροσόλυμα|noun-genitive-neuter-plural|Jerusalem} ἀνεῖλεν·{ἀναιρέω|verb-aorist-active-indicative-third-person-singular|slew}",
+   "english": "Ananus, <span class=\"supplied\">son</span> of Ananus, who slew James the brother of the Lord and first hierarch of Jerusalem;",
+   "reasoning": "ἀδελφὸν and ἱεράρχην are under one article.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 20.9.1; Eusebios, Ecclesiastical History 2.23.21-24."
+    ]
+   ]
+  },
+  {
+   "number": "066",
+   "patrologia_graeca": "145:764C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ᾧ καὶ Παῦλος{Παῦλος|noun-nominative-masculine-singular|Paul} παῤῥησιαζόμενος,{παρρησιάζομαι|participle-present-middle-passive-nominative-masculine-singular|speaking boldly} Τύπτειν{τύπτω|infinitive-present-active|to smite} σε{σύ|pronoun-accusative-masculine-singular|thee} μέλλει{μέλλω|verb-present-active-indicative-third-person-singular|is about to} ὁ Θεὸς, τοῖχε{τοῖχος|noun-vocative-masculine-singular|wall} κεκονιαμένε,{κονιάω|participle-perfect-middle-passive-vocative-masculine-singular|whitewashed} ἐξεῖπεν·{ἐκλέγω|verb-aorist-active-indicative-third-person-singular|spoke out}",
+   "english": "to whom Paul also, speaking boldly, spoke out, <q class=\"scripture\" data-reference=\"Acts 23:3\">God shall smite thee, thou whited wall;</q>",
+   "reasoning": "The words quoted are set between the participle and the verb.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 23:3, word for word; the King James wording is used. The high priest there is Ananias (Acts 23:2), not Ananus."
+    ]
+   ]
+  },
+  {
+   "number": "067",
+   "patrologia_graeca": "145:764C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰησοῦς ὁ Γαμαλιήλ·{Γαμαλιήλ|noun-genitive-masculine-singular|Gamaliel}",
+   "english": "Jesus the <span class=\"supplied\">son</span> of Gamaliel;",
+   "reasoning": "An item of the list.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 20.9.4."
+    ]
+   ]
+  },
+  {
+   "number": "068",
+   "patrologia_graeca": "145:764C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὀγδοηκοστὸς{ὀγδοηκοστός|adjective-nominative-masculine-singular|eightieth} ἐπὶ τούτοις Ματθίας{Ματθίας|noun-nominative-masculine-singular|Matthias} ὁ Θεοφίλου,{Θεόφιλος|noun-genitive-masculine-singular|Theophilos} ἐφ᾽ οὗ ὁ πρὸς Ῥωμαίους{Ῥωμαῖος|noun-accusative-masculine-plural|Romans} πόλεμος{πόλεμος|noun-nominative-masculine-singular|war} ἔτει{ἔτος|noun-dative-neuter-singular|year} ὀγδόῳ{ὄγδοος|adjective-dative-neuter-singular|eighth} τοῦ Καίσαρος{Καῖσαρ|noun-genitive-masculine-singular|Caesar} Κλαυδίου{Κλαύδιος|noun-genitive-masculine-singular|Claudius} τὴν ἀρχὴν{ἀρχή|noun-accusative-feminine-singular|beginning} εἰλήφει·{λαμβάνω|verb-pluperfect-active-indicative-third-person-singular|had taken}",
+   "english": "eightieth after these, Matthias the <span class=\"supplied\">son</span> of Theophilos, in whose time the war against the Romans had taken its beginning, in the eighth year of Claudius Caesar;",
+   "reasoning": "ἔτει ὀγδόῳ dates the beginning of the war.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 20.9.7."
+    ],
+    [
+     "historical",
+     "By the names given Matthias is the seventy-sixth. Josephus has four more between Joseph son of Kame and Jesus son of Gamaliel: Ananias, Ishmael, Joseph Kabi and Jesus son of Damnaios (Antiquities 20.5.2 to 20.9.1); with these he is the eightieth. Josephus sets the beginning of the war in the twelfth year of Nero, not under Claudius (20.11.1)."
+    ]
+   ]
+  },
+  {
+   "number": "069",
+   "patrologia_graeca": "145:764C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ἐπὶ πᾶσι τελευταῖος{τελευταῖος|adjective-nominative-masculine-singular|last} Φιναῖος{Φιναῖος|noun-nominative-masculine-singular|Phinaios} ἐφ᾽ οὗ ἥ τε πόλις καὶ ὁ ναὸς{ναός|noun-nominative-masculine-singular|temple} καὶ τὸ ἔθνος ἅπαν{ἅπας|adjective-nominative-neuter-singular|whole} ὑπὸ Τίτου{Τίτος|noun-genitive-masculine-singular|Titus} ἑάλω,{ἁλίσκομαι|verb-aorist-active-indicative-third-person-singular|was taken} καὶ πάντα τὰ τοῦ ναοῦ{ναός|noun-genitive-masculine-singular|temple} καὶ τοῦ νόμου, παντάπασιν{παντάπασιν|adverb|altogether} ἀπέσβη{ἀποσβέννυμι|verb-aorist-active-indicative-third-person-singular|was quenched} καὶ διεῤῥύηκε.{διαρρέω|verb-perfect-active-indicative-third-person-singular|has flowed away}",
+   "english": "and last after all, Phinaios, in whose time both the city and the temple and the whole nation were taken by Titus, and all the things of the temple and of the law were altogether quenched and have flowed away.",
+   "reasoning": "The verbs are singular, the first with the nearest subject, the others with a neuter plural.",
+   "notes": [
+    [
+     "source",
+     "Josephus, Antiquities 20.10, where he is Phanasos; Jewish War 4.3.8, Phannias."
+    ],
+    [
+     "textual",
+     "The plate sets τελευταῖος with an acute; the attested form is given. ναοῦ has a blot before its article."
+    ]
+   ]
+  },
+  {
+   "number": "070",
+   "patrologia_graeca": "145:764C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ ταῦτα μὲν ἐν τούτοις·",
+   "english": "And these things <span class=\"supplied\">stand</span> thus;",
+   "reasoning": "ἐν τούτοις closes the subject; the verb is understood.",
+   "notes": []
+  },
+  {
+   "number": "071",
+   "patrologia_graeca": "145:764C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ἡμεῖς{ἐγώ|pronoun-nominative-masculine-plural|we} δὲ αὖθις{αὖθις|adverb|again, back} ἐπὶ τὴν τῶν ἀποστολικῶν{ἀποστολικός|adjective-genitive-feminine-plural|apostolic} Πράξεων{πρᾶξις|noun-genitive-feminine-plural|Acts, deeds} τὴν τῆς ἱστορίας{ἱστορία|noun-genitive-feminine-singular|history} ῥύμην{ῥύμη|noun-accusative-feminine-singular|current} ἀνάγωμεν.{ἀνάγω|verb-present-active-subjunctive-first-person-plural|let us lead back}",
+   "english": "but let us lead the current of the history back again to that of the apostolic Acts.",
+   "reasoning": "τὴν τῆς ἱστορίας ῥύμην is taken as the object of ἀνάγωμεν, and ῥύμην is understood with ἐπὶ τὴν τῶν ἀποστολικῶν Πράξεων. All of it could be governed by ἐπὶ, with ἀνάγωμεν intransitive: let us return to the current of the history of the apostolic Acts; so Lang.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'ad apostolicarum rerum historiam ex diverticulo redeamus'."
+    ],
+    [
+     "textual",
+     "The plate sets Πράξεων with a second accent, and the circumflex of τῶν is worn; the attested forms are given."
+    ]
+   ]
+  }
+ ]
+}
