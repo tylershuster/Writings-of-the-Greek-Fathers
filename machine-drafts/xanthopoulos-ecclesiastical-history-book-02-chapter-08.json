@@ -1,0 +1,389 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 2,
+ "chapter": 8,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 2.8",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 2, Chapter 8",
+ "description": "Patrologia Graeca 145, columns 776A-777A. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n392-n393). This chapter is complete: it holds the chapter heading and all twenty-one sentences, 000-020. The chapter runs to roughly 448 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:776A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὡς ὁ Καῖσαρ{Καῖσαρ|noun-nominative-masculine-singular|Caesar} Τιβέριος{Τιβέριος|noun-nominative-masculine-singular|Tiberius} τὰ κατὰ τὸν Σωτῆρα{σωτήρ|noun-accusative-masculine-singular|Saviour} Χριστὸν ὑπὸ Πιλάτου γενόμενα γνοὺς,{γιγνώσκω|participle-aorist-active-nominative-masculine-singular|having learned} ἐκινήθη·{κινέω|verb-aorist-passive-indicative-third-person-singular|was moved} καὶ οἷα Τερτυλλιανὸς{Τερτυλλιανός|noun-nominative-masculine-singular|Tertullian} περὶ αὐτοῦ ἱστορεῖ.{ἱστορέω|verb-present-active-indicative-third-person-singular|records}",
+   "english": "That Tiberius Caesar, having learned the things concerning the Saviour Christ that were done by Pilate, was moved; and what things Tertullian records about him.",
+   "reasoning": "The chapter heading. αὐτοῦ can be Tiberius or Christ, and the English leaves it open.",
+   "notes": [
+    [
+     "source",
+     "The chapter follows Eusebios, Ecclesiastical History 2.2.1-2.3.2, much of it word for word from 009 on."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:776A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἤδη δὲ τῆς γῆς ὁπουδήποτε{ὁπουδήποτε|adverb|in every place whatever} τοῦ παραδόξου{παράδοξος|adjective-genitive-masculine-singular|marvellous} λόγου διεσπαρμένου,{διασπείρω|participle-perfect-middle-passive-genitive-masculine-singular|scattered abroad} περιβόητος{περιβόητος|adjective-nominative-feminine-singular|renowned} μὲν ἡ ἀνάστασις,{ἀνάστασις|noun-nominative-feminine-singular|resurrection} ἐξάκουστος{ἐξάκουστος|adjective-nominative-feminine-singular|widely heard of} δὲ ἡ ἀνάληψις,{ἀνάληψις|noun-nominative-feminine-singular|ascension, taking up} καὶ τἄλλα{ἄλλος|adjective-nominative-neuter-plural|the rest [τὰ ἄλλα, by crasis]} τῶν θεοσημειῶν.{θεοσημεία|noun-genitive-feminine-plural|signs from God}",
+   "english": "Now when the marvellous word had already been scattered abroad in every place whatever of the earth, the resurrection <span class=\"supplied\">was</span> renowned, and the ascension widely heard of, and the rest of the signs from God.",
+   "reasoning": "The verb to be is understood. The opening is a genitive absolute.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.2.1: «τῆς παραδόξου τοῦ σωτῆρος ἡμῶν ἀναστάσεώς τε καὶ εἰς οὐρανοὺς ἀναλήψεως τοῖς πλείστοις ἤδη περιβοήτου καθεστώσης»."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:776A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἔθους{ἔθος|noun-genitive-neuter-singular|custom} δ᾽ ἐκ πολλοῦ κεκρατηκότος{κρατέω|participle-perfect-active-genitive-neuter-singular|having prevailed} τοῖς ἄρχειν{ἄρχω|infinitive-present-active|to rule [with the genitive]} λαχοῦσιν{λαγχάνω|participle-aorist-active-dative-masculine-plural|having obtained by lot} ἔθνους{ἔθνος|noun-genitive-neuter-singular|nation} τὰ παρὰ σφίσι{σφεῖς|pronoun-dative-masculine-plural|them, themselves} καινοτομούμενα{καινοτομέω|participle-present-middle-passive-accusative-neuter-plural|newly done} τῷ ἄρχειν{ἄρχω|infinitive-present-active|to rule} λαχόντι{λαγχάνω|participle-aorist-active-dative-masculine-singular|having obtained by lot} βασιλικῶς{βασιλικῶς|adverb|as king} ἕκαστά{ἕκαστος|adjective-accusative-neuter-plural|each} γε παρασημαίνειν,{παρασημαίνω|infinitive-present-active|to note, signify} ὡς ἂν μηδὲν ἐκεῖνον ἔχοι{ἔχω|verb-present-active-optative-third-person-singular|might be able} διαδιδράσκειν,{διαδιδράσκω|infinitive-present-active|to escape} τὰ περὶ τῆς ἐκ νεκρῶν ἀναστάσεως,{ἀνάστασις|noun-genitive-feminine-singular|resurrection} καὶ τἄλλα{ἄλλος|adjective-accusative-neuter-plural|the rest [τὰ ἄλλα, by crasis]} τῶν τεραστίων{τεράστιος|adjective-genitive-neuter-plural|prodigies} Ἰησοῦ Χριστοῦ, γράφων{γράφω|participle-present-active-nominative-masculine-singular|writing} τῷ Καίσαρι{Καῖσαρ|noun-dative-masculine-singular|Caesar} Τιβερίῳ{Τιβέριος|noun-dative-masculine-singular|Tiberius} Πιλᾶτος{Πιλᾶτος|noun-nominative-masculine-singular|Pilate} ἀνήγγειλεν,{ἀναγγέλλω|verb-aorist-active-indicative-third-person-singular|reported} ὅπως τε τὰ κατ᾽ αὐτὸν ἦν, καὶ ὡς ἐκ νεκρῶν ἀναστὰς,{ἀνίστημι|participle-aorist-active-nominative-masculine-singular|having risen} Θεὸς ἤδη παρὰ πολλοῖς εἶναι καὶ ἔξοχος{ἔξοχος|adjective-nominative-masculine-singular|eminent above [with the genitive]} τῶν ἄλλων πιστεύεται.{πιστεύω|verb-present-middle-passive-indicative-third-person-singular|is believed}",
+   "english": "And since a custom had prevailed from long ago, that those who had obtained the rule of a nation should signify each of the things newly done among them to the one who had obtained the rule as king, so that nothing might be able to escape him, Pilate, writing to Tiberius Caesar, reported the things about the resurrection from the dead, and the rest of the prodigies of Jesus Christ, both how the things concerning him were, and that, having risen from the dead, he is already believed among many to be God, and eminent above the others.",
+   "reasoning": "A genitive absolute, on which παρασημαίνειν depends; then the main clause with ἀνήγγειλεν. The others in the last clause are the other gods.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.2.1-2: «παλαιοῦ κεκρατηκότος ἔθους τοῖς τῶν ἐθνῶν ἄρχουσι τὰ παρὰ σφίσιν καινοτομούμενα τῷ τὴν βασίλειον ἀρχὴν ἐπικρατοῦντι σημαίνειν». The words eminent above the others are not in Eusebios."
+    ],
+    [
+     "latin",
+     "Lang: 'præcipuus inter alios Deus'."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:776A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ Τιβέριον{Τιβέριος|noun-accusative-masculine-singular|Tiberius} μὲν τὸν λόγον κοινώσασθαι{κοινόω|infinitive-aorist-middle|to share, impart} τῇ Ῥωμαίων{Ῥωμαῖος|noun-genitive-masculine-plural|Romans} βουλῇ·{βουλή|noun-dative-feminine-singular|council}",
+   "english": "And <span class=\"supplied\">it is said</span> that Tiberius shared the word with the council of the Romans;",
+   "reasoning": "Reported speech, in the infinitive, with no verb of saying to govern it; so also 004 and 006.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.2.2, where the verb of saying is expressed: «τὸν δὲ Τιβέριον ἀνενεγκεῖν ἐπὶ τὴν σύγκλητον ἐκείνην τ᾽ ἀπώσασθαί φασι τὸν λόγον»."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:776B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐκείνην δὲ μισῆσαι{μισέω|infinitive-aorist-active|to hate} ἀκούσασαν,{ἀκούω|participle-aorist-active-accusative-feminine-singular|having heard} τῷ φαινομένῳ{φαίνω|participle-present-middle-passive-dative-neuter-singular|appearing} μὲν, ὅτι μὴ πρότερον{πρότερον|adverb|before, previously} ἐκείνης ψήφῳ,{ψῆφος|noun-dative-feminine-singular|vote} κατά γε τὸ κρατῆσαν{κρατέω|participle-aorist-active-accusative-neuter-singular|having prevailed} ἔθος,{ἔθος|noun-accusative-neuter-singular|custom} Θεὸς ἀνηγόρευτο·{ἀναγορεύω|verb-pluperfect-middle-passive-indicative-third-person-singular|had been proclaimed}",
+   "english": "and that it, having heard, hated it, in appearance because he had not previously been proclaimed God by its vote, according to the custom that had prevailed;",
+   "reasoning": "ἐκείνην is the council, and the subject of ἀνηγόρευτο is Christ. τῷ φαινομένῳ μὲν is answered by τὸ δ᾽ ἀληθὲς in 005.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.2.2, where the senate thrusts the word away, «ἀπώσασθαί», and does not hate it."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:776B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τὸ δ᾽ ἀληθὲς,{ἀληθής|adjective-nominative-neuter-singular|true} ὅτι μηδ᾽ ἀνθρωπίνης{ἀνθρώπινος|adjective-genitive-feminine-singular|human} ἐπικουρίας{ἐπικουρία|noun-genitive-feminine-singular|aid} ἡ τοῦ θείου{θεῖος|adjective-genitive-neuter-singular|divine} δόγματος{δόγμα|noun-genitive-neuter-singular|doctrine} ἐδεῖτο{δέομαι|verb-imperfect-middle-passive-indicative-third-person-singular|was in need of [with the genitive]} διδασκαλία.{διδασκαλία|noun-nominative-feminine-singular|teaching}",
+   "english": "but in truth, because the teaching of the divine doctrine was not in need even of human aid.",
+   "reasoning": "τὸ δ᾽ ἀληθὲς stands apart from the grammar of the clause.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.2.2: «ὅτι μηδὲ τῆς ἐξ ἀνθρώπων ἐπικρίσεώς τε καὶ συστάσεως ἡ σωτήριος τοῦ θείου κηρύγματος ἐδεῖτο διδασκαλία»."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:776B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὕτω δὲ τῆς συγκλήτου{σύγκλητος|noun-genitive-feminine-singular|senate} βουλῆς{βουλή|noun-genitive-feminine-singular|council} ἀποβαλομένης{ἀποβάλλω|participle-aorist-middle-genitive-feminine-singular|having cast away} τὸν περὶ τοῦ Σωτῆρος{σωτήρ|noun-genitive-masculine-singular|Saviour} λόγον, τὸν Καίσαρα{Καῖσαρ|noun-accusative-masculine-singular|Caesar} μεῖναι{μένω|infinitive-aorist-active|to remain} μὲν ἐπ᾽ αὐτοῦ καὶ αὖθις,{αὖθις|adverb|again} καὶ μηδὲν ἐμποδὼν{ἐμποδών|adverb|in the way} καθεστάναι{καθίστημι|infinitive-perfect-active|to stand} τῷ σωτηρίῳ{σωτήριος|adjective-dative-neuter-singular|saving} κηρύγματι.{κήρυγμα|noun-dative-neuter-singular|preaching}",
+   "english": "And when the council of the senate had thus cast away the word about the Saviour, Caesar remained by it again, and stood in no way as a hindrance to the saving preaching.",
+   "reasoning": "Reported speech still, after 003. ἐπ᾽ αὐτοῦ is taken of the word about the Saviour. μηδὲν is an adverb.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.2.3: «τὸν Τιβέριον ἣν καὶ πρότερον εἶχεν γνώμην τηρήσαντα, μηδὲν ἄτοπον κατὰ τῆς τοῦ Χριστοῦ διδασκαλίας ἐπινοῆσαι»."
+    ],
+    [
+     "textual",
+     "The plate sets λόγον with a second mark over the first vowel; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:776B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τερτυλλιανὸς{Τερτυλλιανός|noun-nominative-masculine-singular|Tertullian} ταῦθ᾽ ἡμῖν ἱστορεῖ,{ἱστορέω|verb-present-active-indicative-third-person-singular|records} ἀνὴρ ἐπιφανὴς{ἐπιφανής|adjective-nominative-masculine-singular|illustrious} καὶ τῶν ἐπὶ Ῥώμης{Ῥώμη|noun-genitive-feminine-singular|Rome} λαμπρῶν{λαμπρός|adjective-genitive-masculine-plural|splendid} κατὰ νόμων ἀκρίβειαν,{ἀκρίβεια|noun-accusative-feminine-singular|exactness} ἐν τῇ παρ᾽ αὐτοῦ Ῥωμαίων{Ῥωμαῖος|noun-genitive-masculine-plural|Romans} γλώσσῃ{γλῶσσα|noun-dative-feminine-singular|tongue} γραφείσῃ,{γράφω|participle-aorist-passive-dative-feminine-singular|written} εἰς τὴν Ἑλλάδα{Ἑλλάς|noun-accusative-feminine-singular|Greek} δὲ γλῶσσαν{γλῶσσα|noun-accusative-feminine-singular|tongue} μεταβληθείσῃ{μεταβάλλω|participle-aorist-passive-dative-feminine-singular|turned} ὑπὲρ Χριστιανῶν{Χριστιανός|noun-genitive-masculine-plural|Christians} ἀπολογίᾳ·{ἀπολογία|noun-dative-feminine-singular|defence}",
+   "english": "Tertullian records these things for us, an illustrious man, and one of those at Rome who were splendid in exactness of the laws, in the Defence for the Christians, written by him in the tongue of the Romans, and turned into the Greek tongue;",
+   "reasoning": "τῇ ... ἀπολογίᾳ encloses the two participles. νόμων depends on ἀκρίβειαν.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.2.4: «Τερτυλλιανὸς τοὺς Ῥωμαίων νόμους ἠκριβωκώς». The Defence is the Apology of Tertullian."
+    ],
+    [
+     "latin",
+     "Lang: 'legum et actorum Romanorum peritia clarus'."
+    ],
+    [
+     "textual",
+     "The plate sets εἰς with a second mark over the breathing; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:776B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐν ᾗ καὶ ταῦτα διέξεισιν,{διέξειμι|verb-present-active-indicative-third-person-singular|goes through} οὑτωσὶ{οὕτως|adverb|in this way} λέγων·{λέγω|participle-present-active-nominative-masculine-singular|saying}",
+   "english": "in which he goes through these things also, saying in this way;",
+   "reasoning": "ᾗ is the Defence. The words of Tertullian follow, 009-012.",
+   "notes": []
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:776B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἵνα δὲ καὶ ἐκ τῆς γενέσεως{γένεσις|noun-genitive-feminine-singular|origin} διαλεχθῶμεν{διαλέγομαι|verb-aorist-passive-subjunctive-first-person-plural|may discourse} τῶν τοιούτων{τοιοῦτος|adjective-genitive-masculine-plural|such} νόμων, παλαιὸν{παλαιός|adjective-nominative-neuter-singular|old} ἦν δόγμα,{δόγμα|noun-nominative-neuter-singular|decree} μηδένα{μηδείς|adjective-accusative-masculine-singular|no} θεὸν ὑπὸ βασιλέως καὶθιεροῦσθαι,{καθιερόω|infinitive-present-middle-passive|to be consecrated [for καθιεροῦσθαι]} πρὶν{πρίν|conjunction|before} ὑπὸ τῆς συγκλήτου{σύγκλητος|noun-genitive-feminine-singular|senate} δοκιμασθῆναι.{δοκιμάζω|infinitive-aorist-passive|to be approved}",
+   "english": "And that we may discourse also from the origin of such laws, there was an old decree, that no god be consecrated by a king before he was approved by the senate.",
+   "reasoning": "The king is the emperor. The laws are those under which the Christians were accused.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Eusebios, Ecclesiastical History 2.2.5, where a passage on Marcus Aemilius and the god Alburnus follows that the author leaves out. It is the Greek of Tertullian, Apology 5.1."
+    ],
+    [
+     "lexical",
+     "δόγμα is a decree here, and a doctrine in 005 and 010."
+    ],
+    [
+     "textual",
+     "The plate prints καὶ at the end of one line and θιεροῦσθαι at the head of the next, a misprint for καθιεροῦσθαι, the form of the other printing and of Eusebios. It is given as one word."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:776C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τιβέριος{Τιβέριος|noun-nominative-masculine-singular|Tiberius} οὖν ἐφ᾽ οὗ τὸ τῶν Χριστιανῶν{Χριστιανός|noun-genitive-masculine-plural|Christians} ὄνομα εἰς τὸν κόσμον{κόσμος|noun-accusative-masculine-singular|world} εἰσελήλυθεν,{εἰσέρχομαι|verb-perfect-active-indicative-third-person-singular|has come in} ἀγγελθέντος{ἀγγέλλω|participle-aorist-passive-genitive-neuter-singular|announced} αὐτῷ ἐκ Παλαιστίνης{Παλαιστίνη|noun-genitive-feminine-singular|Palestine} τοῦ δόγματος{δόγμα|noun-genitive-neuter-singular|doctrine} τούτου ἔνθα{ἔνθα|adverb|where} πρώτως{πρώτως|adverb|first} ἤρξατο,{ἄρχω|verb-aorist-middle-indicative-third-person-singular|began} τῇ συγκλήτῳ{σύγκλητος|noun-dative-feminine-singular|senate} ἀνεκοινώσατο,{ἀνακοινόω|verb-aorist-middle-indicative-third-person-singular|communicated} δῆλος{δῆλος|adjective-nominative-masculine-singular|plain} ὢν{εἰμί|participle-present-active-nominative-masculine-singular|being} ἐκείνοις, ὡς τῷ δόγματι{δόγμα|noun-dative-neuter-singular|doctrine} ἀρέσκεται.{ἀρέσκω|verb-present-middle-passive-indicative-third-person-singular|is pleased with [with the dative]}",
+   "english": "Tiberius, then, in whose time the name of the Christians has come into the world, when this doctrine was announced to him from Palestine, where it first began, communicated <span class=\"supplied\">it</span> to the senate, being plain to them that he is pleased with the doctrine.",
+   "reasoning": "ἀγγελθέντος ... τοῦ δόγματος is a genitive absolute. ἐκείνοις are the senators.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Eusebios, Ecclesiastical History 2.2.6, save πρώτως for his πρῶτον. It is the Greek of Tertullian, Apology 5.2."
+    ],
+    [
+     "textual",
+     "The plate sets ἀγγελθέντος with a second mark over the breathing; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:776C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἡ δὲ σύγκλητος{σύγκλητος|noun-nominative-feminine-singular|senate} ἐπεὶ{ἐπεί|conjunction|since} οὐκ αὐτὴ{αὐτός|pronoun-nominative-feminine-singular|itself} δεδοκιμάκει,{δοκιμάζω|verb-pluperfect-active-indicative-third-person-singular|had approved} ἀπώσατο.{ἀπωθέω|verb-aorist-middle-indicative-third-person-singular|thrust away}",
+   "english": "But the senate, since it had not itself approved <span class=\"supplied\">it</span>, thrust <span class=\"supplied\">it</span> away.",
+   "reasoning": "The pluperfect is without its augment.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Eusebios, Ecclesiastical History 2.2.6."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:776C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ὁ δὲ ἐν τῇ αὐτῆς ἀποφάσει{ἀπόφασις|noun-dative-feminine-singular|decision} ἔμεινεν,{μένω|verb-aorist-active-indicative-third-person-singular|remained} ἀπειλήσας{ἀπειλέω|participle-aorist-active-nominative-masculine-singular|having threatened} θάνατον τοῖς τῶν Χριστιανῶν{Χριστιανός|noun-genitive-masculine-plural|Christians} κατηγόροις·{κατήγορος|noun-dative-masculine-plural|accusers}",
+   "english": "But he remained in its decision, having threatened death to the accusers of the Christians;",
+   "reasoning": "As it is printed, αὐτῆς can only be the senate, which does not suit the threat that follows. Eusebios has his own decision, αὐτοῦ, and that is likely what is meant.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.2.6: «ὁ δὲ ἐν τῇ αὐτοῦ ἀποφάσει ἔμεινεν». The words of Tertullian, Apology 5.2, end here; his Latin threatens the accusers with danger, periculum, and not with death."
+    ],
+    [
+     "textual",
+     "αὐτῆς is the reading of the other printing also."
+    ],
+    [
+     "latin",
+     "Lang gives the sense of Eusebios: 'in sententia mansit'."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:776C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "τῆς υὐρανίου{οὐράνιος|adjective-genitive-feminine-singular|heavenly [for οὐρανίου]} προνοίας{πρόνοια|noun-genitive-feminine-singular|providence} κατ᾽ οἰκονομίαν,{οἰκονομία|noun-accusative-feminine-singular|dispensation} τοῦτ᾽{οὗτος|pronoun-accusative-neuter-singular|this} αὐτὸ πρὸς νοῦν{νοῦς|noun-accusative-masculine-singular|mind} βαλομένης·{βάλλω|participle-aorist-middle-genitive-feminine-singular|having put}",
+   "english": "the heavenly providence, by way of dispensation, having put this very thing into <span class=\"supplied\">his</span> mind;",
+   "reasoning": "A genitive absolute. The mind is taken as that of Tiberius, as in Eusebios. As it is printed the words could also mean that providence took this very thing into its own mind.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.2.6: «τοῦτ᾽ αὐτῷ πρὸς νοῦν βαλλομένης», putting this into his mind. The author speaks again here, after the words of Tertullian."
+    ],
+    [
+     "textual",
+     "The plate prints υὐρανίου, a misprint for οὐρανίου, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:776C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὡς ἂν ἀπαραποδίστως{ἀπαραποδίστως|adverb|without hindrance} ἔχων{ἔχω|participle-present-active-nominative-masculine-singular|being [with an adverb]} ὁ τοῦ Εὐαγγελίου λόγος πανταχόσε{πανταχόσε|adverb|to every part} γῆς διαδράμοι.{διατρέχω|verb-aorist-active-optative-third-person-singular|might run through}",
+   "english": "so that the word of the Gospel, being without hindrance, might run through to every part of the earth.",
+   "reasoning": "ἔχω with an adverb is to be in that state.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.2.6: «ἀπαραποδίστως ἀρχὰς ἔχων», having its beginnings without hindrance."
+    ],
+    [
+     "textual",
+     "The plate sets the accent of Εὐαγγελίου as a grave; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:776C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὕτω δῆτα{δῆτα|particle|indeed} οὐρανίῳ{οὐράνιος|adjective-dative-feminine-singular|heavenly} δυνάμει{δύναμις|noun-dative-feminine-singular|power} καὶ συνεργίᾳ{συνεργία|noun-dative-feminine-singular|working together} ἀθρόως,{ἀθρόως|adverb|all at once} οἷά τις ἡλίου{ἥλιος|noun-genitive-masculine-singular|sun} βολὴ,{βολή|noun-nominative-feminine-singular|ray} τὴν σύμπασαν{σύμπας|adjective-accusative-feminine-singular|whole} οἰκουμένην{οἰκουμένη|noun-accusative-feminine-singular|inhabited world} ὁ σωτήριος{σωτήριος|adjective-nominative-masculine-singular|saving} κατηύγαζε{καταυγάζω|verb-imperfect-active-indicative-third-person-singular|was shining upon} λόγος.",
+   "english": "Thus indeed, by heavenly power and working together, all at once, like a ray of the sun, the saving word was shining upon the whole inhabited world.",
+   "reasoning": "οἷά τις is adverbial: like a.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Eusebios, Ecclesiastical History 2.3.1."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:776D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Αὐτίκα{αὐτίκα|adverb|at once} δὲ ταῖς θείαις{θεῖος|adjective-dative-feminine-plural|divine} ἑπομένως{ἑπομένως|adverb|in accordance with [with the dative]} Γραφαῖς{γραφή|noun-dative-feminine-plural|Scriptures} ἐπὶ πᾶσαν προῄει{πρόειμι|verb-imperfect-active-indicative-third-person-singular|was going forth} τὴν γῆν{γῆ|noun-accusative-feminine-singular|earth} ὁ φθόγγος{φθόγγος|noun-nominative-masculine-singular|sound} τῶν θεσπεσίων{θεσπέσιος|adjective-genitive-masculine-plural|inspired} εὐαγγελιστῶν{εὐαγγελιστής|noun-genitive-masculine-plural|evangelists} τε αὐτοῦ καὶ ἀποστόλων,{ἀπόστολος|noun-genitive-masculine-plural|apostles} καὶ εἰς τὰ πέρατα{πέρας|noun-accusative-neuter-plural|ends} τῆς οἰκουμένης{οἰκουμένη|noun-genitive-feminine-singular|inhabited world} τὰ ῥήματα{ῥῆμα|noun-nominative-neuter-plural|words} αὐτῶν.",
+   "english": "And at once, in accordance with the divine Scriptures, the sound of his inspired evangelists and apostles was going forth over all the earth, <q class=\"scripture\" data-reference=\"Psalm 18:5 (19:4)\">and their words to the ends of the world</q>.",
+   "reasoning": "αὐτοῦ is Christ, though the last subject named is the saving word.",
+   "notes": [
+    [
+     "scripture",
+     "Psalm 18:5 (19:4), quoted also at Romans 10:18. The first half is worked into the sentence, with προῄει for ἐξῆλθεν; the second is word for word."
+    ],
+    [
+     "source",
+     "Word for word from Eusebios, Ecclesiastical History 2.3.1, save the added δὲ and τε."
+    ],
+    [
+     "textual",
+     "The plate has a stray mark over the last letters of πᾶσαν."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:776D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ δῆτα{δῆτα|particle|indeed} ἀνὰ{ἀνά|preposition|throughout [with the accusative]} πάσας τὰς πόλεις καὶ κώμας,{κώμη|noun-accusative-feminine-plural|villages} πληθούσης{πλήθω|participle-present-active-genitive-feminine-singular|full} ἅλωνος{ἅλων|noun-genitive-feminine-singular|threshing floor} δίκην,{δίκη|noun-accusative-feminine-singular|in the manner of [with the genitive]} μυρίανδροι{μυρίανδρος|adjective-nominative-feminine-plural|of ten thousand men} καὶ παμπληθεῖς{παμπληθής|adjective-nominative-feminine-plural|of vast multitude} ἀθρόως{ἀθρόως|adverb|all at once} ἐκκλησίαι{ἐκκλησία|noun-nominative-feminine-plural|churches} συνέστησαν·{συνίστημι|verb-aorist-active-indicative-third-person-plural|were formed}",
+   "english": "And indeed throughout all the cities and villages, in the manner of a full threshing floor, churches of ten thousand men and of vast multitude were formed all at once;",
+   "reasoning": "The second aorist of συνίστημι is intransitive.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.3.2: «μυρίανδροι καὶ παμπληθεῖς ἀθρόως ἐκκλησίαι συνεστήκεσαν»."
+    ],
+    [
+     "scripture",
+     "Compare Matthew 3:12 and Luke 3:17 for the threshing floor."
+    ],
+    [
+     "latin",
+     "Lang has a harvest: 'copiosissimæ messis instar'."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:776D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οἵ{ὁ|article-nominative-masculine-plural|those} τ᾽{τέ|particle|and} ἐκ προγόνων{πρόγονος|noun-genitive-masculine-plural|forefathers} διαδοχῆς{διαδοχή|noun-genitive-feminine-singular|succession} καὶ τῆς ἀνέκαθεν{ἀνέκαθεν|adverb|from of old} πλάνης{πλάνη|noun-genitive-feminine-singular|error} παλαιᾷ{παλαιός|adjective-dative-feminine-singular|old} νόσῳ{νόσος|noun-dative-feminine-singular|sickness} δεισιδαιμονίας{δεισιδαιμονία|noun-genitive-feminine-singular|superstition} εἰδώλων{εἴδωλον|noun-genitive-neuter-plural|idols} τὰς ψυχὰς πεποιωμένοι,{ποιόω|participle-perfect-middle-passive-nominative-masculine-plural|given a quality, imbued} πρὸς τῆς τοῦ Χριστοῦ δυνάμεως,{δύναμις|noun-genitive-feminine-singular|power} διὰ τῆς τῶν φοιτητῶν{φοιτητής|noun-genitive-masculine-plural|pupils} αὐτοῦ διδασκαλίας{διδασκαλία|noun-genitive-feminine-singular|teaching} τε ὁμοῦ{ὁμοῦ|adverb|together} καὶ παραδοξοποιίας,{παραδοξοποιία|noun-genitive-feminine-singular|working of marvels} ὥσπερ{ὥσπερ|conjunction|just as} δεινῶν{δεινός|adjective-genitive-masculine-plural|terrible} δεσποτῶν{δεσπότης|noun-genitive-masculine-plural|masters} ἀπηλλαγμένοι,{ἀπαλλάσσω|participle-perfect-middle-passive-nominative-masculine-plural|released from [with the genitive]} εἱρμῶν{εἱρμός|noun-genitive-masculine-plural|chains} τε χαλεπωτάτων{χαλεπός|adjective-genitive-masculine-plural|most grievous [superlative]} λύσιν{λύσις|noun-accusative-feminine-singular|loosing} εὑράμενοι,{εὑρίσκω|participle-aorist-middle-nominative-masculine-plural|having found} πάσης μὲν δαιμονικῆς{δαιμονικός|adjective-genitive-feminine-singular|demonic} κατέπτυον{καταπτύω|verb-imperfect-active-indicative-third-person-plural|were spitting upon [with the genitive]} πολυθεΐας·{πολυθεΐα|noun-genitive-feminine-singular|worship of many gods}",
+   "english": "and those who, by succession from their forefathers and by the error from of old, had their souls imbued with the old sickness of the superstition of idols, being released by the power of Christ, through the teaching together with the working of marvels of his pupils, just as from terrible masters, and having found a loosing of most grievous chains, were spitting upon all the demonic worship of many gods;",
+   "reasoning": "τὰς ψυχὰς is an accusative of respect. πρὸς with the genitive is by, of the agent.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Eusebios, Ecclesiastical History 2.3.2, save two words: πεποιωμένοι, imbued, where he has πεπεδημένοι, fettered, and εἱρμῶν, chains, where he has εἱργμῶν, bonds."
+    ],
+    [
+     "latin",
+     "Lang: 'animis suis infecti'."
+    ],
+    [
+     "textual",
+     "The breathing of εἱρμῶν is smooth on the plate; the attested form is given. The sentence passes from plate n392 to n393, and from 776D to 777A, within δεσποτῶν."
+    ]
+   ]
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:777A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἕνα δὲ μόνον εἶναι Θεὸν ὡμολόγουν,{ὁμολογέω|verb-imperfect-active-indicative-third-person-plural|were confessing} τὸν τῶν συμπάντων{σύμπας|adjective-genitive-neuter-plural|all things together} δημιουργόν·{δημιουργός|noun-accusative-masculine-singular|maker}",
+   "english": "and were confessing that there is one only God, the maker of all things together;",
+   "reasoning": "The subject is that of 018.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Eusebios, Ecclesiastical History 2.3.2."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:777A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τοῦτόν{οὗτος|pronoun-accusative-masculine-singular|this} τε αὐτὸν θεσμοῖς{θεσμός|noun-dative-masculine-plural|ordinances} ἀληθοῦς{ἀληθής|adjective-genitive-feminine-singular|true} εὐσεβείας{εὐσέβεια|noun-genitive-feminine-singular|piety} δι᾽ ἐνθέου{ἔνθεος|adjective-genitive-feminine-singular|full of God} καὶ σώφρονος{σώφρων|adjective-genitive-feminine-singular|sober} θρησκείας,{θρησκεία|noun-genitive-feminine-singular|worship} τῆς ὑπὸ τοῦ Σωτῆρος{σωτήρ|noun-genitive-masculine-singular|Saviour} ἡμῶν τῷ τῶν ἀνθρώπων βίῳ{βίος|noun-dative-masculine-singular|life} κατεισπαρείσης,{κατεισπείρω|participle-aorist-passive-genitive-feminine-singular|sown into} ἐγέραιρον.{γεραίρω|verb-imperfect-active-indicative-third-person-plural|were honouring}",
+   "english": "and this very one they were honouring with the ordinances of true piety, through the worship, full of God and sober, that was sown into the life of men by our Saviour.",
+   "reasoning": "θεσμοῖς is a dative of means.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Eusebios, Ecclesiastical History 2.3.2, save κατεισπαρείσης for his κατασπαρείσης."
+    ]
+   ]
+  }
+ ]
+}

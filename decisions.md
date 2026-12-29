@@ -1546,3 +1546,16 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - Probable: 010, whether τῇ πίστει is what receives or the means; 019, whether παῖς is son or servant; 036, whose act γράψαι is; 039, whether πραχθέντα goes with βιβλία.
 - προσκύνησις stays 'worship' (009), as the glossary has it, though it is paid to an apostle; a note gives the older sense. εἰκών is 'image' (000), as at 1.02.015; 'icon' stays for the icons of 1.01. ὀθόνη is 'linen sheet' (035), 'sheet' at 2.06.017. γράφω is 'to paint' in 031–036. πάθος is 'affliction' (002, 005, 027) and ἰατρεία 'treatment' (025), apart from θεραπεία 'cure' and ἴασις 'healing'.
 - Names: Abgar, Edessa, Thaddaeus and Audos are added. Αὔγαρος is 'Abgar', the usual English form. Identifications extended: Τωβίας, Ἀνανίας.
+
+## 2026-12-29 — n392–n393 (Book 2, chapter 8, sentences 000–020)
+
+- Chapter 8 opens at 776A at the head of n392 and ends at 777A on the seventh line of n393, above the heading of chapter 9. The contents list gave 775–778; the row is corrected. Margin letters on n392: A at the heading, B beside «τὸν λόγον κοινώσασθαι», C beside «παλαιὸν ἦν δόγμα», D beside «Αὐτίκα δὲ ταῖς θείαις»; on n393, A at the first line.
+- There is no page draft of these plates. The Greek was read on enlarged images of the plates and compared word by word with the Open Greek and Latin OCR of both pages, and at the doubtful places with the Princeton and Cornell copies in the same repository (njp.32101077773149, pages 497–498; coo.31924054870500, pages 395–396).
+- Misprints of the plate kept in the text, with a note: καὶ θιεροῦσθαι, over two lines, for καθιεροῦσθαι (009), given as one word so that it can carry one lemma; υὐρανίου for οὐρανίου (013).
+- The attested form is given where a mark is wrongly set: λόγον (006), εἰς (007), ἀγγελθέντος (010), Εὐαγγελίου (014), πᾶσαν (016), εἱρμῶν (018).
+- αὐτῆς (012) is in both printings and is kept and translated, 'its decision', though Eusebios has αὐτοῦ, his own, which alone suits the sense. The sentence is probable, and a note says so.
+- Sources: the whole follows Eusebios, Ecclesiastical History 2.2.1–2.3.2, compared in the Perseus edition. 000–008 are reworded; 009–011 and 015–020 are his words with small changes, each named in a note. 009–012 are Tertullian, Apology 5.1–2, in the Greek that Eusebios gives. Tertullian's Latin has 'periculum', danger, where the Greek has death (012).
+- The closing guillemet of the plate stands after 012, so 013 and 014 are the author's.
+- Probable: 012, whose decision; 013, whether providence put this into the mind of Tiberius or took it into its own.
+- δόγμα is 'decree' in 009 and 'doctrine' in 005 and 010, as in earlier chapters. βουλή is 'council' of the senate (003, 006) and σύγκλητος 'senate'; βασιλεύς stays 'king' though the emperor is meant (009). φοιτητής is 'pupil' (018), apart from μαθητής 'disciple'. παραδοξοποιία is 'working of marvels' (018), as παραδοξοποιός is 'marvel-working' at 2.07.001. κοινόω is 'share' (003) and ἀνακοινόω 'communicate' (010).
+- Names: Tertullian is added. The identification of Τιβέριος is extended.
