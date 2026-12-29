@@ -1,0 +1,255 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 2,
+ "chapter": 15,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 2.15",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 2, Chapter 15",
+ "description": "Patrologia Graeca 145, columns 792B-792D. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, page n400). This chapter is complete: it holds the chapter heading and all fifteen sentences, 000-014. The chapter runs to roughly 256 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:792B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ τοῦ κατὰ Μάρκον{Μᾶρκος|noun-accusative-masculine-singular|Mark} ἁγίου Εὐαγγελίου· καὶ ὡς ἐν Αἰγύπτῳ{Αἴγυπτος|noun-dative-feminine-singular|Egypt} καὶ Ἀλεξανδρείᾳ{Ἀλεξάνδρεια|noun-dative-feminine-singular|Alexandria} ὑπ᾽{ὑπό|preposition|under} ἐκείνῳ πρώτῳ{πρῶτος|adjective-dative-masculine-singular|first} ἡ τῶν μοναχῶν{μοναχός|noun-genitive-masculine-plural|monks} πολιτεία{πολιτεία|noun-nominative-feminine-singular|way of life} κατήρξατο.{κατάρχω|verb-aorist-middle-indicative-third-person-singular|had its beginning}",
+   "english": "On the holy Gospel according to Mark; and how in Egypt and Alexandria the way of life of the monks had its beginning under him first.",
+   "reasoning": "The chapter heading. ὑπό with the dative: under him, that is, under his guidance.",
+   "notes": [
+    [
+     "source",
+     "The chapter follows Eusebios, Ecclesiastical History 2.15.1-2.17.1."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:792B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τοσοῦτον{τοσοῦτος|adjective-accusative-neuter-singular|so great} δ᾽ ἐνῆκε{ἐνίημι|verb-aorist-active-indicative-third-person-singular|put into [with the dative]} ταῖς τῶν ἀκροατῶν{ἀκροατής|noun-genitive-masculine-plural|hearers} ψυχαῖς τὸ τῆς εὐσεβείας{εὐσέβεια|noun-genitive-feminine-singular|piety} φέγγος{φέγγος|noun-accusative-neuter-singular|brightness} ὁ Πέτρος,{Πέτρος|noun-nominative-masculine-singular|Peter} ὡς μὴ αὐτάρκως{αὐτάρκως|adverb|sufficiently [with ἔχω: to be content]} ἔχειν τοῖς ἠκουσμένοις,{ἀκούω|participle-perfect-middle-passive-dative-neuter-plural|heard} μηδὲ τῷ ἀγράφῳ{ἄγραφος|adjective-dative-neuter-singular|unwritten} τοῦ θείου{θεῖος|adjective-genitive-masculine-singular|divine} λόγου θέλειν{ἐθέλω|infinitive-present-active|to wish} ἐμμένειν·{ἐμμένω|infinitive-present-active|to remain in [with the dative]}",
+   "english": "And so great was the brightness of piety that Peter put into the souls of the hearers, that they were not content with the things heard, nor wished to remain in the unwritten <span class=\"supplied\">teaching</span> of the divine word;",
+   "reasoning": "Τοσοῦτον is a predicate with τὸ φέγγος. ὡς with the infinitive gives the result, and governs the infinitives of 002 and 003 also.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.15.1: «μηδὲ τῇ ἀγράφῳ τοῦ θείου κηρύγματος διδασκαλίᾳ», from which teaching is supplied."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:792B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "προσλιπαρῆσαι{προσλιπαρέω|infinitive-aorist-active|to entreat earnestly} δὲ Μάρκον,{Μᾶρκος|noun-accusative-masculine-singular|Mark} ὃς τῷ ἀποστόλῳ{ἀπόστολος|noun-dative-masculine-singular|apostle} τηνικάδε{τηνικάδε|adverb|at that time} παρείπετο,{παρέπομαι|verb-imperfect-middle-passive-indicative-third-person-singular|was accompanying [with the dative]} ὑπόμνημά{ὑπόμνημα|noun-accusative-neuter-singular|memorandum} τι τῆς ἀγράφου{ἄγραφος|adjective-genitive-feminine-singular|unwritten} διδασκαλίας,{διδασκαλία|noun-genitive-feminine-singular|teaching} καὶ διὰ γραφῆς{γραφή|noun-genitive-feminine-singular|writing} ἐκείνοις ἐᾷν·{ἐάω|infinitive-present-active|to leave}",
+   "english": "but earnestly entreated Mark, who was accompanying the apostle at that time, to leave them also in writing some memorandum of the unwritten teaching;",
+   "reasoning": "ἐᾷν hangs on προσλιπαρῆσαι.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.15.1, where the word for leave is «καταλείψοι»."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:792B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "καὶ μὴ πρότερον{πρότερον|adverb|before} ἀπαλλάττεσθαι,{ἀπαλλάσσω|infinitive-present-middle-passive|to depart} ἕως οὗ τὸν ἄνδρα τὴν ἀξίωσιν{ἀξίωσις|noun-accusative-feminine-singular|request} κατεργάσασθαι·{κατεργάζομαι|infinitive-aorist-middle|to prevail on}",
+   "english": "and did not depart before they had prevailed on the man for their request;",
+   "reasoning": "The man is taken as the object of κατεργάσασθαι, with the request as a second accusative, as in Eusebios. The alternative, which Lang follows, is that the man is the subject: before the man had accomplished the request.",
+   "notes": [
+    [
+     "grammar",
+     "The infinitive stands after ἕως οὗ by attraction to the infinitives before it."
+    ],
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.15.1: «κατεργάσαθαι τὸν ἄνδρα», so printed in the edition compared, for κατεργάσασθαι."
+    ],
+    [
+     "latin",
+     "Lang: 'quam id quod rogatus esset'."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:792B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὃ γνόντα{γινώσκω|participle-aorist-active-accusative-masculine-singular|having come to know} τὸν ἀπόστολον{ἀπόστολος|noun-accusative-masculine-singular|apostle} τοῦ θείου{θεῖος|adjective-genitive-neuter-singular|divine} μυήσαντος{μυέω|participle-aorist-active-genitive-neuter-singular|having initiated} Πνεύματος, ἡσθῆναι{ἥδομαι|infinitive-aorist-passive|to be glad} τῇ τῶν ἀνδρῶν προθυμίᾳ,{προθυμία|noun-dative-feminine-singular|eagerness} καὶ ἐξ ἐκείνου κυρῶσαι{κυρόω|infinitive-aorist-active|to confirm} τὴν γραφὴν{γραφή|noun-accusative-feminine-singular|writing} ταῖς Ἐκκλησίαις{ἐκκλησία|noun-dative-feminine-plural|Churches} ἀναγινώσκεσθαι.{ἀναγινώσκω|infinitive-present-middle-passive|to be read}",
+   "english": "and when the apostle had come to know this, the divine Spirit having initiated him, he was glad at the eagerness of the men, and from that time confirmed the writing to be read in the Churches.",
+   "reasoning": "An accusative with infinitives, still as reported. ἐξ ἐκείνου is taken of time.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.15.2: «ἡσθῆναι τῇ τῶν ἀνδρῶν προθυμίᾳ κυρῶσαί τε τὴν γραφὴν εἰς ἔντευξιν ταῖς ἐκκλησίαις»."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:792B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ταύτην αἰτίαν{αἰτία|noun-accusative-feminine-singular|cause} τοῦ κατὰ Μάρκον{Μᾶρκος|noun-accusative-masculine-singular|Mark} Εὐαγγελίου Κλήμης{Κλήμης|noun-nominative-masculine-singular|Clement} ἐν ἕκτῳ{ἕκτος|adjective-dative-neuter-singular|sixth} τῶν Ὑποτυπώσεων{ὑποτύπωσις|noun-genitive-feminine-plural|outlines [the title of a work of Clement]} ἱστορεῖ.{ἱστορέω|verb-present-active-indicative-third-person-singular|records}",
+   "english": "This cause of the Gospel according to Mark Clement records in the sixth <span class=\"supplied\">book</span> of the Outlines.",
+   "reasoning": "Ταύτην is a predicate: this as the cause.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.15.2. The Outlines of Clement of Alexandria are lost but for fragments."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:792C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Σύμφωνα{σύμφωνος|adjective-accusative-neuter-plural|agreeing with [with the dative]} δὲ αὐτῷ καὶ ὁ Ἱεραπολίτης{Ἱεραπολίτης|noun-nominative-masculine-singular|of Hierapolis} ἐπίσκοπος{ἐπίσκοπος|noun-nominative-masculine-singular|bishop} διέξεισι{διέξειμι|verb-present-active-indicative-third-person-singular|goes through} Παπίας.{Παπίας|noun-nominative-masculine-singular|Papias}",
+   "english": "And Papias also, the bishop of Hierapolis, goes through things agreeing with him.",
+   "reasoning": "Σύμφωνα is the object of the verb.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.15.2. The words of Papias on Mark are given at 3.39.15: «Μάρκος μὲν ἑρμηνευτὴς Πέτρου γενόμενος»."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:792C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Διά τοι{τοι|particle|indeed} τοῦτο καὶ Πέτρου τὸ κατὰ Μάρκον{Μᾶρκος|noun-accusative-masculine-singular|Mark} Εὐαγγέλιον λέγεται.{λέγω|verb-present-middle-passive-indicative-third-person-singular|is said}",
+   "english": "For this reason indeed the Gospel according to Mark is said to be Peter’s also.",
+   "reasoning": "Πέτρου is a predicate genitive.",
+   "notes": []
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:792C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Μέμνηται{μιμνῄσκω|verb-perfect-middle-passive-indicative-third-person-singular|makes mention} δὲ τοῦ Μάρκου{Μᾶρκος|noun-genitive-masculine-singular|Mark} ἐν τῇ πρώτῃ αὐτοῦ ἐπιστολῇ{ἐπιστολή|noun-dative-feminine-singular|epistle} ὁ Πέτρος,{Πέτρος|noun-nominative-masculine-singular|Peter} ἣν ἐν Ῥώμῃ{Ῥώμη|noun-dative-feminine-singular|Rome} διάγοντα{διάγω|participle-present-active-accusative-masculine-singular|living} λόγος ἔχει συντάξαι·{συντάσσω|infinitive-aorist-active|to have composed}",
+   "english": "And Peter makes mention of Mark in his first epistle, which, the account has it, he composed while living in Rome;",
+   "reasoning": "λόγος ἔχει governs an accusative with the infinitive, Peter being understood with διάγοντα.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.15.2."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:792C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐν ᾗ τροπικῶς{τροπικῶς|adverb|figuratively} καὶ τὴν Ῥώμην{Ῥώμη|noun-accusative-feminine-singular|Rome} Βαβυλῶνα{Βαβυλών|noun-accusative-feminine-singular|Babylon} καλεῖ{καλέω|verb-present-active-indicative-third-person-singular|calls} οὕτω λέγων·{λέγω|participle-present-active-nominative-masculine-singular|saying}",
+   "english": "in which he also figuratively calls Rome Babylon, saying in this way;",
+   "reasoning": "A double accusative after καλεῖ.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.15.2: «τὴν πόλιν τροπικώτερον Βαβυλῶνα προσειπόντα»."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:792C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀσπάζεται{ἀσπάζομαι|verb-present-middle-passive-indicative-third-person-singular|salutes} ὑμᾶς{σύ|pronoun-accusative-masculine-plural|you} ἡ ἐν Βαβυλῶνι{Βαβυλών|noun-dative-feminine-singular|Babylon} συνεκλεκτὴ,{συνεκλεκτός|adjective-nominative-feminine-singular|elected together} καὶ Μάρκος{Μᾶρκος|noun-nominative-masculine-singular|Mark} ὁ υἱός μου.",
+   "english": "<q class=\"scripture\" data-reference=\"1 Peter 5:13\">The church that is at Babylon, elected together with you, saluteth you; and so doth Marcus my son.</q>",
+   "reasoning": "The Greek has no word for church; the King James Version supplies it with the feminine article.",
+   "notes": [
+    [
+     "scripture",
+     "1 Peter 5:13, word for word; the King James Version is given, with its Marcus for Mark."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:792C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὃν Λουκᾶς{Λουκᾶς|noun-nominative-masculine-singular|Luke} ἐν ταῖς Πράξεσι{Πράξεις|noun-dative-feminine-plural|Acts} καὶ Ἰωάννην καλεῖ.{καλέω|verb-present-active-indicative-third-person-singular|calls}",
+   "english": "Whom Luke in the Acts calls also John.",
+   "reasoning": "A double accusative after καλεῖ.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 12:12, 12:25 and 15:37, John whose surname was Mark."
+    ],
+    [
+     "source",
+     "This is not in Eusebios at 2.15."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:792C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Φασὶ{φημί|verb-present-active-indicative-third-person-plural|they say} δὲ τὸν θεσπέσιον{θεσπέσιος|adjective-accusative-masculine-singular|inspired} Μάρκον,{Μᾶρκος|noun-accusative-masculine-singular|Mark} καὶ πρῶτον ἐπ᾽ Αἰγύπτου{Αἴγυπτος|noun-genitive-feminine-singular|Egypt} καὶ Ἀλεξανδρείας{Ἀλεξάνδρεια|noun-genitive-feminine-singular|Alexandria} στειλάμενον,{στέλλω|participle-aorist-middle-accusative-masculine-singular|having set out} τὸ Εὐαγγέλιον κηρῦξαι{κηρύσσω|infinitive-aorist-active|to have preached} ὃ συνεγράψατο,{συγγράφω|verb-aorist-middle-indicative-third-person-singular|wrote} Ἐκκλησίας{ἐκκλησία|noun-accusative-feminine-plural|Churches} τε συστήσασθαι,{συνίστημι|infinitive-aorist-middle|to have established} καὶ τὴν ἐκεῖσε{ἐκεῖσε|adverb|there} τῶν Χριστιανῶν{Χριστιανός|noun-genitive-masculine-plural|Christians} μοναχικὴν{μοναχικός|adjective-accusative-feminine-singular|monastic} πολιτείαν{πολιτεία|noun-accusative-feminine-singular|way of life} νομοθετῆσαι.{νομοθετέω|infinitive-aorist-active|to have given laws for}",
+   "english": "And they say that the inspired Mark, having also been the first to set out for Egypt and Alexandria, preached the Gospel which he wrote, and established Churches, and gave laws for the monastic way of life of the Christians there.",
+   "reasoning": "An accusative with infinitives after Φασί.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.16.1. The laws for the monastic way of life are added by the author; Eusebios speaks in that place only of the Gospel and the Churches."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:792C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τοσαύτη{τοσοῦτος|adjective-nominative-feminine-singular|so great} δὲ συνεῤῥύη{συρρέω|verb-aorist-passive-indicative-third-person-singular|flowed together} πληθὺς{πληθύς|noun-nominative-feminine-singular|multitude} ἀνδρῶν τε καὶ γυναικῶν ἐκ πρώτης,{πρῶτος|adjective-genitive-feminine-singular|first} ὅ φασιν,{φημί|verb-present-active-indicative-third-person-plural|they say} εἰσβολῆς,{εἰσβολή|noun-genitive-feminine-singular|entrance} ὡς καὶ τὴν δι᾽ ἀσκήσεως{ἄσκησις|noun-genitive-feminine-singular|ascetic exercise} αὐτῶν φιλοσοφίαν{φιλοσοφία|noun-accusative-feminine-singular|philosophy} καὶ ἀγωγὴν,{ἀγωγή|noun-accusative-feminine-singular|conduct} δίαιτάν{δίαιτα|noun-accusative-feminine-singular|diet} τε καὶ διατριβὴν,{διατριβή|noun-accusative-feminine-singular|occupation} καὶ τὴν σύμπασαν{σύμπας|adjective-accusative-feminine-singular|whole} πολιτείαν{πολιτεία|noun-accusative-feminine-singular|way of life} ἀνάγραπτον{ἀνάγραπτος|adjective-accusative-feminine-singular|written down} θεῖναι{τίθημι|infinitive-aorist-active|to put} τὸν περιβόητον{περιβόητος|adjective-accusative-masculine-singular|renowned} ἐπ᾽ ἀμφοτέραις{ἀμφότερος|adjective-dative-feminine-plural|both} φιλοσοφίαις{φιλοσοφία|noun-dative-feminine-plural|philosophies} Φίλωνα·{Φίλων|noun-accusative-masculine-singular|Philo}",
+   "english": "And so great a multitude of men and women flowed together from the first entrance, as they say, that Philo, renowned for both philosophies, even put in writing their philosophy through ascetic exercise and their conduct, their diet and occupation, and their whole way of life;",
+   "reasoning": "ὡς with the infinitive θεῖναι gives the result; Φίλωνα is its subject.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.16.2, with «ἐκ πρώτης ἐπιβολῆς» for ἐκ πρώτης εἰσβολῆς. The work of Philo is On the Contemplative Life, as Eusebios, Ecclesiastical History 2.17.3 says."
+    ],
+    [
+     "lexical",
+     "The author does not say which two philosophies are meant; they are most naturally the Greek and that of the Hebrews."
+    ],
+    [
+     "historical",
+     "Philo describes the Therapeutae, a community near Alexandria. Eusebios took them for Christians; they are now commonly held to have been Jews."
+    ],
+    [
+     "textual",
+     "The plate sets ἀμφοτέραις with a wrong mark for the smooth breathing; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:792D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὃν Πέτρῳ κατὰ Ῥώμην{Ῥώμη|noun-accusative-feminine-singular|Rome} τὸν θεῖον{θεῖος|adjective-accusative-masculine-singular|divine} λόγον κηρύττοντι{κηρύσσω|participle-present-active-dative-masculine-singular|preaching} λόγος ἔχει καὶ εἰς ὁμιλίαν{ὁμιλία|noun-accusative-feminine-singular|conversation} ἐλθεῖν.{ἔρχομαι|infinitive-aorist-active|to have come}",
+   "english": "who, the account has it, also came into conversation with Peter when he was preaching the divine word at Rome.",
+   "reasoning": "ὃν, Philo, is the subject of ἐλθεῖν.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.1: «ὃν καὶ λόγος ἔχει κατὰ Κλαύδιον ἐπὶ τῆς Ῥώμης εἰς ὁμιλίαν ἐλθεῖν Πέτρῳ»."
+    ]
+   ]
+  }
+ ]
+}

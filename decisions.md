@@ -1652,3 +1652,13 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - 025 is marked probable: Simon is taken as the subject of θέσθαι and the city as the subject of ἀφοσιοῦν. The ruling authority that works with Simon there is the evil power in Eusebios; it is translated so that it can be either that or the rulers of the city.
 - Renderings: γοητεία 'sorcery', beside γόης 'sorcerer'; μαγγανεία 'trickery'; σώφρων 'sober'; ἀρχηγός 'author'; ὑπόστασις 'substance' (021), elsewhere 'hypostasis'; φέγγος 'brightness', apart from αἴγλη 'radiance' and φῶς 'light'; διάνοια 'understanding' (024); τέγος 'brothel' (008); ἑσπέρα 'west' (029).
 - Names: Γιτθῶν, Τίβερις, Τύρος, Ἀντωνῖνος, Εἰρηναῖος and Λούγδουνα are entered. Identifications extended: Σίμων, Πέτρος, Ἑλένη, Ἰουστῖνος, Σαμαρείτης.
+
+## 2026-12-29 — n400 (Book 2, chapter 15, sentences 000–014)
+
+- Chapter 15 lies wholly on n400: the heading stands at 792B, below the end of chapter 14, and the text ends at 792D, above the last line of Lang's Latin and the heading of chapter 16. Margin letters: B beside the heading, C at «ἐν ἕκτῳ τῶν Ὑποτυπώσεων», D at «εἰσβολῆς, ὡς καὶ».
+- There is no page draft of the plate. The Greek was read on enlarged images of the plate and compared word by word with the Open Greek and Latin OCR of the page and the Cornell copy (coo.31924054870500, page 403). The witnesses agree. The attested form is given for ἀμφοτέραις (013), with a note.
+- Sources: the chapter follows Eusebios, Ecclesiastical History 2.15.1–2.17.1, compared in the Perseus edition. The laws given by Mark for the monastic way of life (012), and his being called John in the Acts (011), are not in Eusebios there.
+- Scripture: 010 has 1 Peter 5:13 word for word and gives it in the King James Version, with its Marcus; the English elsewhere has Mark. Acts 12:12, 12:25 and 15:37 are alluded to at 011.
+- 003 is marked probable: the man is taken as the object of κατεργάσασθαι, as in Eusebios, and not as its subject, as in Lang.
+- Renderings: λόγος ἔχει 'the account has it', as at 2.10.026; ἄσκησις 'ascetic exercise'; ἀγωγή 'conduct' and δίαιτα 'diet' where they stand beside πολιτεία 'way of life' (013); προθυμία 'eagerness'; ἀξίωσις 'request'; ὑπόμνημα 'memorandum'.
+- Names: Ἱεραπολίτης is entered. Identifications extended: Πέτρος, Ἰωάννης.
