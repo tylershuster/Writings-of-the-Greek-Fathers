@@ -17,7 +17,7 @@ greek	english	exception	identification	first_occurrence
 Κάλλιστος	Kallistos		the author's father; ὁ Καλλίστου is 'the son of Kallistos'	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-001
 Ἡράκλειος	Herakleios		Heraclius, emperor 610-641	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-077
 Μωάμεθ	Muhammad		the Arab founder of Islam	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-077
-Στέφανος	Stephen	english-usage	Stephen the Younger (079); Stephen II, Patriarch, successor of Photios (084); Stephen the first martyr, one of the seven (book 2 chapter 2)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-079
+Στέφανος	Stephen	english-usage	Stephen the Younger (079); Stephen II, Patriarch, successor of Photios (084); Stephen the first martyr, one of the seven (book 2 chapters 2, 5 and 6)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-079
 Λέων	Leo	english-usage	Leo III Konon the Isaurian (078); Leo IV the Khazar (079); Leo V the Armenian (081); Leo VI the Wise (084)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-078
 Σταυράκιος	Staurakios		son and co-emperor of Nikephoros I	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-080
 Ταράσιος	Tarasios		Patriarch of Constantinople	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-080
@@ -86,7 +86,7 @@ greek	english	exception	identification	first_occurrence
 Ναυᾶτος	Novatian	english-usage	Novatian of Rome	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
 Ἀπολλινάριος	Apollinaris	english-usage	Apollinaris of Laodikeia	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
 Σαμοσατεύς	Samosatean	english-usage	of Samosata, said of Paul of Samosata	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
-Παῦλος	Paul	biblical	Paul of Samosata at sentence 057; another Paul at 077; Paul the apostle (book 2 chapter 3)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
+Παῦλος	Paul	biblical	Paul of Samosata at sentence 057; another Paul at 077; Paul the apostle (book 2 chapters 3, 5 and 6)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
 Ἀλεξάνδρεια	Alexandria	english-usage	Alexandria in Egypt	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
 Διοκλητιανός	Diocletian	english-usage	Diocletian, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-058
 Μαξιμιανός	Maximian	english-usage	Maximian, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-058
@@ -120,7 +120,7 @@ greek	english	exception	identification	first_occurrence
 Βασίλισκος	Basiliskos		Basiliskos, usurper	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
 Δίκορος	Dikoros		epithet of the emperor Anastasios I	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
 Ἀναστάσιος	Anastasios		Anastasios I at sentence 072; Anastasios II at 077	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
-Πέτρος	Peter	biblical	Peter the Fuller and Peter Mongos at sentence 073; another Peter at 077; Peter the apostle (chapters 18, 21, 24, 25, 33, 34 and 35, and book 2 chapters 1 to 3)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
+Πέτρος	Peter	biblical	Peter the Fuller and Peter Mongos at sentence 073; another Peter at 077; Peter the apostle (chapters 18, 21, 24, 25, 33, 34 and 35, and book 2 chapters 1 to 3 and 6)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Κναφεύς	Knapheus		Peter the Fuller, patriarch of Antioch	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Μόγγος	Mongos		Peter Mongos, patriarch of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Τιμόθεος	Timothy	english-usage	Timothy Ailouros, patriarch of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
@@ -209,7 +209,7 @@ greek	english	exception	identification	first_occurrence
 Ῥώμη	Rome		the city	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-029
 Ἰωνάθης	Jonathan		the brother and successor of Judas; Jonathan the son of Ananus, high priest (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
 Τρύφων	Tryphon		the governor and usurper	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
-Σίμων	Simon		the son of Mattathias, called Thasi; Simon Peter the apostle (chapters 34 and 35); Simon the Canaanite, the apostle (chapter 21); Simon the high priest, son of Camethus (chapter 29); Simon the leper of Bethany (chapter 27); Simon the son of Joseph (book 2 chapter 3); three earlier high priests, and Simon the son of Boethos (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
+Σίμων	Simon		the son of Mattathias, called Thasi; Simon Peter the apostle (chapters 34 and 35); Simon the Canaanite, the apostle (chapter 21); Simon the high priest, son of Camethus (chapter 29); Simon the leper of Bethany (chapter 27); Simon the son of Joseph (book 2 chapter 3); three earlier high priests, and Simon the son of Boethos (book 2 chapter 4); Simon Magus (book 2 chapter 6)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
 Κενδεβαῖος	Cendebeus		the general of the king	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
 Ὑρκανός	Hyrcanus		the name of John Hyrcanus; the plate prints Ὑρκαν- with kappa, the older spelling Ὑρχαν- also occurs; Hyrcanus the son of Janneas (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-036
 Ἀριστόβουλος	Aristobulus		Aristobulus; the elder son, the first to put on the diadem; Aristobulus the brother of Mariamme, high priest (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-040
@@ -315,7 +315,7 @@ greek	english	exception	identification	first_occurrence
 Καλλιῤῥόη	Callirrhoe		hot springs of Callirrhoe by the Jordan; the bathing place of Herod's last illness	xanthopoulos-ecclesiastical-history-book-01-chapter-15-sentence-009
 Ἱεριχώ	Jericho		city of palm trees; whither Herod returned on his way back	xanthopoulos-ecclesiastical-history-book-01-chapter-15-sentence-012
 Ἱππόδρομος	Hippodrome		the Hippodrome at Jerusalem, where Herod shut up the leading men	xanthopoulos-ecclesiastical-history-book-01-chapter-15-sentence-013
-Φίλιππος	Philip		Philip, tetrarch of Ituraea and Trachonitis, son of Herod the Great; Philip, first husband of Herodias (chapters 19 and 20); Philip the apostle, of Bethsaida (chapter 21)	xanthopoulos-ecclesiastical-history-book-01-chapter-15-sentence-001
+Φίλιππος	Philip		Philip, tetrarch of Ituraea and Trachonitis, son of Herod the Great; Philip, first husband of Herodias (chapters 19 and 20); Philip the apostle, of Bethsaida (chapter 21); Philip, one of the seven deacons (book 2 chapter 6)	xanthopoulos-ecclesiastical-history-book-01-chapter-15-sentence-001
 Ἰτουραία	Ituraea		region given by Herod to Philip	xanthopoulos-ecclesiastical-history-book-01-chapter-15-sentence-001
 Τραχωνίτις	Trachonitis		region given by Herod to Philip with Ituraea	xanthopoulos-ecclesiastical-history-book-01-chapter-15-sentence-001
 Ἀβιληνή	Abilene		region given by Herod to Lysanias; the tetrarchy	xanthopoulos-ecclesiastical-history-book-01-chapter-15-sentence-001
@@ -466,3 +466,16 @@ greek	english	exception	identification	first_occurrence
 Κύπρος	Cyprus	biblical	the island	xanthopoulos-ecclesiastical-history-book-02-chapter-05-sentence-008
 Ταρσός	Tarsus	biblical	the city of Paul, in Cilicia	xanthopoulos-ecclesiastical-history-book-02-chapter-05-sentence-010
 Δαμασκός	Damascus	biblical		xanthopoulos-ecclesiastical-history-book-02-chapter-05-sentence-012
+Κανδάκης	Candaces		the potentate of the queen of the Ethiopians, by the author's reading; at Acts 8:27 Candace is the queen	xanthopoulos-ecclesiastical-history-book-02-chapter-06-sentence-000
+Αἰθίοψ	Ethiopian	biblical	an Ethiopian; Acts 8:27	xanthopoulos-ecclesiastical-history-book-02-chapter-06-sentence-000
+Κορνήλιος	Cornelius	biblical	the centurion of Caesarea; Acts 10	xanthopoulos-ecclesiastical-history-book-02-chapter-06-sentence-000
+Αἰθιοπία	Ethiopia	biblical	the country	xanthopoulos-ecclesiastical-history-book-02-chapter-06-sentence-009
+Λύδδα	Lydda	biblical	the town; Acts 9:32	xanthopoulos-ecclesiastical-history-book-02-chapter-06-sentence-012
+Ἀσσάρων	Saron	biblical	the plain; KJV spelling of Acts 9:35, Sharon in the Old Testament	xanthopoulos-ecclesiastical-history-book-02-chapter-06-sentence-012
+Αἰνέας	Aeneas	biblical	the bedridden man of Lydda; Acts 9:33	xanthopoulos-ecclesiastical-history-book-02-chapter-06-sentence-013
+Ἰόππη	Joppa	biblical	the town; Acts 9:36	xanthopoulos-ecclesiastical-history-book-02-chapter-06-sentence-014
+Ταβηθά	Tabitha	biblical	the disciple of Joppa, also called Dorcas; Acts 9:36	xanthopoulos-ecclesiastical-history-book-02-chapter-06-sentence-014
+Δορκάς	Dorcas	biblical	Tabitha, by her Greek name; Acts 9:36	xanthopoulos-ecclesiastical-history-book-02-chapter-06-sentence-014
+Κύπριος	Cyprian		a man of Cyprus; Acts 11:20	xanthopoulos-ecclesiastical-history-book-02-chapter-06-sentence-024
+Κυρηναῖος	Cyrenian	biblical	a man of Cyrene; Acts 11:20	xanthopoulos-ecclesiastical-history-book-02-chapter-06-sentence-024
+Ἄγαβος	Agabus	biblical	the prophet; Acts 11:28	xanthopoulos-ecclesiastical-history-book-02-chapter-06-sentence-029

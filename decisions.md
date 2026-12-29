@@ -1517,3 +1517,18 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - τὸ Ἰουδαϊκόν is 'the Judaean people' (003), as the glossary has it. ἔθνη is 'nations' (008), as before; the King James Version has Gentiles.
 - Probable: 012, the force of κἂν; 016, whether ὡς gives the result or belongs to τάχιστα; 017, whose words the coils are; 027, whether 'later' is of the events or of the telling.
 - Names: Samaria, Phenicia, Cyprus, Tarsus and Damascus are added, in the King James form. Σαοὺλ of Acts 9:4 goes under Σαοῦλ, with the king.
+
+## 2026-12-29 — n388–n389 (Book 2, chapter 6, sentences 000–030)
+
+- Chapter 6 opens at 768B on n388, below the end of chapter 5, and ends at 769D on n389, above the last lines of Lang's Latin. The contents list gave 767–772; the row is corrected. The Greek column of n388 is 768 and that of n389 is 769. Margin letters: on n388, C between «κὼς δύναμιν. Τοσοῦτον» and «τῆς δυνάμεως, ὡς καὶ Σίμωνος», taken with the second, D beside «οὖν καὶ Σίμων αὐτὸς»; on n389, A at the first line, B between «ἀνίστα· … λουτρῷ» and «Ἐκεῖθεν», taken with the second, C beside «νοις Ἰουδαίοις ἐκήρυττον», D beside the last line.
+- There is no page draft of these plates. The Greek was read on enlarged images of the plates and compared word by word with the Open Greek and Latin OCR, which is of another printing.
+- Misprints of the plate kept in the text, with a note: ἑκαντοντάρχου for ἑκατοντάρχου (000), πρωθεὶς for τρωθεὶς (007), ἐξιᾶσαι for ἐξιᾶται (013), Πννύματος for Πνεύματος (018), a comma after ἔμπλεως (025), βαρνῖβας for Βαρνάβας and λιμὺν for λιμὸν (030). The comma after ἐφαίνετο (019) stands where the other printing has a period and a capital follows; the sentence is divided there.
+- The attested form is given where a mark is worn or wrongly set or a letter broken: δυνάμεως (002), ὥστε and Σίμωνα (003), αὐτῆς (010), Ταβηθᾶς (014), ἀνίστα (015), Ἱεροσολύμοις (021), Ἱερουσαλὴμ (025), Καὶ (026), τῷ (027), ἐσόμενον (029).
+- The sentence is not divided at the raised points after δυνάστης and ἐβασιλεύετο (008): they enclose a parenthesis, as at 2.05.022.
+- Sources: 001–010 follow Eusebios, Ecclesiastical History 2.1.10–13, and 028–030 his 2.3.3–4; the notes quote him where the wording is close. The text was compared in the Perseus edition.
+- Κανδάκης is 'Candaces', the name of the potentate, as the author has it (000, 008). At Acts 8:27 Candace is the queen; a note says so.
+- The thirty-eight years of Aeneas (013) are in both printings; Acts 9:33 has eight. The number is kept, with a note.
+- Psalm 67:32 (68:31) is word for word at 010 and takes Brenton's wording, compared with his text.
+- Probable: 005, whether τῆς νόσου goes with ἰόν; 018, whether διομιλουμένῳ is of Cornelius or of Peter; 030, whether ἁπανταχοῦ goes with the sending or with the famine.
+- λουτρόν is 'washing' (016, 020), kept apart from βάπτισμα, 'baptism' (004, 009). οἰκονομία is 'dispensation' (008), as at 1.18.023. γοητεία is 'enchantment' and μαγεία 'sorcery' (002, 003). δυνάστης is 'potentate'. ὄργια is 'sacred rites' (009).
+- Names: thirteen are added, in the King James form where it has one: Aeneas, Saron, Joppa, Tabitha. Identifications extended: Στέφανος, Φίλιππος, Σίμων, Πέτρος, Παῦλος.
