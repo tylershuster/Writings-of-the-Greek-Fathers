@@ -1639,3 +1639,16 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - 012 is marked probable: τοῖς εἰς αὐτὸν ἀτενίζουσι is taken of the silver, and may be said of the king.
 - Renderings: βουβών 'owl' (018), Josephus's Roman word for the bird; ἄγγελος 'messenger' of the owl (018), 'angel' at 002; θεωρία 'spectacle' (008, 010), elsewhere 'contemplation'; σωτηρία 'safety' (008); σπουδή 'haste' (026); εἱμαρμένη 'fate' and πεπρωμένη 'destiny' (021, 023); ὀδύνη 'pain' and ἄλγημα 'ache'; αὐτοκρατορία 'imperial rule'.
 - Names: Στράτων is entered. Identifications extended: Ἡρώδης, of Agrippa the first (000, 005) and Antipas (033).
+
+## 2026-12-29 — n398–n400 (Book 2, chapter 14, sentences 000–029)
+
+- Chapter 14 opens at 788C on n398, below the end of chapter 13, fills the Greek column of n399, and ends at 792A on n400, above the last lines of Lang's Latin and the heading of chapter 15. The contents list gave 787–792; the row is corrected to the Greek columns. Margin letters: on n398, D at «πόλιν, ἐκεῖ δὴ»; on n399, A at the first line, B between «δοκοῦσιν· οὐδὲν δὲ» and «ἧττον ταύτης», C between «Ἀλλ᾽ ἡ θεία χάρις» and «δύναμις τοῖς ἐκείνης», both taken with the second line, D at «συνήργει δὲ ἄρα»; on n400, A at the first line.
+- There is no page draft of these plates. The Greek was read on enlarged images of the plates and compared word by word with the Open Greek and Latin OCR of the three pages and the Cornell copy (coo.31924054870500, pages 401–403).
+- Misprint of the plate kept in the text, with a note: ἀλίγων for ὀλίγων (002).
+- The attested form is given where a letter or mark is lost, broken or wrongly set, with a note: Ἕω (001), γοητείᾳ (002), ἐστί (004), Φοινίκης (008), τὴν (009), δὲ and πρώτῳ (011), ἐκ (024), δὲ (029).
+- Sources: the chapter follows Eusebios, Ecclesiastical History 2.13.1–2.15.1, compared in the Perseus edition. 003–009 go back to Justin, First Apology 26, as Eusebios quotes it.
+- Scripture: 020 has 2 Corinthians 10:5 word for word and gives it in the King James Version. 2 Timothy 3:6 (018), Acts 8:18–24 (024) and Ephesians 6:11–17 (028) are alluded to and are translated literally.
+- 005 is Latin in Greek letters and is given as Latin; the author translates it in 006.
+- 025 is marked probable: Simon is taken as the subject of θέσθαι and the city as the subject of ἀφοσιοῦν. The ruling authority that works with Simon there is the evil power in Eusebios; it is translated so that it can be either that or the rulers of the city.
+- Renderings: γοητεία 'sorcery', beside γόης 'sorcerer'; μαγγανεία 'trickery'; σώφρων 'sober'; ἀρχηγός 'author'; ὑπόστασις 'substance' (021), elsewhere 'hypostasis'; φέγγος 'brightness', apart from αἴγλη 'radiance' and φῶς 'light'; διάνοια 'understanding' (024); τέγος 'brothel' (008); ἑσπέρα 'west' (029).
+- Names: Γιτθῶν, Τίβερις, Τύρος, Ἀντωνῖνος, Εἰρηναῖος and Λούγδουνα are entered. Identifications extended: Σίμων, Πέτρος, Ἑλένη, Ἰουστῖνος, Σαμαρείτης.

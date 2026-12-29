@@ -66,7 +66,7 @@ greek	english	exception	identification	first_occurrence
 Κίλιξ	Cilician	english-usage	said of Basil of Cilicia; printed Κλίλιξ	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-029
 Βασίλειος	Basil	english-usage	Basil of Cilicia, church historian, printed Βασίλῦιος	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-029
 Εὐάγριος	Evagrios		Evagrios Scholastikos, church historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-029
-Ἰουστῖνος	Justin	english-usage	Justin I here; Justin II elsewhere in the chapter	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
+Ἰουστῖνος	Justin	english-usage	Justin I here; Justin II elsewhere in the chapter; Justin the philosopher and martyr (book 2 chapter 14)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Εὐστάθιος	Eustathios		Eustathios of Epiphaneia, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Σύρος	Syrian	english-usage	a Syrian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Ζώσιμος	Zosimos		Zosimos, historian; printed Ζωσιμου	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
@@ -97,7 +97,7 @@ greek	english	exception	identification	first_occurrence
 Νίκαια	Nicaea	english-usage	Nicaea in Bithynia	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-059
 Ἀρειανός	Arian	english-usage	a follower of Arius	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-059
 Ἀθανάσιος	Athanasios		Athanasios of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-059
-Ἑλένη	Helena	english-usage	Helena, mother of Constantine I; Helena, queen of Adiabene (book 2 chapter 11)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-059
+Ἑλένη	Helena	english-usage	Helena, mother of Constantine I; Helena, queen of Adiabene (book 2 chapter 11); Helena, the companion of Simon Magus (book 2 chapter 14)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-059
 Κωνστάντιος	Constantius	english-usage	Constantius II, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-060
 Παλαιστίνη	Palestine	english-usage	Palestine	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-060
 Αἴγυπτος	Egypt	biblical	Egypt	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-060
@@ -120,7 +120,7 @@ greek	english	exception	identification	first_occurrence
 Βασίλισκος	Basiliskos		Basiliskos, usurper	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
 Δίκορος	Dikoros		epithet of the emperor Anastasios I	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
 Ἀναστάσιος	Anastasios		Anastasios I at sentence 072; Anastasios II at 077	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-072
-Πέτρος	Peter	biblical	Peter the Fuller and Peter Mongos at sentence 073; another Peter at 077; Peter the apostle (chapters 18, 21, 24, 25, 33, 34 and 35, and book 2 chapters 1 to 3, 6 and 12)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
+Πέτρος	Peter	biblical	Peter the Fuller and Peter Mongos at sentence 073; another Peter at 077; Peter the apostle (chapters 18, 21, 24, 25, 33, 34 and 35, and book 2 chapters 1 to 3, 6, 12 and 14)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Κναφεύς	Knapheus		Peter the Fuller, patriarch of Antioch	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Μόγγος	Mongos		Peter Mongos, patriarch of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
 Τιμόθεος	Timothy	english-usage	Timothy Ailouros, patriarch of Alexandria	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-073
@@ -209,7 +209,7 @@ greek	english	exception	identification	first_occurrence
 Ῥώμη	Rome		the city	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-029
 Ἰωνάθης	Jonathan		the brother and successor of Judas; Jonathan the son of Ananus, high priest (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
 Τρύφων	Tryphon		the governor and usurper	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
-Σίμων	Simon		the son of Mattathias, called Thasi; Simon Peter the apostle (chapters 34 and 35); Simon the Canaanite, the apostle (chapter 21); Simon the high priest, son of Camethus (chapter 29); Simon the leper of Bethany (chapter 27); Simon the son of Joseph (book 2 chapter 3); three earlier high priests, and Simon the son of Boethos (book 2 chapter 4); Simon Magus (book 2 chapter 6)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
+Σίμων	Simon		the son of Mattathias, called Thasi; Simon Peter the apostle (chapters 34 and 35); Simon the Canaanite, the apostle (chapter 21); Simon the high priest, son of Camethus (chapter 29); Simon the leper of Bethany (chapter 27); Simon the son of Joseph (book 2 chapter 3); three earlier high priests, and Simon the son of Boethos (book 2 chapter 4); Simon Magus (book 2 chapters 6 and 14)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
 Κενδεβαῖος	Cendebeus		the general of the king	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-034
 Ὑρκανός	Hyrcanus		the name of John Hyrcanus; the plate prints Ὑρκαν- with kappa, the older spelling Ὑρχαν- also occurs; Hyrcanus the son of Janneas (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-036
 Ἀριστόβουλος	Aristobulus		Aristobulus; the elder son, the first to put on the diadem; Aristobulus the brother of Mariamme, high priest (book 2 chapter 4)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-040
@@ -347,7 +347,7 @@ greek	english	exception	identification	first_occurrence
 Σιών	Zion	biblical	the hill of Jerusalem, where John the Evangelist is said to have had his house	xanthopoulos-ecclesiastical-history-book-01-chapter-27-sentence-005
 Γεθσημανή	Gethsemane	biblical	the place of the prayer before the Passion	xanthopoulos-ecclesiastical-history-book-01-chapter-28-sentence-013
 Σατανᾶς	Satan	biblical	the devil	xanthopoulos-ecclesiastical-history-book-01-chapter-21-sentence-011
-Σαμαρείτης	Samaritan	biblical	the Samaritan of the parable (Luke 10)	xanthopoulos-ecclesiastical-history-book-01-chapter-26-sentence-029
+Σαμαρείτης	Samaritan	biblical	the Samaritan of the parable (Luke 10); a man of Samaria (book 2 chapter 14)	xanthopoulos-ecclesiastical-history-book-01-chapter-26-sentence-029
 Ἠλίας	Elijah	biblical	the prophet	xanthopoulos-ecclesiastical-history-book-01-chapter-25-sentence-005
 Μάρθα	Martha	biblical	the sister of Lazarus	xanthopoulos-ecclesiastical-history-book-01-chapter-25-sentence-009
 Ἐφραίμ	Ephraim	biblical	the town near the wilderness (John 11:54); printed Ἐσφραῒμ	xanthopoulos-ecclesiastical-history-book-01-chapter-25-sentence-020
@@ -497,3 +497,9 @@ greek	english	exception	identification	first_occurrence
 Αἰλία	Aelia		Aelia Capitolina, the name of Jerusalem from Hadrian on	xanthopoulos-ecclesiastical-history-book-02-chapter-11-sentence-007
 Φάδος	Fadus	english-usage	Cuspius Fadus, governor of Judaea from 44	xanthopoulos-ecclesiastical-history-book-02-chapter-11-sentence-009
 Στράτων	Strato	english-usage	the Strato of Strato's Tower, the older name of Caesarea in Palestine	xanthopoulos-ecclesiastical-history-book-02-chapter-13-sentence-007
+Γιτθῶν	Gitthon		a village of Samaria, usually called Gitta, the home of Simon Magus	xanthopoulos-ecclesiastical-history-book-02-chapter-14-sentence-001
+Τίβερις	Tiber	english-usage	the river of Rome	xanthopoulos-ecclesiastical-history-book-02-chapter-14-sentence-003
+Τύρος	Tyre	biblical	the city of Phenicia	xanthopoulos-ecclesiastical-history-book-02-chapter-14-sentence-008
+Ἀντωνῖνος	Antoninus	english-usage	Antoninus Pius, emperor 138-161	xanthopoulos-ecclesiastical-history-book-02-chapter-14-sentence-010
+Εἰρηναῖος	Irenaeus	english-usage	bishop of Lyons, author of Against the Heresies	xanthopoulos-ecclesiastical-history-book-02-chapter-14-sentence-011
+Λούγδουνα	Lyons	english-usage	Lugdunum in Gaul, here in the plural	xanthopoulos-ecclesiastical-history-book-02-chapter-14-sentence-011

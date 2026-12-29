@@ -1,0 +1,541 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 2,
+ "chapter": 14,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 2.14",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 2, Chapter 14",
+ "description": "Patrologia Graeca 145, columns 788C-792A. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n398-n400). This chapter is complete: it holds the chapter heading and all thirty sentences, 000-029. The chapter runs to roughly 603 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:788C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ τοῦ γόητος{γόης|noun-genitive-masculine-singular|sorcerer} Σίμωνος,{Σίμων|noun-genitive-masculine-singular|Simon} καὶ τῆς τούτου αἱρέσεως·{αἵρεσις|noun-genitive-feminine-singular|heresy} καὶ ὡς ἀντέπραττε{ἀντιπράσσω|verb-imperfect-active-indicative-third-person-singular|was working against [with the dative]} τούτῳ, καὶ μάλιστα{μάλιστα|adverb|most of all} ἐν Ῥώμῃ{Ῥώμη|noun-dative-feminine-singular|Rome} Πέτρος{Πέτρος|noun-nominative-masculine-singular|Peter} θεῖος{θεῖος|adjective-nominative-masculine-singular|divine} ἀπόστολος.{ἀπόστολος|noun-nominative-masculine-singular|apostle}",
+   "english": "On the sorcerer Simon, and the heresy of this man; and how Peter the divine apostle was working against him, and most of all in Rome.",
+   "reasoning": "The chapter heading. The article is wanting before θεῖος in both printings.",
+   "notes": [
+    [
+     "source",
+     "The chapter follows Eusebios, Ecclesiastical History 2.13.1-2.15.1."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:788C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὕτω γοῦν{γοῦν|particle|then} τῆς κατὰ τὸν Σωτῆρα{σωτήρ|noun-accusative-masculine-singular|Saviour} πίστεως ἀνὰ{ἀνά|preposition|through} πᾶσαν διαδεδομένης{διαδίδωμι|participle-perfect-middle-passive-genitive-feminine-singular|having been spread} τὴν γῆν,{γῆ|noun-accusative-feminine-singular|earth} ὁ ἀρχαῖος{ἀρχαῖος|adjective-nominative-masculine-singular|ancient} τοῦ γένους{γένος|noun-genitive-neuter-singular|race} καὶ τῆς σωτηρίας{σωτηρία|noun-genitive-feminine-singular|salvation} ἡμῶν πολέμιος,{πολέμιος|adjective-nominative-masculine-singular|enemy} μηχανῇ{μηχανή|noun-dative-feminine-singular|device} τῇ πάσῃ{πᾶς|adjective-dative-feminine-singular|every} τὴν τηνικάδε{τηνικάδε|adverb|at that time} βασιλεύουσαν{βασιλεύω|participle-present-active-accusative-feminine-singular|reigning} προαρπάσαι{προαρπάζω|infinitive-aorist-active|to seize beforehand} σπεύδων{σπεύδω|participle-present-active-nominative-masculine-singular|hastening} πόλιν, ἐκεῖ δὴ τὸν Σίμωνα{Σίμων|noun-accusative-masculine-singular|Simon} τὸν ἀπὸ κώμης{κώμη|noun-genitive-feminine-singular|village} Γιτθῶν,{Γιτθῶν|noun-genitive-feminine-singular|Gitthon [not declined]} τὸν τὴν Ἕω{ἕως|noun-accusative-feminine-singular|east} διελθόντα{διέρχομαι|participle-aorist-active-accusative-masculine-singular|having gone through} πρότερον{πρότερον|adverb|before} καὶ τῶν γοητειῶν{γοητεία|noun-genitive-feminine-plural|sorceries} ἐμπλήσαντα,{ἐμπίμπλημι|participle-aorist-active-accusative-masculine-singular|having filled} συνελαύνει·{συνελαύνω|verb-present-active-indicative-third-person-singular|drives}",
+   "english": "In this way, then, when the faith in the Saviour had been spread through all the earth, the ancient enemy of our race and salvation, hastening by every device to seize beforehand the city that was reigning at that time, drives thither indeed Simon, him of the village of Gitthon, who before had gone through the east and filled <span class=\"supplied\">it</span> with his sorceries;",
+   "reasoning": "The first clause is a genitive absolute. The reigning city is Rome.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.13.1. The village is from Justin, First Apology 26, quoted there at 2.13.3: «τὸν ἀπὸ κώμης λεγομένης Γίτθων»."
+    ],
+    [
+     "historical",
+     "Gitthon is a village of Samaria, usually called Gitta."
+    ],
+    [
+     "textual",
+     "The plate sets Ἕω with a smooth breathing; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:788D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὃς ἐν οὐ μακρῷ{μακρός|adjective-dative-masculine-singular|long} χρόνῳ, πλὴν{πλήν|preposition|except} ἀλίγων,{ὀλίγος|adjective-genitive-masculine-plural|few [for ὀλίγων]} τοὺς Ῥωμαίους{Ῥωμαῖος|noun-accusative-masculine-plural|Romans} τῇ σφετέρᾳ{σφέτερος|adjective-dative-feminine-singular|his own} συνυπάγεται{συνυπάγω|verb-present-middle-passive-indicative-third-person-singular|draws along with [the dative]} γοητείᾳ.{γοητεία|noun-dative-feminine-singular|sorcery}",
+   "english": "who in no long time draws the Romans, except a few, along with his own sorcery.",
+   "reasoning": "The verb is a middle, with Simon as subject.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.13.1, where it is the enemy who wins over the greater number."
+    ],
+    [
+     "textual",
+     "The plate prints ἀλίγων, a misprint for ὀλίγων, the form of the other printing. The iota under γοητείᾳ is lost in both; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:788D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐς τοσοῦτον{τοσοῦτος|adjective-accusative-neuter-singular|so much} δὲ ἤλασεν{ἐλαύνω|verb-aorist-active-indicative-third-person-singular|went} ἀσεβείας,{ἀσέβεια|noun-genitive-feminine-singular|impiety} ὡς καὶ θεὸς νομισθῆναι,{νομίζω|infinitive-aorist-passive|to be considered} ἀναθέσει{ἀνάθεσις|noun-dative-feminine-singular|setting up} τε ἀνδριάντος{ἀνδριάς|noun-genitive-masculine-singular|statue} περιφανῶς{περιφανῶς|adverb|conspicuously} τιμηθῆναι{τιμάω|infinitive-aorist-passive|to be honoured} ἐν τῷ Τιβέρει{Τίβερις|noun-dative-masculine-singular|Tiber} ποταμῷ{ποταμός|noun-dative-masculine-singular|river} μεταξὺ{μεταξύ|preposition|between} τῶν δύο γεφυρῶν·{γέφυρα|noun-genitive-feminine-plural|bridges}",
+   "english": "And he went so far in impiety, as even to be considered a god, and to be honoured conspicuously with the setting up of a statue in the river Tiber between the two bridges;",
+   "reasoning": "ἐς τοσοῦτον with a genitive: to such a point of. The infinitives of result hang on ὡς.",
+   "notes": [
+    [
+     "source",
+     "Justin, First Apology 26, in Eusebios, Ecclesiastical History 2.13.3: «ἐν τῷ Τίβερι ποταμῷ μεταξὺ τῶν δύο γεφυρῶν». The place is the island in the Tiber."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:788D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐν ᾧ καὶ ἐπιγραφὴ{ἐπιγραφή|noun-nominative-feminine-singular|inscription} αὕτη ἐστί·",
+   "english": "on which also is this inscription;",
+   "reasoning": "ᾧ is the statue.",
+   "notes": [
+    [
+     "textual",
+     "ἐστί is worn on the plate and looks like ἐπί; the other printing has it clearly."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:788D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Σίμωνι{Σίμων|noun-dative-masculine-singular|Simon} δέω{δέω|noun-dative-masculine-singular|god [the Latin deo, in Greek letters]} σάγκτω·{σάγκτω|adjective-dative-masculine-singular|holy [the Latin sancto, in Greek letters]}",
+   "english": "Simoni deo sancto;",
+   "reasoning": "Latin words in Greek letters, in the dative; the author gives their meaning in 006.",
+   "notes": [
+    [
+     "source",
+     "Justin, First Apology 26, in Eusebios, Ecclesiastical History 2.13.3, where the inscription is «σιμονι δεο σανξτο»."
+    ],
+    [
+     "historical",
+     "A stone found on the Tiber island in 1574 bears the words SEMONI SANCO DEO FIDIO, a dedication to the Sabine god Semo Sancus. It is commonly held that Justin read this inscription, or one like it, as one to Simon."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:788D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τουτέστι{τουτέστι|adverb|that is} Σίμωνι{Σίμων|noun-dative-masculine-singular|Simon} θεῷ ἁγίῳ.{ἅγιος|adjective-dative-masculine-singular|holy}",
+   "english": "that is, To Simon, a holy god.",
+   "reasoning": "The dative of the one to whom the statue is dedicated.",
+   "notes": [
+    [
+     "source",
+     "Justin, First Apology 26, in Eusebios, Ecclesiastical History 2.13.3: «ὅπερ ἐστὶν Σίμωνι θεῷ ἁγίῳ»."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:788D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐντεῦθεν{ἐντεῦθεν|adverb|from this} θεὸς οὐ μόνον παρὰ Σαμαρείταις,{Σαμαρείτης|noun-dative-masculine-plural|Samaritans} ἀλλὰ καὶ ἐν ἄλλοις ἔθνεσι{ἔθνος|noun-dative-neuter-plural|nations} καὶ πρῶτος θεὸς προσκυνεῖται.{προσκυνέω|verb-present-middle-passive-indicative-third-person-singular|is worshipped}",
+   "english": "From this he is worshipped as a god not only among the Samaritans, but also in other nations, and as the first god.",
+   "reasoning": "θεός is a predicate.",
+   "notes": [
+    [
+     "source",
+     "Justin, First Apology 26, in Eusebios, Ecclesiastical History 2.13.4: «ὀλίγοι δε καὶ ἐν ἄλλοις ἔθνεσιν ὡς τὸν πρῶτον θεὸν ἐκεῖνον ὁμολογοῦντες προσκυνοῦσιν»."
+    ],
+    [
+     "textual",
+     "The sentence passes from plate n398 to n399, and from 788D to 789A, before ἐν ἄλλοις."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:789A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ Ἑλένη{Ἑλένη|noun-nominative-feminine-singular|Helena} δέ τις συμπερινοστήσασα{συμπερινοστέω|participle-aorist-active-nominative-feminine-singular|having gone about with} τούτῳ, πρότερον{πρότερον|adverb|before} δ᾽ ἐπὶ τοῦ τέγους{τέγος|noun-genitive-neuter-singular|roof, brothel} σταθεῖσα{ἵστημι|participle-aorist-passive-nominative-feminine-singular|having stood} ἐν Τύρῳ{Τύρος|noun-dative-feminine-singular|Tyre} τῆς Φοινίκης,{Φοινίκη|noun-genitive-feminine-singular|Phenicia} τῶν ἴσων{ἴσος|adjective-genitive-neuter-plural|equal [with the dative]} αὐτῷ ἀξιοῦται{ἀξιόω|verb-present-middle-passive-indicative-third-person-singular|is held worthy of [with the genitive]} γερῶν·{γέρας|noun-genitive-neuter-plural|honours}",
+   "english": "And a certain Helena also, who went about with him, and before had stood in the brothel in Tyre of Phenicia, is held worthy of honours equal to his;",
+   "reasoning": "αὐτῷ is a brief comparison: equal to him, for equal to his.",
+   "notes": [
+    [
+     "source",
+     "Justin, First Apology 26, in Eusebios, Ecclesiastical History 2.13.4: «πρότερον ἐπὶ τέγους σταθεῖσαν ἐν Τύρῳ τῆς Φοινίκης»."
+    ],
+    [
+     "lexical",
+     "τέγος is properly a roof or a room under it, and by use a brothel."
+    ],
+    [
+     "latin",
+     "Lang: 'in lupanari corpore prostituto quæstum fecerat'."
+    ],
+    [
+     "textual",
+     "The ν and κ of Φοινίκης are broken away on the plate; they are given from the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:789A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἣν τὴν ἀπ᾽{ἀπό|preposition|from} αὐτοῦ πρώτην ἔννοιαν{ἔννοια|noun-accusative-feminine-singular|conception} λέγουσι.{λέγω|verb-present-active-indicative-third-person-plural|they call}",
+   "english": "whom they call the first conception from him.",
+   "reasoning": "A double accusative after λέγουσι.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Justin, First Apology 26, in Eusebios, Ecclesiastical History 2.13.4, but for the relative."
+    ],
+    [
+     "textual",
+     "The accent of τὴν is lost on the plate; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:789A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ταῦτα ἐν τῇ πρὸς Ἀντωνῖνον{Ἀντωνῖνος|noun-accusative-masculine-singular|Antoninus} ὑπὲρ τοῦ καθ᾽ ἡμᾶς δόγματος{δόγμα|noun-genitive-neuter-singular|doctrine} ἀπολογίᾳ{ἀπολογία|noun-dative-feminine-singular|defence} ὁ ἐν μάρτυσι{μάρτυς|noun-dative-masculine-plural|martyrs} φιλόσοφος{φιλόσοφος|noun-nominative-masculine-singular|philosopher} Ἰουστῖνος{Ἰουστῖνος|noun-nominative-masculine-singular|Justin} διέξεισι·{διέξειμι|verb-present-active-indicative-third-person-singular|goes through}",
+   "english": "These things Justin, the philosopher among the martyrs, goes through in his defence to Antoninus on behalf of our doctrine;",
+   "reasoning": "τὸ καθ᾽ ἡμᾶς δόγμα: the doctrine held among us.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.13.2: «ἐν τῇ προτέρᾳ πρὸς Ἀντωνῖνον ὑπὲρ τοῦ καθ’ ἡμᾶς δόγματος ἀπολογίᾳ». The passage is Justin, First Apology 26."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:789A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τὰ ἴσα{ἴσος|adjective-accusative-neuter-plural|same} δὲ καὶ Εἰρηναῖος{Εἰρηναῖος|noun-nominative-masculine-singular|Irenaeus} ὁ Λουγδούνων{Λούγδουνα|noun-genitive-neuter-plural|Lyons} ἐν τῷ Πρὸς τὰς αἱρέσεις{αἵρεσις|noun-accusative-feminine-plural|heresies} πρώτῳ{πρῶτος|adjective-dative-masculine-singular|first} λόγῳ αὐτοῦ, οὐ πολὺ τῶν ἀποστόλων{ἀπόστολος|noun-genitive-masculine-plural|apostles} ὕστεροι{ὕστερος|adjective-nominative-masculine-plural|later than [with the genitive]} γεγονότες·{γίνομαι|participle-perfect-active-nominative-masculine-plural|having come to be}",
+   "english": "and Irenaeus also, him of Lyons, <span class=\"supplied\">goes through</span> the same things in the first book of his Against the Heresies, both having come to be not long after the apostles;",
+   "reasoning": "The plural γεγονότες takes in Justin and Irenaeus together. λόγος is here a book of a longer work.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.13.2 and 2.13.5. The passage is Irenaeus, Against Heresies 1.23.1-4."
+    ],
+    [
+     "textual",
+     "The δ of δὲ is broken away on the plate, and the iota under πρώτῳ is lost; they are given from the other printing. The raised point after γεγονότες is badly set and looks like a turned comma."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:789A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "περὶ ὧν ἐν τῷ προσήκοντι{προσήκω|participle-present-active-dative-masculine-singular|proper} τόπῳ τὰ εἰκότα{εἰκός|adjective-accusative-neuter-plural|fitting things} διέλθωμεν.{διέρχομαι|verb-aorist-active-subjunctive-first-person-plural|let us go through}",
+   "english": "about whom let us go through the fitting things in the proper place.",
+   "reasoning": "ὧν is Justin and Irenaeus.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.13.2 says the same of Justin."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:789A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Πάσης μὲν οὖν αἱρέσεως{αἵρεσις|noun-genitive-feminine-singular|heresy} ἀρχηγὸς{ἀρχηγός|noun-nominative-masculine-singular|author} καὶ πρῶτος ὁ Σίμων{Σίμων|noun-nominative-masculine-singular|Simon} εἶναι πιστεύεται·{πιστεύω|verb-present-middle-passive-indicative-third-person-singular|is believed}",
+   "english": "Of every heresy, then, Simon is believed to be the author and the first;",
+   "reasoning": "A nominative with the infinitive after πιστεύεται.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.13.5: «πάσης μὲν οὖν ἀρχηγὸν αἱρέσεως πρῶτον γενέσθαι τὸν Σίμωνα παρειλήφαμεν»."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:789A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐξ οὗ καὶ οἱ ἐς δεῦρο{δεῦρο|adverb|now} τὴν αὐτοῦ μετιόντες{μέτειμι|participle-present-active-nominative-masculine-plural|pursuing} δόξαν, τὴν σώφρονα{σώφρων|adjective-accusative-feminine-singular|sober} καὶ ἀκίβδηλον{ἀκίβδηλος|adjective-accusative-feminine-singular|unalloyed} τῆς κατὰ Χριστὸν φιλοσοφίας{φιλοσοφία|noun-genitive-feminine-singular|philosophy} πολιτείαν{πολιτεία|noun-accusative-feminine-singular|way of life} ὑποκρινόμενοι,{ὑποκρίνομαι|participle-present-middle-passive-nominative-masculine-plural|feigning} ἀπηλλάχθαι{ἀπαλλάσσω|infinitive-perfect-middle-passive|to have been released from [with the genitive]} μὲν τῆς περὶ τὰ εἴδωλα{εἴδωλον|noun-accusative-neuter-plural|idols} πλάνης{πλάνη|noun-genitive-feminine-singular|error} δοκοῦσιν·{δοκέω|verb-present-active-indicative-third-person-plural|seem}",
+   "english": "and from him those also who pursue his opinion until now, feigning the sober and unalloyed way of life of the philosophy according to Christ, seem to have been released from the error about the idols;",
+   "reasoning": "ἐξ οὗ is Simon. ἐς δεῦρο is an idiom: until now.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.13.6."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:789A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οὐδὲν δὲ ἧττον{ἧττον|adverb|less} ταύτης ἀντέχονται,{ἀντέχω|verb-present-middle-passive-indicative-third-person-plural|hold to [with the genitive]} εἴδωλα{εἴδωλον|noun-accusative-neuter-plural|idols} καὶ εἰκόνας{εἰκών|noun-accusative-feminine-plural|images} αὐτοῦ τε Σίμωνος{Σίμων|noun-genitive-masculine-singular|Simon} καὶ Ἑλένης{Ἑλένη|noun-genitive-feminine-singular|Helena} τῆς δηλωθείσης{δηλόω|participle-aorist-passive-genitive-feminine-singular|made known} σπονδαῖς{σπονδή|noun-dative-feminine-plural|libations} καὶ θρησκείαις{θρησκεία|noun-dative-feminine-plural|acts of worship} θρησκεύειν{θρησκεύω|infinitive-present-active|to worship} ἐπιχειροῦντες{ἐπιχειρέω|participle-present-active-nominative-masculine-plural|undertaking} αὐτούς.",
+   "english": "but they hold to it none the less, undertaking to worship idols and images both of Simon himself and of the Helena made known <span class=\"supplied\">above</span>, <span class=\"supplied\">and to worship</span> these <span class=\"supplied\">two</span>, with libations and acts of worship.",
+   "reasoning": "αὐτούς, Simon and Helena, is a second object of θρησκεύειν beside the idols and images.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.13.6, where they fall down before the pictures and images and worship «τούτους», Simon and Helena."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:789B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὰ δὲ τούτων ἀποῤῥητότερα{ἀπόρρητος|adjective-nominative-neuter-plural|more secret} θάμβους{θάμβος|noun-genitive-neuter-singular|amazement} ὡς ἀληθῶς{ἀληθῶς|adverb|truly} καὶ ἐκπλήξεως{ἔκπληξις|noun-genitive-feminine-singular|astonishment} γέμει,{γέμω|verb-present-active-indicative-third-person-singular|are full of [with the genitive]} τοιαῦτά{τοιοῦτος|adjective-nominative-neuter-plural|such} γε ὄντα,{εἰμί|participle-present-active-nominative-neuter-plural|being} ὡς μὴ γραφαῖς{γραφή|noun-dative-feminine-plural|writings} ἱκανὰ{ἱκανός|adjective-accusative-neuter-plural|fit} δίδοσθαι{δίδωμι|infinitive-present-middle-passive|to be given} εἶναι·",
+   "english": "And the more secret things of these men are truly full of amazement and astonishment, being such as not to be fit to be given to writings;",
+   "reasoning": "A neuter plural subject with a singular verb. ὡς with the infinitive gives a result.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.13.7: «θάμβους ὡς ἀληθῶς καὶ φρενῶν ἐκστάσεως καὶ μανίας ἔμπλεα τυγχάνει»."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:789B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "πολλῷ γε μὴν ἐνδεῖ{ἐνδέω|verb-present-active-indicative-third-person-singular|there is wanting} σωφρόνων{σώφρων|adjective-genitive-masculine-plural|sober} χείλεσι{χεῖλος|noun-dative-neuter-plural|lips} δι᾽ ὑπερβολὴν{ὑπερβολή|noun-accusative-feminine-singular|excess} ἀῤῥητοποιίας{ἀρρητοποιία|noun-genitive-feminine-singular|unspeakable practice} λαλεῖσθαι.{λαλέω|infinitive-present-middle-passive|to be spoken}",
+   "english": "and much indeed is wanting for them to be spoken by the lips of sober men, through the excess of the unspeakable practice.",
+   "reasoning": "ἐνδεῖ is impersonal, with a dative of measure, by much. χείλεσι is a dative of agent or means.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.13.7: «οὐδὲ χείλεσιν αὐτὸ μόνον δι’ ὑπερβολὴν αἰσχρουργίας τε καὶ ἀρρητοποιίας ἀνδράσι σώφροσι λαληθῆναι»."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:789B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὅ τι{ὅστις|pronoun-nominative-neuter-singular|whatever} ποτὲ{ποτέ|adverb|ever} γὰρ ἂν ᾖ,{εἰμί|verb-present-active-subjunctive-third-person-singular|may be} ἢ ἐπινοηθείη,{ἐπινοέω|verb-aorist-passive-optative-third-person-singular|might be thought of} παντὸς αἰσχροῦ{αἰσχρός|adjective-genitive-neuter-singular|shameful} μιαρώτερον,{μιαρός|adjective-nominative-neuter-singular|more defiled than [with the genitive]} τοῦτο πᾶν{πᾶς|adjective-accusative-neuter-singular|all} ὑπερηκόντισεν{ὑπερακοντίζω|verb-aorist-active-indicative-third-person-singular|overshot, surpassed} ἡ τῶνδε{ὅδε|pronoun-genitive-masculine-plural|these} μυσαρωτάτη{μυσαρός|adjective-nominative-feminine-singular|most loathsome} αἵρεσις,{αἵρεσις|noun-nominative-feminine-singular|heresy} ταῖς ἀθλίαις{ἄθλιος|adjective-dative-feminine-plural|wretched} καὶ ἁμαρτίαις{ἁμαρτία|noun-dative-feminine-plural|sins} σεσωρευμέναις{σωρεύω|participle-perfect-middle-passive-dative-feminine-plural|laden} γυναιξὶν ἐμπαιζόντων.{ἐμπαίζω|participle-present-active-genitive-masculine-plural|making sport of [with the dative]}",
+   "english": "For whatever there may ever be, or might be thought of, more defiled than every shameful thing, all this the most loathsome heresy of these men has surpassed, who make sport of the wretched women laden with sins.",
+   "reasoning": "ἐμπαιζόντων agrees with τῶνδε. ὑπερακοντίζω is properly to throw the javelin further than another.",
+   "notes": [
+    [
+     "source",
+     "Almost word for word from Eusebios, Ecclesiastical History 2.13.8."
+    ],
+    [
+     "scripture",
+     "2 Timothy 3:6, silly women laden with sins; the author has ἁμαρτίαις from the Epistle, where Eusebios has «κακῶν»."
+    ]
+   ]
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:789B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τοιοῦτον{τοιοῦτος|adjective-accusative-masculine-singular|such} πατέρα καὶ ἀρχηγὸν{ἀρχηγός|noun-accusative-masculine-singular|author} τῶν μεγάλων ἀντίπαλον{ἀντίπαλος|adjective-accusative-masculine-singular|adversary} Χριστοῦ μαθητῶν εὐθὺς καὶ ἐκ προοιμίων{προοίμιον|noun-genitive-neuter-plural|outset} ἡ τῆς τῶν ἀνθρώπων σωτηρίας{σωτηρία|noun-genitive-feminine-singular|salvation} ἐπίβουλος{ἐπίβουλος|adjective-nominative-feminine-singular|plotting against [with the genitive]} καὶ πονηρὰ{πονηρός|adjective-nominative-feminine-singular|evil} δύναμις{δύναμις|noun-nominative-feminine-singular|power} προεβάλετο.{προβάλλω|verb-aorist-middle-indicative-third-person-singular|put forward}",
+   "english": "Such a father and author did the evil power that plots against the salvation of men put forward, straightway and from the outset, as an adversary of the great disciples of Christ.",
+   "reasoning": "ἀντίπαλον is a predicate, with the genitive μαθητῶν.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.14.1."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:789B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀλλ᾽ ἡ θεία{θεῖος|adjective-nominative-feminine-singular|divine} χάρις{χάρις|noun-nominative-feminine-singular|grace} καὶ ἄμαχος{ἄμαχος|adjective-nominative-feminine-singular|unconquerable} δύναμις{δύναμις|noun-nominative-feminine-singular|power} τοῖς ἐκείνης διακόνοις{διάκονος|noun-dative-masculine-plural|ministers} τῇ σφῶν{σφεῖς|pronoun-genitive-masculine-plural|their} παρουσίᾳ{παρουσία|noun-dative-feminine-singular|presence} τὴν τῶν κακῶν{κακός|adjective-genitive-neuter-plural|evils} φλόγα{φλόξ|noun-accusative-feminine-singular|flame} πανταχοῦ{πανταχοῦ|adverb|everywhere} ῥιπιζομένην{ῥιπίζω|participle-present-middle-passive-accusative-feminine-singular|being fanned} ὅσον τάχος{τάχος|noun-accusative-neuter-singular|speed [ὅσον τάχος: with all speed]} ἐσβέννυε,{σβέννυμι|verb-imperfect-active-indicative-third-person-singular|was quenching} πᾶν{πᾶς|adjective-accusative-neuter-singular|every} ὕψωμα{ὕψωμα|noun-accusative-neuter-singular|high thing} ἐπαιρόμενον{ἐπαίρω|participle-present-middle-passive-accusative-neuter-singular|exalting itself} κατὰ τῆς γνώσεως{γνῶσις|noun-genitive-feminine-singular|knowledge} τοῦ Θεοῦ ταπεινοῦσα{ταπεινόω|participle-present-active-nominative-feminine-singular|humbling} καὶ καταῤῥίπτουσα.{καταρρίπτω|participle-present-active-nominative-feminine-singular|casting down}",
+   "english": "But the divine grace and unconquerable power, through its ministers, by their presence, was quenching with all speed the flame of the evils that was being fanned everywhere, humbling and casting down <q class=\"scripture\" data-reference=\"2 Corinthians 10:5\">every high thing that exalteth itself against the knowledge of God</q>.",
+   "reasoning": "ἐκείνης is the divine grace. The two datives are of the ministers as means, and of their presence.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.14.2: «τοῖς αὐτῆς συναιρομένη διακόνοις, δι’ ἐπιφανείας αὐτῶν καὶ παρουσίας»."
+    ],
+    [
+     "scripture",
+     "2 Corinthians 10:5, word for word from πᾶν ὕψωμα to Θεοῦ; the King James Version is given."
+    ]
+   ]
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:789C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Διὸ καὶ οὐδέν τι τῶν κατ᾽ ἐκείνους ἐπιφυέντων{ἐπιφύω|participle-aorist-passive-genitive-neuter-plural|having grown up} τοὺς χρόνους{χρόνος|noun-accusative-masculine-plural|times} εἰς ὑπόστασιν{ὑπόστασις|noun-accusative-feminine-singular|substance} ἤγετο.{ἄγω|verb-imperfect-middle-passive-indicative-third-person-singular|was being brought}",
+   "english": "Wherefore also nothing of the things that grew up in those times was brought to any substance.",
+   "reasoning": "ἐκείνους goes with τοὺς χρόνους.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.14.3."
+    ],
+    [
+     "lexical",
+     "ὑπόστασις is hypostasis in the doctrine of Christ (1.27.033); here it is a lasting existence."
+    ]
+   ]
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:789C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὸ γὰρ τῆς ἀληθείας{ἀλήθεια|noun-genitive-feminine-singular|truth} φέγγος{φέγγος|noun-nominative-neuter-singular|brightness} ὑπερφυῶς{ὑπερφυῶς|adverb|exceedingly} λάμπον{λάμπω|participle-present-active-nominative-neuter-singular|shining} ἐξήστραπτεν·{ἐξαστράπτω|verb-imperfect-active-indicative-third-person-singular|was flashing forth}",
+   "english": "For the brightness of the truth, shining exceedingly, was flashing forth;",
+   "reasoning": "A simple sentence.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.14.3: «τὸ τῆς ἀληθείας φέγγος»."
+    ]
+   ]
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:789C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οὐρανόθεν{οὐρανόθεν|adverb|from heaven} τε ἄρτι{ἄρτι|adverb|just now} αὐγάζων,{αὐγάζω|participle-present-active-nominative-masculine-singular|beaming} ἀκμαῖός{ἀκμαῖος|adjective-nominative-masculine-singular|in its prime} τις ἦν καὶ ἀκαταγώνιστος{ἀκαταγώνιστος|adjective-nominative-masculine-singular|invincible} ὁ λόγος, τῇ τῶν ἀποστόλων{ἀπόστολος|noun-genitive-masculine-plural|apostles} πολιτείᾳ{πολιτεία|noun-dative-feminine-singular|way of life} διαφαινόμενος·{διαφαίνω|participle-present-middle-passive-nominative-masculine-singular|shining through}",
+   "english": "and the word, just now beaming from heaven, was in its prime and invincible, shining through in the way of life of the apostles;",
+   "reasoning": "τις with an adjective is not translated.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.14.3, where ὁ λόγος is «αὐτὸς ὁ θεῖος», the divine word that lives among the apostles."
+    ]
+   ]
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:789C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὅθεν{ὅθεν|adverb|whence} καὶ ὁ εἰρημένος{λέγω|participle-perfect-middle-passive-nominative-masculine-singular|aforesaid} γόης,{γόης|noun-nominative-masculine-singular|sorcerer} πρῶτον ἐπὶ Ἰουδαίας{Ἰουδαία|noun-genitive-feminine-singular|Judaea} πρὸς τοῦ θείου{θεῖος|adjective-genitive-masculine-singular|divine} Πέτρου ὡς ἔκ{ἐκ|preposition|from} τινος κρείττονος{κρείσσων|adjective-genitive-feminine-singular|greater} αἴγλης{αἴγλη|noun-genitive-feminine-singular|radiance} τὰς τῆς διανοίας{διάνοια|noun-genitive-feminine-singular|understanding} κόρας{κόρη|noun-accusative-feminine-plural|pupils of the eyes} πληγεὶς,{πλήσσω|participle-aorist-passive-nominative-masculine-singular|having been struck} πρίασθαι{πρίαμαι|infinitive-aorist-middle|to buy} τὴν χάριν ὁ δείλαιος{δείλαιος|adjective-nominative-masculine-singular|wretched} οἰηθεὶς,{οἴομαι|participle-aorist-passive-nominative-masculine-singular|having thought} μεγίστην{μέγας|adjective-accusative-feminine-singular|very great} καὶ ὑπερπόντιον{ὑπερπόντιος|adjective-accusative-feminine-singular|beyond the sea} πορείαν{πορεία|noun-accusative-feminine-singular|journey} ἀπάρας,{ἀπαίρω|participle-aorist-active-nominative-masculine-singular|having set out on} ἐκ τῆς Ἕω{ἕως|noun-genitive-feminine-singular|east} πρὸς Δυσμὰς{δυσμή|noun-accusative-feminine-plural|west} ἐχώρει.{χωρέω|verb-imperfect-active-indicative-third-person-singular|was going}",
+   "english": "whence also the aforesaid sorcerer, first having been struck in Judaea by the divine Peter, as by some greater radiance, in the pupils of the eyes of his understanding, when the wretch had thought to buy the grace, having set out on a very great journey beyond the sea, was going from the east to the west.",
+   "reasoning": "πρός with the genitive gives the agent of πληγείς; κόρας is an accusative of respect.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.14.4."
+    ],
+    [
+     "scripture",
+     "Acts 8:18-24, Simon’s offer of money to the apostles, and Peter’s answer. It was in Samaria; the author has ἐπὶ Ἰουδαίας from Eusebios."
+    ],
+    [
+     "textual",
+     "The plate sets ἐκ before τῆς Ἕω with an acute accent for the breathing; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "025",
+   "patrologia_graeca": "145:789C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Προκατασχὼν{προκατέχω|participle-aorist-active-nominative-masculine-singular|having taken hold of beforehand} δὲ τὴν Ῥωμαίων{Ῥωμαῖος|noun-genitive-masculine-plural|Romans} πόλιν, συνήργει{συνεργέω|verb-imperfect-active-indicative-third-person-singular|was working with} δὲ ἄρα{ἄρα|particle|then} αὐτῷ τὰ μέγιστα{μέγας|adjective-accusative-neuter-plural|greatest [as an adverb: very greatly]} καὶ ἡ ἐκεῖσε{ἐκεῖσε|adverb|there} κατάρχουσα{κατάρχω|participle-present-active-nominative-feminine-singular|ruling} ἐξουσία, ἐν βραχεῖ{βραχύς|adjective-dative-masculine-singular|short} τοσοῦτον{τοσοῦτος|adjective-accusative-neuter-singular|so much} αὐτῷ τὰ πρὸς βουλῆς{βουλή|noun-genitive-feminine-singular|purpose} ἐπεραίνετο,{περαίνω|verb-imperfect-middle-passive-indicative-third-person-singular|was being accomplished} ὡς πᾶσαν αὐτῷ τὴν πόλιν ὑπὸ χεῖρα θέσθαι{τίθημι|infinitive-aorist-middle|to put} ταῖς μαγγανείαις,{μαγγανεία|noun-dative-feminine-plural|trickeries} καὶ ἀναθέσει,{ἀνάθεσις|noun-dative-feminine-singular|setting up} ὥς γε εἴρηται,{λέγω|verb-perfect-middle-passive-indicative-third-person-singular|has been said} ἀνδριάντος,{ἀνδριάς|noun-genitive-masculine-singular|statue} οἷα Θεῷ καὶ αὐτῷ τὰ τῆς λατρείας{λατρεία|noun-genitive-feminine-singular|worship} ἀφοσιοῦν.{ἀφοσιόω|infinitive-present-active|to dedicate}",
+   "english": "And when he had taken hold beforehand of the city of the Romans, and the authority ruling there also was working with him very greatly, in a short time the things of his purpose were so far accomplished for him, that he put the whole city under his hand by his trickeries, and that <span class=\"supplied\">the city</span>, with the setting up, as has been said, of a statue, dedicated to him also the things of worship as to God.",
+   "reasoning": "The nominative Προκατασχὼν is left hanging. The subject of θέσθαι is taken as Simon, and that of ἀφοσιοῦν as the city. The alternative is that the city is the subject of both: that it put itself wholly under his hand.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.14.5: «συναιρομένης αὐτῷ τὰ μεγάλα τῆς ἐφεδρευούσης ἐνταῦθα δυνάμεως». There it is the evil power lying in wait at Rome; the author’s words can also be said of the rulers of the city."
+    ],
+    [
+     "latin",
+     "Lang: 'suprema inserviret potestas'."
+    ]
+   ]
+  },
+  {
+   "number": "026",
+   "patrologia_graeca": "145:789D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀλλ᾽ οὐκ εἰς μακρὰν{μακρός|adjective-accusative-feminine-singular|long [εἰς μακράν: for long]} ἀπώνατο{ἀπονίναμαι|verb-aorist-middle-indicative-third-person-singular|had the enjoyment of [with the genitive]} τῆς ἀπάτης.{ἀπάτη|noun-genitive-feminine-singular|deceit}",
+   "english": "But not for long did he have the enjoyment of his deceit.",
+   "reasoning": "εἰς μακράν is an idiom.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.14.5: «οὐ μὴν εἰς μακρὸν αὐτῷ ταῦτα προυχώρει»."
+    ]
+   ]
+  },
+  {
+   "number": "027",
+   "patrologia_graeca": "145:789D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπὶ γὰρ τῆς αὐτῆς βασιλείας, Κλαύδιος{Κλαύδιος|noun-nominative-masculine-singular|Claudius} δὲ ἄρα{ἄρα|particle|then} ἦν, ἡ τὰ πάντα σοφῶς{σοφῶς|adverb|wisely} καὶ φιλανθρώπως{φιλανθρώπως|adverb|with love for mankind} διεξάγουσα{διεξάγω|participle-present-active-nominative-feminine-singular|ordering} πρόνοια{πρόνοια|noun-nominative-feminine-singular|providence} τὸν πρόμαχον{πρόμαχος|noun-accusative-masculine-singular|champion} καὶ οἱονεὶ{οἱονεί|adverb|as it were} ἀῤῥαγῆ{ἀρραγής|adjective-accusative-masculine-singular|unbreakable} τῆς πίστεως πρόβολον,{πρόβολος|noun-accusative-masculine-singular|bulwark} τὸν ἀρετῆς{ἀρετή|noun-genitive-feminine-singular|virtue} ἕνεκα{ἕνεκα|preposition|for the sake of} καὶ θερμότητος{θερμότης|noun-genitive-feminine-singular|fervour} τὰ πρωτεῖα{πρωτεῖον|noun-accusative-neuter-plural|first place} κατὰ πάντων τῶν ἀποστόλων{ἀπόστολος|noun-genitive-masculine-plural|apostles} ἐσχηκότα{ἔχω|participle-perfect-active-accusative-masculine-singular|having had} θεόθεν{θεόθεν|adverb|from God} Πέτρον,{Πέτρος|noun-accusative-masculine-singular|Peter} ὡς ἐπὶ θηρὶ{θήρ|noun-dative-masculine-singular|beast} ἀγρίῳ{ἄγριος|adjective-dative-masculine-singular|wild} καὶ λυμεῶνι{λυμεών|noun-dative-masculine-singular|destroyer} ἀνθίστησιν·{ἀνθίστημι|verb-present-active-indicative-third-person-singular|sets against}",
+   "english": "For in the same reign, and it was then Claudius, the providence that orders all things wisely and with love for mankind sets Peter against him, as against a wild beast and a destroyer, the champion and as it were unbreakable bulwark of the faith, who for the sake of his virtue and fervour has had from God the first place over all the apostles;",
+   "reasoning": "κατὰ πάντων: over all. Κλαύδιος δὲ ἄρα ἦν stands apart from the sentence.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.14.6, where Peter is «τὸν ἀρετῆς ἕνεκα τῶν λοιπῶν ἁπάντων προήγορον», the spokesman of all the rest."
+    ],
+    [
+     "textual",
+     "The sentence passes from plate n399 to n400, and from 789D to 792A, before καὶ θερμότητος."
+    ]
+   ]
+  },
+  {
+   "number": "028",
+   "patrologia_graeca": "145:792A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὃς οἷά τις γενναῖος{γενναῖος|adjective-nominative-masculine-singular|noble} Θεοῦ στρατηγὸς{στρατηγός|noun-nominative-masculine-singular|general} τοῖς θείοις{θεῖος|adjective-dative-neuter-plural|divine} ὅπλοις{ὅπλον|noun-dative-neuter-plural|arms} φραξάμενος,{φράσσω|participle-aorist-middle-nominative-masculine-singular|having fenced himself} τοῖς ἑσπερίοις{ἑσπέριος|adjective-dative-masculine-plural|of the west} τὸ ὑπερουράνιον{ὑπερουράνιος|adjective-accusative-neuter-singular|above the heavens} ἐκ τῆς ἕω{ἕως|noun-genitive-feminine-singular|east} διεκόμιζε{διακομίζω|verb-imperfect-active-indicative-third-person-singular|was carrying across} φῶς,{φῶς|noun-accusative-neuter-singular|light} τὸ κατὰ Χριστὸν δηλονότι{δηλονότι|adverb|namely} μυστήριον,{μυστήριον|noun-accusative-neuter-singular|mystery} καὶ τὴν τῶν οὐρανῶν{οὐρανός|noun-genitive-masculine-plural|heavens} βασιλείαν{βασιλεία|noun-accusative-feminine-singular|kingdom} εὐηγγελίζετο.{εὐαγγελίζω|verb-imperfect-middle-passive-indicative-third-person-singular|was announcing as good news}",
+   "english": "who, like some noble general of God, having fenced himself with the divine arms, was carrying across from the east to those of the west the light that is above the heavens, namely the mystery according to Christ, and was announcing as good news the kingdom of the heavens.",
+   "reasoning": "οἷά τις: like some.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.14.6: «ὃς οἷά τις γενναῖος θεοῦ στρατηγὸς τοῖς θείοις ὅπλοις φραξάμενος»."
+    ],
+    [
+     "scripture",
+     "Ephesians 6:11-17, the armour of God."
+    ]
+   ]
+  },
+  {
+   "number": "029",
+   "patrologia_graeca": "145:792A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὕτω δὲ τοῦ εὐαγγελικοῦ{εὐαγγελικός|adjective-genitive-masculine-singular|of the Gospel} λύχνου{λύχνος|noun-genitive-masculine-singular|lamp} τὴν ἑσπέραν{ἑσπέρα|noun-accusative-feminine-singular|west} αὐγάσαντος,{αὐγάζω|participle-aorist-active-genitive-masculine-singular|having lit up} παραχρῆμα{παραχρῆμα|adverb|immediately} ἡ μὲν τοῦ Σίμωνος{Σίμων|noun-genitive-masculine-singular|Simon} πλάνη,{πλάνη|noun-nominative-feminine-singular|error} καὶ αὐτὸς ἐκεῖνος, ἐσβέννυτό{σβέννυμι|verb-imperfect-middle-passive-indicative-third-person-singular|was being quenched} τε καὶ διελύετο.{διαλύω|verb-imperfect-middle-passive-indicative-third-person-singular|was being dissolved}",
+   "english": "And the lamp of the Gospel having in this way lit up the west, immediately the error of Simon, and that man himself, was being quenched and dissolved.",
+   "reasoning": "The first clause is a genitive absolute. The singular verb goes with the nearer or chief subject, the error.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.15.1."
+    ],
+    [
+     "lexical",
+     "ἑσπέρα is evening, and so the west."
+    ],
+    [
+     "textual",
+     "The accent of δὲ is lost on the plate; the attested form is given."
+    ]
+   ]
+  }
+ ]
+}
