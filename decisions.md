@@ -1662,3 +1662,16 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - 003 is marked probable: the man is taken as the object of κατεργάσασθαι, as in Eusebios, and not as its subject, as in Lang.
 - Renderings: λόγος ἔχει 'the account has it', as at 2.10.026; ἄσκησις 'ascetic exercise'; ἀγωγή 'conduct' and δίαιτα 'diet' where they stand beside πολιτεία 'way of life' (013); προθυμία 'eagerness'; ἀξίωσις 'request'; ὑπόμνημα 'memorandum'.
 - Names: Ἱεραπολίτης is entered. Identifications extended: Πέτρος, Ἰωάννης.
+
+## 2026-12-29 — n400–n403 (Book 2, chapter 16, sentences 000–056)
+
+- Chapter 16 opens at 792D near the foot of n400, fills the Greek columns of n401 and n402, and ends at 797A on n403, above the last lines of Lang's Latin and the heading of chapter 17. The contents list gave 791–798; the row is corrected to the Greek columns. Margin letters: on n401, A at the first line, B between «Οὓς» and «καταρχὰς» and taken with the second line, C at «ἐν ᾧ οὐδὲν εἰσάγεται», D at «καὶ πλειόνων ὑπομιμνήσκονται»; on n402, A at the first line, B between «διαγωγῆς, ἑτέρας δὲ» and «κῆς, τῆς θεοφιλοῦς», C between «μενοι, τὸν τρόπον» and «θεῖα τῶν ἀποστόλων», both taken with the second line, D at «μᾶλλον ἀσιτίας»; on n403, A at the first line. The Greek columns run 793, 796, 797.
+- There is no page draft of these plates. The Greek was read on enlarged images of the plates and compared with the Open Greek and Latin OCR of the four pages and the Cornell copy (coo.31924054870500, pages 403–406).
+- Misprints of the plates kept in the text, with a note: γένας for γένος (010), φιλυσοφίαν for φιλοσοφίαν (018), τριάνοντα for τριάκοντα (035), ἑξήκαντα for ἑξήκοντα (036), συφὸς for σοφὸς (047), ἀκροτιλεύτια for ἀκροτελεύτια (048). The Cornell copy has none of them.
+- Readings of both printings kept, with a note: μόνα (031), where Eusebios has μόνη; παρ᾽ ἡμῶν μόνοις (044), translated as ἡμῖν; προσέψημα (052), translated as προσόψημα.
+- The attested form is given where a mark is lost or wrongly set, with a note: δὲ (013), Ὥσπερ and τινα (019), αὐτοῖς (025).
+- Sources: the chapter follows Eusebios, Ecclesiastical History 2.17, compared in the Perseus edition, and through him Philo, On the Contemplative Life. The comparison of marriage and virginity (032–037) is the author's own. Philo's own text was not compared.
+- Scripture: the parable of the sower (035–037), Hebrews 13:4 and 1 Corinthians 7 (034) are alluded to and are translated literally.
+- 040 is marked probable: the ancient writings are taken as the subject, and the Gospels and epistles as what the author thinks they are. 043 is marked probable: the doubter is taken as the subject of πειθέτω, with a reflexive supplied, as in Lang.
+- Renderings: θεραπευταί and θεραπευτίδες are left as Therapeutai and Therapeutides, and σεμνεῖον as semneion, with notes, since the author explains the names from the Greek; θεραπεία 'service', θεραπεύω 'heal' (006); σεμνός 'revered'; ἐπιστήμη 'knowledge' here, 'science' at 1.22.011; ἄσκησις 'ascetic exercise'; ἀσιτία 'abstinence from food'; δέησις 'entreaty', apart from προσευχή 'prayer'; ᾆσμα 'chant', ᾠδή 'song', ὕμνος 'hymn'; μονάστρια 'nun'; θεοφιλής 'dear to God'.
+- Names: no new entries. Identifications extended: Παῦλος, Ἑλλάς.

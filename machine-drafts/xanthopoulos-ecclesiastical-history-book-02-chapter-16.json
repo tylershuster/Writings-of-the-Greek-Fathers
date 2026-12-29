@@ -1,0 +1,941 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 2,
+ "chapter": 16,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 2.16",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 2, Chapter 16",
+ "description": "Patrologia Graeca 145, columns 792D-797A. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n400-n403). This chapter is complete: it holds the chapter heading and all fifty-seven sentences, 000-056. The chapter runs to roughly 889 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:792D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οἷα ὁ σοφώτατος{σοφός|adjective-nominative-masculine-singular|most wise} Φίλων{Φίλων|noun-nominative-masculine-singular|Philo} περὶ τῶν εἰς Αἴγυπτον{Αἴγυπτος|noun-accusative-feminine-singular|Egypt} τὴν κατὰ Χριστὸν φιλοσοφίαν{φιλοσοφία|noun-accusative-feminine-singular|philosophy} ἀσκούντων{ἀσκέω|participle-present-active-genitive-masculine-plural|practising} πρῶτος ἱστόρησε.{ἱστορέω|verb-aorist-active-indicative-third-person-singular|recorded}",
+   "english": "What things the most wise Philo first recorded about those in Egypt who practise the philosophy according to Christ.",
+   "reasoning": "The chapter heading. εἰς with the accusative stands for ἐν.",
+   "notes": [
+    [
+     "source",
+     "The chapter follows Eusebios, Ecclesiastical History 2.17."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:792D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὐ μόνον τοίνυν{τοίνυν|particle|then} θειάζων{θειάζω|participle-present-active-nominative-masculine-singular|extolling as divine} ἐστὶ τὴν πολιτείαν{πολιτεία|noun-accusative-feminine-singular|way of life} τῶν τότε ἀποστολικῶν{ἀποστολικός|adjective-genitive-masculine-plural|apostolic} ἀνδρῶν ἐξ Ἑβραίων,{Ἑβραῖος|noun-genitive-masculine-plural|Hebrews} ὡς ἔοικε,{ἔοικα|verb-perfect-active-indicative-third-person-singular|it seems} γεγονότων, ἀλλὰ καὶ προσαποδεχόμενος,{προσαποδέχομαι|participle-present-middle-passive-nominative-masculine-singular|approving besides} καίπερ{καίπερ|conjunction|although} πλεῖστα{πολύς|adjective-accusative-neuter-plural|very many} τῶν παλαιῶν{παλαιός|adjective-genitive-neuter-plural|old} Ἰουδαϊκῶν{Ἰουδαϊκός|adjective-genitive-neuter-plural|Jewish} ἐθῶν{ἔθος|noun-genitive-neuter-plural|customs} τηνικάδ᾽{τηνικάδε|adverb|at that time} ἐπισυρομένων.{ἐπισύρω|participle-present-middle-passive-genitive-masculine-plural|dragging along}",
+   "english": "Not only, then, does he extol as divine the way of life of the apostolic men of that time, who were sprung, as it seems, from the Hebrews, but he also approves it, although they were at that time dragging along very many of the old Jewish customs.",
+   "reasoning": "θειάζων ἐστί is a participle with the verb to be, for a finite verb; προσαποδεχόμενος stands with it. The last participle agrees with ἀνδρῶν.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.2: «ἐξ Ἑβραίων, ὡς ἔοικε, γεγονότας»."
+    ],
+    [
+     "textual",
+     "The sentence passes from plate n400 to n401, and from 792D to 793A, before γεγονότων."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:793A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀπισχυρίζεται{ἀπισχυρίζομαι|verb-present-middle-passive-indicative-third-person-singular|affirms strongly} δὲ τῷ λόγῳ, μηδέν τι τῆς ἀληθείας{ἀλήθεια|noun-genitive-feminine-singular|truth} προτιμότερον{πρότιμος|adjective-accusative-neuter-singular|more honoured than [with the genitive]} θέσθαι,{τίθημι|infinitive-aorist-middle|to set} μηδ᾽ ἐξ ἑαυτοῦ τι προστιθέναι{προστίθημι|infinitive-present-active|to add} αἱρεῖσθαι.{αἱρέω|infinitive-present-middle-passive|to choose}",
+   "english": "And he strongly affirms in his work that he set nothing as more honoured than the truth, nor chooses to add anything from himself.",
+   "reasoning": "Two infinitives of reported speech. λόγος is here the written work.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.3: «τὸ μηθὲν πέρα τῆς ἀληθείας οἴκοθεν καὶ ἐξ ἑαυτοῦ προσθήσειν»."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:793A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Σώζει{σῴζω|verb-present-active-indicative-third-person-singular|preserves} γε μὴν τὸ σύγγραμμα{σύγγραμμα|noun-nominative-neuter-singular|writing} ἀκραιφνεῖς{ἀκραιφνής|adjective-accusative-masculine-plural|pure} τοὺς εἰσέτι{εἰσέτι|adverb|still} νῦν τῇ Ἐκκλησίᾳ πεφυλαγμένους{φυλάσσω|participle-perfect-middle-passive-accusative-masculine-plural|kept} κανόνας.{κανών|noun-accusative-masculine-plural|rules}",
+   "english": "And indeed the writing preserves pure the rules still now kept in the Church.",
+   "reasoning": "ἀκραιφνεῖς is a predicate.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.1: «σαφῶς τοὺς εἰς ἔτι νῦν καὶ εἰς ἡμᾶς πεφυλαγμένους τῆς ἐκκλησίας περιέχει κανόνας»."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:793A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἡ δ᾽ ἐπιγραφὴ{ἐπιγραφή|noun-nominative-feminine-singular|title} αὐτῷ τοῦ λόγου, Περὶ βίου{βίος|noun-genitive-masculine-singular|life} θεωρητικοῦ,{θεωρητικός|adjective-genitive-masculine-singular|contemplative} ἢ περὶ ἱκετῶν{ἱκέτης|noun-genitive-masculine-plural|suppliants} ἐστι, θεραπευτὰς{θεραπευτής|noun-accusative-masculine-plural|Therapeutai, servants or healers} καλῶν{καλέω|participle-present-active-nominative-masculine-singular|calling} τοὺς τὴν τοιαύτην πολιτείαν{πολιτεία|noun-accusative-feminine-singular|way of life} μετερχομένους·{μετέρχομαι|participle-present-middle-passive-accusative-masculine-plural|pursuing}",
+   "english": "And the title of his work is, On the Contemplative Life, or On Suppliants, as he calls Therapeutai those who pursue such a way of life;",
+   "reasoning": "καλῶν agrees in sense with Philo, though the subject of the clause is the title.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.3: «ἐπέγραψεν λόγῳ Περὶ βίου θεωρητικοῦ ἢ ἱκετῶν»."
+    ],
+    [
+     "lexical",
+     "θεραπευτής is one who serves, or worships, or heals. The word is left in Greek, since the author gives two reasons for the name in 006, one from serving and one from healing."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:793A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἢ τῷ οὕτως τηνικάδε{τηνικάδε|adverb|at that time} καλεῖσθαι,{καλέω|infinitive-present-middle-passive|to be called} μήπω{μήπω|adverb|not yet} τῆς Χριστιανῶν{Χριστιανός|noun-genitive-masculine-plural|Christians} κλήσεως{κλῆσις|noun-genitive-feminine-singular|name} ἔτι πεπλατυσμένης·{πλατύνω|participle-perfect-middle-passive-genitive-feminine-singular|spread abroad}",
+   "english": "either because they were so called at that time, the name of Christians being not yet spread abroad;",
+   "reasoning": "An infinitive with the article in the dative, of cause, and a genitive absolute.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.4: «μηδαμῶς τῆς Χριστιανῶν πω προσρήσεως»."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:793A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἢ ὅτι τῆς περὶ τὸ θεῖον{θεῖος|adjective-accusative-neuter-singular|the divine} καθαρᾶς{καθαρός|adjective-genitive-feminine-singular|pure} καὶ εἰλικρινοῦς{εἰλικρινής|adjective-genitive-feminine-singular|sincere} θεραπείας{θεραπεία|noun-genitive-feminine-singular|service} ἕνεκα,{ἕνεκα|preposition|for the sake of} ἢ τῷ, τὰς τῶν προσιόντων{πρόσειμι|participle-present-active-genitive-masculine-plural|coming to} ψυχὰς ἀπαλλάττοντας{ἀπαλλάσσω|participle-present-active-accusative-masculine-plural|freeing from [with the genitive]} τῶν ἀπὸ κακίας{κακία|noun-genitive-feminine-singular|wickedness} παθῶν,{πάθος|noun-genitive-neuter-plural|passions} οἷάπερ{οἷάπερ|adverb|like} ἰατροὺς{ἰατρός|noun-accusative-masculine-plural|physicians} ἀκεῖσθαι{ἀκέομαι|infinitive-present-middle-passive|to cure} καὶ θεραπεύειν·{θεραπεύω|infinitive-present-active|to heal}",
+   "english": "or because of their pure and sincere service about the divine, or because, freeing the souls of those who came to them from the passions that come of wickedness, they cured and healed them, like physicians;",
+   "reasoning": "The verb of the ὅτι clause is left out: they were called so. The infinitives with τῷ again give the cause.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.3: «ἰατρῶν δίκην ἀπαλλάττοντας ἀκεῖσθαι καὶ θεραπεύειν»."
+    ],
+    [
+     "lexical",
+     "θεραπεία, service, and θεραπεύειν, to heal, are both of one root with Therapeutai; English cannot keep it."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:793A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἢ ὁπωσδήποτε{ὁπωσδήποτε|adverb|in whatever way} ἄλλως ἔχει, οὔτι{οὔτι|adverb|in no way} πω{πω|adverb|yet} διατείνεσθαι{διατείνω|infinitive-present-middle-passive|to contend} ἀναγκαῖον.{ἀναγκαῖος|adjective-nominative-neuter-singular|necessary}",
+   "english": "or, in whatever other way it is, it is in no way necessary as yet to contend.",
+   "reasoning": "The verb to be is left out with ἀναγκαῖον.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.4: «οὔ τί πω διατείνεσθαι ἀναγκαῖον»."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:793A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὓς καταρχὰς{καταρχάς|adverb|at the beginning} τῶν οἰκείων{οἰκεῖος|adjective-genitive-neuter-plural|their own} ἐξίστασθαι{ἐξίστημι|infinitive-present-middle-passive|to give up [with the genitive]} λέγει καὶ τῶν προσόντων{πρόσειμι|participle-present-active-genitive-neuter-plural|belonging to [with the dative]} αὐτοῖς φιλοσοφεῖν{φιλοσοφέω|infinitive-present-active|to philosophize} ἀρχομένοις·{ἄρχω|participle-present-middle-passive-dative-masculine-plural|beginning}",
+   "english": "Whom he says to give up at the beginning what is their own and the things that belong to them, when they begin to philosophize;",
+   "reasoning": "An accusative with the infinitive after λέγει.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.5: «ἐξίστασθαι τοῖς προσήκουσι τῶν ὑπαρχόντων», where they give up their goods to their kindred."
+    ],
+    [
+     "lexical",
+     "τῶν οἰκείων could also be their kindred; it is taken of goods, as in Lang."
+    ],
+    [
+     "latin",
+     "Lang: 'rem familiarem facultatesque'."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:793B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "εἶτα{εἶτα|adverb|then} δὲ καὶ πάσαις{πᾶς|adjective-dative-feminine-plural|all} φροντίσι{φροντίς|noun-dative-feminine-plural|cares} βιωτικαῖς{βιωτικός|adjective-dative-feminine-plural|of life} ἀποταγὴν{ἀποταγή|noun-accusative-feminine-singular|renunciation} ποιησαμένους,{ποιέω|participle-aorist-middle-accusative-masculine-plural|having made} ἔξω{ἔξω|preposition|outside} τε τειχῶν{τεῖχος|noun-genitive-neuter-plural|walls} γενέσθαι, καὶ ἔν τισι μοναγρίοις{μονάγριον|noun-dative-neuter-plural|lonely fields} καὶ κήποις,{κῆπος|noun-dative-masculine-plural|gardens} ἢ καὶ ὄρεσί{ὄρος|noun-dative-neuter-plural|mountains} τισι τὰς διατριβὰς{διατριβή|noun-accusative-feminine-plural|dwellings} ποιεῖσθαι,{ποιέω|infinitive-present-middle-passive|to make} τὰς τῶν ἀνομοίων{ἀνόμοιος|adjective-genitive-masculine-plural|unlike} ἐπιμιξίας{ἐπιμιξία|noun-accusative-feminine-plural|intercourse} ὡς βλαβερὰς{βλαβερός|adjective-accusative-feminine-plural|harmful} οὔσας{εἰμί|participle-present-active-accusative-feminine-plural|being} ἐκτρεπομένους,{ἐκτρέπω|participle-present-middle-passive-accusative-masculine-plural|turning away from} τὸν προφητικὸν{προφητικός|adjective-accusative-masculine-singular|prophetic} βίον{βίος|noun-accusative-masculine-singular|life} ἀσκοῦσί{ἀσκέω|verb-present-active-indicative-third-person-plural|practise} τε καὶ ζηλοῦσι{ζηλόω|verb-present-active-indicative-third-person-plural|are zealous for} πίστει{πίστις|noun-dative-feminine-singular|faith} ζεούσῃ.{ζέω|participle-present-active-dative-feminine-singular|fervent}",
+   "english": "and then also, having made renunciation of all the cares of life, to go outside the walls, and to make their dwellings in certain lonely fields and gardens, or also in certain mountains, turning away from the intercourse of those unlike them as being harmful; they both practise and are zealous for the prophetic life with a fervent faith.",
+   "reasoning": "The infinitives still hang on λέγει in 008; the sentence then passes to finite verbs, ἀσκοῦσι and ζηλοῦσι, and the English sets a semicolon there.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.5: «ἐκθύμῳ καὶ θερμοτάτῃ πίστει τὸν προφητικὸν ζηλοῦν ἀσκούντων βίον». The mountains are added by the author."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:793B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὐ μόνον δὲ ἐκεῖ, ἀλλὰ καὶ ἀλλαχοῦ{ἀλλαχοῦ|adverb|elsewhere} τῆς γῆς τοῦτο τὸ γένας{γένος|noun-accusative-neuter-singular|race [for γένος]} εἶναί φησιν·{φημί|verb-present-active-indicative-third-person-singular|says}",
+   "english": "And not only there, but also elsewhere in the earth he says that this race is;",
+   "reasoning": "An accusative with the infinitive after φησίν.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.7, quoting Philo, On the Contemplative Life: «πολλαχοῦ μὲν οὖν τῆς οἰκουμένης ἐστὶν τὸ γένος»."
+    ],
+    [
+     "textual",
+     "The plate prints γένας, a misprint for γένος, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:793B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἔδει{δεῖ|verb-imperfect-active-indicative-third-person-singular|it was needful} γὰρ ἀγαθοῦ{ἀγαθός|adjective-genitive-neuter-singular|good} τελείου{τέλειος|adjective-genitive-neuter-singular|perfect} καὶ τὴν Ἑλλάδα{Ἑλλάς|noun-accusative-feminine-singular|Greek land} καὶ τὴν Βάρβαρον{βάρβαρος|adjective-accusative-feminine-singular|barbarian} μετασχεῖν.{μετέχω|infinitive-aorist-active|to partake of [with the genitive]}",
+   "english": "for it was needful that both the Greek <span class=\"supplied\">land</span> and the barbarian should partake of a perfect good.",
+   "reasoning": "With both feminine words the land is understood.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.7, quoting Philo, On the Contemplative Life: «ἔδει γὰρ ἀγαθοῦ τελείου μετασχεῖν καὶ τὴν Ἑλλάδα καὶ τὴν βάρβαρον»."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:793B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐν Αἰγύπτῳ{Αἴγυπτος|noun-dative-feminine-singular|Egypt} δὲ καὶ μάλιστα{μάλιστα|adverb|most of all} πλεονάζον{πλεονάζω|participle-present-active-nominative-neuter-singular|abounding} ὁρᾶται{ὁράω|verb-present-middle-passive-indicative-third-person-singular|is seen} περὶ τὴν Ἀλεξάνδρειαν.{Ἀλεξάνδρεια|noun-accusative-feminine-singular|Alexandria}",
+   "english": "But in Egypt it is seen abounding, and most of all about Alexandria.",
+   "reasoning": "The subject is the race of 010.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.7, quoting Philo, On the Contemplative Life."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:793B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ ἐν ἑκάστῃ{ἕκαστος|adjective-dative-feminine-singular|each} δὲ μονιᾷ{μονιά|noun-dative-feminine-singular|solitary dwelling} οἴκημα{οἴκημα|noun-accusative-neuter-singular|chamber} ἱερὸν{ἱερός|adjective-accusative-neuter-singular|holy} ἔστιν{εἰμί|verb-present-active-indicative-third-person-singular|it is possible} ἰδεῖν·{ὁράω|infinitive-aorist-active|to see}",
+   "english": "And in each solitary dwelling also it is possible to see a holy chamber;",
+   "reasoning": "ἔστιν with the infinitive: it is possible.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.9, quoting Philo, On the Contemplative Life: «ἐν ἑκάστῃ δὲ οἰκίᾳ ἐστὶν οἴκημα ἱερὸν»."
+    ],
+    [
+     "textual",
+     "The accent of δὲ is lost on the plate; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:793B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὃ σεμνεῖον{σεμνεῖον|noun-accusative-neuter-singular|semneion, holy place} καλοῦσι{καλέω|verb-present-active-indicative-third-person-plural|they call} καὶ μοναστήριον,{μοναστήριον|noun-accusative-neuter-singular|monastery} ἐν ᾧ μονούμενοι{μονόω|participle-present-middle-passive-nominative-masculine-plural|being alone} τὰ τοῦ σεμνοῦ{σεμνός|adjective-genitive-masculine-singular|revered} βίου{βίος|noun-genitive-masculine-singular|life} μυστήρια{μυστήριον|noun-accusative-neuter-plural|mysteries} μυοῦνται·{μυέω|verb-present-middle-passive-indicative-third-person-plural|are initiated into}",
+   "english": "which they call a semneion and a monastery, in which, being alone, they are initiated into the mysteries of the revered life;",
+   "reasoning": "A double accusative after καλοῦσι; τὰ μυστήρια is an accusative kept with the passive.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.9, quoting Philo, On the Contemplative Life: «ὃ καλεῖται σεμνεῖον καὶ μοναστήριον, ἐν ᾧ μονούμενοι τὰ τοῦ σεμνοῦ βίου μυστήρια τελοῦνται»."
+    ],
+    [
+     "lexical",
+     "σεμνεῖον is a revered or holy place, of one root with σεμνός, and μοναστήριον a place for being alone. In Philo it is a room in the house, not a house of monks."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:793C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐν ᾧ οὐδὲν εἰσάγεται,{εἰσάγω|verb-present-middle-passive-indicative-third-person-singular|is brought in} οὐ σιτίον,{σιτίον|noun-nominative-neuter-singular|food} οὐ ποτὸν,{ποτόν|noun-nominative-neuter-singular|drink} οὐδέ τι ἄλλο τῶν πρὸς τὰς σωματικὰς{σωματικός|adjective-accusative-feminine-plural|bodily} χρείας{χρεία|noun-accusative-feminine-plural|needs} ἐπιτηδείων·{ἐπιτήδειος|adjective-genitive-neuter-plural|suitable}",
+   "english": "into which nothing is brought, not food, not drink, nor anything else of the things suitable for bodily needs;",
+   "reasoning": "ἐν ᾧ stands for εἰς ὅ.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.9, quoting Philo, On the Contemplative Life: «μηδὲν εἰσκομίζοντες, μὴ ποτόν, μὴ σιτίον»."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:793C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἀλλὰ λόγους τε καὶ νόμους, ῥήσεις{ῥῆσις|noun-accusative-feminine-plural|sayings} τε προφητῶν καὶ ὕμνους{ὕμνος|noun-accusative-masculine-plural|hymns} θεοπνεύστους,{θεόπνευστος|adjective-accusative-masculine-plural|inspired by God} καὶ ἄλλα οἷς ἐπιστήμη{ἐπιστήμη|noun-nominative-feminine-singular|knowledge} καὶ εὐσέβεια{εὐσέβεια|noun-nominative-feminine-singular|piety} εἰς αὔξησιν{αὔξησις|noun-accusative-feminine-singular|increase} ἥκουσαι,{ἥκω|participle-present-active-nominative-feminine-plural|having come} τέλος{τέλος|noun-accusative-neuter-singular|end} ἄριστον{ἄριστος|adjective-accusative-neuter-singular|best} κτῶνται.{κτάομαι|verb-present-middle-passive-indicative-third-person-plural|gain}",
+   "english": "but <span class=\"supplied\">they bring in</span> words and laws, and sayings of prophets and hymns inspired by God, and other things by which knowledge and piety, having come to increase, gain the best end.",
+   "reasoning": "The accusatives have no verb; the active of εἰσάγεται in 015 is understood.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.9, quoting Philo, On the Contemplative Life: «ἀλλὰ νόμους καὶ λόγια θεσπισθέντα διὰ προφητῶν καὶ ὕμνους»."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:793C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὸ δ᾽ ἐξ ἕω{ἕως|noun-genitive-feminine-singular|dawn} μέχρι{μέχρι|preposition|until} δὴ καὶ ἑσπέρας{ἑσπέρα|noun-genitive-feminine-singular|evening} διάστημα{διάστημα|noun-nominative-neuter-singular|interval} ἄσκησίς{ἄσκησις|noun-nominative-feminine-singular|ascetic exercise} ἐστιν αὐτοῖς.",
+   "english": "And the interval from dawn even until evening is for them ascetic exercise.",
+   "reasoning": "A simple sentence, with ἄσκησις as predicate.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.10, quoting Philo, On the Contemplative Life: «Τὸ δ’ ἐξ ἑωθινοῦ μέχρις ἑσπέρας διάστημα σύμπαν αὐτοῖς ἐστιν ἄσκησις»."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:793C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ταῖς γὰρ ἱεραῖς{ἱερός|adjective-dative-feminine-plural|holy} ἐμφιλοσοφοῦντες{ἐμφιλοσοφέω|participle-present-active-nominative-masculine-plural|philosophizing in [with the dative]} Γραφαῖς{γραφή|noun-dative-feminine-plural|Scriptures} τὴν πάτριον{πάτριος|adjective-accusative-feminine-singular|of the fathers} φιλοσοφοῦσι{φιλοσοφέω|verb-present-active-indicative-third-person-plural|philosophize} φιλυσοφίαν.{φιλοσοφία|noun-accusative-feminine-singular|philosophy [for φιλοσοφίαν]}",
+   "english": "For, philosophizing in the holy Scriptures, they pursue the philosophy of the fathers.",
+   "reasoning": "φιλοσοφοῦσι φιλοσοφίαν is a verb with its own noun as object; pursue is used for the verb.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.10, quoting Philo, On the Contemplative Life: «φιλοσοφοῦσιν τὴν πάτριον φιλοσοφίαν»."
+    ],
+    [
+     "textual",
+     "The plate prints φιλυσοφίαν, a misprint for φιλοσοφίαν, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:793C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὥσπερ{ὥσπερ|adverb|as} γάρ τινα κρηπῖδα{κρηπίς|noun-accusative-feminine-singular|foundation} πρώτην προκαταβαλλόμενοι{προκαταβάλλω|participle-present-middle-passive-nominative-masculine-plural|laying down beforehand} τὴν ἐγκράτειαν,{ἐγκράτεια|noun-accusative-feminine-singular|self-control} τὰς λοιπὰς{λοιπός|adjective-accusative-feminine-plural|rest} τῶν ἀρετῶν{ἀρετή|noun-genitive-feminine-plural|virtues} ἐποικοδομοῦσιν{ἐποικοδομέω|verb-present-active-indicative-third-person-plural|build upon [with the dative]} αὐτῇ.",
+   "english": "For, laying down self-control beforehand as a kind of first foundation, they build the rest of the virtues upon it.",
+   "reasoning": "ὥσπερ τινά softens the figure: as it were a foundation.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.16, quoting Philo, On the Contemplative Life: «ὥσπερ τινὰ θεμέλιον προκαταβαλλόμενοι τῇ ψυχῇ»."
+    ],
+    [
+     "textual",
+     "The plate sets a grave accent on the second syllable of Ὥσπερ and an acute on the second of τινα; the attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:793C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ γὰρ οὐδενὶ{οὐδείς|adjective-dative-masculine-singular|to no one} αὐτῶν ἐξέσται{ἔξεστι|verb-future-middle-indicative-third-person-singular|it will be permitted} πρὸ{πρό|preposition|before} ἡλίου{ἥλιος|noun-genitive-masculine-singular|sun} δύνοντος{δύνω|participle-present-active-genitive-masculine-singular|setting} σιτίον{σιτίον|noun-accusative-neuter-singular|food} ἢ ποτὸν{ποτόν|noun-accusative-neuter-singular|drink} προσενέγκασθαι.{προσφέρω|infinitive-aorist-middle|to take}",
+   "english": "For to none of them will it be permitted to take food or drink before the setting of the sun.",
+   "reasoning": "πρὸ ἡλίου δύνοντος: before the sun as it sets.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.16, quoting Philo, On the Contemplative Life: «σιτίον ἢ ποτὸν οὐδεὶς ἂν αὐτῶν προσενέγκαιτο πρὸ ἡλίου δύσεως»."
+    ]
+   ]
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:793C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὸ γὰρ περὶ ἀρετὴν{ἀρετή|noun-accusative-feminine-singular|virtue} φιλοσοφεῖν{φιλοσοφέω|infinitive-present-active|to philosophize} φωτὸς ἄξιον{ἄξιος|adjective-nominative-neuter-singular|worthy of [with the genitive]} ἐκείνοις ὡς εἰκὸς{εἰκός|adjective-nominative-neuter-singular|fitting} κρίνεται.{κρίνω|verb-present-middle-passive-indicative-third-person-singular|is judged}",
+   "english": "For to philosophize about virtue is judged by them, as is fitting, worthy of light.",
+   "reasoning": "An infinitive with the article as subject; ἐκείνοις is a dative of the ones who judge.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.16, quoting Philo, On the Contemplative Life: «τὸ μὲν φιλοσοφεῖν ἄξιον φωτὸς κρίνουσιν εἶναι»."
+    ]
+   ]
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:793C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Σκότους{σκότος|noun-genitive-neuter-singular|darkness} δὲ τὸ περὶ τὰς τοῦ σώματος ἀνάγκας{ἀνάγκη|noun-accusative-feminine-plural|necessities} ἐστράφθαι.{στρέφω|infinitive-perfect-middle-passive|to be occupied}",
+   "english": "But to be occupied about the necessities of the body, <span class=\"supplied\">worthy</span> of darkness.",
+   "reasoning": "ἄξιον κρίνεται is understood from 021.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.16, quoting Philo, On the Contemplative Life: «σκότους δὲ τὰς τοῦ σώματος ἀνάγκας»."
+    ]
+   ]
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:793C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εἰσὶ δὲ οἳ καὶ διὰ τριῶν καὶ πλειόνων{πολύς|adjective-genitive-feminine-plural|more} ὑπομιμνήσκονται{ὑπομιμνῄσκω|verb-present-middle-passive-indicative-third-person-plural|call to mind [with the genitive]} τροφῆς,{τροφή|noun-genitive-feminine-singular|food} οἷς πλείων{πολύς|adjective-nominative-masculine-singular|greater} ὁ πόθος{πόθος|noun-nominative-masculine-singular|longing} τῆς ἐπιστήμης{ἐπιστήμη|noun-genitive-feminine-singular|knowledge} ἐνίδρυται.{ἐνιδρύω|verb-perfect-middle-passive-indicative-third-person-singular|is seated in [with the dative]}",
+   "english": "And there are some who call food to mind even after three <span class=\"supplied\">days</span> and more, in whom the longing for knowledge is seated the greater.",
+   "reasoning": "εἰσὶν οἵ: there are some who. διά with the genitive: after an interval of. πλείων is a predicate.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.17, quoting Philo, On the Contemplative Life: «οἷς πλείων ὁ πόθος ἐπιστήμης ἐνίδρυται». The edition compared has «διὰ τριῶν ἡμερῶν», from which days is supplied."
+    ]
+   ]
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:793D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τινὲς δ᾽ οὕτως ἐνευφραίνονται{ἐνευφραίνομαι|verb-present-middle-passive-indicative-third-person-plural|take delight} καὶ τρυφῶσιν{τρυφάω|verb-present-active-indicative-third-person-plural|fare sumptuously} ὑπὸ σοφίας{σοφία|noun-genitive-feminine-singular|wisdom} ἑστιώμενοι,{ἑστιάω|participle-present-middle-passive-nominative-masculine-plural|being feasted} ἄφθονα{ἄφθονος|adjective-accusative-neuter-plural|abundant} χορηγούσης{χορηγέω|participle-present-active-genitive-feminine-singular|supplying} τὰ δόγματα,{δόγμα|noun-accusative-neuter-plural|doctrines} ὡς καὶ πρὸς διπλασίονα{διπλάσιος|adjective-accusative-masculine-singular|double} χρόνον ἀντέχειν,{ἀντέχω|infinitive-present-active|to hold out} καὶ μόλις{μόλις|adverb|scarcely} δι᾽ ἓξ{ἕξ|numeral|six} ἡμερῶν τροφῆς{τροφή|noun-genitive-feminine-singular|food} ἀναγκαίας{ἀναγκαῖος|adjective-genitive-feminine-singular|necessary} μετέχειν{μετέχω|infinitive-present-active|to partake of [with the genitive]} προσεθισθῆναι.{προσεθίζω|infinitive-aorist-passive|to have been accustomed}",
+   "english": "And some take such delight and fare so sumptuously, being feasted by wisdom, which supplies its doctrines in abundance, as to hold out even for double the time, and to have been accustomed to partake of necessary food scarcely after six days.",
+   "reasoning": "χορηγούσης agrees with σοφίας. ὡς with the infinitives gives the result of οὕτως.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.17, quoting Philo, On the Contemplative Life."
+    ]
+   ]
+  },
+  {
+   "number": "025",
+   "patrologia_graeca": "145:793D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Αἵ{ὁ|article-nominative-feminine-plural|the} γε μὴν τῶν ἱερῶν{ἱερός|adjective-genitive-neuter-plural|holy} ἐξηγήσεις{ἐξήγησις|noun-nominative-feminine-plural|expositions} λογίων{λόγιον|noun-genitive-neuter-plural|oracles} ἐν ἀλληγορίαις{ἀλληγορία|noun-dative-feminine-plural|allegories} αὐτοῖς δι᾽ ὑπονοιῶν{ὑπόνοια|noun-genitive-feminine-plural|hidden meanings} καὶ ἀναγωγαῖς{ἀναγωγή|noun-dative-feminine-plural|raisings up} ἐννοιῶν{ἔννοια|noun-genitive-feminine-plural|thoughts} κατασκευάζονται.{κατασκευάζω|verb-present-middle-passive-indicative-third-person-plural|are framed}",
+   "english": "The expositions, moreover, of the holy oracles are framed by them in allegories, through hidden meanings and by raisings up of thoughts.",
+   "reasoning": "αὐτοῖς is a dative of agent. ἀναγωγή is the raising of the mind from the letter to the spiritual sense.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.20, quoting Philo, On the Contemplative Life: «αἱ δ’ ἐξηγήσεις τῶν ἱερῶν γραμμάτων γίνονται αὐτοῖς δι’ ὑπονοιῶν ἐν ἀλληγορίαις»."
+    ],
+    [
+     "textual",
+     "The sentence passes from plate n401 to n402, and from 793D to 796A, before μὴν. The plate sets αὐτοῖς with two points for the accent; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "026",
+   "patrologia_graeca": "145:796A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἡ γὰρ νομοθεσία{νομοθεσία|noun-nominative-feminine-singular|lawgiving} τοῖς φιλοσόφοις{φιλόσοφος|noun-dative-masculine-plural|philosophers} τούτοις ζώῳ{ζῷον|noun-dative-neuter-singular|living creature} προσείκασται·{προσεικάζω|verb-perfect-middle-passive-indicative-third-person-singular|has been likened to [with the dative]}",
+   "english": "For the lawgiving has been likened by these philosophers to a living creature;",
+   "reasoning": "τοῖς φιλοσόφοις is a dative of agent with the perfect passive.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.20, quoting Philo, On the Contemplative Life."
+    ]
+   ]
+  },
+  {
+   "number": "027",
+   "patrologia_graeca": "145:796A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ σῶμα αὐτῷ ἡ ῥητὴ{ῥητός|adjective-nominative-feminine-singular|spoken, literal} λέξις·{λέξις|noun-nominative-feminine-singular|wording}",
+   "english": "and its body is the literal wording;",
+   "reasoning": "The verb to be is left out; αὐτῷ, the living creature, is a dative of possession.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.20, quoting Philo, On the Contemplative Life: «σῶμα μὲν ἔχειν τὰς ῥητὰς διατάξεις»."
+    ]
+   ]
+  },
+  {
+   "number": "028",
+   "patrologia_graeca": "145:796A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ψυχὴ{ψυχή|noun-nominative-feminine-singular|soul} δέ ἐστιν ὁ ἐναποκείμενος{ἐναπόκειμαι|participle-present-middle-passive-nominative-masculine-singular|laid up in [with the dative]} ταύτῃ ἀόρατος{ἀόρατος|adjective-nominative-masculine-singular|invisible} νοῦς.{νοῦς|noun-nominative-masculine-singular|mind}",
+   "english": "and its soul is the invisible mind laid up in this.",
+   "reasoning": "ταύτῃ is the wording of 027.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.20, quoting Philo, On the Contemplative Life: «ψυχὴν δὲ τὸν ἐναποκείμενον ταῖς λέξεσιν ἀόρατον νοῦν»."
+    ]
+   ]
+  },
+  {
+   "number": "029",
+   "patrologia_graeca": "145:796A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εἰσὶ δὲ παρ᾽ ἐκείνοις καὶ γυναῖκες μονάστριαι{μονάστρια|noun-nominative-feminine-plural|nuns} καὶ θεραπευτίδες{θεραπευτίς|noun-nominative-feminine-plural|Therapeutides, women servants or healers} καλούμεναι,{καλέω|participle-present-middle-passive-nominative-feminine-plural|called} τὴν αὐτὴν ἱερὰν{ἱερός|adjective-accusative-feminine-singular|holy} πολιτείαν{πολιτεία|noun-accusative-feminine-singular|way of life} καὶ κατάστασιν{κατάστασις|noun-accusative-feminine-singular|state} μετερχόμεναι·{μετέρχομαι|participle-present-middle-passive-nominative-feminine-plural|pursuing}",
+   "english": "And there are with them also women, called nuns and Therapeutides, pursuing the same holy way of life and state;",
+   "reasoning": "Both nouns are taken with καλούμεναι.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.19. The name of the women is given at 2.17.3 as «θεραπευτρίδας»."
+    ]
+   ]
+  },
+  {
+   "number": "030",
+   "patrologia_graeca": "145:796A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὧν αἱ πλείους{πολύς|adjective-nominative-feminine-plural|greater number} γήρᾳ{γῆρας|noun-dative-neuter-singular|old age} κοσμοῦνται{κοσμέω|verb-present-middle-passive-indicative-third-person-plural|are adorned} σώφρονι,{σώφρων|adjective-dative-neuter-singular|sober} καὶ παρθενίαν{παρθενία|noun-accusative-feminine-singular|virginity} καὶ ἁγνείαν,{ἁγνεία|noun-accusative-feminine-singular|chastity} οὐκ ἀνάγκῃ,{ἀνάγκη|noun-dative-feminine-singular|necessity} ἀλλ᾽ ἐκ προαιρέσεως{προαίρεσις|noun-genitive-feminine-singular|choice} ἑκουσίου{ἑκούσιος|adjective-genitive-feminine-singular|willing} ἀσκοῦσι,{ἀσκέω|verb-present-active-indicative-third-person-plural|practise} καὶ τῶν περὶ τὸ σῶμα ἡδονῶν{ἡδονή|noun-genitive-feminine-plural|pleasures} ἀλογήσασαι,{ἀλογέω|participle-aorist-active-nominative-feminine-plural|having disregarded [with the genitive]} οὐ θνητῶν,{θνητός|adjective-genitive-masculine-plural|mortal} ἀλλ᾽ ἀθανάτων{ἀθάνατος|adjective-genitive-masculine-plural|immortal} ἐκγόνων{ἔκγονος|noun-genitive-masculine-plural|offspring} ὠρέχθησαν·{ὀρέγω|verb-aorist-passive-indicative-third-person-plural|longed for [with the genitive]}",
+   "english": "of whom the greater number are adorned with a sober old age, and practise virginity and chastity, not by necessity, but of a willing choice, and having disregarded the pleasures of the body, have longed not for mortal, but for immortal offspring;",
+   "reasoning": "Two main verbs in the present and one in the aorist.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.19, quoting Philo, On the Contemplative Life: «οὐ θνητῶν ἐκγόνων, ἀλλ’ ἀθανάτων ὀρεχθεῖσαι»."
+    ]
+   ]
+  },
+  {
+   "number": "031",
+   "patrologia_graeca": "145:796A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἃ μόνα{μόνος|adjective-accusative-neuter-plural|alone} τίκτειν{τίκτω|infinitive-present-active|to bring forth} ἀφ᾽ ἑαυτῆς{ἑαυτοῦ|pronoun-genitive-feminine-singular|itself} οἵα{οἷος|adjective-nominative-feminine-singular|able [οἵα τέ ἐστιν]} τέ{τε|particle|[with οἵα: able]} ἐστιν ἡ θεοφιλὴς{θεοφιλής|adjective-nominative-feminine-singular|dear to God} ψυχή.{ψυχή|noun-nominative-feminine-singular|soul}",
+   "english": "which alone the soul dear to God is able to bring forth of itself.",
+   "reasoning": "μόνα agrees with ἃ, the immortal offspring.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.19, quoting Philo, On the Contemplative Life: «ἃ μόνη τίκτειν ἀφ’ ἑαυτῆς οἵα τέ ἐστιν ἡ θεοφιλὴς ψυχή», where the soul alone is able."
+    ],
+    [
+     "textual",
+     "Both printings have μόνα."
+    ]
+   ]
+  },
+  {
+   "number": "032",
+   "patrologia_graeca": "145:796A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ τοίνυν{τοίνυν|particle|therefore} δύο πολιτειῶν{πολιτεία|noun-genitive-feminine-plural|ways of life} τῷ βίῳ{βίος|noun-dative-masculine-singular|life} τῶν ἀνθρώπων οὐσῶν,{εἰμί|participle-present-active-genitive-feminine-plural|being} μιᾶς μὲν καὶ μετριωτέρας{μέτριος|adjective-genitive-feminine-singular|more moderate} τῆς ἐν γάμῳ{γάμος|noun-dative-masculine-singular|marriage} διαγωγῆς,{διαγωγή|noun-genitive-feminine-singular|manner of living} ἑτέρας δὲ τῆς ὑπερκοσμίου{ὑπερκόσμιος|adjective-genitive-feminine-singular|above the world} καὶ ἀγγελικῆς,{ἀγγελικός|adjective-genitive-feminine-singular|angelic} τῆς θεοφιλοῦς{θεοφιλής|adjective-genitive-feminine-singular|dear to God} δηλαδὴ{δηλαδή|adverb|namely} παρθενίας·{παρθενία|noun-genitive-feminine-singular|virginity}",
+   "english": "And therefore, there being two ways of life in the life of men, one, and the more moderate, the manner of living in marriage, and the other that above the world and angelic, namely virginity dear to God;",
+   "reasoning": "A genitive absolute, carried on in 033; the main clause is 034.",
+   "notes": [
+    [
+     "source",
+     "The author adds this comparison of marriage and virginity, 032-037; it is not in Eusebios, Ecclesiastical History 2.17."
+    ]
+   ]
+  },
+  {
+   "number": "033",
+   "patrologia_graeca": "145:796B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τῆς μοναδικῆς{μοναδικός|adjective-genitive-feminine-singular|solitary} δηλαδὴ{δηλαδή|adverb|namely} καὶ καθαρᾶς{καθαρός|adjective-genitive-feminine-singular|pure} βιώσεως·{βίωσις|noun-genitive-feminine-singular|manner of life}",
+   "english": "namely the solitary and pure manner of life;",
+   "reasoning": "In apposition with the virginity of 032.",
+   "notes": []
+  },
+  {
+   "number": "034",
+   "patrologia_graeca": "145:796B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "εἴ τις τὸν ἔννομον{ἔννομος|adjective-accusative-masculine-singular|lawful} καὶ ἀμίαντον{ἀμίαντος|adjective-accusative-masculine-singular|undefiled} ἕλοιτο{αἱρέω|verb-aorist-middle-optative-third-person-singular|should choose} γάμον,{γάμος|noun-accusative-masculine-singular|marriage} μέμψεως{μέμψις|noun-genitive-feminine-singular|blame} μὲν πόῤῥω,{πόρρω|adverb|far from [with the genitive]} πλὴν{πλήν|conjunction|but} ἡττόνων{ἥσσων|adjective-genitive-neuter-plural|lesser} χαρισμάτων{χάρισμα|noun-genitive-neuter-plural|gifts of grace} ἐπιτυχὴς{ἐπιτυχής|adjective-nominative-masculine-singular|obtaining [with the genitive]} γίνεται·",
+   "english": "if anyone should choose the marriage that is lawful and undefiled, he is far from blame, but he obtains lesser gifts of grace;",
+   "reasoning": "εἰ with the optative, and a present in the main clause.",
+   "notes": [
+    [
+     "scripture",
+     "Hebrews 13:4, the bed undefiled, and 1 Corinthians 7:7, 7:28 and 7:38, on marriage and the gift of each."
+    ]
+   ]
+  },
+  {
+   "number": "035",
+   "patrologia_graeca": "145:796B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "σωφρόνως{σωφρόνως|adverb|soberly} γὰρ καὶ οὗτος βιοῦν{βιόω|infinitive-present-active|to live} λέγεται,{λέγω|verb-present-middle-passive-indicative-third-person-singular|is said} καὶ ἐν τριάνοντα{τριάκοντα|numeral|thirty [for τριάκοντα]} τὸν τῆς ἀρετῆς{ἀρετή|noun-genitive-feminine-singular|virtue} καρποφορεῖ{καρποφορέω|verb-present-active-indicative-third-person-singular|bears as fruit} ἄσταχυν·{ἄσταχυς|noun-accusative-masculine-singular|ear of corn}",
+   "english": "for he too is said to live soberly, and bears thirtyfold the ear of corn of virtue;",
+   "reasoning": "ἐν with a number: at the rate of thirty.",
+   "notes": [
+    [
+     "scripture",
+     "The parable of the sower: Matthew 13:8 and 13:23, and Mark 4:8 and 4:20, some thirty, some sixty, some an hundred."
+    ],
+    [
+     "textual",
+     "The plate prints τριάνοντα, a misprint for τριάκοντα, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "036",
+   "patrologia_graeca": "145:796B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "μόλις{μόλις|adverb|scarcely} γὰρ ἐν ἑξήκαντα·{ἑξήκοντα|numeral|sixty [for ἑξήκοντα]}",
+   "english": "for scarcely <span class=\"supplied\">does he bear it</span> sixtyfold;",
+   "reasoning": "The verb is understood from 035.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints ἑξήκαντα, a misprint for ἑξήκοντα, the form of the other printing and of 037."
+    ]
+   ]
+  },
+  {
+   "number": "037",
+   "patrologia_graeca": "145:796B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ᾧ δὲ μετιέναι{μέτειμι|infinitive-present-active|to pursue} ἀκραιφνῶς{ἀκραιφνῶς|adverb|purely} τὴν ἀγγελικὴν{ἀγγελικός|adjective-accusative-feminine-singular|angelic} ζωὴν γένοιτο,{γίνομαι|verb-aorist-middle-optative-third-person-singular|it should befall} εἰ καὶ τραχεῖά{τραχύς|adjective-nominative-feminine-singular|rough} τις καὶ ἀνάντης,{ἀνάντης|adjective-nominative-feminine-singular|steep} ῥᾴδιόν{ῥᾴδιος|adjective-nominative-neuter-singular|easy} γε ἔσται{εἰμί|verb-future-middle-indicative-third-person-singular|it will be} καὶ ἐν ἑξήκοντα{ἑξήκοντα|numeral|sixty} καρποφορῆσαι{καρποφορέω|infinitive-aorist-active|to bear fruit} καὶ ἑκατὸν,{ἑκατόν|numeral|a hundred} εὖ{εὖ|adverb|well} μάλα{μάλα|adverb|very} τῆς τελειότητος{τελειότης|noun-genitive-feminine-singular|perfection} εὐστοχήσαντι.{εὐστοχέω|participle-aorist-active-dative-masculine-singular|having hit the mark of [with the genitive]}",
+   "english": "but to whom it should befall to pursue the angelic life purely, even though it is a rough and steep one, it will be easy to bear fruit both sixtyfold and a hundredfold, as he has very well hit the mark of perfection.",
+   "reasoning": "εὐστοχήσαντι agrees with ᾧ and its understood antecedent.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 13:8 and 13:23, and Mark 4:8 and 4:20, as in 035."
+    ]
+   ]
+  },
+  {
+   "number": "038",
+   "patrologia_graeca": "145:796B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Συγγράμματα{σύγγραμμα|noun-accusative-neuter-plural|writings} δὲ αὐτοῖς εἶναι παλαιῶν{παλαιός|adjective-genitive-masculine-plural|of old} ἀνδρῶν λέγει, οἳ ἀρχηγοὶ{ἀρχηγός|noun-nominative-masculine-plural|authors} τῆς αὐτῶν δόξης γενόμενοι,{γίνομαι|participle-aorist-middle-nominative-masculine-plural|having become} πολλὰ{πολύς|adjective-accusative-neuter-plural|many} μνημεῖα{μνημεῖον|noun-accusative-neuter-plural|memorials} τῆς παρ᾽ αὐτοῖς ἀλληγορουμένης{ἀλληγορέω|participle-present-middle-passive-genitive-feminine-singular|expressed in allegory} ἰδέας{ἰδέα|noun-genitive-feminine-singular|form} ἀπέλιπον·{ἀπολείπω|verb-aorist-active-indicative-third-person-plural|left}",
+   "english": "And he says that they have writings of men of old, who, having become the authors of their opinion, left many memorials of the form expressed among them in allegory;",
+   "reasoning": "εἶναι with the dative: to have.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.11, quoting Philo, On the Contemplative Life: «οἳ τῆς αἱρέσεως αὐτῶν ἀρχηγέται γενόμενοι»."
+    ]
+   ]
+  },
+  {
+   "number": "039",
+   "patrologia_graeca": "145:796B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οἷς οἷά τισιν ἀρχετύποις{ἀρχέτυπον|noun-dative-neuter-plural|patterns} χρώμενοι,{χράομαι|participle-present-middle-passive-nominative-masculine-plural|using} τὸν τρόπον{τρόπος|noun-accusative-masculine-singular|manner} μιμοῦνται.{μιμέομαι|verb-present-middle-passive-indicative-third-person-plural|they imitate}",
+   "english": "using which like some patterns, they imitate the manner <span class=\"supplied\">of them</span>.",
+   "reasoning": "οἷά τισιν: like some.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.11, quoting Philo, On the Contemplative Life: «καθάπερ τισὶν ἀρχετύποις χρώμενοι μιμοῦνται τῆς προαιρέσεως τὸν τρόπον»."
+    ]
+   ]
+  },
+  {
+   "number": "040",
+   "patrologia_graeca": "145:796B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Οἴομαι{οἴομαι|verb-present-middle-passive-indicative-first-person-singular|I think} δ᾽ εἶναι τὰ θεῖα{θεῖος|adjective-accusative-neuter-plural|divine} τῶν ἀποστόλων{ἀπόστολος|noun-genitive-masculine-plural|apostles} Εὐαγγέλια,{εὐαγγέλιον|noun-accusative-neuter-plural|Gospels} καὶ τὰς Παύλου ἐπιστολὰς{ἐπιστολή|noun-accusative-feminine-plural|epistles} ἑρμηνείαν{ἑρμηνεία|noun-accusative-feminine-singular|interpretation} γραφῶν{γραφή|noun-genitive-feminine-plural|Scriptures} παλαιοτέρων{παλαιός|adjective-genitive-feminine-plural|older} ὡς εἰκὸς{εἰκός|adjective-nominative-neuter-singular|likely} διηγούμενα.{διηγέομαι|participle-present-middle-passive-accusative-neuter-plural|setting out}",
+   "english": "And I think that <span class=\"supplied\">these</span> are the divine Gospels of the apostles, and the epistles of Paul, setting out, as is likely, an interpretation of older Scriptures.",
+   "reasoning": "The writings of 038 are taken as the subject of εἶναι, as in Eusebios and Lang. The alternative is that the Gospels and epistles are the subject: that they are an interpretation of older Scriptures.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.12: «εὐαγγέλια καὶ τὰς τῶν ἀποστόλων γραφὰς διηγήσεις τέ τινας». The I is the author’s, for the opinion of Eusebios."
+    ]
+   ]
+  },
+  {
+   "number": "041",
+   "patrologia_graeca": "145:796C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὐ μόνον δὲ θεωροῦσι,{θεωρέω|verb-present-active-indicative-third-person-plural|contemplate} φησὶν, ἀλλὰ καὶ ὕμνους{ὕμνος|noun-accusative-masculine-plural|hymns} νέους{νέος|adjective-accusative-masculine-plural|new} ποιοῦσιν,{ποιέω|verb-present-active-indicative-third-person-plural|make} ᾄσματα{ᾆσμα|noun-accusative-neuter-plural|chants} καὶ ᾠδὰς{ᾠδή|noun-accusative-feminine-plural|songs} εἰς Θεὸν διὰ παντοίων{παντοῖος|adjective-genitive-neuter-plural|of every kind} μέτρων{μέτρον|noun-genitive-neuter-plural|metres} καὶ ῥυθμῶν{ῥυθμός|noun-genitive-masculine-plural|rhythms} σεμνοτέρων{σεμνός|adjective-genitive-masculine-plural|more revered} χαράσσοντες.{χαράσσω|participle-present-active-nominative-masculine-plural|engraving}",
+   "english": "And they not only contemplate, he says, but also make new hymns, engraving chants and songs to God in metres of every kind and more revered rhythms.",
+   "reasoning": "χαράσσω is properly to engrave, and so to write.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.13, quoting Philo, On the Contemplative Life: «ὥστ’ οὐ θεωροῦσι μόνον, ἀλλὰ καὶ ποιοῦσιν ᾄσματα καὶ ὕμνους εἰς τὸν θεὸν διὰ παντοίων μέτρων»."
+    ]
+   ]
+  },
+  {
+   "number": "042",
+   "patrologia_graeca": "145:796C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εἰ δέ τῳ{τις|pronoun-dative-masculine-singular|to anyone} δόξει{δοκέω|verb-future-active-indicative-third-person-singular|it shall seem} μὴ τὸν Φίλωνα{Φίλων|noun-accusative-masculine-singular|Philo} περὶ τῆς κατὰ τὸ Εὐαγγέλιον πολιτείας{πολιτεία|noun-genitive-feminine-singular|way of life} ταῦτα διεξιέναι{διέξειμι|infinitive-present-active|to go through} ἁρμόττειν{ἁρμόζω|infinitive-present-active|to fit} δὲ καὶ ἄλλοις δύνασθαι·{δύναμαι|infinitive-present-middle-passive|to be able}",
+   "english": "But if it shall seem to anyone that Philo does not go through these things about the way of life according to the Gospel, but that they can fit others also;",
+   "reasoning": "ταῦτα is the object of διεξιέναι and is understood as the subject of δύνασθαι.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.15."
+    ]
+   ]
+  },
+  {
+   "number": "043",
+   "patrologia_graeca": "145:796C",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "ἀλλά γε μὴν πειθέτω{πείθω|verb-present-active-imperative-third-person-singular|let him persuade} ἀναμφήριστον{ἀναμφήριστος|adjective-accusative-neuter-singular|beyond dispute} εἶναι, ὡς τὴν ἡμῶν διαγράφεται{διαγράφω|verb-present-middle-passive-indicative-third-person-singular|describes} πολιτείαν·{πολιτεία|noun-accusative-feminine-singular|way of life}",
+   "english": "yet let him persuade <span class=\"supplied\">himself</span> that it is beyond dispute, that he describes our way of life;",
+   "reasoning": "The one who doubts, in 042, is taken as the subject of πειθέτω, and the reflexive is supplied, as in Lang. The alternative is that the subject is what Philo says: yet let this persuade him.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.15, where the verb is middle: «πειθέσθω κἂν ἀπὸ τῶν ἑξῆς αὐτοῦ φωνῶν»."
+    ],
+    [
+     "latin",
+     "Lang: 'sibi persuadeat'."
+    ]
+   ]
+  },
+  {
+   "number": "044",
+   "patrologia_graeca": "145:796C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὡς καὶ ἐς δεῦρο{δεῦρο|adverb|now} μὴ παρ᾽ ἄλλοις ἀλλὰ παρ᾽ ἡμῶν μόνοις τούσδε{ὅδε|pronoun-accusative-masculine-plural|these} τοὺς κανόνας{κανών|noun-accusative-masculine-plural|rules} καὶ τοὺς τρόπους{τρόπος|noun-accusative-masculine-plural|manners} τῆς πολιτείας{πολιτεία|noun-genitive-feminine-singular|way of life} διατηρεῖσθαι,{διατηρέω|infinitive-present-middle-passive|to be kept} τάς τε ἐπὶ ταυτὸν{αὐτός|pronoun-accusative-neuter-singular|the same place} συνόδους,{σύνοδος|noun-accusative-feminine-plural|assemblies} καὶ τὰς ἰδίᾳ{ἰδίᾳ|adverb|separately} μὲν γυναικῶν, ἰδίᾳ{ἰδίᾳ|adverb|separately} δὲ ἀνδρῶν διατριβάς·{διατριβή|noun-accusative-feminine-plural|dwellings}",
+   "english": "as that even until now not among others, but among us alone, these rules and the manners of the way of life are kept, and the assemblies in the same place, and the dwellings, of women separately, and of men separately;",
+   "reasoning": "ὡς with the infinitive gives the ground of 043, and governs 045 also.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.21: «τὰς ἐπὶ ταὐτὸν συνόδους», and 2.17.22: «παρὰ μόνοις ἡμῖν»."
+    ],
+    [
+     "textual",
+     "Both printings have παρ᾽ ἡμῶν with the dative μόνοις; the sense asks for ἡμῖν, which is in 045 and in Eusebios, and is translated. Both print ταυτὸν without a breathing."
+    ]
+   ]
+  },
+  {
+   "number": "045",
+   "patrologia_graeca": "145:796C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τὰς ἐξ ἔθους{ἔθος|noun-genitive-neuter-singular|custom} ἀσκήσεις{ἄσκησις|noun-accusative-feminine-plural|ascetic exercises} ἔτι νῦν παρ᾽ ἡμῖν μόνοις τελουμένας·{τελέω|participle-present-middle-passive-accusative-feminine-plural|performed}",
+   "english": "and the ascetic exercises by custom still now performed among us alone;",
+   "reasoning": "It carries on the infinitive clause of 044.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.21: «τὰς ἐξ ἔθους ἔτι καὶ νῦν πρὸς ἡμῶν ἐπιτελουμένας ἀσκήσεις»."
+    ]
+   ]
+  },
+  {
+   "number": "046",
+   "patrologia_graeca": "145:796C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἃς{ὅς|pronoun-accusative-feminine-plural|which} καὶ μᾶλλον ἀσιτίας,{ἀσιτία|noun-accusative-feminine-plural|abstinences from food} καὶ δεήσεις,{δέησις|noun-accusative-feminine-plural|entreaties} καὶ περὶ τὰ θεῖα{θεῖος|adjective-accusative-neuter-plural|divine} λόγια{λόγιον|noun-accusative-neuter-plural|oracles} σχολὴν{σχολή|noun-accusative-feminine-singular|leisure} ἐν ὁλονυκτίοις{ὁλονύκτιος|adjective-dative-feminine-plural|lasting all night} προσευχαῖς,{προσευχή|noun-dative-feminine-plural|prayers} κατὰ τὴν τοῦ σωτηρίου{σωτήριος|adjective-genitive-neuter-singular|saving} πάθους{πάθος|noun-genitive-neuter-singular|Passion} ἑορτὴν{ἑορτή|noun-accusative-feminine-singular|feast} καὶ πρό{πρό|preposition|before} γε αὐτῶν ἐκτελεῖν{ἐκτελέω|infinitive-present-active|to carry out} εἰώθαμεν.{εἴωθα|verb-perfect-active-indicative-first-person-plural|we are accustomed}",
+   "english": "which, abstinences from food, and entreaties, and leisure for the divine oracles in prayers lasting all night, we are accustomed to carry out the more at the feast of the saving Passion, and indeed before those <span class=\"supplied\">days</span>.",
+   "reasoning": "The nouns stand in apposition with ἃς. αὐτῶν is plural, of the days of the feast.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.21: «κατὰ τὴν τοῦ σωτηρίου πάθους ἑορτὴν ἐν ἀσιτίαις καὶ διανυκτερεύσεσιν»."
+    ]
+   ]
+  },
+  {
+   "number": "047",
+   "patrologia_graeca": "145:796D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐν οἷς προσιστορεῖ{προσιστορέω|verb-present-active-indicative-third-person-singular|records besides} ὁ δηλωθεὶς{δηλόω|participle-aorist-passive-nominative-masculine-singular|made known} συφὸς{σοφός|adjective-nominative-masculine-singular|wise man [for σοφὸς]} τούς τε λέγεσθαι{λέγω|infinitive-present-middle-passive|to be said} εἰωθότας{εἴωθα|participle-perfect-active-accusative-masculine-plural|accustomed} παρ᾽ ἡμῶν ὕμνους·{ὕμνος|noun-accusative-masculine-plural|hymns}",
+   "english": "In which <span class=\"supplied\">things</span> the wise man made known <span class=\"supplied\">above</span> records besides both the hymns that are accustomed to be said by us;",
+   "reasoning": "παρ᾽ ἡμῶν here gives the agent.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.22: «τούς τε λέγεσθαι εἰωθότας πρὸς ἡμῶν ὕμνους»."
+    ],
+    [
+     "textual",
+     "The plate prints συφὸς, a misprint for σοφὸς, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "048",
+   "patrologia_graeca": "145:796D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ὡς ἑνὸς μετὰ ῥυθμοῦ{ῥυθμός|noun-genitive-masculine-singular|rhythm} κοσμίως{κοσμίως|adverb|in good order} ἐπιψάλλοντος{ἐπιψάλλω|participle-present-active-genitive-masculine-singular|singing} οἱ λοιποὶ{λοιπός|adjective-nominative-masculine-plural|rest} καθ᾽ ἡσυχίαν{ἡσυχία|noun-accusative-feminine-singular|quiet} ἀκροώμενοι{ἀκροάομαι|participle-present-middle-passive-nominative-masculine-plural|listening} τῶν ὕμνων{ὕμνος|noun-genitive-masculine-plural|hymns} τὰ ἀκροτιλεύτια{ἀκροτελεύτιον|noun-accusative-neuter-plural|endings [for ἀκροτελεύτια]} συνεξηχοῦσι·{συνεξηχέω|verb-present-active-indicative-third-person-plural|sound out together}",
+   "english": "and how, while one sings in good order with rhythm, the rest, listening in quiet, sound out together the endings of the hymns;",
+   "reasoning": "A genitive absolute within the ὡς clause.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Eusebios, Ecclesiastical History 2.17.22, but for one letter."
+    ],
+    [
+     "textual",
+     "The plate prints ἀκροτιλεύτια, a misprint for ἀκροτελεύτια, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "049",
+   "patrologia_graeca": "145:796D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ὡς κατ᾽ αὐτόν γ᾽ ἐκεῖνον τὸν καιρὸν, ἐπὶ στιβάδων{στιβάς|noun-genitive-feminine-plural|beds of straw} χαμευνοῦντες,{χαμευνέω|participle-present-active-nominative-masculine-plural|sleeping on the ground} οἴνου{οἶνος|noun-genitive-masculine-singular|wine} μὲν τὸ παράπαν,{παράπαν|adverb|altogether} ὡς αὐτὸς αὐτοῖς ῥήμασιν{ῥῆμα|noun-dative-neuter-plural|words} ἐπέγραψεν,{ἐπιγράφω|verb-aorist-active-indicative-third-person-singular|wrote} οὐδὲ ἀπογεύονται·{ἀπογεύω|verb-present-middle-passive-indicative-third-person-plural|taste of [with the genitive]}",
+   "english": "and how at that very time, sleeping on the ground on beds of straw, they do not even taste of wine at all, as he himself wrote in these very words;",
+   "reasoning": "αὐτοῖς ῥήμασιν: in the very words.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.22: «ἐπὶ στιβάδων χαμευνοῦντες οἴνου μὲν τὸ παράπαν, ὡς αὐτοῖς ῥήμασιν ἀνέγραψεν, οὐδ’ ἀπογεύονται»."
+    ]
+   ]
+  },
+  {
+   "number": "050",
+   "patrologia_graeca": "145:796D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἀλλ᾽ οὐδὲ τῶν ἐναίμων{ἔναιμος|adjective-genitive-neuter-plural|having blood} τινός·{τις|pronoun-genitive-neuter-singular|any}",
+   "english": "nor yet of any of the things that have blood;",
+   "reasoning": "ἀπογεύονται is understood from 049.",
+   "notes": [
+    [
+     "source",
+     "Word for word from Eusebios, Ecclesiastical History 2.17.22."
+    ]
+   ]
+  },
+  {
+   "number": "051",
+   "patrologia_graeca": "145:796D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὕδωρ{ὕδωρ|noun-nominative-neuter-singular|water} δὲ μόνον ἔστιν{εἰμί|verb-present-active-indicative-third-person-singular|is} αὐτοῖς ποτόν·{ποτόν|noun-nominative-neuter-singular|drink}",
+   "english": "and water alone is their drink;",
+   "reasoning": "A dative of possession.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.22: «ὕδωρ δὲ μόνον αὐτοῖς ἐστι ποτόν»."
+    ]
+   ]
+  },
+  {
+   "number": "052",
+   "patrologia_graeca": "145:796D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ προσέψημα{προσέψημα|noun-nominative-neuter-singular|relish} μετ᾽ ἄρτου ἅλες{ἅλς|noun-nominative-masculine-plural|salt} καὶ ὕσσωπον.{ὕσσωπον|noun-nominative-neuter-singular|hyssop}",
+   "english": "and their relish with bread, salt and hyssop.",
+   "reasoning": "The verb to be is understood from 051.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.22: «προσόψημα μετ’ ἄρτου ἅλες καὶ ὕσσωπον»."
+    ],
+    [
+     "lexical",
+     "Both printings have προσέψημα, properly a thing boiled with another. It is translated as προσόψημα, relish, the word of Eusebios, since salt and hyssop with bread are not boiled."
+    ]
+   ]
+  },
+  {
+   "number": "053",
+   "patrologia_graeca": "145:796D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπὶ τούτοις τὸν τρόπον{τρόπος|noun-accusative-masculine-singular|manner} γράφει{γράφω|verb-present-active-indicative-third-person-singular|writes} τῆς προστασίας,{προστασία|noun-genitive-feminine-singular|presidency} τῶν τὰς Ἐκκλησίας{ἐκκλησία|noun-accusative-feminine-plural|Churches} ἐγκεχειρισμένων·{ἐγχειρίζω|participle-perfect-middle-passive-genitive-masculine-plural|having been entrusted with}",
+   "english": "Besides these things he writes of the manner of the presidency of those who have been entrusted with the Churches;",
+   "reasoning": "τὰς Ἐκκλησίας is an accusative kept with the passive.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.23: «τῶν τὰς ἐκκλησιαστικὰς λειτουργίας ἐγκεχειρισμένων»."
+    ],
+    [
+     "textual",
+     "The sentence passes from plate n402 to n403, and from 796D to 797A, before γράφει."
+    ]
+   ]
+  },
+  {
+   "number": "054",
+   "patrologia_graeca": "145:797A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τάς τε ἄλλας διακονίας,{διακονία|noun-accusative-feminine-plural|ministries} καὶ τὰς ἐπὶ πᾶσιν ἀνωτάτω{ἀνωτάτω|adverb|highest} τῆς ἐπισκοπῆς{ἐπισκοπή|noun-genitive-feminine-singular|office of bishop} προεδρίας.{προεδρία|noun-accusative-feminine-plural|chief seats}",
+   "english": "and of the other ministries, and the chief seats, highest over all, of the office of bishop.",
+   "reasoning": "The accusatives are further objects of γράφει in 053.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.23: «διακονίας τε καὶ τὰς ἐπὶ πᾶσιν ἀνωτάτω τῆς ἐπισκοπῆς προεδρίας»."
+    ]
+   ]
+  },
+  {
+   "number": "055",
+   "patrologia_graeca": "145:797A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὅτι γε μὴν περὶ τῶν πρώτων κηρύκων{κῆρυξ|noun-genitive-masculine-plural|heralds} τῆς εὐσεβείας,{εὐσέβεια|noun-genitive-feminine-singular|piety} καὶ τῶν παρ᾽ ἐκείνοις ἀρχῆθεν{ἀρχῆθεν|adverb|from the beginning} παραδεδομένων{παραδίδωμι|participle-perfect-middle-passive-genitive-neuter-plural|handed down} ἐθῶν,{ἔθος|noun-genitive-neuter-plural|customs} ὁ Φίλων{Φίλων|noun-nominative-masculine-singular|Philo} ταῦτ᾽ ἔγραφεν,{γράφω|verb-imperfect-active-indicative-third-person-singular|wrote} εὔδηλον·{εὔδηλος|adjective-nominative-neuter-singular|very clear}",
+   "english": "And indeed that Philo wrote these things about the first heralds of piety, and the customs handed down among them from the beginning, is very clear;",
+   "reasoning": "The ὅτι clause is the subject of εὔδηλον.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.24."
+    ],
+    [
+     "historical",
+     "This is the judgment of Eusebios, which the author takes over. It is now commonly held that the men Philo describes were Jews."
+    ]
+   ]
+  },
+  {
+   "number": "056",
+   "patrologia_graeca": "145:797A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "εἴ τῳ{τις|pronoun-dative-masculine-singular|to anyone} μετ᾽ ἀκριβοῦς{ἀκριβής|adjective-genitive-feminine-singular|exact} ἐπιστασίας{ἐπιστασία|noun-genitive-feminine-singular|attention} τὴν δηλωθεῖσαν{δηλόω|participle-aorist-passive-accusative-feminine-singular|made known} ἱστορίαν{ἱστορία|noun-accusative-feminine-singular|history} τἀνδρὸς{ἀνήρ|noun-genitive-masculine-singular|of the man [τοῦ ἀνδρός]} ἐπελθεῖν{ἐπέρχομαι|infinitive-aorist-active|to go over} γένοιτο.{γίνομαι|verb-aorist-middle-optative-third-person-singular|it should befall}",
+   "english": "if it should befall anyone to go over with exact attention the history of the man, which has been made known.",
+   "reasoning": "εἰ with the optative. τἀνδρός is τοῦ ἀνδρός run together.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.17.23: «μάθοι ἂν ἐκ τῆς δηλωθείσης τοῦ ἀνδρὸς ἱστορίας»."
+    ]
+   ]
+  }
+ ]
+}
