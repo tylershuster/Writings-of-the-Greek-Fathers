@@ -133,7 +133,7 @@ Covers sentences 000-027, 928 Greek words. This part is written by `tools/update
 
 ## New forms
 
-141 forms of lemmas met in an earlier chapter are met here for the first time.
+140 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -191,7 +191,7 @@ Covers sentences 000-027, 928 Greek words. This part is written by `tools/update
 | σύ | σύ | 012 |
 | ἐγὼ | ἐγώ | 012 |
 | γεγέννηκά | γεννάω | 012 |
-| σε | ἐγώ | 012 |
+| σε | σύ | 012 |
 | τετιμημένους | τιμάω | 013 |
 | κατεκόσμει | κοσμέω | 013 |
 | Χριστοὺς | Χριστός | 014 |
@@ -211,7 +211,6 @@ Covers sentences 000-027, 928 Greek words. This part is written by `tools/update
 | ἐπεδείξατο | ἐπιδείκνυμι | 018 |
 | ἔχων | ἔχω | 018 |
 | ἀπάντων | ἅπας | 019 |
-| ἐγένετο | γίνομαι | 019 |
 | καταστάντας | καθίστημι | 019 |
 | προσαγορεῦσαι | προσαγορεύω | 019 |
 | Χριστιανοὺς | Χριστιανός | 019 |
@@ -229,7 +228,7 @@ Covers sentences 000-027, 928 Greek words. This part is written by `tools/update
 | λαβὼν | λαμβάνω | 021 |
 | γένος | γένος | 021 |
 | τισι | τις | 021 |
-| δυναστείαις | δύναμις | 021 |
+| δυναστείαις | δυναστεία | 021 |
 | ἀχθεὶς | ἄγω | 021 |
 | προφήτης | προφήτης | 021 |
 | ἀξίας | ἄξιος | 021 |

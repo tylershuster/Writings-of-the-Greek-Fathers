@@ -4,7 +4,7 @@ Covers sentences 000-019, 514 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-99 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+98 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -36,7 +36,6 @@ Covers sentences 000-019, 514 Greek words. This part is written by `tools/update
 | τροφεύς | 006 |
 | ἀνακλίνω | 006 |
 | συρρέω | 007 |
-| ἐπιγίγνομαι | 007 |
 | ἀπορία | 007 |
 | διαπορέω | 008 |
 | δημιουργός | 008 |
@@ -110,7 +109,7 @@ Covers sentences 000-019, 514 Greek words. This part is written by `tools/update
 
 ## New forms
 
-78 forms of lemmas met in an earlier chapter are met here for the first time.
+79 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -130,12 +129,13 @@ Covers sentences 000-019, 514 Greek words. This part is written by `tools/update
 | σεμνότερον | σεμνός | 006 |
 | πλείστων | πλεῖστος | 007 |
 | ἀπογραφὴν | ἀπογραφή | 007 |
+| ἐπιγινομένοις | ἐπιγίνομαι | 007 |
 | ἐδέχετο | δέχομαι | 008 |
 | Ἐκεῖ | ἐκεῖ | 009 |
 | ποιουμένοις | ποιέω | 009 |
 | ἐπιστασία | ἐπιστασία | 009 |
 | ἀγγελικὴ | ἀγγελικός | 009 |
-| γεγονότες | γίγνομαι | 009 |
+| γεγονότες | γίνομαι | 009 |
 | ἐπιδημήσαντος | ἐπιδημέω | 009 |
 | ἐσομένην | εἰμί | 009 |
 | κόσμῳ | κόσμος | 009 |

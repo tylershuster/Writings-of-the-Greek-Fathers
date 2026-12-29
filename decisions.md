@@ -1593,3 +1593,10 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - The translator marks the words they know. The list is theirs, is kept in the database, and does not change `known-lemmas.tsv` or the annotation. Lemmas in `known-lemmas.tsv` are not marked: only their hard forms are annotated.
 - The parses shown for words left unannotated come from Morpheus and are labelled so. They are not written into the chapter files.
 - No lexicon entry is published: the licence of the Liddell-Scott-Jones files in `references/` differs from the project's. The panel links to Logeion.
+
+## 2026-12-29: three lemmas corrected
+
+- The headword of γίνομαι was written γίγνομαι in 29 chapters, so the verb stood under two lemmas. It is γίνομαι throughout, the spelling of `known-lemmas.tsv` (CONVENTIONS.md section 9). Its compounds were divided in the same way and are written -γίνομαι too.
+- `known-word-forms.tsv` had σε under ἐγώ; it is under σύ (1.04.012, 1.04.023, 1.08.013, 1.30.034), and is left unannotated at 2.04.066 and 2.07.025.
+- The same table had δυναστείᾳ and δυναστείαις under δύναμις. The lemma is δυναστεία, which is not a known word: the two forms are removed from the table and annotated in full (1.01.058, 1.04.021).
+- No Greek and no translation changed.

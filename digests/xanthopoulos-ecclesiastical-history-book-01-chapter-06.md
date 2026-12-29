@@ -4,7 +4,7 @@ Covers sentences 000-098, 2653 Greek words. This part is written by `tools/updat
 
 ## New lemmas
 
-462 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+460 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -93,7 +93,6 @@ Covers sentences 000-098, 2653 Greek words. This part is written by `tools/updat
 | ἐπικλῶ | 016 |
 | θυγάτηρ | 016 |
 | Κλεοπάτρα | 016 |
-| δυναστεία | 016 |
 | ὕστερον | 016 |
 | Ῥωμαϊκός | 016 |
 | μεταπίπτω | 016 |
@@ -275,7 +274,6 @@ Covers sentences 000-098, 2653 Greek words. This part is written by `tools/updat
 | Ἀρέτας | 049 |
 | Κοίλη | 049 |
 | Κυρίας | 049 |
-| περιγίγνομαι | 049 |
 | συνθήκη | 049 |
 | ἀναχωρέω | 049 |
 | προήκω | 050 |
@@ -473,7 +471,7 @@ Covers sentences 000-098, 2653 Greek words. This part is written by `tools/updat
 
 ## New forms
 
-325 forms of lemmas met in an earlier chapter are met here for the first time.
+323 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -538,13 +536,13 @@ Covers sentences 000-098, 2653 Greek words. This part is written by `tools/updat
 | κατελίμπανεν | καταλείπω | 014 |
 | κατωνομάζοντο | κατονομάζω | 014 |
 | τρεῖς | τρεῖς | 015 |
-| γενόμενοι | γίνομαι | 015 |
 | ἐκράτησαν | κρατέω | 015 |
 | τρισίν | τρεῖς | 015 |
 | ὑστάτῳ | ὕστατος | 016 |
 | Διονύσιος | Διονύσιος | 016 |
 | Μακεδόνων | Μακεδών | 016 |
 | κατέληξε | καθίστημι | 016 |
+| δυναστεία | δυναστεία | 016 |
 | παρέδωκε | παραδίδωμι | 016 |
 | ἐξουσίαν | ἐξουσία | 016 |
 | ἔσχον | ἔχω | 016 |
@@ -668,7 +666,6 @@ Covers sentences 000-098, 2653 Greek words. This part is written by `tools/updat
 | ἄλλον | ἄλλος | 046 |
 | αἱρούμενον | αἱρέω | 046 |
 | εἴασεν | ἐάω | 046 |
-| γίνεται | γίγνομαι | 047 |
 | διωχθεὶς | διώκω | 047 |
 | δράσας | δράω | 048 |
 | δυσχερῆ | δυσχερής | 048 |
@@ -685,7 +682,7 @@ Covers sentences 000-098, 2653 Greek words. This part is written by `tools/updat
 | πλεῖστα | πλεῖστος | 050 |
 | ἑαυτὸν | ἑαυτοῦ | 050 |
 | ἀνεῖπεν | ἀναγορεύω | 050 |
-| γενομένης | γίγνομαι | 052 |
+| γενομένης | γίνομαι | 052 |
 | τἀδελφῷ | ἀδελφός | 052 |
 | αἱρεῖται | αἱρέω | 052 |
 | δέος | δέος | 053 |
@@ -742,13 +739,13 @@ Covers sentences 000-098, 2653 Greek words. This part is written by `tools/updat
 | ληψόμενος | λαμβάνω | 082 |
 | ἐλαχίστη | ἐλάχιστος | 082 |
 | μοῖρα | μοῖρα | 082 |
-| ἐγεγόνει | γίγνομαι | 082 |
+| ἐγεγόνει | γίνομαι | 082 |
 | παιδὸς | παῖς | 082 |
 | ἧκον | ἥκω | 083 |
 | ἄρχουσι | ἄρχω | 083 |
 | χρήμασι | χρῆμα | 083 |
 | αἴρει | αἴρω | 083 |
-| γεγεννημένην | γίγνομαι | 083 |
+| γεγεννημένην | γίνομαι | 083 |
 | γυναικὸς | γυνή | 083 |
 | ἠγάγετο | ἄγω | 083 |
 | ἀρχὰς | ἀρχή | 084 |
@@ -777,7 +774,6 @@ Covers sentences 000-098, 2653 Greek words. This part is written by `tools/updat
 | πχὸς | πρός | 092 |
 | τιμαῖς | τιμή | 092 |
 | ἦγεν | ἄγω | 092 |
-| γενόμενον | γίγνομαι | 092 |
 | τέχνῃ | τέχνη | 092 |
 | ἀπηλλάγησαν | ἀπαλλάσσω | 094 |
 | ἀνακηρύξας | ἀνακηρύσσω | 094 |

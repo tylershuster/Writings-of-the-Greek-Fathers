@@ -241,7 +241,7 @@ Covers sentences 000-024, 856 Greek words. This part is written by `tools/update
 | ἄλλαις | ἄλλος | 024 |
 | φυλαῖς | φυλή | 024 |
 | γάμων | γάμος | 024 |
-| γίνεσθαι | γίγνομαι | 024 |
+| γίνεσθαι | γίνομαι | 024 |
 
 ## Constructions met
 

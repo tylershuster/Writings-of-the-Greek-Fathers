@@ -273,7 +273,8 @@ translation.
   every push.
 - The counts were computed from the MorphGNT edition of the SBL Greek New
   Testament. Only lemmas and their totals are kept here. Lemma spellings follow
-  that edition, except οὕτως, which it writes οὕτω(ς).
+  that edition, except οὕτως, which it writes οὕτω(ς). The spelling holds for a word
+  annotated in full as well: γίνομαι, not γίγνομαι.
 
 ## 10. Project files
 

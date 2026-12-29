@@ -4,14 +4,13 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-31 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+30 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | φιλοπονέω | 001 |
 | κατεξετάζω | 001 |
 | εἴρομαι | 001 |
-| διαγίνομαι | 001 |
 | ἀθεώρητος | 002 |
 | ἁρμονία | 002 |
 | διεξάγω | 002 |
@@ -48,12 +47,12 @@ Covers sentences 000-007, 335 Greek words. This part is written by `tools/update
 |---|---|---|
 | τριήμερος | τριήμερος | 000 |
 | ἀνάστασις | ἀνάστασις | 000 |
-| ἐγεγόνει | γίνομαι | 000 |
 | ἠρημένων | αἱρέω | 001 |
 | τοιούτοι | τοιοῦτος | 001 |
 | τίνος | τίς | 001 |
 | οὐρανὸν | οὐρανός | 001 |
 | τεσσαρακοστὴν | τεσσαρακοστός | 001 |
+| διεγεγόνει | διαγίνομαι | 001 |
 | δεκάτῃ | δέκατος | 001 |
 | ἱερᾶς | ἱερός | 001 |
 | ἀποστόλοις | ἀπόστολος | 001 |

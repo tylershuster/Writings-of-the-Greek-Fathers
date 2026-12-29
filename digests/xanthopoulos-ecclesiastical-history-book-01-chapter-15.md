@@ -4,7 +4,7 @@ Covers sentences 000-018, 664 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-128 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+127 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -105,7 +105,6 @@ Covers sentences 000-018, 664 Greek words. This part is written by `tools/update
 | δραχμή | 011 |
 | διανέμω | 011 |
 | Ἱεριχώ | 012 |
-| παραγίγνομαι | 012 |
 | μελαγχολάω | 012 |
 | ἀπειλέω | 012 |
 | ἐπιβουλή | 013 |
@@ -139,7 +138,7 @@ Covers sentences 000-018, 664 Greek words. This part is written by `tools/update
 
 ## New forms
 
-113 forms of lemmas met in an earlier chapter are met here for the first time.
+114 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -210,7 +209,7 @@ Covers sentences 000-018, 664 Greek words. This part is written by `tools/update
 | ὀφθαλμούς | ὀφθαλμός | 010 |
 | ἀνέστρεψε | ἀναστρέφω | 011 |
 | θορύβου | θόρυβος | 011 |
-| γενομένου | γίγνομαι | 011 |
+| γενομένου | γίνομαι | 011 |
 | φωνὴν | φωνή | 011 |
 | ἀνήνεγκεν | ἀναφέρω | 011 |
 | πεντήκοντα | πεντήκοντα | 011 |
@@ -218,6 +217,7 @@ Covers sentences 000-018, 664 Greek words. This part is written by `tools/update
 | ἡγεμόσι | ἡγεμών | 011 |
 | φίλοις | φίλος | 011 |
 | ὑποστρέφων | ὑποστρέφω | 012 |
+| παραγίνεται | παραγίνομαι | 012 |
 | Προέκοψε | προκόπτω | 013 |
 | πράξεως | πρᾶξις | 013 |
 | ἑκάστης | ἕκαστος | 013 |

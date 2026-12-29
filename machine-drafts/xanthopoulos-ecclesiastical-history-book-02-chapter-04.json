@@ -12,7 +12,7 @@
    "patrologia_graeca": "145:761A",
    "status": "checked",
    "confidence": "secure",
-   "greek": "Περὶ τῶν παρ᾽ Ἑβραίοις{Ἑβραῖος|noun-dative-masculine-plural|Hebrews} ἀρχιερέων,{ἀρχιερεύς|noun-genitive-masculine-plural|high priests} ὅσοι{ὅσος|pronoun-nominative-masculine-plural|as many as} ἀπὸ Ἀαρὼν{Ἀαρών|noun-genitive-masculine-singular|Aaron} μέχρι{μέχρι|preposition|until [with the genitive]} Ἰακώβου{Ἰάκωβος|noun-genitive-masculine-singular|James} τοῦ πρώτου{πρῶτος|adjective-genitive-masculine-singular|first} Ἱεροσολύμων{Ἱεροσόλυμα|noun-genitive-neuter-plural|Jerusalem} ἐπισκόπου,{ἐπίσκοπος|noun-genitive-masculine-singular|bishop} καὶ αὐτῆς ἁλώσεως{ἅλωσις|noun-genitive-feminine-singular|capture} Ἱερουσαλὴμ{Ἱερουσαλήμ|noun-genitive-feminine-singular|Jerusalem} διεγένοντο.{διαγίγνομαι|verb-aorist-middle-indicative-third-person-plural|continued, went on in succession}",
+   "greek": "Περὶ τῶν παρ᾽ Ἑβραίοις{Ἑβραῖος|noun-dative-masculine-plural|Hebrews} ἀρχιερέων,{ἀρχιερεύς|noun-genitive-masculine-plural|high priests} ὅσοι{ὅσος|pronoun-nominative-masculine-plural|as many as} ἀπὸ Ἀαρὼν{Ἀαρών|noun-genitive-masculine-singular|Aaron} μέχρι{μέχρι|preposition|until [with the genitive]} Ἰακώβου{Ἰάκωβος|noun-genitive-masculine-singular|James} τοῦ πρώτου{πρῶτος|adjective-genitive-masculine-singular|first} Ἱεροσολύμων{Ἱεροσόλυμα|noun-genitive-neuter-plural|Jerusalem} ἐπισκόπου,{ἐπίσκοπος|noun-genitive-masculine-singular|bishop} καὶ αὐτῆς ἁλώσεως{ἅλωσις|noun-genitive-feminine-singular|capture} Ἱερουσαλὴμ{Ἱερουσαλήμ|noun-genitive-feminine-singular|Jerusalem} διεγένοντο.{διαγίνομαι|verb-aorist-middle-indicative-third-person-plural|continued, went on in succession}",
    "english": "On the high priests among the Hebrews, as many as continued from Aaron until James, the first bishop of Jerusalem, and the capture itself of Jerusalem.",
    "reasoning": "The chapter heading. μέχρι governs both Ἰακώβου and ἁλώσεως.",
    "notes": []
@@ -517,7 +517,7 @@
    "patrologia_graeca": "145:761C",
    "status": "checked",
    "confidence": "secure",
-   "greek": "εἶτα{εἶτα|adverb|then} Ἰωάχας,{Ἰωάχας|noun-nominative-masculine-singular|Joachas} ἐφ᾽ οὗ τὰ κατὰ τὴν Ἐσθὴρ{Ἐσθήρ|noun-accusative-feminine-singular|Esther} καὶ τὸν Μαρδοχαῖον{Μαρδοχαῖος|noun-accusative-masculine-singular|Mordecai} ἐγένοντο·{γίγνομαι|verb-aorist-middle-indicative-third-person-plural|happened}",
+   "greek": "εἶτα{εἶτα|adverb|then} Ἰωάχας,{Ἰωάχας|noun-nominative-masculine-singular|Joachas} ἐφ᾽ οὗ τὰ κατὰ τὴν Ἐσθὴρ{Ἐσθήρ|noun-accusative-feminine-singular|Esther} καὶ τὸν Μαρδοχαῖον{Μαρδοχαῖος|noun-accusative-masculine-singular|Mordecai} ἐγένοντο·{γίνομαι|verb-aorist-middle-indicative-third-person-plural|happened}",
    "english": "then Joachas, in whose time the things concerning Esther and Mordecai happened;",
    "reasoning": "The verb is plural with a neuter plural subject.",
    "notes": [
@@ -1022,7 +1022,7 @@
    "patrologia_graeca": "145:764C",
    "status": "checked",
    "confidence": "secure",
-   "greek": "ᾧ καὶ Παῦλος{Παῦλος|noun-nominative-masculine-singular|Paul} παῤῥησιαζόμενος,{παρρησιάζομαι|participle-present-middle-passive-nominative-masculine-singular|speaking boldly} Τύπτειν{τύπτω|infinitive-present-active|to smite} σε{σύ|pronoun-accusative-masculine-singular|thee} μέλλει{μέλλω|verb-present-active-indicative-third-person-singular|is about to} ὁ Θεὸς, τοῖχε{τοῖχος|noun-vocative-masculine-singular|wall} κεκονιαμένε,{κονιάω|participle-perfect-middle-passive-vocative-masculine-singular|whitewashed} ἐξεῖπεν·{ἐκλέγω|verb-aorist-active-indicative-third-person-singular|spoke out}",
+   "greek": "ᾧ καὶ Παῦλος{Παῦλος|noun-nominative-masculine-singular|Paul} παῤῥησιαζόμενος,{παρρησιάζομαι|participle-present-middle-passive-nominative-masculine-singular|speaking boldly} Τύπτειν{τύπτω|infinitive-present-active|to smite} σε μέλλει{μέλλω|verb-present-active-indicative-third-person-singular|is about to} ὁ Θεὸς, τοῖχε{τοῖχος|noun-vocative-masculine-singular|wall} κεκονιαμένε,{κονιάω|participle-perfect-middle-passive-vocative-masculine-singular|whitewashed} ἐξεῖπεν·{ἐκλέγω|verb-aorist-active-indicative-third-person-singular|spoke out}",
    "english": "to whom Paul also, speaking boldly, spoke out, <q class=\"scripture\" data-reference=\"Acts 23:3\">God shall smite thee, thou whited wall;</q>",
    "reasoning": "The words quoted are set between the participle and the verb.",
    "notes": [

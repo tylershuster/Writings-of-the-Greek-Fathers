@@ -86,11 +86,11 @@ Covers sentences 000-071, 633 Greek words. This part is written by `tools/update
 
 ## New forms
 
-66 forms of lemmas met in an earlier chapter are met here for the first time.
+65 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
-| διεγένοντο | διαγίγνομαι | 000 |
+| διεγένοντο | διαγίνομαι | 000 |
 | ἀρξάμενοι | ἄρχω | 001 |
 | παραθήσομαι | παρατίθημι | 001 |
 | ἡγεμόνευσε | ἡγεμονεύω | 005 |
@@ -148,7 +148,6 @@ Covers sentences 000-071, 633 Greek words. This part is written by `tools/update
 | Ἰώσηπός | Ἰώσηπος | 064 |
 | παῤῥησιαζόμενος | παρρησιάζομαι | 066 |
 | Τύπτειν | τύπτω | 066 |
-| σε | σύ | 066 |
 | μέλλει | μέλλω | 066 |
 | πόλεμος | πόλεμος | 068 |
 | ὀγδόῳ | ὄγδοος | 068 |

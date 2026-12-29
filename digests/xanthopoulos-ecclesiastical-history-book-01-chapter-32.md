@@ -104,11 +104,10 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New forms
 
-103 forms of lemmas met in an earlier chapter are met here for the first time.
+101 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
-| γεγενημένων | γίνομαι | 000 |
 | γωνίᾳ | γωνία | 001 |
 | ἀποκρύφῳ | ἀπόκρυφος | 001 |
 | ὁρώντων | ὁράω | 002 |
@@ -185,7 +184,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | κεφαλῇ | κεφαλή | 026 |
 | σμύρνῃ | σμύρνα | 027 |
 | ζωαρχικῷ | ζωαρχικός | 027 |
-| γεγενημένα | γίνομαι | 027 |
 | κλοπὴν | κλοπή | 027 |
 | Ἰουδαϊκὴν | Ἰουδαϊκός | 027 |
 | ἑκάστων | ἕκαστος | 028 |
