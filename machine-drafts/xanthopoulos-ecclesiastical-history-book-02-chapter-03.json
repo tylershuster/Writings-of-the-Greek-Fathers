@@ -1,0 +1,1001 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 2,
+ "chapter": 3,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 2.3",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 2, Chapter 3",
+ "description": "Patrologia Graeca 145, columns 756D-761A. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n382-n385). This chapter is complete: it holds the chapter heading and all sixty-nine sentences, 000-068. The chapter runs to roughly 966 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:756D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ τῆς χειροτονίας{χειροτονία|noun-genitive-feminine-singular|ordination, laying on of hands} Ἰακώβου{Ἰάκωβος|noun-genitive-masculine-singular|James} τοῦ ἀδελφοθέου{ἀδελφόθεος|noun-genitive-masculine-singular|Brother of God} καὶ διήγησις{διήγησις|noun-nominative-feminine-singular|narrative} περὶ τοῦ γένους{γένος|noun-genitive-neuter-singular|race} Ἰωσὴφ{Ἰωσήφ|noun-genitive-masculine-singular|Joseph} τοῦ μνήστορος{μνήστωρ|noun-genitive-masculine-singular|betrothed man} καὶ Ἰωάννου τοῦ Βαπτιστοῦ,{βαπτιστής|noun-genitive-masculine-singular|Baptist} καὶ τῆς ἁγνῆς{ἁγνός|adjective-genitive-feminine-singular|pure} Θεομήτορος·{Θεομήτωρ|noun-genitive-feminine-singular|Mother of God} ἐκ τῶν Κλήμεντος{Κλήμης|noun-genitive-masculine-singular|Clement} τοῦ στρωματέως,{στρωματεύς|noun-genitive-masculine-singular|compiler [the byname of Clement, from his Stromateis]} Εὐωδίου{Εὐώδιος|noun-genitive-masculine-singular|Evodios} τε καὶ Ἱππολύτου,{Ἱππόλυτος|noun-genitive-masculine-singular|Hippolytos} οἳ διάδοχοι{διάδοχος|noun-nominative-masculine-plural|successors} τῶν ἀποστόλων{ἀπόστολος|noun-genitive-masculine-plural|apostles} ἐγένοντο.{γίγνομαι|verb-aorist-middle-indicative-third-person-plural|became}",
+   "english": "On the ordination of James the Brother of God, and a narrative concerning the race of Joseph the betrothed and of John the Baptist, and of the pure Mother of God; from the <span class=\"supplied\">writings</span> of Clement the compiler, and of Evodios and Hippolytos, who became successors of the apostles.",
+   "reasoning": "The chapter heading. ἐκ τῶν Κλήμεντος has no noun; writings is supplied.",
+   "notes": [
+    [
+     "lexical",
+     "στρωματεύς is the byname of Clement of Alexandria, from the title of his Stromateis; it is rendered as in the first chapter of Book 1."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:756D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ δὴ καὶ Ἰάκωβου,{Ἰάκωβος|noun-accusative-masculine-singular|James [for Ἰάκωβον]} ὃς τοῦ Κυρίου ἀδελφὸς{ἀδελφός|noun-nominative-masculine-singular|brother} ἐλέγετο,{λέγω|verb-imperfect-middle-passive-indicative-third-person-singular|was called} ὅτιπερ{ὅτιπερ|conjunction|because} τοῦ μνήστορος{μνήστωρ|noun-genitive-masculine-singular|betrothed man} Ἰωσὴφ{Ἰωσήφ|noun-genitive-masculine-singular|Joseph} παῖς{παῖς|noun-nominative-masculine-singular|son} ἐτύγχανεν{τυγχάνω|verb-imperfect-active-indicative-third-person-singular|happened [with a participle]} ὢν,{εἰμί|participle-present-active-nominative-masculine-singular|being} μνηστὴ{μνηστός|adjective-nominative-feminine-singular|betrothed} δέ οἱ{οὗ|pronoun-dative-masculine-singular|to him} αὐτῷ ἡ μήτηρ τοῦ Ἰησοῦ·",
+   "english": "And so James also, who was called brother of the Lord, because he was a son of Joseph the betrothed, and the mother of Jesus <span class=\"supplied\">was</span> betrothed to this same man;",
+   "reasoning": "The accusative is left hanging and is taken up in 002 by τοῦτον οὖν τὸν Ἰάκωβον. ἐτύγχανεν ὢν is little more than was. οἱ is the enclitic pronoun, strengthened by αὐτῷ; it goes back to Joseph.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.1.2, says that James was called the brother of the Lord because he too was named a son of Joseph, and that Joseph was called the father of Christ."
+    ],
+    [
+     "textual",
+     "The plate prints Ἰάκωβου, a misprint for Ἰάκωβον, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:756D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τοῦτον οὖν τὸν Ἰάκωβον,{Ἰάκωβος|noun-accusative-masculine-singular|James} ὃν τῷ περιόντι{περίειμι|participle-present-active-dative-neuter-singular|abounding [τὸ περιόν: the abundance]} τῆς ἀρετῆς{ἀρετή|noun-genitive-feminine-singular|virtue} καὶ τοῖς λοιποῖς προτερήμασε.{προτέρημα|noun-dative-neuter-plural|superior qualities [for προτερήμασι]} Δίκαιον{δίκαιος|adjective-accusative-masculine-singular|just} ἅπαντες{ἅπας|adjective-nominative-masculine-plural|all} ἐπεκάλουν,{ἐπικαλέω|verb-imperfect-active-indicative-third-person-plural|surnamed} τῆς ἐν Ἱεροσολύμοις{Ἱεροσόλυμα|noun-dative-neuter-plural|Jerusalem} Ἐκκλησίας{ἐκκλησία|noun-genitive-feminine-singular|Church} πρώτῳ{πρῶτος|adjective-dative-masculine-singular|first} τὴν ἐπισκοπὴν{ἐπισκοπή|noun-accusative-feminine-singular|episcopate, office of bishop} ἐγχειρίζουσι.{ἐγχειρίζω|verb-present-active-indicative-third-person-plural|they entrust}",
+   "english": "to this James, then, whom for the abundance of his virtue and for his other excellences all surnamed Just, they entrust, as the first, the episcopate of the Church in Jerusalem.",
+   "reasoning": "The sentence begins with the accusative τοῦτον τὸν Ἰάκωβον and ends with the dative πρώτῳ, which ἐγχειρίζουσι requires; the English puts the dative at the head. The subject is the apostles.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.1.2: «ὃν καὶ δίκαιον ἐπίκλην οἱ πάλαι δι᾽ ἀρετῆς ἐκάλουν προτερήματα, πρῶτον ἱστοροῦσιν τῆς ἐν Ἱεροσολύμοις ἐκκλησίας τὸν τῆς ἐπισκοπῆς ἐγχειρισθῆναι θρόνον»."
+    ],
+    [
+     "textual",
+     "The plate prints προτερήμασε with a period after it, a misprint for προτερήμασι without a stop, the reading of the other printing. The sentence is not divided there. It passes from plate n382 to n383 after τοῦτον."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:757A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ μαρτυρεῖ{μαρτυρέω|verb-present-active-indicative-third-person-singular|bears witness} Κλήμης{Κλήμης|noun-nominative-masculine-singular|Clement} ἐν ςʹ{ἕκτος|numeral|sixth [the letter numeral]} τῶν Ὑποτυπώσεων{ὑποτύπωσις|noun-genitive-feminine-plural|outlines [the title of a work of Clement]} ὁ στρωματεὺς,{στρωματεύς|noun-nominative-masculine-singular|compiler [the byname of Clement]} οὑτωσὶ{οὕτως|adverb|in this way} γράφων·{γράφω|participle-present-active-nominative-masculine-singular|writing}",
+   "english": "And Clement the compiler bears witness in the sixth <span class=\"supplied\">book</span> of the Outlines, writing in this way;",
+   "reasoning": "A word for book is understood with the numeral. ὁ στρωματεὺς stands apart from Κλήμης, the name it belongs to.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.1.3, names the same book. The Outlines (Hypotyposeis) of Clement are lost but for extracts."
+    ],
+    [
+     "textual",
+     "The plate sets οὑτωσὶ with a smooth breathing; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:757A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Πέτρον{Πέτρος|noun-accusative-masculine-singular|Peter} καὶ Ἰάκωβον{Ἰάκωβος|noun-accusative-masculine-singular|James} καὶ Ἰωάννην μετὰ τὴν ἀνάληψιν{ἀνάληψις|noun-accusative-feminine-singular|Ascension, taking up} τοῦ Σωτῆρος,{σωτήρ|noun-genitive-masculine-singular|Saviour} ὡς ἂν καὶ ὑπὸ τοῦ Κυρίου προτετιμημένους,{προτιμάω|participle-perfect-middle-passive-accusative-masculine-plural|having been honoured before others} μὴ ἐπιδικάζεσθαι{ἐπιδικάζομαι|infinitive-present-middle-passive|to lay claim to [with the genitive]} δόξης·",
+   "english": "that Peter and James and John, after the Ascension of the Saviour, as having been honoured before others by the Lord, did not lay claim to glory;",
+   "reasoning": "The accusatives and infinitives depend on writing in 003. καὶ before ὑπὸ adds the honour from the Lord to that of their own choice and is not carried over. ὡς ἂν with the participle gives the ground.",
+   "notes": [
+    [
+     "source",
+     "Clement of Alexandria, Outlines, book 6, in Eusebios, Ecclesiastical History 2.1.3, almost word for word; Eusebios has ὑπὸ τοῦ σωτῆρος for ὑπὸ τοῦ Κυρίου. James here is the son of Zebedee."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:757A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἀλλὰ Ἰάκωβον{Ἰάκωβος|noun-accusative-masculine-singular|James} τὸν Δίκαιον,{δίκαιος|adjective-accusative-masculine-singular|just} ἐπίσκοπον{ἐπίσκοπος|noun-accusative-masculine-singular|bishop} τῶν Ἱεροσολύμων{Ἱεροσόλυμα|noun-genitive-neuter-plural|Jerusalem} ἑλέσθαι.{αἱρέω|infinitive-aorist-middle|to choose}",
+   "english": "but chose James the Just bishop of Jerusalem.",
+   "reasoning": "ἑλέσθαι takes two accusatives, the man and the office.",
+   "notes": []
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:757A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐν δὲ τῷ ἑβδόμῳ{ἕβδομος|adjective-dative-neuter-singular|seventh} τῆς αὐτῆς ὑποθέσεως{ὑπόθεσις|noun-genitive-feminine-singular|subject, undertaking} ἔτι καὶ ταῦτα περὶ αὐτοῦ διεξέρχεται·{διεξέρχομαι|verb-present-middle-passive-indicative-third-person-singular|goes through}",
+   "english": "And in the seventh <span class=\"supplied\">book</span> of the same undertaking he goes through these things also besides concerning him;",
+   "reasoning": "αὐτοῦ is James the Just. ὑπόθεσις is the work as undertaken, as in Eusebios.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.1.4: «ὁ δ᾽ αὐτὸς ἐν ἑβδόμῳ τῆς αὐτῆς ὑποθέσεως ἔτι καὶ ταῦτα περὶ αὐτοῦ φησιν»."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:757A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰακώβῳ{Ἰάκωβος|noun-dative-masculine-singular|James} τῷ Δικαίῳ{δίκαιος|adjective-dative-masculine-singular|just} καὶ Ἰωάννῃ καὶ Πέτρῳ μετὰ τὴν ἀνάστασιν{ἀνάστασις|noun-accusative-feminine-singular|Resurrection} παρέδωκε{παραδίδωμι|verb-aorist-active-indicative-third-person-singular|handed over} τὴν γνῶσιν{γνῶσις|noun-accusative-feminine-singular|knowledge} ὁ Κύριος.",
+   "english": "To James the Just and John and Peter the Lord after the Resurrection handed over the knowledge.",
+   "reasoning": "The datives stand first for weight, and the English keeps them there.",
+   "notes": [
+    [
+     "source",
+     "Clement of Alexandria, Outlines, book 7, in Eusebios, Ecclesiastical History 2.1.4; the extract runs to 013."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:757A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὗτοι δὲ τοῖς λοιποῖς ἀποστόλοις παρέδωκαν·{παραδίδωμι|verb-aorist-active-indicative-third-person-plural|handed over}",
+   "english": "And these handed <span class=\"supplied\">it</span> over to the rest of the apostles;",
+   "reasoning": "The object, the knowledge, is carried over from 007.",
+   "notes": []
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:757A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οἱ δὲ λοιποὶ{λοιπός|adjective-nominative-masculine-plural|the rest} ἀπόστολοι{ἀπόστολος|noun-nominative-masculine-plural|apostles} τοῖς ἑβδομήκοντα·{ἑβδομήκοντα|numeral|seventy}",
+   "english": "and the rest of the apostles to the seventy;",
+   "reasoning": "The verb is carried over from 008.",
+   "notes": [
+    [
+     "scripture",
+     "The seventy are those of Luke 10:1."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:757A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὧν εἷς ἦν καὶ Βαρνάβας.{Βαρνάβας|noun-nominative-masculine-singular|Barnabas}",
+   "english": "of whom Barnabas also was one.",
+   "reasoning": "The antecedent of ὧν is the seventy.",
+   "notes": []
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:757A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Δύο δὲ γεγόνασιν{γίγνομαι|verb-perfect-active-indicative-third-person-plural|there have been} Ἰάκωβοι·{Ἰάκωβος|noun-nominative-masculine-plural|men named James}",
+   "english": "And there have been two Jameses;",
+   "reasoning": "γεγόνασιν is existential.",
+   "notes": []
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:757B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "εἷς ὁ Δίκαιος,{δίκαιος|adjective-nominative-masculine-singular|just} ὁ κατὰ τοῦ πτερυγίου{πτερύγιον|noun-genitive-neuter-singular|pinnacle} βληθεὶς,{βάλλω|participle-aorist-passive-nominative-masculine-singular|having been thrown} καὶ ὑπὸ κναφέως{κναφεύς|noun-genitive-masculine-singular|fuller} ξύλῳ{ξύλον|noun-dative-neuter-singular|wood, club} πληγεὶς{πλήσσω|participle-aorist-passive-nominative-masculine-singular|having been struck} εἰς θάνατον·",
+   "english": "one the Just, who was thrown down from the pinnacle, and was struck to death by a fuller with a club;",
+   "reasoning": "κατὰ with the genitive is down from.",
+   "notes": [
+    [
+     "historical",
+     "The pinnacle is that of the Temple. Eusebios tells the death of James from Hegesippos, Ecclesiastical History 2.23."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:757B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἕτερος{ἕτερος|adjective-nominative-masculine-singular|other} δὲ ὁ καρατομηθείς.{καρατομέω|participle-aorist-passive-nominative-masculine-singular|having been beheaded}",
+   "english": "and another, he who was beheaded.",
+   "reasoning": "ἕτερος answers εἷς in 012.",
+   "notes": [
+    [
+     "scripture",
+     "James the son of Zebedee; Acts 12:2."
+    ],
+    [
+     "latin",
+     "Lang adds the name of the king: 'ab Herode plexus'."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:757B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Αὐτοῦ δὴ τοῦ Δικαίου{δίκαιος|adjective-genitive-masculine-singular|just} καὶ ὁ Παῦλος{Παῦλος|noun-nominative-masculine-singular|Paul} μνημονεύει{μνημονεύω|verb-present-active-indicative-third-person-singular|makes mention of [with the genitive]} γράφων·{γράφω|participle-present-active-nominative-masculine-singular|writing}",
+   "english": "Of this very Just one Paul also makes mention, writing;",
+   "reasoning": "αὐτοῦ is intensive.",
+   "notes": [
+    [
+     "source",
+     "Eusebios, Ecclesiastical History 2.1.5: «αὐτοῦ δὴ τοῦ δικαίου καὶ ὁ Παῦλος μνημονεύει γράφων»."
+    ],
+    [
+     "textual",
+     "The ο of Δικαίου carries a stray mark on the plate; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:757B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἕτερον{ἕτερος|adjective-accusative-masculine-singular|other} δὲ τῶν ἀποστόλων{ἀπόστολος|noun-genitive-masculine-plural|apostles} οὐκ εἶδον{ὁράω|verb-aorist-active-indicative-first-person-singular|I saw} εἰ μὴ Ἰάκωβον{Ἰάκωβος|noun-accusative-masculine-singular|James} τὸν ἀδελφὸν τοῦ Κυρίου.",
+   "english": "<q class=\"scripture\" data-reference=\"Galatians 1:19\">But other of the apostles saw I none, save James the Lord's brother.</q>",
+   "reasoning": "The verse is quoted whole.",
+   "notes": [
+    [
+     "scripture",
+     "Galatians 1:19, word for word; the King James wording is used. Migne's footnote gives Galatians 4:19 in error."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:757B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ δὲ πολὺς{πολύς|adjective-nominative-masculine-singular|great} τὰ θεῖα{θεῖος|adjective-accusative-neuter-plural|divine} Εὐώδιος,{Εὐώδιος|noun-nominative-masculine-singular|Evodios} τῶν ἱερῶν{ἱερός|adjective-genitive-masculine-plural|holy, sacred} δ᾽ ἀποστόλων{ἀπόστολος|noun-genitive-masculine-plural|apostles} καὶ οὗτος διάδοχος,{διάδοχος|noun-nominative-masculine-singular|successor} ἐν τοῖς αὐτοῦ συγγράμμασι,{σύγγραμμα|noun-dative-neuter-plural|writings} μάλιστα{μάλιστα|adverb|most of all} δὲ ἐν τῇ ἐπιστολῇ{ἐπιστολή|noun-dative-feminine-singular|epistle} ἣν Φῶς{φῶς|noun-accusative-neuter-singular|light [the title of the epistle]} ἐπέγραψε,{ἐπιγράφω|verb-aorist-active-indicative-third-person-singular|inscribed, entitled} καὶ ταῦτα προστίθησιν,{προστίθημι|verb-present-active-indicative-third-person-singular|adds} Ὁ Χριστὸς, λέγων,{λέγω|participle-present-active-nominative-masculine-singular|saying} ἰδίαις χερσὶ τὸν Πέτρον{Πέτρος|noun-accusative-masculine-singular|Peter} μόνον ἐβάπτισε·{βαπτίζω|verb-aorist-active-indicative-third-person-singular|baptized}",
+   "english": "And Evodios, great in divine things, and he too a successor of the sacred apostles, in his writings, and most of all in the epistle which he inscribed Light, adds these things also, saying, Christ with his own hands baptized Peter alone;",
+   "reasoning": "τὰ θεῖα is an accusative of respect with πολὺς. λέγων is set inside the words quoted.",
+   "notes": [
+    [
+     "historical",
+     "Evodios was the first bishop of Antioch, before Ignatios (Eusebios, Ecclesiastical History 3.22)."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:757B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Πέτρος{Πέτρος|noun-nominative-masculine-singular|Peter} δὲ Ἀνδρέαν{Ἀνδρέας|noun-accusative-masculine-singular|Andrew} καὶ τοὺς Ζεβεδαίου{Ζεβεδαῖος|noun-genitive-masculine-singular|Zebedee} υἱούς·{υἱός|noun-accusative-masculine-plural|sons}",
+   "english": "and Peter, Andrew and the sons of Zebedee;",
+   "reasoning": "The verb baptized is carried over from 016.",
+   "notes": []
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:757B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀνδρέας{Ἀνδρέας|noun-nominative-masculine-singular|Andrew} δὲ καὶ οἱ τοῦ Ζεβεδαίου{Ζεβεδαῖος|noun-genitive-masculine-singular|Zebedee} τοὺς λοιποὺς{λοιπός|adjective-accusative-masculine-plural|the rest} ἀποστόλων.{ἀπόστολος|noun-genitive-masculine-plural|apostles}",
+   "english": "and Andrew and the <span class=\"supplied\">sons</span> of Zebedee, the rest of the apostles.",
+   "reasoning": "οἱ τοῦ Ζεβεδαίου wants υἱοί, from 017; ἀποστόλων is a partitive genitive without its article. The verb is still that of 016.",
+   "notes": []
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:757B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τοὺς δὲ ἑβδομήκοντα{ἑβδομήκοντα|numeral|seventy} Πέτρος{Πέτρος|noun-nominative-masculine-singular|Peter} καὶ Ἰωάννης ὁ θεολόγος{θεολόγος|noun-nominative-masculine-singular|theologian} βαπτίζουσι·{βαπτίζω|verb-present-active-indicative-third-person-plural|baptize}",
+   "english": "And the seventy Peter and John the Theologian baptize;",
+   "reasoning": "The seventy are the object, set first against the apostles.",
+   "notes": []
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:757B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "προσεπιλέγων{προσεπιλέγω|participle-present-active-nominative-masculine-singular|saying in addition} καὶ ταῦτα·",
+   "english": "saying these things also in addition;",
+   "reasoning": "The participle goes back to Evodios, the subject of 016.",
+   "notes": []
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:757B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀπὸ τοῦ βαπτίσματος{βάπτισμα|noun-genitive-neuter-singular|baptism} ἕως τοῦ πάθους{πάθος|noun-genitive-neuter-singular|Passion} Χριστοῦ ἔτη{ἔτος|noun-accusative-neuter-plural|years} διελθεῖν{διέρχομαι|infinitive-aorist-active|to pass by} τρία·{τρεῖς|numeral|three}",
+   "english": "that from the baptism until the Passion of Christ three years passed;",
+   "reasoning": "The accusatives and infinitives of 021 and 022 depend on saying in 020.",
+   "notes": [
+    [
+     "textual",
+     "The plate sets πάθους here, and τοῦ in 022, with a second accent; the attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:757B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἀπὸ δὲ τοῦ πάθους{πάθος|noun-genitive-neuter-singular|Passion} καὶ τῆς ἀναστάσεως{ἀνάστασις|noun-genitive-feminine-singular|Resurrection} καὶ ἀναλήψεως{ἀνάληψις|noun-genitive-feminine-singular|Ascension, taking up} εἰς οὐρανοὺς μέχρι{μέχρι|preposition|until [with the genitive]} τῆς λιθοβολίας{λιθοβολία|noun-genitive-feminine-singular|stoning} Στεφάνου{Στέφανος|noun-genitive-masculine-singular|Stephen} ἔτη{ἔτος|noun-accusative-neuter-plural|years} εἶναι ἑπτά·",
+   "english": "and that from the Passion and the Resurrection and Ascension into the heavens until the stoning of Stephen there are seven years;",
+   "reasoning": "εἶναι is existential.",
+   "notes": [
+    [
+     "scripture",
+     "The stoning of Stephen is in Acts 7:58-60."
+    ]
+   ]
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:757C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἀπὸ δὲ τῆς μαρτυρίας{μαρτυρία|noun-genitive-feminine-singular|witness [here the martyrdom]} Στεφάνου{Στέφανος|noun-genitive-masculine-singular|Stephen} μέχρι{μέχρι|preposition|until [with the genitive]} τοῦ φανέντος{φαίνω|participle-aorist-passive-genitive-neuter-singular|having appeared} τῷ Παύλῳ{Παῦλος|noun-dative-masculine-singular|Paul} φωτὸς μῆνες{μήν|noun-nominative-masculine-plural|months} ἕξ·{ἕξ|numeral|six}",
+   "english": "and from the witness of Stephen until the light that appeared to Paul, six months;",
+   "reasoning": "The construction passes from the accusative with an infinitive to a nominative without a verb.",
+   "notes": [
+    [
+     "lexical",
+     "μαρτυρία is the witness that Stephen bore by his death."
+    ],
+    [
+     "scripture",
+     "The light is that of Acts 9:3."
+    ]
+   ]
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:757C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἀπὸ τοῦ φανέντος{φαίνω|participle-aorist-passive-genitive-neuter-singular|having appeared} τῷ Παύλῳ{Παῦλος|noun-dative-masculine-singular|Paul} φωτὸς μέχρι{μέχρι|preposition|until [with the genitive]} τῆς τελειώσεως{τελείωσις|noun-genitive-feminine-singular|perfecting [here the end of life]} τῆς ἁγίας Θεοτόκου{Θεοτόκος|noun-genitive-feminine-singular|Theotokos, God-bearer} ἔτη{ἔτος|noun-nominative-neuter-plural|years} γʹ.{τρεῖς|numeral|three [the letter numeral]}",
+   "english": "from the light that appeared to Paul until the perfecting of the holy Theotokos, three years.",
+   "reasoning": "No verb is expressed, as in 023.",
+   "notes": [
+    [
+     "lexical",
+     "τελείωσις, the perfecting, is said of the death of a saint. In 025 the word is μετάστασις, departure."
+    ]
+   ]
+  },
+  {
+   "number": "025",
+   "patrologia_graeca": "145:757C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὰ δὲ πάντα ἀπὸ τῆς γεννήσεως{γέννησις|noun-genitive-feminine-singular|birth} τοῦ Χριστοῦ ἄχρι{ἄχρι|preposition|until [with the genitive]} τῆς μεταστάσεως{μετάστασις|noun-genitive-feminine-singular|departure} τῆς ἁγίας Θεοτόκου{Θεοτόκος|noun-genitive-feminine-singular|Theotokos, God-bearer} ἔτη{ἔτος|noun-accusative-neuter-plural|years} λέγει εἶναι μδʹ.{τεσσαράκοντα τέσσαρες|numeral|forty-four [the letter numeral, μ 40 and δ 4]}",
+   "english": "And all the years from the birth of Christ until the departure of the holy Theotokos he says are forty-four.",
+   "reasoning": "The subject of λέγει is Evodios. The sum agrees with the thirty-three years of 031 and the eleven of 033.",
+   "notes": []
+  },
+  {
+   "number": "026",
+   "patrologia_graeca": "145:757C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὸν δὲ ὅλον τῆς ζωῆς αὐτῆς χρόνον ἔτη{ἔτος|noun-accusative-neuter-plural|years} εἶναι νθʹ.{πεντήκοντα ἐννέα|numeral|fifty-nine [the letter numeral, ν 50 and θ 9]}",
+   "english": "And that the whole time of her life is fifty-nine years.",
+   "reasoning": "The infinitive still depends on he says in 025.",
+   "notes": []
+  },
+  {
+   "number": "027",
+   "patrologia_graeca": "145:757C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τριετὴς{τριετής|adjective-nominative-feminine-singular|of three years} γὰρ γενομένη{γίγνομαι|participle-aorist-middle-nominative-feminine-singular|having become} τῷ ἱερῷ{ἱερόν|noun-dative-neuter-singular|temple} προσήχθη,{προσάγω|verb-aorist-passive-indicative-third-person-singular|was brought to} καὶ ἐν τοῖς Ἁγίοις τῶν ἁγίων ἔτη{ἔτος|noun-accusative-neuter-plural|years} ἕνδεκα{ἕνδεκα|numeral|eleven} διεβίβασε,{διαβιβάζω|verb-aorist-active-indicative-third-person-singular|passed [of time]} καὶ εὐθὺς διὰ χειρὸς{χείρ|noun-genitive-feminine-singular|hand} τῶν ἱερέων{ἱερεύς|noun-genitive-masculine-plural|priests} τῷ Ἰωσὴφ{Ἰωσήφ|noun-dative-masculine-singular|Joseph} πρὸς φυλακὴν{φυλακή|noun-accusative-feminine-singular|keeping} παρεδόθη.{παραδίδωμι|verb-aorist-passive-indicative-third-person-singular|was handed over}",
+   "english": "For when she had become three years old she was brought to the temple, and she passed eleven years in the Holy of Holies, and straightway by the hand of the priests was handed over to Joseph for keeping.",
+   "reasoning": "τὰ Ἅγια τῶν ἁγίων is the inmost part of the temple; the plural is rendered by the usual English name.",
+   "notes": [
+    [
+     "historical",
+     "The bringing of Mary to the temple, and her being given to Joseph, are told in chapter 7 of Book 1, without these numbers of years."
+    ]
+   ]
+  },
+  {
+   "number": "028",
+   "patrologia_graeca": "145:757C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τέσσαρας{τέσσαρες|numeral|four} δὲ μῆνας{μήν|noun-accusative-masculine-plural|months} ἐν τῇ οἰκίᾳ τοῦ Ἰωσὴφ{Ἰωσήφ|noun-genitive-masculine-singular|Joseph} διετέλεσε·{διατελέω|verb-aorist-active-indicative-third-person-singular|completed}",
+   "english": "And she completed four months in the house of Joseph;",
+   "reasoning": "μῆνας is the accusative of the time completed.",
+   "notes": []
+  },
+  {
+   "number": "029",
+   "patrologia_graeca": "145:757C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ὑπὸ τοῦ ἀρχαγγέλου{ἀρχάγγελος|noun-genitive-masculine-singular|archangel} εὐαγγελίζεται{εὐαγγελίζομαι|verb-present-middle-passive-indicative-third-person-singular|receives good tidings} Γαβριήλ·{Γαβριήλ|noun-genitive-masculine-singular|Gabriel}",
+   "english": "and she receives the good tidings from the archangel Gabriel;",
+   "reasoning": "εὐαγγελίζεται is passive, with the agent in ὑπὸ τοῦ ἀρχαγγέλου.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 1:26-38."
+    ]
+   ]
+  },
+  {
+   "number": "030",
+   "patrologia_graeca": "145:757C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τίκτει{τίκτω|verb-present-active-indicative-third-person-singular|brings forth} τὸ φῶς{φῶς|noun-accusative-neuter-singular|light} τοῦ κόσμου, χρόνων ὑπάρχουσα{ὑπάρχω|participle-present-active-nominative-feminine-singular|being} ιεʹ,{πεντεκαίδεκα|numeral|fifteen [the letter numeral, ι 10 and ε 5]} τῇ εἰκοστῇ{εἰκοστός|adjective-dative-feminine-singular|twentieth} πέμπτῃ{πέμπτος|adjective-dative-feminine-singular|fifth} τοῦ Δεκεμβρίου{Δεκέμβριος|adjective-genitive-masculine-singular|December} μηνός.{μήν|noun-genitive-masculine-singular|month}",
+   "english": "and she brings forth the light of the world, being of fifteen years, on the twenty-fifth of the month of December.",
+   "reasoning": "χρόνων is years, a genitive of measure with ὑπάρχουσα.",
+   "notes": [
+    [
+     "scripture",
+     "The light of the world is from John 8:12."
+    ]
+   ]
+  },
+  {
+   "number": "031",
+   "patrologia_graeca": "145:757D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εἶτα{εἶτα|adverb|then} ἕτερα{ἕτερος|adjective-accusative-neuter-plural|other} λγʹ{τριάκοντα τρεῖς|numeral|thirty-three [the letter numeral, λ 30 and γ 3]} ἔτη{ἔτος|noun-accusative-neuter-plural|years} ζῇ·{ζάω|verb-present-active-indicative-third-person-singular|lives}",
+   "english": "Then she lives another thirty-three years;",
+   "reasoning": "The subject is Mary.",
+   "notes": []
+  },
+  {
+   "number": "032",
+   "patrologia_graeca": "145:757D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἃ καὶ ὁ προαιώνιος{προαιώνιος|adjective-nominative-masculine-singular|pre-eternal} Λόγος καὶ Υἱὸς αὐτῆς ἐπὶ τῆς γῆς διεβίβασε·{διαβιβάζω|verb-aorist-active-indicative-third-person-singular|passed [of time]}",
+   "english": "which the pre-eternal Word and Son of her also passed upon the earth;",
+   "reasoning": "The antecedent of ἃ is the years of 031. αὐτῆς goes with Υἱὸς.",
+   "notes": []
+  },
+  {
+   "number": "033",
+   "patrologia_graeca": "145:757D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ μετὰ τὴν σταύρωσιν{σταύρωσις|noun-accusative-feminine-singular|crucifixion} ἐν τῇ τοῦ Ἰωάννου οἰκίᾳ ἔτη{ἔτος|noun-accusative-neuter-plural|years} διετέλεσεν{διατελέω|verb-aorist-active-indicative-third-person-singular|completed} ιαʹ·{ἕνδεκα|numeral|eleven [the letter numeral, ι 10 and α 1]}",
+   "english": "and after the crucifixion she completed eleven years in the house of John;",
+   "reasoning": "The subject is Mary again.",
+   "notes": [
+    [
+     "scripture",
+     "John 19:27: from that hour the disciple took her to his own home."
+    ]
+   ]
+  },
+  {
+   "number": "034",
+   "patrologia_graeca": "145:757D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὡς ὁμοῦ{ὁμοῦ|adverb|together} τὰ ἔτη{ἔτος|noun-accusative-neuter-plural|years} ταύτης νʹ{πεντήκοντα|numeral|fifty [the letter numeral]} καὶ θʹ{ἐννέα|numeral|nine [the letter numeral]} συνάγεσθαι.{συνάγω|infinitive-present-middle-passive|to be gathered, summed up}",
+   "english": "so that the years of her are gathered together to fifty and nine.",
+   "reasoning": "ὡς with the infinitive gives the result. The years are fifteen, thirty-three and eleven.",
+   "notes": []
+  },
+  {
+   "number": "035",
+   "patrologia_graeca": "145:757D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐν δὲ τῇ εἰρημένῃ{λέγω|participle-perfect-middle-passive-dative-feminine-singular|said, mentioned} οἰκίᾳ τοῦ Ἰωάννου τὸ πρῶτον τοῦ Πάσχα{πάσχα|noun-genitive-neuter-singular|Passover} μυστήριον{μυστήριον|noun-accusative-neuter-singular|mystery} ὁ Κύριος σὺν τοῖς μαθηταῖς πράσσει.{πράσσω|verb-present-active-indicative-third-person-singular|performs}",
+   "english": "And in the said house of John the Lord performs with the disciples the first mystery of the Passover.",
+   "reasoning": "πρῶτον is taken with μυστήριον, which has the article.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 26:17-29."
+    ],
+    [
+     "historical",
+     "That the supper was in the house of John is said in Book 1, chapter 28."
+    ]
+   ]
+  },
+  {
+   "number": "036",
+   "patrologia_graeca": "145:757D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐκεῖθεν{ἐκεῖθεν|adverb|from there} ὑμνήσαντες,{ὑμνέω|participle-aorist-active-nominative-masculine-plural|having sung a hymn} ἐξῆλθον{ἐξέρχομαι|verb-aorist-active-indicative-third-person-plural|went out} εἰς τὸ ὄρος τῶν ἐλαιῶν{ἐλαία|noun-genitive-feminine-plural|olive trees} εἰς χωρίον{χωρίον|noun-accusative-neuter-singular|place} Γεθσεμανή.{Γεθσημανή|noun-accusative-neuter-singular|Gethsemane}",
+   "english": "From there, having sung a hymn, they went out to the Mount of Olives, to a place, Gethsemane.",
+   "reasoning": "Ἐκεῖθεν goes with the verb.",
+   "notes": [
+    [
+     "scripture",
+     "Matthew 26:30 and 26:36."
+    ],
+    [
+     "textual",
+     "The plate sets ἐξῆλθον with a rough breathing; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "037",
+   "patrologia_graeca": "145:757D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐκεῖ διὰ τὸν φόβον{φόβος|noun-accusative-masculine-singular|fear} τῶν Ἰουδαίων περιεκλείοντο.{περικλείω|verb-imperfect-middle-passive-indicative-third-person-plural|were shut in}",
+   "english": "There, for fear of the Jews, they were shut in.",
+   "reasoning": "Ἐκεῖ here and in 038 to 042 is the house of John, not Gethsemane. The subject is the disciples.",
+   "notes": [
+    [
+     "scripture",
+     "John 20:19."
+    ]
+   ]
+  },
+  {
+   "number": "038",
+   "patrologia_graeca": "145:757D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐκεῖ τῶν θυρῶν{θύρα|noun-genitive-feminine-plural|doors} κεκλεισμένων,{κλείω|participle-perfect-middle-passive-genitive-feminine-plural|shut} ἀναστὰς{ἀνίστημι|participle-aorist-active-nominative-masculine-singular|having risen} ὤφθη{ὁράω|verb-aorist-passive-indicative-third-person-singular|appeared} τοῖς μαθηταῖς·",
+   "english": "There, the doors being shut, having risen he appeared to the disciples;",
+   "reasoning": "The subject is the Lord, from 035. τῶν θυρῶν κεκλεισμένων is a genitive absolute.",
+   "notes": [
+    [
+     "scripture",
+     "John 20:19."
+    ]
+   ]
+  },
+  {
+   "number": "039",
+   "patrologia_graeca": "145:757D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ εἰς πρόσωπον{πρόσωπον|noun-accusative-neuter-singular|face} αὐτῶν ἐμφυσᾷ,{ἐμφυσάω|verb-present-active-indicative-third-person-singular|breathes on} καὶ τὸ Πνεῦμα τὸ ἅγιον δίδωσιν.{δίδωμι|verb-present-active-indicative-third-person-singular|gives}",
+   "english": "and he breathes upon their face, and gives the Holy Spirit.",
+   "reasoning": "πρόσωπον is a singular for each man.",
+   "notes": [
+    [
+     "scripture",
+     "John 20:22. The face is not in the Gospel; compare Genesis 2:7."
+    ],
+    [
+     "textual",
+     "The sentence passes from plate n383 to n384, and from 757D to 760A, after καὶ τὸ."
+    ]
+   ]
+  },
+  {
+   "number": "040",
+   "patrologia_graeca": "145:760A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ἐκεῖ τῇ ὀγδόῃ{ὄγδοος|adjective-dative-feminine-singular|eighth} ἡμέρᾳ τὰ κατὰ τὸν Θωμᾶν{Θωμᾶς|noun-accusative-masculine-singular|Thomas} ἐπιστοῦτο.{πιστόω|verb-imperfect-middle-passive-indicative-third-person-singular|was confirming}",
+   "english": "There on the eighth day he was confirming the things concerning Thomas.",
+   "reasoning": "ἐπιστοῦτο is taken as middle, with the Lord as subject, as in 038 and 039 and as the author uses the verb in Book 1, chapter 32. It could be passive with τὰ κατὰ τὸν Θωμᾶν as subject: the things concerning Thomas were being confirmed; so Lang.",
+   "notes": [
+    [
+     "scripture",
+     "John 20:26-29."
+    ],
+    [
+     "latin",
+     "Lang: 'Thomæ fides est confirmata'."
+    ]
+   ]
+  },
+  {
+   "number": "041",
+   "patrologia_graeca": "145:760A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐκεῖ τὸ Πνεῦμα τὸ ἅγιον ἐν εἴδει{εἶδος|noun-dative-neuter-singular|form} γλωσσῶν{γλῶσσα|noun-genitive-feminine-plural|tongues} κατὰ τὴν Πεντηκοστὴν{πεντηκοστή|noun-accusative-feminine-singular|Pentecost, the fiftieth day} ἐπεδήμησεν.{ἐπιδημέω|verb-aorist-active-indicative-third-person-singular|came to sojourn}",
+   "english": "There the Holy Spirit came to sojourn in the form of tongues at Pentecost.",
+   "reasoning": "κατὰ with the accusative gives the time.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 2:1-4."
+    ],
+    [
+     "textual",
+     "The plate sets ἅγιον with a smooth breathing; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "042",
+   "patrologia_graeca": "145:760A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐκεῖ καὶ τὸν δίκαιον{δίκαιος|adjective-accusative-masculine-singular|just} Ἰάκωβων{Ἰάκωβος|noun-accusative-masculine-singular|James [for Ἰάκωβον]} πρῶτον ἐπίσκοπον{ἐπίσκοπος|noun-accusative-masculine-singular|bishop} τῶν Ἱεροσολύμων{Ἱεροσόλυμα|noun-genitive-neuter-plural|Jerusalem} ἐχειροτόνησαν,{χειροτονέω|verb-aorist-active-indicative-third-person-plural|ordained} καὶ Στέφανον{Στέφανος|noun-accusative-masculine-singular|Stephen} καὶ τοὺς ἓξ{ἕξ|numeral|six} διακόνους{διάκονος|noun-accusative-masculine-plural|deacons} προὐβάλοντο.{προβάλλω|verb-aorist-middle-indicative-third-person-plural|put forward}",
+   "english": "There also they ordained the just James first bishop of Jerusalem, and put forward Stephen and the six deacons.",
+   "reasoning": "The subject is the apostles, who are not named. The extract from Evodios ends here.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints Ἰάκωβων, a misprint for Ἰάκωβον, the form of the other printing."
+    ],
+    [
+     "latin",
+     "Lang names the subject: 'apostoli ordinarunt'."
+    ]
+   ]
+  },
+  {
+   "number": "043",
+   "patrologia_graeca": "145:760A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὴν δὲ οἰκίαν ταύτην τὸν Ἰωάννην πρίασθαι{πρίαμαι|infinitive-aorist-middle|to buy} μετὰ θάνατον, λόγος, τοῦ πατρὸς αὐτοῦ Ζεβεδαίου;{Ζεβεδαῖος|noun-genitive-masculine-singular|Zebedee} ὃς ἰδιοναύκληρος{ἰδιοναύκληρος|noun-nominative-masculine-singular|master of his own ship} λέγεται·{λέγω|verb-present-middle-passive-indicative-third-person-singular|is said}",
+   "english": "And there is a report that John bought this house after the death of his father Zebedee, who is said <span class=\"supplied\">to have been</span> master of his own ship;",
+   "reasoning": "λόγος is set between μετὰ θάνατον and its genitive; ἐστί is understood with it, and εἶναι with λέγεται.",
+   "notes": [
+    [
+     "textual",
+     "The plate has a question mark after Ζεβεδαίου, where a comma is meant; the other printing has the comma. The sentence is not divided there."
+    ],
+    [
+     "lexical",
+     "ἰδιοναύκληρος is not in the reference texts or the lexicon that the checker uses; it is understood from ἴδιος and ναύκληρος, shipmaster, and Lang has propriæ navis rector."
+    ],
+    [
+     "scripture",
+     "Zebedee is in his ship with his sons at Matthew 4:21."
+    ]
+   ]
+  },
+  {
+   "number": "044",
+   "patrologia_graeca": "145:760A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐπίσημος{ἐπίσημος|adjective-nominative-masculine-singular|notable} δ᾽ ἦν τῶν ἐν Γαλιλαίᾳ{Γαλιλαία|noun-dative-feminine-singular|Galilee} μετοικούντων{μετοικέω|participle-present-active-genitive-masculine-plural|settling, dwelling as settlers} ἀνδρῶν.",
+   "english": "and he was notable among the men settled in Galilee.",
+   "reasoning": "The genitive is partitive.",
+   "notes": []
+  },
+  {
+   "number": "045",
+   "patrologia_graeca": "145:760A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τελευτῶν{τελευτάω|participle-present-active-nominative-masculine-singular|dying} γὰρ, ἄμφω{ἄμφω|pronoun-dative-masculine-dual|both [undeclined]} τοῖς υἱέσι{υἱός|noun-dative-masculine-plural|sons} τὸν ἐν τῇ Γαλιλαίᾳ{Γαλιλαία|noun-dative-feminine-singular|Galilee} κλῆρον{κλῆρος|noun-accusative-masculine-singular|inheritance} εἴασεν,{ἐάω|verb-aorist-active-indicative-third-person-singular|left} Ἰακώβῳ{Ἰάκωβος|noun-dative-masculine-singular|James} καὶ Ἰωάννῃ.",
+   "english": "For dying, he left the inheritance in Galilee to both his sons, James and John.",
+   "reasoning": "ἄμφω is not declined and goes with τοῖς υἱέσι.",
+   "notes": []
+  },
+  {
+   "number": "046",
+   "patrologia_graeca": "145:760A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ μὲν οὖν Ἰωάννης τὴν κατὰ κλῆρον{κλῆρος|noun-accusative-masculine-singular|inheritance} αὐτῷ διαφέρουσαν{διαφέρω|participle-present-active-accusative-feminine-singular|belonging to [with the dative]} κτῆσιν{κτῆσις|noun-accusative-feminine-singular|property, possession} Καϊάφᾳ{Καϊάφας|noun-dative-masculine-singular|Caiaphas} τῷ τοῦ ἐνιαυτοῦ{ἐνιαυτός|noun-genitive-masculine-singular|year} ἐκείνου ἀρχιερεῖ ἀπημπόλει.{ἀπεμπολάω|verb-imperfect-active-indicative-third-person-singular|was selling off}",
+   "english": "John, then, was selling off the property that belonged to him by inheritance to Caiaphas, the high priest of that year.",
+   "reasoning": "μὲν is answered by the δὲ of 050, on his brother James.",
+   "notes": [
+    [
+     "scripture",
+     "The high priest of that year is from John 11:49 and 18:13."
+    ],
+    [
+     "historical",
+     "In Book 1, chapter 28, the author says that John sold the property to Annas."
+    ]
+   ]
+  },
+  {
+   "number": "047",
+   "patrologia_graeca": "145:760A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὗ χάριν διὰ τὴν καταλλαγὴν{καταλλαγή|noun-accusative-feminine-singular|exchange, bargain} καὶ γνωστὸς{γνωστός|adjective-nominative-masculine-singular|known} αὐτῷ ἦν, ὡς ἐν τῷ κατ᾽ αὐτὸν Εὐαγγελίῳ{εὐαγγέλιον|noun-dative-neuter-singular|Gospel} φησίν.",
+   "english": "For which cause, on account of the exchange, he was also known to him, as he says in the Gospel according to him.",
+   "reasoning": "αὐτῷ is Caiaphas; κατ᾽ αὐτὸν and φησίν go back to John.",
+   "notes": [
+    [
+     "scripture",
+     "John 18:15."
+    ],
+    [
+     "lexical",
+     "καταλλαγή is here the exchange of property for money; elsewhere in the work it is reconciliation."
+    ]
+   ]
+  },
+  {
+   "number": "048",
+   "patrologia_graeca": "145:760B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀποβαλόμενος{ἀποβάλλω|participle-aorist-middle-nominative-masculine-singular|having parted with} δὲ τὴν ἐν τῇ Γαλιλαίᾳ{Γαλιλαία|noun-dative-feminine-singular|Galilee} κτῆσιν,{κτῆσις|noun-accusative-feminine-singular|property, possession} οἶκον{οἶκος|noun-accusative-masculine-singular|house} ἐν Ἱεροσολύμοις{Ἱεροσόλυμα|noun-dative-neuter-plural|Jerusalem} ἐν τῇ λεγομένῃ{λέγω|participle-present-middle-passive-dative-feminine-singular|called} ἁγίᾳ Σιὼν{Σιών|noun-dative-feminine-singular|Zion} προσεκτήσατο{προσκτάομαι|verb-aorist-middle-indicative-third-person-singular|acquired besides} ἕτερον·{ἕτερος|adjective-accusative-masculine-singular|other}",
+   "english": "And having parted with the property in Galilee, he acquired another house in Jerusalem, in what is called holy Zion;",
+   "reasoning": "ἕτερον, set last, goes with οἶκον.",
+   "notes": []
+  },
+  {
+   "number": "049",
+   "patrologia_graeca": "145:760B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἔνθα{ἔνθα|adverb|where} ἡ πάναγνος{πάναγνος|adjective-nominative-feminine-singular|all-pure} μήτηρ Χριστοῦ ἄχρι{ἄχρι|preposition|until [with the genitive]} καὶ τῆς ἐσχάτης{ἔσχατος|adjective-genitive-feminine-singular|last} αὐτῆς διῆγεν{διάγω|verb-imperfect-active-indicative-third-person-singular|was living, spending time} ἡμέρας.",
+   "english": "where the all-pure mother of Christ was living even until her last day.",
+   "reasoning": "καὶ strengthens ἄχρι.",
+   "notes": []
+  },
+  {
+   "number": "050",
+   "patrologia_graeca": "145:760B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπίσης{ἐπίσης|adverb|equally} δὲ καὶ ὁ ἀδελφὸς{ἀδελφός|noun-nominative-masculine-singular|brother} Ἰάκωβος{Ἰάκωβος|noun-nominative-masculine-singular|James} ἔπραττε·{πράσσω|verb-imperfect-active-indicative-third-person-singular|was doing}",
+   "english": "And equally his brother James also was doing <span class=\"supplied\">the same</span>;",
+   "reasoning": "The brother is the son of Zebedee.",
+   "notes": []
+  },
+  {
+   "number": "051",
+   "patrologia_graeca": "145:760B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ οὗτος γὰρ τὴν ἐν τῇ Γαλιλαίᾳ{Γαλιλαία|noun-dative-feminine-singular|Galilee} κτῆσιν{κτῆσις|noun-accusative-feminine-singular|property, possession} παρωσάμενος,{παρωθέω|participle-aorist-middle-nominative-masculine-singular|having thrust aside} εἰς Ἱεροσόλυμα γεγονὼς,{γίγνομαι|participle-perfect-active-nominative-masculine-singular|having come to be} κηρύσσων{κηρύσσω|participle-present-active-nominative-masculine-singular|preaching} ἦν τὸν σωτήριον{σωτήριος|adjective-accusative-masculine-singular|saving} λόγον ταῖς δώδεκα{δώδεκα|numeral|twelve} φυλαῖς{φυλή|noun-dative-feminine-plural|tribes} τοῦ Ἰσραήλ.",
+   "english": "for he too, having thrust aside the property in Galilee and come to Jerusalem, was preaching the saving word to the twelve tribes of Israel.",
+   "reasoning": "κηρύσσων ἦν is a periphrastic imperfect.",
+   "notes": [
+    [
+     "scripture",
+     "The twelve tribes are addressed in James 1:1."
+    ]
+   ]
+  },
+  {
+   "number": "052",
+   "patrologia_graeca": "145:760B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οὐκ ἄκαιρον{ἄκαιρος|adjective-accusative-neuter-singular|untimely} δὲ οἶμαι{οἴομαι|verb-present-middle-passive-indicative-first-person-singular|I think} καὶ ταῦτα παρενεῖραι{παρενείρω|infinitive-aorist-active|to insert} τῇ ἱστορίᾳ,{ἱστορία|noun-dative-feminine-singular|history} τῷ θείῳ{θεῖος|adjective-dative-masculine-singular|divine} Ἱππολύτῳ,{Ἱππόλυτος|noun-dative-masculine-singular|Hippolytos} ὃς Πόρτου{Πόρτος|noun-genitive-masculine-singular|Portus} τῆς πρεσβυτέρας{πρεσβύτερος|adjective-genitive-feminine-singular|elder} Ῥώμης{Ῥώμη|noun-genitive-feminine-singular|Rome} ἐπίσκοπος{ἐπίσκοπος|noun-nominative-masculine-singular|bishop} ἐτύγχανεν{τυγχάνω|verb-imperfect-active-indicative-third-person-singular|happened [with a participle]} ὢν,{εἰμί|participle-present-active-nominative-masculine-singular|being} εἰρημένα,{λέγω|participle-perfect-middle-passive-accusative-neuter-plural|said} περὶ τοῦ ἀδελφοθέου{ἀδελφόθεος|noun-genitive-masculine-singular|Brother of God} Ἰακώβου.{Ἰάκωβος|noun-genitive-masculine-singular|James}",
+   "english": "And I think it not untimely to insert in the history these things also, said by the divine Hippolytos, who was bishop of Portus of the elder Rome, concerning James the Brother of God.",
+   "reasoning": "τῷ θείῳ Ἱππολύτῳ is a dative of the agent with εἰρημένα.",
+   "notes": [
+    [
+     "historical",
+     "Portus is the harbour town at the mouth of the Tiber. The elder Rome is so called against Constantinople."
+    ],
+    [
+     "textual",
+     "The plate sets Ἱππολύτῳ with a smooth breathing; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "053",
+   "patrologia_graeca": "145:760B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰωσὴφ,{Ἰωσήφ|noun-nominative-masculine-singular|Joseph} λέγων,{λέγω|participle-present-active-nominative-masculine-singular|saying} ὁ τέκτων,{τέκτων|noun-nominative-masculine-singular|carpenter} ἐκ τῆς γυναικὸς αὐτοῦ Σαλώμης,{Σαλώμη|noun-genitive-feminine-singular|Salome} ἥτις ἦν θυγάτηρ{θυγάτηρ|noun-nominative-feminine-singular|daughter} Ἀγγαίου,{Ἀγγαῖος|noun-genitive-masculine-singular|Haggai} ἀδελφοῦ Ζαχαρίου{Ζαχαρίας|noun-genitive-masculine-singular|Zacharias} τοῦ προφήτου{προφήτης|noun-genitive-masculine-singular|prophet} καὶ πατρὸς τοῦ βαπτιστοῦ{βαπτιστής|noun-genitive-masculine-singular|Baptist} Ἰωάννου, ὁ δὲ Ζαχαρίας{Ζαχαρίας|noun-nominative-masculine-singular|Zacharias} καὶ Ἀγγαῖος{Ἀγγαῖος|noun-nominative-masculine-singular|Haggai} υἱοὶ{υἱός|noun-nominative-masculine-plural|sons} ἦσαν Βαρακίου{Βαραχίας|noun-genitive-masculine-singular|Barachias} τοῦ ἀρχιερέως,{ἀρχιερεύς|noun-genitive-masculine-singular|high priest} τέσσαρας{τέσσαρες|numeral|four} ἄῤῥενας{ἄρρην|adjective-accusative-masculine-plural|male} υἱοὺς{υἱός|noun-accusative-masculine-plural|sons} γεννᾷ,{γεννάω|verb-present-active-indicative-third-person-singular|begets} Ἰάκωβον,{Ἰάκωβος|noun-accusative-masculine-singular|James} Σίμωνα,{Σίμων|noun-accusative-masculine-singular|Simon} Ἰούδαν{Ἰούδας|noun-accusative-masculine-singular|Judas} καὶ Ἰωσῆ·{Ἰωσῆς|noun-accusative-masculine-singular|Joses}",
+   "english": "Joseph the carpenter, he says, from his wife Salome, who was a daughter of Haggai, the brother of Zacharias the prophet and father of the Baptist John (and Zacharias and Haggai were sons of Barachias the high priest), begets four male sons, James, Simon, Judas and Joses;",
+   "reasoning": "πατρὸς goes with Ζαχαρίου, not with Ἀγγαίου, as 056 shows. ὁ δὲ Ζαχαρίας ... ἀρχιερέως is a parenthesis. λέγων, saying, goes back to Hippolytos.",
+   "notes": [
+    [
+     "scripture",
+     "The four names are in Matthew 13:55 and Mark 6:3. Zacharias the son of Barachias is in Matthew 23:35."
+    ],
+    [
+     "textual",
+     "The plate sets ἄῤῥενας with a second accent; the attested form is given. The α of Σαλώμης is broken. Βαρακίου, with κ, is in the other printing also; 056 has Βαραχίου, the form of the Gospel."
+    ]
+   ]
+  },
+  {
+   "number": "054",
+   "patrologia_graeca": "145:760C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ θυγατέρας{θυγάτηρ|noun-accusative-feminine-plural|daughters} δύο, τὴν Ἐσθήρ{Ἐσθήρ|noun-accusative-feminine-singular|Esther} τε καὶ τὴν Θάμαρ·{Θάμαρ|noun-accusative-feminine-singular|Thamar}",
+   "english": "and two daughters, Esther and Thamar;",
+   "reasoning": "The verb is that of 053.",
+   "notes": [
+    [
+     "historical",
+     "Migne's footnote says that Epiphanios names the daughters Mary and Salome."
+    ]
+   ]
+  },
+  {
+   "number": "055",
+   "patrologia_graeca": "145:760C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὡς εἶναι τὴν Σαλώμην{Σαλώμη|noun-accusative-feminine-singular|Salome} καὶ τὸν Βαπτιστὴν{βαπτιστής|noun-accusative-masculine-singular|Baptist} Ἰωάννην ἀδελφῶν{ἀδελφός|noun-genitive-masculine-plural|brothers} δύο τέκνα{τέκνον|noun-accusative-neuter-plural|children} ἀῤῥένων.{ἄρρην|adjective-genitive-masculine-plural|male}",
+   "english": "so that Salome and the Baptist John are children of two male brothers.",
+   "reasoning": "ὡς with the infinitive gives the result.",
+   "notes": []
+  },
+  {
+   "number": "056",
+   "patrologia_graeca": "145:760C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ γὰρ Ἀγγαῖος{Ἀγγαῖος|noun-nominative-masculine-singular|Haggai} υἱὸς μέν ἐστι Βαραχίου,{Βαραχίας|noun-genitive-masculine-singular|Barachias} θεῖος{θεῖος|noun-nominative-masculine-singular|uncle} δὲ Ἰωάννου·",
+   "english": "For Haggai is a son of Barachias, and uncle of John;",
+   "reasoning": "θεῖος is the noun, uncle, not the adjective, divine.",
+   "notes": []
+  },
+  {
+   "number": "057",
+   "patrologia_graeca": "145:760C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὁμοίως{ὁμοίως|adverb|likewise} καὶ Ζαχαρίας,{Ζαχαρίας|noun-nominative-masculine-singular|Zacharias} ἀδελφὸς{ἀδελφός|noun-nominative-masculine-singular|brother} μὲν Ἀγγαίου,{Ἀγγαῖος|noun-genitive-masculine-singular|Haggai} Σαλώμης{Σαλώμη|noun-genitive-feminine-singular|Salome} δὲ θεῖος{θεῖος|noun-nominative-masculine-singular|uncle} τῆς γυναικὸς Ἰωσήφ.{Ἰωσήφ|noun-genitive-masculine-singular|Joseph}",
+   "english": "likewise Zacharias also <span class=\"supplied\">is</span> brother of Haggai, and uncle of Salome the wife of Joseph.",
+   "reasoning": "The verb is carried over from 056.",
+   "notes": []
+  },
+  {
+   "number": "058",
+   "patrologia_graeca": "145:760C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Σαλώμην{Σαλώμη|noun-accusative-feminine-singular|Salome} δέ φημι{φημί|verb-present-active-indicative-first-person-singular|I say, mean} οὐ τὴν ἐν Βηθλεὲμ{Βηθλεέμ|noun-dative-feminine-singular|Bethlehem} μαῖαν·{μαῖα|noun-accusative-feminine-singular|midwife}",
+   "english": "And by Salome I do not mean the midwife in Bethlehem;",
+   "reasoning": "The speaker is Hippolytos.",
+   "notes": [
+    [
+     "historical",
+     "A Salome is present at the birth in the Protevangelium of James (chapters 19 and 20), where the midwife is another woman."
+    ]
+   ]
+  },
+  {
+   "number": "059",
+   "patrologia_graeca": "145:760C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐκείνη γὰρ ἀπὸ Βηθλεὲμ{Βηθλεέμ|noun-genitive-feminine-singular|Bethlehem} οὖσα, ἀνεψιὰ{ἀνεψιά|noun-nominative-feminine-singular|cousin} τῆς Ἐλισάβετ{Ἐλισάβετ|noun-genitive-feminine-singular|Elizabeth} ἦν, καὶ τῆς ἁγίας παρθένου{παρθένος|noun-genitive-feminine-singular|virgin} Μαρίας,{Μαρία|noun-genitive-feminine-singular|Mary} ὡς δηλοῖ{δηλόω|verb-present-active-indicative-third-person-singular|shows} τὸ κατὰ Λουκᾶν{Λουκᾶς|noun-accusative-masculine-singular|Luke} ἱερὸν{ἱερός|adjective-nominative-neuter-singular|holy, sacred} Εὐαγγέλιον.",
+   "english": "for that one, being from Bethlehem, was a cousin of Elizabeth and of the holy virgin Mary, as the sacred Gospel according to Luke shows.",
+   "reasoning": "ἀπὸ gives the place of origin.",
+   "notes": [
+    [
+     "scripture",
+     "Luke 1:36 calls Elizabeth a kinswoman of Mary; the midwife is not in the Gospel."
+    ],
+    [
+     "textual",
+     "The plate sets ἐκείνη with a second accent; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "060",
+   "patrologia_graeca": "145:760C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τρεῖς{τρεῖς|numeral|three} γὰρ ἦσαν ἀδελφαὶ{ἀδελφή|noun-nominative-feminine-plural|sisters} ἀπὸ Βηθλεὲμ,{Βηθλεέμ|noun-genitive-feminine-singular|Bethlehem} θυγατέρες{θυγάτηρ|noun-nominative-feminine-plural|daughters} Ματθὰν{Ματθάν|noun-genitive-masculine-singular|Matthan} τοῦ ἱερέως,{ἱερεύς|noun-genitive-masculine-singular|priest} καὶ Μαρίας{Μαρία|noun-genitive-feminine-singular|Mary} τῆς αὐτοῦ γυναικὸς, ἐπὶ τῆς βασιλείας Κλεοπάτρας{Κλεοπάτρα|noun-genitive-feminine-singular|Cleopatra} καὶ Κασώπαρος{Κασώπαρ|noun-genitive-masculine-singular|Kasopar} τοῦ Πέρσου{Πέρσης|noun-genitive-masculine-singular|Persian} πρὸ{πρό|preposition|before [with the genitive]} τῆς βασιλείας Ἡρώδου{Ἡρώδης|noun-genitive-masculine-singular|Herod} υἱοῦ Ἀντιπάτρου.{Ἀντίπατρος|noun-genitive-masculine-singular|Antipater}",
+   "english": "For there were three sisters from Bethlehem, daughters of Matthan the priest and of Mary his wife, in the reign of Cleopatra and of Kasopar the Persian, before the reign of Herod son of Antipater.",
+   "reasoning": "ἐπὶ with the genitive gives the time.",
+   "notes": [
+    [
+     "historical",
+     "Kasopar the Persian is not identified. This Matthan is a priest; the Matthan of Book 1, chapter 11, is the grandfather of Joseph."
+    ],
+    [
+     "textual",
+     "The last letters of θυγατέρες are blotted, and the second α of Κλεοπάτρας is broken; the attested forms are given."
+    ]
+   ]
+  },
+  {
+   "number": "061",
+   "patrologia_graeca": "145:760C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὄνομα τῇ πρώτῃ Μαρία{Μαρία|noun-nominative-feminine-singular|Mary} καὶ τῇ δευτέρᾳ{δεύτερος|adjective-dative-feminine-singular|second} Σόβη,{Σόβη|noun-nominative-feminine-singular|Sobe} τῇ δὲ τρίτῃ{τρίτος|adjective-dative-feminine-singular|third} Ἄννα{Ἄννα|noun-nominative-feminine-singular|Anna} ὄνομα ἦν.",
+   "english": "The name of the first was Mary, and of the second Sobe, and of the third the name was Anna.",
+   "reasoning": "The datives are of possession. The verb is expressed only at the end.",
+   "notes": []
+  },
+  {
+   "number": "062",
+   "patrologia_graeca": "145:760D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἔγημεν{γαμέω|verb-aorist-active-indicative-third-person-singular|married} ἡ πρώτη ἐν Βηθλεὲμ{Βηθλεέμ|noun-dative-feminine-singular|Bethlehem} ἡ Μαρία,{Μαρία|noun-nominative-feminine-singular|Mary} καὶ ἔτεκε{τίκτω|verb-aorist-active-indicative-third-person-singular|bore} Σαλώμηο{Σαλώμη|noun-accusative-feminine-singular|Salome [for Σαλώμην]} τὴν μαῖαν·{μαῖα|noun-accusative-feminine-singular|midwife}",
+   "english": "The first, Mary, married in Bethlehem, and bore Salome the midwife;",
+   "reasoning": "The active of γαμέω is used of the woman, here and in 063 and 064.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints Σαλώμηο, a misprint for Σαλώμην. The first α of Μαρία is broken."
+    ]
+   ]
+  },
+  {
+   "number": "063",
+   "patrologia_graeca": "145:760D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἔγημεν{γαμέω|verb-aorist-active-indicative-third-person-singular|married} ἡ δευτέρα{δεύτερος|adjective-nominative-feminine-singular|second} ἐν Βηθλεὲμ{Βηθλεέμ|noun-dative-feminine-singular|Bethlehem} ἡ Σόβη,{Σόβη|noun-nominative-feminine-singular|Sobe} καὶ ἐγέννησε{γεννάω|verb-aorist-active-indicative-third-person-singular|bore} τὴν Ἐλισάβετ.{Ἐλισάβετ|noun-accusative-feminine-singular|Elizabeth}",
+   "english": "the second, Sobe, married in Bethlehem, and bore Elizabeth.",
+   "reasoning": "γεννάω, elsewhere beget, is said here of the mother.",
+   "notes": []
+  },
+  {
+   "number": "064",
+   "patrologia_graeca": "145:760D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἔγημε{γαμέω|verb-aorist-active-indicative-third-person-singular|married} καὶ ἡ τρίτη Ἄννα{Ἄννα|noun-nominative-feminine-singular|Anna} εἰς γῆν{γῆ|noun-accusative-feminine-singular|land} τῆς Γαλιλαίας, καὶ ἐγέννησε{γεννάω|verb-aorist-active-indicative-third-person-singular|bore} Μαρίαν{Μαρία|noun-accusative-feminine-singular|Mary} τὴν Θεοτόκον,{Θεοτόκος|noun-accusative-feminine-singular|Theotokos, God-bearer} ἐξ ἧς{ὅς|pronoun-genitive-feminine-singular|whom} ἀνέτειλεν{ἀνατέλλω|verb-aorist-active-indicative-third-person-singular|rose [as the sun]} ἡμῖν Χριστὸς ἡ ἀλήθεια.{ἀλήθεια|noun-nominative-feminine-singular|truth}",
+   "english": "The third also, Anna, married into the land of Galilee, and bore Mary the Theotokos, from whom Christ, the truth, rose for us.",
+   "reasoning": "εἰς γῆν has the sense of motion: she went there as a wife.",
+   "notes": [
+    [
+     "scripture",
+     "That truth rose is from Psalm 85:11 (Septuagint 84:12, ἀλήθεια ἐκ τῆς γῆς ἀνέτειλεν); that Christ is the truth, from John 14:6."
+    ]
+   ]
+  },
+  {
+   "number": "065",
+   "patrologia_graeca": "145:760D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὡς εἶναι τήν τε Σαλώμην{Σαλώμη|noun-accusative-feminine-singular|Salome} ἐκείνην τὴν μαῖαν,{μαῖα|noun-accusative-feminine-singular|midwife} τὴν Ἐλισάβετ,{Ἐλισάβετ|noun-accusative-feminine-singular|Elizabeth} καὶ τὴν Θεοτόκον,{Θεοτόκος|noun-accusative-feminine-singular|Theotokos, God-bearer} ἀδελφῶν{ἀδελφή|noun-genitive-feminine-plural|sisters} τριῶν θηλειῶν{θῆλυς|adjective-genitive-feminine-plural|female} θυγατέρας.{θυγάτηρ|noun-accusative-feminine-plural|daughters}",
+   "english": "So that that Salome the midwife, Elizabeth, and the Theotokos are daughters of three female sisters.",
+   "reasoning": "The clause of result stands as a sentence of its own. θηλειῶν answers ἀῤῥένων in 055.",
+   "notes": [
+    [
+     "textual",
+     "The sentence passes from plate n384 to n385, and from 760D to 761A, after Ἐλισάβετ."
+    ]
+   ]
+  },
+  {
+   "number": "066",
+   "patrologia_graeca": "145:761A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐντεῦθεν{ἐντεῦθεν|adverb|from this} οὖν ὁ Βαπτιστὴς{βαπτιστής|noun-nominative-masculine-singular|Baptist} Ἰωάννης, καὶ Ἰησοῦς ὁ ἀληθινὸς{ἀληθινός|adjective-nominative-masculine-singular|true} Θεὸς ἡμῶν, ἀνεψιοὶ{ἀνεψιός|noun-nominative-masculine-plural|cousins} λέγονται{λέγω|verb-present-middle-passive-indicative-third-person-plural|are said} εἶναι, εἴτουν{εἴτουν|conjunction|that is to say} ἐξάδελφοι.{ἐξάδελφος|noun-nominative-masculine-plural|cousins-german}",
+   "english": "From this, then, the Baptist John and Jesus our true God are said to be cousins, that is to say, cousins-german.",
+   "reasoning": "εἴτουν explains the older word by the later one.",
+   "notes": [
+    [
+     "lexical",
+     "ἀνεψιός and ἐξάδελφος are both cousin. By the descent given here it is the mothers who are first cousins."
+    ]
+   ]
+  },
+  {
+   "number": "067",
+   "patrologia_graeca": "145:761A",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Υἱὸς δὲ τοῦ Ἰωσὴφ{Ἰωσήφ|noun-genitive-masculine-singular|Joseph} ὁ Χριστὸς λέγεται{λέγω|verb-present-middle-passive-indicative-third-person-singular|is said} εἶναι, ἐπειδὴ{ἐπειδή|conjunction|since} τῶν υἱῶν αὐτοῦ ἀδελφός{ἀδελφός|noun-nominative-masculine-singular|brother} ἐστιν, ἐκ τῆς συναναστροφῆς{συναναστροφή|noun-genitive-feminine-singular|living together} καὶ συγγενείας{συγγένεια|noun-genitive-feminine-singular|kinship} τοῦ Ἀγγαίου,{Ἀγγαῖος|noun-genitive-masculine-singular|Haggai} ἀδελφοῦ Ζαχαρίου{Ζαχαρίας|noun-genitive-masculine-singular|Zacharias} τοῦ ἱερέως.{ἱερεύς|noun-genitive-masculine-singular|priest}",
+   "english": "And Christ is said to be a son of Joseph, since he is brother of his sons, from the living together and the kinship of Haggai, brother of Zacharias the priest.",
+   "reasoning": "ἐκ τῆς συναναστροφῆς καὶ συγγενείας is taken with the nearer clause and gives the ground on which he is called their brother. The genitive τοῦ Ἀγγαίου is taken with συγγενείας alone, as in Lang; it could go with both nouns, the living together with Haggai and kinship to him.",
+   "notes": [
+    [
+     "latin",
+     "Lang: 'propter conversationem familiarem et cognationem Aggæi'."
+    ]
+   ]
+  },
+  {
+   "number": "068",
+   "patrologia_graeca": "145:761A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ταῦτα μὲν δὴ καὶ Ἱππόλυτος.{Ἱππόλυτος|noun-nominative-masculine-singular|Hippolytos}",
+   "english": "These things, then, Hippolytos also <span class=\"supplied\">says</span>.",
+   "reasoning": "A verb of saying is understood. μὲν looks forward to the next chapter, which begins ἐγὼ δέ.",
+   "notes": []
+  }
+ ]
+}
