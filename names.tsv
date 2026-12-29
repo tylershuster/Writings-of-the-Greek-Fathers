@@ -1,6 +1,6 @@
 greek	english	exception	identification	first_occurrence
 Χριστός	Christ	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-000
-Ἡρώδης	Herod	biblical	Herod the Great; Herod Antipas, tetrarch of Galilee, at chapter 30	xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-000
+Ἡρώδης	Herod	biblical	Herod the Great; Herod Antipas, tetrarch of Galilee, at chapters 20 and 30	xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-000
 Ἰησοῦς	Jesus	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-001
 Ναζαρέτ	Nazareth	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-001
 Βηθλεέμ	Bethlehem	biblical		xanthopoulos-ecclesiastical-history-book-01-chapter-13-sentence-003
@@ -71,7 +71,7 @@ greek	english	exception	identification	first_occurrence
 Σύρος	Syrian	english-usage	a Syrian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Ζώσιμος	Zosimos		Zosimos, historian; printed Ζωσιμου	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Πρίσκος	Priskos		Priskos of Panion, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
-Ἰωάννης	John	english-usage	John of Epiphaneia here; John of Damascus at sentence 079; John the apostle and evangelist (chapters 21, 33, 34, 35 and 39); John the Baptist (chapters 8, 14, 21 and 23)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
+Ἰωάννης	John	english-usage	John of Epiphaneia here; John of Damascus at sentence 079; John the apostle and evangelist (chapters 21, 33, 34, 35 and 39); John the Baptist (chapters 8, 14, 20, 21 and 23)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Προκόπιος	Prokopios		Prokopios of Caesarea, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Καισάρεια	Caesarea	english-usage	Caesarea in Palestine	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Ἀγαθίας	Agathias		Agathias, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
@@ -217,7 +217,7 @@ greek	english	exception	identification	first_occurrence
 Λάθουρος	Lathurus		Lathurus; the epiclete (surname) of Ptolemy, son of Cleopatra	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-047
 Σαλίνη	Salina		Salina, wife of Alexander Jannaeus, also called Alexandra; the plate prints the dative Σαλίνῃ	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-048
 Ἀλέξανδρα	Alexandra		Alexandra (= Salome Alexandra), queen; the feminine form beside Ἀλέξανδρος, wife of Alexander Jannaeus	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-048
-Ἀρέτας	Aretas		Aretas; the ruler whom the text calls Πάρθος (the Parthian)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-049
+Ἀρέτας	Aretas		Aretas; the ruler whom the text calls Πάρθος (the Parthian); Aretas, king of the Arabs of Petra, father-in-law of Herod Antipas (chapter 20)	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-049
 Δαμασκηνός	Damascene		Δαμασκηνοί, the men of Damascus	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-049
 Κοίλη	Coile		Coile, the region of Coele-Syria; here written alone with Κυρίας	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-049
 Κυρίας	Kyria		Kyria; the plate prints Κυρίας where the second OCR reads Συρίας, the region of Coele-Syria expected; identification uncertain	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-049
@@ -261,7 +261,7 @@ greek	english	exception	identification	first_occurrence
 Σόσσιος	Sosius		Sosius, the Roman legate who helped Herod against Jerusalem in S089; the plate prints the accusative Σόσσιον in S089 and the dative Σοσσίῳ in S090	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-089
 Ἄκτιον	Actium		Actium; the promontory where Augustus defeated Antony in S094	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-094
 Ἀραδία	Aradia		the place in S094; the other printing has the attested Ἀραβία (n329 flag 206); the plate prints Ἀραδίας	xanthopoulos-ecclesiastical-history-book-01-chapter-06-sentence-094
-Ἰώσηπος	Josephus	english-usage	Flavius Josephus, the Jewish historian; the Greek form is shared with Joseph, the brother of Herod (chapter 6)	xanthopoulos-ecclesiastical-history-book-01-chapter-39-sentence-000
+Ἰώσηπος	Josephus	english-usage	Flavius Josephus, the Jewish historian; the Greek form is shared with Joseph, the brother of Herod (chapter 6)	xanthopoulos-ecclesiastical-history-book-01-chapter-10-sentence-000
 Πιλᾶτος	Pilate	biblical	Pontius Pilate, prefect of Judaea	xanthopoulos-ecclesiastical-history-book-01-chapter-39-sentence-008
 Λάζαρος	Lazarus	biblical	Lazarus of Bethany, raised on the fourth day (John 11); the beggar of the parable (chapter 26)	xanthopoulos-ecclesiastical-history-book-01-chapter-25-sentence-000
 Ματθαῖος	Matthew	biblical	the apostle and evangelist	xanthopoulos-ecclesiastical-history-book-01-chapter-21-sentence-021
@@ -315,7 +315,7 @@ greek	english	exception	identification	first_occurrence
 Καλλιῤῥόη	Callirrhoe		hot springs of Callirrhoe by the Jordan; the bathing place of Herod's last illness	xanthopoulos-ecclesiastical-history-book-01-chapter-15-sentence-009
 Ἱεριχώ	Jericho		city of palm trees; whither Herod returned on his way back	xanthopoulos-ecclesiastical-history-book-01-chapter-15-sentence-012
 Ἱππόδρομος	Hippodrome		the Hippodrome at Jerusalem, where Herod shut up the leading men	xanthopoulos-ecclesiastical-history-book-01-chapter-15-sentence-013
-Φίλιππος	Philip		Philip, tetrarch of Ituraea and Trachonitis, son of Herod the Great; Philip the apostle, of Bethsaida (chapter 21)	xanthopoulos-ecclesiastical-history-book-01-chapter-15-sentence-001
+Φίλιππος	Philip		Philip, tetrarch of Ituraea and Trachonitis, son of Herod the Great; Philip, first husband of Herodias (chapter 20); Philip the apostle, of Bethsaida (chapter 21)	xanthopoulos-ecclesiastical-history-book-01-chapter-15-sentence-001
 Ἰτουραία	Ituraea		region given by Herod to Philip	xanthopoulos-ecclesiastical-history-book-01-chapter-15-sentence-001
 Τραχωνίτις	Trachonitis		region given by Herod to Philip with Ituraea	xanthopoulos-ecclesiastical-history-book-01-chapter-15-sentence-001
 Ἀβιληνή	Abilene		region given by Herod to Lysanias; the tetrarchy	xanthopoulos-ecclesiastical-history-book-01-chapter-15-sentence-001
@@ -359,3 +359,9 @@ greek	english	exception	identification	first_occurrence
 Βαρθολομαῖος	Bartholomew	biblical	the apostle	xanthopoulos-ecclesiastical-history-book-01-chapter-21-sentence-020
 Κανανίτης	Canaanite	biblical	surname of Simon the apostle (Matthew 10:4)	xanthopoulos-ecclesiastical-history-book-01-chapter-21-sentence-022
 Ἀλφαῖος	Alphaeus	biblical	the father of James the apostle	xanthopoulos-ecclesiastical-history-book-01-chapter-21-sentence-022
+Ἡρωδιάς	Herodias	biblical	the wife of Philip, taken by Herod Antipas	xanthopoulos-ecclesiastical-history-book-01-chapter-20-sentence-000
+Ἄραψ	Arab		the people; entered at chapter 6 under Ἄραβ	xanthopoulos-ecclesiastical-history-book-01-chapter-20-sentence-010
+Πετραῖος	man of Petra		the Arabs whose king was Aretas	xanthopoulos-ecclesiastical-history-book-01-chapter-20-sentence-018
+Βιέννα	Vienne	english-usage	Vienne on the Rhône, in Gaul	xanthopoulos-ecclesiastical-history-book-01-chapter-20-sentence-024
+Γαλλίαι	Gauls	english-usage	the provinces of Gaul	xanthopoulos-ecclesiastical-history-book-01-chapter-20-sentence-025
+Μαχαιροῦς	Machaerus	english-usage	the fortress east of the Dead Sea where John the Baptist was killed	xanthopoulos-ecclesiastical-history-book-01-chapter-20-sentence-031

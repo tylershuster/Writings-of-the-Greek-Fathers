@@ -4,7 +4,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-123 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+121 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -18,7 +18,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ζωτικός | 001 |
 | ζωγρέω | 001 |
 | ἐχθρός | 001 |
-| οἰκειόω | 001 |
 | χορός | 001 |
 | διαζεύγνυμι | 001 |
 | συμφωνία | 001 |
@@ -62,7 +61,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | περικυκλόω | 017 |
 | πραΰτης | 018 |
 | ἐπιστομίζω | 018 |
-| πικρός | 019 |
 | ἀπάνθρωπος | 019 |
 | ὑλακή | 019 |
 | ἀπόκρισις | 020 |
@@ -134,7 +132,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 
 ## New forms
 
-148 forms of lemmas met in an earlier chapter are met here for the first time.
+149 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -149,6 +147,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | νιπτῆρα | νιπτήρ | 001 |
 | ἄρτον | ἄρτος | 001 |
 | προαιρέσει | προαίρεσις | 001 |
+| ᾠκείωτο | οἰκειόω | 001 |
 | Φαρισαίων | Φαρισαῖος | 001 |
 | ἐπλήρου | πληρόω | 001 |
 | χαῖρον | χαίρω | 002 |
@@ -187,6 +186,7 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | ὕβρεσιν | ὕβρις | 017 |
 | σιωπῇ | σιωπή | 018 |
 | κατηγορίαν | κατηγορία | 018 |
+| πικρὰν | πικρός | 019 |
 | ὁρῶν | ὁράω | 019 |
 | ἠξίου | ἀξιόω | 020 |
 | Κραυγὴ | κραυγή | 021 |
@@ -275,7 +275,6 @@ Covers sentences 000-051, 799 Greek words. This part is written by `tools/update
 | φιλούμανος | φιλέω | 049 |
 | νεκρώσεως | νέκρωσις | 049 |
 | θεωροῦντες | θεωρέω | 049 |
-| ζῶντος | ζάω | 050 |
 | καινῶς | καινός | 050 |
 | ἀποῤῥέοντα | ἀπορρέω | 050 |
 | φιλοτίμως | φιλότιμος | 050 |

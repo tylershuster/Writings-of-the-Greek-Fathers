@@ -4,7 +4,7 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-123 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+122 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -74,7 +74,6 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | ἀκαθαρσία | 024 |
 | μαραίνω | 024 |
 | ἐξαφανίζω | 024 |
-| ἁγνεία | 025 |
 | ἀπάθεια | 025 |
 | μολυσμός | 025 |
 | καθαρότης | 025 |
@@ -182,7 +181,6 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | σκοπῷ | σκοπός | 009 |
 | ἀναγκαῖόν | ἀναγκαῖος | 010 |
 | ἑκάστου | ἕκαστος | 011 |
-| πράγματος | πρᾶγμα | 011 |
 | ἐπιστήμης | ἐπιστήμη | 011 |
 | εἰδέναι | οἶδα | 011 |
 | τῳ | τις | 012 |
@@ -214,6 +212,7 @@ Covers sentences 000-046, 881 Greek words. This part is written by `tools/update
 | Ἄλλαι | ἄλλος | 024 |
 | καθιστῶσι | καθίστημι | 024 |
 | εἰπεῖν | εἶπον | 024 |
+| ἁγνείαν | ἁγνεία | 025 |
 | σωφροσύνην | σωφροσύνη | 025 |
 | σεμνότητα | σεμνότης | 025 |
 | γλῶσσαν | γλῶσσα | 026 |

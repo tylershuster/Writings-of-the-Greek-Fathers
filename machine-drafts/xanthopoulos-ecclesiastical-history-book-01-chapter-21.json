@@ -276,8 +276,8 @@
    "status": "checked",
    "confidence": "secure",
    "greek": "Ἀρχὴν{ἀρχή|noun-accusative-feminine-singular|beginning} δ᾽ ἐντεῦθεν{ἐντεῦθεν|adverb|from this} τοῦ Εὐαγγελίου ὑποβαλόμενος{ὑποβάλλω|participle-aorist-middle-nominative-masculine-singular|having laid down} ὁ θεαρχικὸς{θεαρχικός|adjective-nominative-masculine-singular|most divine} Λόγος,{Λόγος|noun-nominative-masculine-singular|Word} οἷόν{οἷος|adverb|as [οἷόν τινα: as it were]} τινα τῆς κοινῆς{κοινός|adjective-genitive-feminine-singular|common} φύσεως{φύσις|noun-genitive-feminine-singular|nature} ἀκροθίνια{ἀκροθίνιον|noun-accusative-neuter-plural|choice offerings} καὶ ἱερὰς{ἱερός|adjective-accusative-feminine-plural|sacred} ἀπαρχὰς,{ἀπαρχή|noun-accusative-feminine-plural|firstfruits} οὐ μετὰ πλεῖστον{πολύς|adjective-accusative-masculine-singular|very long [superlative]} τοῦ κηρύγματος{κήρυγμα|noun-genitive-neuter-singular|preaching} χρόνον τὴν δωδεκάδα{δωδεκάς|noun-accusative-feminine-singular|company of twelve} τῶν θείων{θεῖος|adjective-genitive-masculine-plural|divine} ἐπιλέγεται{ἐπιλέγω|verb-present-middle-indicative-third-person-singular|chooses for himself} μαθητῶν, οὓς καὶ ἀποστόλους{ἀπόστολος|noun-accusative-masculine-plural|apostles} κατά τι γέρας{γέρας|noun-accusative-neuter-singular|privilege of honour} ἐξαίρετον{ἐξαίρετος|adjective-accusative-neuter-singular|choice, special} κατωνόμασε.{κατονομάζω|verb-aorist-active-indicative-third-person-singular|named}",
-   "english": "And having from this laid down the beginning of the Gospel, the most divine Word, not a very long time after the preaching, chooses for himself, as it were certain choice offerings and sacred firstfruits of our common nature, the twelve of the divine disciples, whom he also named apostles, by way of a certain special privilege of honour.",
-   "reasoning": "ἀκροθίνια and ἀπαρχὰς are in apposition to δωδεκάδα: the twelve are the first and best offered from the whole of mankind.",
+   "english": "And having from this laid down the beginning of the Gospel, the most divine Word, after no very long time of the preaching, chooses for himself, as it were certain choice offerings and sacred firstfruits of our common nature, the twelve of the divine disciples, whom he also named apostles, by way of a certain special privilege of honour.",
+   "reasoning": "ἀκροθίνια and ἀπαρχὰς are in apposition to δωδεκάδα: the twelve are the first and best offered from the whole of mankind. τοῦ κηρύγματος depends on χρόνον.",
    "notes": [
     [
      "latin",
@@ -286,6 +286,10 @@
     [
      "scripture",
      "He chose twelve, whom also he named apostles: Luke 6:13. Firstfruits: James 1:18."
+    ],
+    [
+     "source",
+     "The end follows Eusebios, Ecclesiastical History 1.10.7: οὐ μετὰ πλεῖστον τῆς καταρχῆς τοῦ κηρύγματος, not very long after the beginning of the preaching, and κατά τι γέρας ἐξαίρετον."
     ]
    ]
   },
@@ -522,6 +526,10 @@
     [
      "scripture",
      "Luke 10:1, close to the words of the Gospel, which has τόπον, place, for χώραν, and ἔρχεσθαι for ἀπέρχεσθαι."
+    ],
+    [
+     "source",
+     "026-027 follow Eusebios, Ecclesiastical History 1.10.7."
     ]
    ]
   },

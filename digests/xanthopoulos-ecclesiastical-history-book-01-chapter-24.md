@@ -94,7 +94,7 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 
 ## New forms
 
-72 forms of lemmas met in an earlier chapter are met here for the first time.
+71 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -153,7 +153,6 @@ Covers sentences 000-030, 366 Greek words. This part is written by `tools/update
 | προσδοκωμένου | προσδοκάω | 021 |
 | κινδύνου | κίνδυνος | 021 |
 | ῥυόμενος | ῥύομαι | 021 |
-| θανάτου | θάνατος | 022 |
 | ποικίλων | ποικίλος | 023 |
 | πονηρῶν | πονηρός | 023 |
 | πνευμάτων | πνεῦμα | 023 |

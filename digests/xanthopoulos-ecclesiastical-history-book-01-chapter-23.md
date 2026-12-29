@@ -4,7 +4,7 @@ Covers sentences 000-012, 319 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-43 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+42 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -40,7 +40,6 @@ Covers sentences 000-012, 319 Greek words. This part is written by `tools/update
 | αἰσχύνη | 007 |
 | πρῶτον | 008 |
 | δοξολογία | 008 |
-| καταρρήγνυμι | 008 |
 | ἐφίπταμαι | 008 |
 | βροντάω | 009 |
 | ἐντελῶς | 011 |
@@ -54,11 +53,10 @@ Covers sentences 000-012, 319 Greek words. This part is written by `tools/update
 
 ## New forms
 
-57 forms of lemmas met in an earlier chapter are met here for the first time.
+56 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
-| Εὐαγγελίῳ | εὐαγγέλιον | 000 |
 | ἄνθρωποι | ἄνθρωπος | 000 |
 | ἐμφαίνουσι | ἐμφαίνω | 000 |
 | τέλειος | τέλειος | 001 |
@@ -74,7 +72,6 @@ Covers sentences 000-012, 319 Greek words. This part is written by `tools/update
 | μάστιγες | μάστιξ | 002 |
 | λοιπά | λοιπός | 002 |
 | τελευταῖον | τελευταῖος | 003 |
-| θάνατος | θάνατος | 003 |
 | ταφή | ταφή | 003 |
 | μαθηταῖς | μαθητής | 004 |
 | ἑωρᾶτο | ὁράω | 004 |
@@ -95,6 +92,7 @@ Covers sentences 000-012, 319 Greek words. This part is written by `tools/update
 | δώρων | δῶρον | 008 |
 | μαρτυρία | μαρτυρία | 008 |
 | μείζων | μέγας | 008 |
+| καταῤῥαγεῖσα | καταρρήγνυμι | 008 |
 | φωνὴ | φωνή | 008 |
 | Πατρικὴ | πατρικός | 008 |
 | περιστερᾶς | περιστερά | 008 |

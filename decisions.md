@@ -1396,3 +1396,15 @@ Dated log of rule changes, contested readings, and corrected errors. Newest last
 - νοητῶς is rendered 'noetically', θεαρχικός 'most divine', τελεταί 'mystic rites' and θεουργός 'working the things of God'. Κανανίτης is 'Canaanite', as in the King James Version, with a note on the meaning.
 - No scripture is quoted word for word; the places meant are in scripture notes.
 - Names: added Ἀνδρέας, Βηθσαϊδά, Βαρθολομαῖος, Κανανίτης, Ἀλφαῖος. First occurrences moved to this chapter: Ματθαῖος, Θωμᾶς, Δίδυμος, Ζεβεδαῖος, Ἰάκωβος, Ἰσκαριώτης, Σατανᾶς. Identifications extended: Ἰωάννης, Πέτρος, Ἰούδας, Σίμων, Φίλιππος, Ἰάκωβος.
+
+## 2026-12-29 — n350–n352 (chapter 20, sentences 000–032)
+
+- Chapter 20 opens at 692C in the right column of n350, below the end of chapter 19, fills column 693, the left column of n351, and ends at 696A in the right column of n352, above the heading of chapter 21. The contents list gave 691–696, and the row is corrected. Margin letters, from the gutter fragments of the column crops: on n350, C beside the heading, D between «δεῆσαν ὥρᾳ» and «βαίνειν, ἐπείπερ»; on n351, A at the first line, B beside «ἔκρινεν εἶναι τὴν ὕβριν», C between «τρός· ἐν ᾧ πολέμῳ» and «στρατὸν ἱστορεῖ», D beside «δαίοις κελεύοντα»; on n352, A at the first line.
+- Kept as the plate clearly prints them, each with a textual note: διηνηκυῖα for διηνυκυῖα (001), μὲτ for μὲν and εὐθὸς for εὐθὺς (004), λιγυζομένη for λυγιζομένη (005), κρύτι for κρύει (006), ἀλωλέναι for ὀλωλέναι (027), πλεῖστων for πλεῖστον (030).
+- The attested form is given where a letter or mark is lost, broken or wrongly set, with a note: δι᾽, περὶ and Ἡρώδου (000), δὲ (001), ταύτῃ (003), ὑγρῶς (005), ὠρχεῖτο (006), κραταιῶς (015), Ἱστορεῖ and ἀποπεπτωκέναι (022). A closing parenthesis is given at 002, where a second opening one is set, and a comma after χρωμένοις (028), where a period is set and a small letter follows.
+- Corrected from the plate: Ἰώσηπος (000), οὔπω (001), Ἐπί τινα and διῄει (003), ἀθεεὶ and δήπου (004), κρυστάλλῳ (006), ἔκειτο and μιαρὰ (007), τἄλλα (011), γυναικὶ (012), ἐργασάμενος (015), φιλαλήθης (016), τἀδελφοῦ (017), ἐδόκει (027), δικαιοσύνῃ (028, 029), κρεῖττον (030).
+- 016–026 follow Eusebios, Ecclesiastical History 1.11.1–4, and 027–031 quote Josephus, Jewish Antiquities 18.116–119, through Eusebios 1.11.4–6. Both were compared in the texts of the Greek Wikisource. The plate goes with Eusebios against Josephus in four places at 030, with Josephus in χρωμένοις (028), and alone in αὐτῶν (029).
+- δικαιοσύνη is 'righteousness' in the words of Josephus, as elsewhere; ἁγνεία τοῦ σώματος is 'purity of the body', where chapter 22 has 'chastity'.
+- No scripture is quoted; the places meant are in scripture notes.
+- Names: added Ἡρωδιάς, Ἄραψ, Πετραῖος, Βιέννα, Γαλλίαι, Μαχαιροῦς. Identifications extended: Ἡρώδης, Ἰωάννης, Φίλιππος, Ἀρέτας. First occurrence of Ἰώσηπος, the historian, corrected to chapter 10.
+- Chapter 21 is corrected from Eusebios 1.10.7, its source at 015 and 026–027: source notes are added, and οὐ μετὰ πλεῖστον τοῦ κηρύγματος χρόνον (015) is now 'after no very long time of the preaching'.

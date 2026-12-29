@@ -4,11 +4,10 @@ Covers sentences 000-010, 190 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-8 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+7 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
-| μιμνῄσκω | 000 |
 | ιηʹ | 000 |
 | ἀρχαιολογία | 002 |
 | κορωνίς | 002 |

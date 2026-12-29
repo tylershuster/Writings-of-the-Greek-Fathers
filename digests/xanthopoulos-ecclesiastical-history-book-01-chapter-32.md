@@ -4,7 +4,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-97 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+95 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -66,7 +66,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | περιδέω | 022 |
 | ὁπωσοῦν | 022 |
 | ἕδρα | 022 |
-| διαθραύω | 022 |
 | ἐπισφραγίζω | 023 |
 | οἴχομαι | 023 |
 | ἀνήκω | 023 |
@@ -103,12 +102,11 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | ἀπογεύομαι | 030 |
 | πεινάω | 030 |
 | φαντασία | 030 |
-| ἀναίρεσις | 030 |
 | ἀναλίσκω | 030 |
 
 ## New forms
 
-112 forms of lemmas met in an earlier chapter are met here for the first time.
+111 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -137,7 +135,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | σωτήρια | σωτήριος | 009 |
 | οὐσίαν | οὐσία | 009 |
 | ἁμαρτίας | ἁμαρτία | 009 |
-| διελάβομεν | διαλαμβάνω | 009 |
 | ζωοποιὸν | ζωοποιός | 010 |
 | κατιδεῖν | καθοράω | 010 |
 | ὑψηλῆς | ὑψηλός | 012 |
@@ -183,6 +180,7 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | κινηθῆναι | κινέω | 022 |
 | τέχνης | τέχνη | 022 |
 | ἀνάγκῃ | ἀνάγκη | 022 |
+| διαθραυσθείη | διαθραύω | 022 |
 | διαῤῥαγείη | διαρρήγνυμι | 022 |
 | ἀκριβῶς | ἀκριβής | 023 |
 | λίθου | λίθος | 024 |
@@ -190,7 +188,6 @@ Covers sentences 000-030, 754 Greek words. This part is written by `tools/update
 | μαρτυρουμένου | μαρτυρέω | 024 |
 | μύρα | μύρον | 024 |
 | κομιζούσαις | κομίζω | 024 |
-| ἔκειτο | κεῖμαι | 024 |
 | προϊοῦσι | πρόειμι | 024 |
 | τεκμήρια | τεκμήριον | 025 |
 | βούλει | βούλομαι | 026 |

@@ -4,7 +4,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-86 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+83 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -38,7 +38,6 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | καταδιαίνω | 010 |
 | συζάω | 011 |
 | ὁλκή | 011 |
-| καταρρέω | 011 |
 | ἐνταφιασμός | 011 |
 | προτυπόω | 011 |
 | ἀπώλεια | 012 |
@@ -70,10 +69,8 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | νικητής | 020 |
 | ὡσαννά | 020 |
 | ἐπιβοάω | 022 |
-| μακρός | 022 |
 | προπομπή | 022 |
 | θεοκάπηλος | 023 |
-| ἐξελαύνω | 023 |
 | φραγγέλλιον | 023 |
 | λυσσώδης | 023 |
 | ἐναγής | 023 |
@@ -97,7 +94,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 
 ## New forms
 
-117 forms of lemmas met in an earlier chapter are met here for the first time.
+119 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -141,6 +138,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | μέσα | μέσος | 011 |
 | πορνείᾳ | πορνεία | 011 |
 | ποδῶν | πούς | 011 |
+| κατέῤῥει | καταρρέω | 011 |
 | καθείλκυσεν | καθέλκω | 012 |
 | χρωμένη | χράομαι | 012 |
 | δάκρυσι | δάκρυον | 013 |
@@ -166,6 +164,7 @@ Covers sentences 000-035, 689 Greek words. This part is written by `tools/update
 | ἐπέφανεν | ἐπιφαίνω | 021 |
 | ποιούμενοι | ποιέω | 022 |
 | εἰσῄει | εἴσειμι | 022 |
+| ἐξελάσας | ἐξελαύνω | 023 |
 | παῤῥησίας | παρρησία | 023 |
 | πολλῆς | πολύς | 023 |
 | φθόνον | φθόνος | 023 |

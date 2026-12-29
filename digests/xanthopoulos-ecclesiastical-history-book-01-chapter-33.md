@@ -4,7 +4,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-83 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+82 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
@@ -84,7 +84,6 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | διαμαρτύρομαι | 048 |
 | διαμηνύω | 049 |
 | ἕνδεκα | 050 |
-| ἀναγγέλλω | 050 |
 | λῆρος | 051 |
 | φήμη | 052 |
 | πτερόν | 052 |
@@ -94,7 +93,7 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 
 ## New forms
 
-162 forms of lemmas met in an earlier chapter are met here for the first time.
+164 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
@@ -244,10 +243,12 @@ Covers sentences 000-053, 933 Greek words. This part is written by `tools/update
 | ἐγηγέρθαι | ἐγείρω | 048 |
 | μνείᾳ | μνεία | 049 |
 | παρηγγύων | παρεγγυάω | 049 |
+| πορευθείσας | πορεύομαι | 049 |
 | δῆθ᾽ | δῆτα | 050 |
 | ὑποστρέψασαι | ὑποστρέφω | 050 |
 | θερμοτάτῃ | θερμός | 050 |
 | ὁραθέντα | ὁράω | 050 |
+| ἀνήγγελλον | ἀναγγέλλω | 050 |
 | ἡγούμενοι | ἡγέομαι | 051 |
 | πιστεύειν | πιστεύω | 051 |
 | διατρεχούσης | διατρέχω | 052 |

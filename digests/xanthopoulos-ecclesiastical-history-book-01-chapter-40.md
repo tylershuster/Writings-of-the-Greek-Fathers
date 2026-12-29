@@ -4,13 +4,12 @@ Covers sentences 000-014, 261 Greek words. This part is written by `tools/update
 
 ## New lemmas
 
-38 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
+37 lemmas not in `known-lemmas.tsv` are met here for the first time in the work.
 
 | Lemma | First at |
 |---|---|
 | θεανδρικός | 000 |
 | διάπλασις | 000 |
-| τοιόσδε | 001 |
 | περιλαμβάνω | 001 |
 | ἀναδρομή | 002 |
 | σπιθαμή | 002 |
@@ -49,11 +48,12 @@ Covers sentences 000-014, 261 Greek words. This part is written by `tools/update
 
 ## New forms
 
-21 forms of lemmas met in an earlier chapter are met here for the first time.
+22 forms of lemmas met in an earlier chapter are met here for the first time.
 
 | Form | Lemma | First at |
 |---|---|---|
 | παρειλήφαμεν | παραλαμβάνω | 001 |
+| τοιάδε | τοιόσδε | 001 |
 | τύπῳ | τύπος | 001 |
 | Ὡραῖος | ὡραῖος | 002 |
 | τελείων | τέλειος | 002 |
