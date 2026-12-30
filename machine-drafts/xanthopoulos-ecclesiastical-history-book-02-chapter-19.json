@@ -1,0 +1,769 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 2,
+ "chapter": 19,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 2.19",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 2, Chapter 19",
+ "description": "Patrologia Graeca 145, columns 804A-805B. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n406-n407). This chapter is complete: it holds the chapter heading and all forty-five sentences, 000-044. The chapter runs to roughly 594 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:804A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὅπως ὁ Παῦλος{Παῦλος|noun-nominative-masculine-singular|Paul} τὰ ἔθνη τῇ κατὰ Χριστὸν προσηγάγετο{προσάγω|verb-aorist-middle-indicative-third-person-singular|brought} πίστει·{πίστις|noun-dative-feminine-singular|faith} καὶ περὶ τῆς γενομένης{γίνομαι|participle-aorist-middle-genitive-feminine-singular|having arisen} ζητήσεως{ζήτησις|noun-genitive-feminine-singular|question} περὶ τοῦ τηρεῖν{τηρέω|infinitive-present-active|to keep} τοὺς ἐξ ἐθνῶν καὶ τὸν νόμον Μωσέως·{Μωσῆς|noun-genitive-masculine-singular|Moses} καὶ οἷα οἱ ἐν Ἱεροσολύμοις{Ἱεροσόλυμα|noun-dative-neuter-plural|Jerusalem} ἀπόστολοι{ἀπόστολος|noun-nominative-masculine-plural|apostles} περὶ τούτου ἐπέστειλαν.{ἐπιστέλλω|verb-aorist-active-indicative-third-person-plural|wrote}",
+   "english": "How Paul brought the nations to the faith in Christ; and on the question that arose about those from the nations also keeping the law of Moses; and what things the apostles in Jerusalem wrote about this.",
+   "reasoning": "The chapter heading. The infinitive with the article after περί has τοὺς ἐξ ἐθνῶν as its subject.",
+   "notes": [
+    [
+     "source",
+     "The chapter goes through Acts 12:25-17:15 in brief; no other source was found."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:804A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Μετὰ τὸ πληρῶσαι{πληρόω|infinitive-aorist-active|to fulfil} Παῦλον{Παῦλος|noun-accusative-masculine-singular|Paul} καὶ Βαρνάβαν{Βαρνάβας|noun-accusative-masculine-singular|Barnabas} τὴν διακονίαν{διακονία|noun-accusative-feminine-singular|ministry} τῶν ἀδελφῶν,{ἀδελφός|noun-genitive-masculine-plural|brothers} ὑποστρέψαι{ὑποστρέφω|infinitive-aorist-active|to return} τε εἰς Ἱεροσόλυμα, ἄμφω{ἄμφω|pronoun-nominative-masculine-dual|both} ὑπὸ τοῦ ἁγίου Πνεύματος ἀφορίξονται{ἀφορίζω|verb-present-middle-passive-indicative-third-person-plural|are set apart [for ἀφορίζονται]} εἰς τὸ ἔργον ὃ προεκλήθησαν·{προκαλέω|verb-aorist-passive-indicative-third-person-plural|were called before}",
+   "english": "After Paul and Barnabas had fulfilled the ministry of the brothers, and returned to Jerusalem, both are set apart by the Holy Spirit for the work to which they had been called before;",
+   "reasoning": "Two infinitives with the article after μετά, with an accusative subject.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 12:25 and 13:2. In Acts 12:25 the received text has them return from Jerusalem, and they are set apart at Antioch; to Jerusalem is the reading of other copies of Acts."
+    ],
+    [
+     "textual",
+     "The plate has a small β in Βαρνάβαν, and a space for the lost ρ in Ἱεροσόλυμα; the attested forms are given."
+    ],
+    [
+     "textual",
+     "The plate prints ἀφορίξονται, a misprint for ἀφορίζονται, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:804A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ διὰ Σελευκείας{Σελεύκεια|noun-genitive-feminine-singular|Seleucia} τῇ νήσῳ{νῆσος|noun-dative-feminine-singular|island} Κύπρῳ{Κύπρος|noun-dative-feminine-singular|Cyprus} προσβάλλουσι,{προσβάλλω|verb-present-active-indicative-third-person-plural|arrive at [with the dative]} καὶ αὐτῇ Σαλαμῖνι,{Σαλαμίς|noun-dative-feminine-singular|Salamis} Ἰουδαίοις τὸν θεῖον{θεῖος|adjective-accusative-masculine-singular|divine} λόγον εὐαγγελιζόμενοι,{εὐαγγελίζω|participle-present-middle-passive-nominative-masculine-plural|bringing good tidings of} Ἰωάννου τοῦ καὶ Μάρκου{Μᾶρκος|noun-genitive-masculine-singular|Mark} ὑπηρετοῦντος{ὑπηρετέω|participle-present-active-genitive-masculine-singular|serving} αὐτοῖς·",
+   "english": "and by way of Seleucia they arrive at the island of Cyprus, and at Salamis itself, bringing to Jews the good tidings of the divine word, while John, who is also Mark, was serving them;",
+   "reasoning": "A genitive absolute.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 13:4-5."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:804A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "κἂν{κἄν|conjunction|even if [καί with ἄν, by crasis]} ἐς ὕστερσν{ὕστερος|adjective-accusative-neuter-singular|later [ἐς ὕστερον: afterwards; for ὕστερον]} ἀπὸ Πέργης{Πέργη|noun-genitive-feminine-singular|Perga} ἀνέστρεψεν{ἀναστρέφω|verb-aorist-active-indicative-third-person-singular|turned back} εἰς Ἱεροσόλυμα.",
+   "english": "even if afterwards he turned back from Perga to Jerusalem.",
+   "reasoning": "κἄν with an indicative grants a fact. The subject is Mark.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 13:13."
+    ],
+    [
+     "textual",
+     "The plate prints ὕστερσν, a misprint for ὕστερον, the form of the other printing."
+    ],
+    [
+     "textual",
+     "The plate has an iota under the last α of Ἱεροσόλυμα; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:804A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐν δὲ τῇ Πάφῳ{Πάφος|noun-dative-feminine-singular|Paphos} Ἐλύμας{Ἐλύμας|noun-nominative-masculine-singular|Elymas} ὁ μάγος·{μάγος|noun-nominative-masculine-singular|magus} οὗτος γὰρ ὁ Βαριησοῦς,{Βαριησοῦς|noun-nominative-masculine-singular|Bar-jesus} ἐπιτιμήσει{ἐπιτίμησις|noun-dative-feminine-singular|rebuke} Παύλου, τὰς κόρας{κόρη|noun-accusative-feminine-plural|pupils} τῶν ὀφθαλμῶν{ὀφθαλμός|noun-genitive-masculine-plural|eyes} σβέννυται·{σβέννυμι|verb-present-middle-passive-indicative-third-person-singular|is quenched}",
+   "english": "And in Paphos Elymas the magus (for this man is Bar-jesus) is quenched, by the rebuke of Paul, in the pupils of his eyes;",
+   "reasoning": "τὰς κόρας is an accusative of respect with the passive. The raised point before οὗτος γάρ opens a parenthesis and does not divide the sentence.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 13:6-11."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:804B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ δὲ ἀνθύπατος{ἀνθύπατος|noun-nominative-masculine-singular|proconsul} Σέργος{Σέργιος|noun-nominative-masculine-singular|Sergius [for Σέργιος]} τοῖς ὑπὸ τοῦ Παύλου κηρυττομένοις{κηρύσσω|participle-present-middle-passive-dative-neuter-plural|preached} πιστεύει.{πιστεύω|verb-present-active-indicative-third-person-singular|believes [with the dative]}",
+   "english": "and the proconsul Sergius believes the things preached by Paul.",
+   "reasoning": "ὑπό with the agent after a passive participle.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 13:7 and 12."
+    ],
+    [
+     "textual",
+     "The plate prints Σέργος, a misprint for Σέργιος, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:804B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐντεῦθεν{ἐντεῦθεν|adverb|from there} εἰς τὴν τῆς Πισιδίας{Πισιδία|noun-genitive-feminine-singular|Pisidia} παραγίνεται{παραγίνομαι|verb-present-middle-passive-indicative-third-person-singular|comes} Ἀντιόχειαν,{Ἀντιόχεια|noun-accusative-feminine-singular|Antioch} καὶ ἐν τῇ συναγωγῇ{συναγωγή|noun-dative-feminine-singular|synagogue} τὸν σωτήριον{σωτήριος|adjective-accusative-masculine-singular|saving} λόγον δημηγορεῖ.{δημηγορέω|verb-present-active-indicative-third-person-singular|speaks to the assembly}",
+   "english": "From there he comes to Antioch of Pisidia, and in the synagogue speaks the saving word to the assembly.",
+   "reasoning": "The subject is Paul.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 13:14-41."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:804B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ τῶν ἐθνῶν προσίασιν{πρόσειμι|verb-present-active-indicative-third-person-plural|come [to it]} οὐκ ἀλίγοι·{ὀλίγος|adjective-nominative-masculine-plural|few [for ὀλίγοι]}",
+   "english": "And of the nations not a few come to it;",
+   "reasoning": "A partitive genitive with οὐκ ὀλίγοι.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 13:42-43."
+    ],
+    [
+     "textual",
+     "The plate prints ἀλίγοι, a misprint for ὀλίγοι, and a low point after it before a small letter; the raised point of the other printing is given."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:804B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ καιροῦ γενομένου,{γίνομαι|participle-aorist-middle-genitive-masculine-singular|having come} Παῦλος{Παῦλος|noun-nominative-masculine-singular|Paul} αὖθις{αὖθις|adverb|again} ἐδημηγόρει.{δημηγορέω|verb-imperfect-active-indicative-third-person-singular|was speaking to the assembly}",
+   "english": "and when an occasion had come, Paul was again speaking to the assembly.",
+   "reasoning": "A genitive absolute.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 13:44; the occasion is the next sabbath."
+    ],
+    [
+     "textual",
+     "The plate has a comma after ἐδημηγόρει, before a capital letter; the period of the other printing is given."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:804B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀπείρου{ἄπειρος|adjective-genitive-neuter-singular|boundless} δὲ στίφους{στῖφος|noun-genitive-neuter-singular|host} συῤῥέοντος,{συρρέω|participle-present-active-genitive-neuter-singular|flowing together} ζήλῳ{ζῆλος|noun-dative-masculine-singular|zeal} Ἰουδαῖοι ἐκκαίονται,{ἐκκαίω|verb-present-middle-passive-indicative-third-person-plural|are set on fire} καὶ ἀντικαθίσταντο{ἀντικαθίστημι|verb-imperfect-middle-passive-indicative-third-person-plural|were setting themselves against [with the dative]} Παύλῳ.{Παῦλος|noun-dative-masculine-singular|Paul}",
+   "english": "And as a boundless host was flowing together, the Jews are set on fire with zeal, and were setting themselves against Paul.",
+   "reasoning": "A genitive absolute.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 13:44-45."
+    ],
+    [
+     "lexical",
+     "ζῆλος is here envy, and in 010 zeal in a good sense; the author plays on the word, and it is translated in the same way in both."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:804B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ δὲ ζήλου{ζῆλος|noun-genitive-masculine-singular|zeal} πλησθεὶς,{πίμπλημι|participle-aorist-passive-nominative-masculine-singular|having been filled} ἀπεστράφθαι{ἀποστρέφω|infinitive-perfect-middle-passive|to have turned away from} μὲν αὐτοὺς, πρὸς δὲ τὰ ἔθνη ἐπιστρέφειν{ἐπιστρέφω|infinitive-present-active|to turn} ἔλεγε.{λέγω|verb-imperfect-active-indicative-third-person-singular|was saying}",
+   "english": "But he, filled with zeal, was saying that he had turned away from them, and was turning to the nations.",
+   "reasoning": "Infinitives after ἔλεγε, with the same subject.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 13:46: lo, we turn to the Gentiles."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:804B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Καὶ χαρὰ{χαρά|noun-nominative-feminine-singular|joy} μὲν ἦν τῶν ἐθνῶν οὕτω προσιεμένων.{προσίημι|participle-present-middle-passive-genitive-neuter-plural|accepting [it]}",
+   "english": "And there was joy, as the nations were so accepting <span class=\"supplied\">it</span>.",
+   "reasoning": "The participle is taken as a middle, accepting the word, in a genitive absolute. The alternative is the passive, as in Lang: the joy of the nations, being so received.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 13:48."
+    ],
+    [
+     "latin",
+     "Lang: 'quæ ita recipiebantur, gentium'."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:804B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐκεῖνοι δὲ τεχνηέντως{τεχνηέντως|adverb|craftily} τὰ πλήφη{πλῆθος|noun-accusative-neuter-plural|multitudes [for πλήθη]} τῶν ἐν ὑπεροχαῖς{ὑπεροχή|noun-dative-feminine-plural|pre-eminence} ἀνασοβήσαντες,{ἀνασοβέω|participle-aorist-active-nominative-masculine-plural|having stirred up} διώκειν{διώκω|infinitive-present-active|to pursue} λίθοις{λίθος|noun-dative-masculine-plural|stones} τοὺς ἀποστόλους{ἀπόστολος|noun-accusative-masculine-plural|apostles} ἔπεισαν.{πείθω|verb-aorist-active-indicative-third-person-plural|persuaded}",
+   "english": "But they, having craftily stirred up the multitudes of those in pre-eminence, persuaded <span class=\"supplied\">them</span> to pursue the apostles with stones.",
+   "reasoning": "The subject is the Jews of 009.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 13:50. The stones are from Acts 14:5 and 19, at Iconium and Lystra."
+    ],
+    [
+     "textual",
+     "The plate prints πλήφη, a misprint for πλήθη, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:804B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ οἱ μὲν ἐκεῖθεν{ἐκεῖθεν|adverb|from there} εἰς Ἰκόνιον{Ἰκόνιον|noun-accusative-neuter-singular|Iconium} ἧκον,{ἥκω|verb-imperfect-active-indicative-third-person-plural|came} καὶ Λύστραν,{Λύστρα|noun-accusative-feminine-singular|Lystra} καὶ Ἀντιόχειαν,{Ἀντιόχεια|noun-accusative-feminine-singular|Antioch} Πισιδίαν{Πισιδία|noun-accusative-feminine-singular|Pisidia} καὶ Παμφυλίαν·{Παμφυλία|noun-accusative-feminine-singular|Pamphylia}",
+   "english": "And they came from there to Iconium, and Lystra, and Antioch, Pisidia and Pamphylia;",
+   "reasoning": "The article with μέν stands for the apostles.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 13:51-14:24."
+    ],
+    [
+     "textual",
+     "The plate has no accent on Πισιδίαν; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:804B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ἐκ Πέργης{Πέργη|noun-genitive-feminine-singular|Perga} εἰς Ἀντιόχειαν{Ἀντιόχεια|noun-accusative-feminine-singular|Antioch} τὴν μεγίστην{μέγας|adjective-accusative-feminine-singular|greatest} ἧκον,{ἥκω|verb-imperfect-active-indicative-third-person-plural|came} καὶ τοῖς ἐκεῖσε{ἐκεῖσε|adverb|there} τὴν τῶν ἐθνῶν πίστιν ἀνήγγειλαν.{ἀναγγέλλω|verb-aorist-active-indicative-third-person-plural|reported}",
+   "english": "and from Perga they came to Antioch the greatest, and reported to those there the faith of the nations.",
+   "reasoning": "The article with an adverb: those there.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 14:25-27."
+    ],
+    [
+     "historical",
+     "Antioch in Syria, apart from Antioch of Pisidia."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:804C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Μετέπειτα{μετέπειτα|adverb|afterwards} δὲ τινῶν ἐξ Ἰουδαίας{Ἰουδαία|noun-genitive-feminine-singular|Judaea} ἡκόντων,{ἥκω|participle-present-active-genitive-masculine-plural|having come} καὶ κατὰ τὸν νόμον Μωσέως{Μωσῆς|noun-genitive-masculine-singular|Moses} περιτέμνεσθαι{περιτέμνω|infinitive-present-middle-passive|to be circumcised} πρῶτον διατεινομένων{διατείνω|participle-present-middle-passive-genitive-masculine-plural|insisting} τοὺς ἐξ ἐθνῶν προσιόντας,{πρόσειμι|participle-present-active-accusative-masculine-plural|coming [to the faith]} καὶ οὕτω πιστεύειν εἰς Χριστὸν, τηρεῖν{τηρέω|infinitive-present-active|to keep} τε καὶ ὅλον τὸν νόμον Μωσέως·{Μωσῆς|noun-genitive-masculine-singular|Moses}",
+   "english": "And afterwards, when some had come from Judaea, and were insisting that those who came <span class=\"supplied\">to the faith</span> from the nations be first circumcised according to the law of Moses, and in this way believe in Christ, and also keep the whole law of Moses;",
+   "reasoning": "A genitive absolute; the main clause is 016.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 15:1 and 5."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:804C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Βαρνάβας{Βαρνάβας|noun-nominative-masculine-singular|Barnabas} καὶ Παῦλος{Παῦλος|noun-nominative-masculine-singular|Paul} περὶ τῆς τοιαύτης{τοιοῦτος|adjective-genitive-feminine-singular|such} ξητήσεως{ζήτησις|noun-genitive-feminine-singular|question [for ζητήσεως]} ἀνέβησαν{ἀναβαίνω|verb-aorist-active-indicative-third-person-plural|went up} εἰς Ἱεροσόλυμα.",
+   "english": "Barnabas and Paul went up to Jerusalem about this question.",
+   "reasoning": "The main clause to 015.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 15:2."
+    ],
+    [
+     "textual",
+     "The plate prints ξητήσεως, a misprint for ζητήσεως, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:804C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ Πέτρος{Πέτρος|noun-nominative-masculine-singular|Peter} μὲν, συνελεύσεως{συνέλευσις|noun-genitive-feminine-singular|gathering} πολλῶν γενομένης,{γίνομαι|participle-aorist-middle-genitive-feminine-singular|having taken place} παρῃτεῖτο{παραιτέομαι|verb-imperfect-middle-passive-indicative-third-person-singular|was begging off} τὸν τοῦ νόμου ζυγόν·{ζυγός|noun-accusative-masculine-singular|yoke}",
+   "english": "And Peter, a gathering of many having taken place, was begging off the yoke of the law;",
+   "reasoning": "A genitive absolute.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 15:7-10."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:804C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἰάκωβος{Ἰάκωβος|noun-nominative-masculine-singular|James} δὲ δημηγορῶν,{δημηγορέω|participle-present-active-nominative-masculine-singular|speaking to the assembly} μὴ παρενοχλεῖν{παρενοχλέω|infinitive-present-active|to trouble [with the dative]} τοῖς ἀπὸ τῶν ἐθνῶν πιστεύουσι{πιστεύω|participle-present-active-dative-masculine-plural|believing} παρηγγύα·{παρεγγυάω|verb-imperfect-active-indicative-third-person-singular|was charging}",
+   "english": "and James, speaking to the assembly, was charging <span class=\"supplied\">them</span> not to trouble those from the nations who believed;",
+   "reasoning": "An infinitive with μή after a verb of charging.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 15:13-19."
+    ]
+   ]
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:804C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐπιστεῖλαί{ἐπιστέλλω|infinitive-aorist-active|to write} γε μὴν αὐτοῖς ἀπέχεσθαι{ἀπέχω|infinitive-present-middle-passive|to abstain from [with the genitive]} τῶν ἀλισγημάτων{ἀλίσγημα|noun-genitive-neuter-plural|pollutions} τῶν εἰδώλων,{εἴδωλον|noun-genitive-neuter-plural|idols} τῆς πορνείας,{πορνεία|noun-genitive-feminine-singular|fornication} καὶ τοῦ πνικτοῦ.{πνικτός|adjective-genitive-neuter-singular|strangled}",
+   "english": "but to write to them to abstain from the pollutions of idols, from fornication, and from what is strangled.",
+   "reasoning": "The infinitive still depends on παρηγγύα in 018.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 15:20, which adds blood; it is in the letter at 041."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:804C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Σύναμά{σύναμα|adverb|together with [with the dative]} τε Παύλῳ{Παῦλος|noun-dative-masculine-singular|Paul} καὶ Βαρνάβᾳ{Βαρνάβας|noun-dative-masculine-singular|Barnabas} Ἰούδας,{Ἰούδας|noun-nominative-masculine-singular|Judas} ὁ καὶ Βαρσαβᾶς{Βαρσαβᾶς|noun-nominative-masculine-singular|Barsabas} καὶ Σίλας,{Σίλας|noun-nominative-masculine-singular|Silas} τοῖς εἰς Ἀντιόχειαν{Ἀντιόχεια|noun-accusative-feminine-singular|Antioch} ἀδελφοῖς ἀνεπέμποντο·{ἀναπέμπω|verb-imperfect-middle-passive-indicative-third-person-plural|were being sent up}",
+   "english": "And together with Paul and Barnabas, Judas, who is also Barsabas, and Silas were being sent up to the brothers in Antioch;",
+   "reasoning": "εἰς with the accusative for ἐν.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 15:22."
+    ]
+   ]
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:804C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τὰ δεδογμένα{δοκέω|participle-perfect-middle-passive-accusative-neuter-plural|decreed} τοῖς ἐν Ἱερουσαλὴμ{Ἱερουσαλήμ|noun-dative-feminine-singular|Jerusalem} ἀποστόλοις δι᾽ ἐπιστολῆς{ἐπιστολή|noun-genitive-feminine-singular|letter} ἔλεγον.{λέγω|verb-imperfect-active-indicative-third-person-plural|were telling}",
+   "english": "and they were telling by a letter the things decreed by the apostles in Jerusalem.",
+   "reasoning": "A dative of agent with the perfect passive.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 15:23, 27 and 30."
+    ]
+   ]
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:804C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ μετ᾽ ὀλίγον{ὀλίγος|adjective-accusative-neuter-singular|a little} αὖθις{αὖθις|adverb|again} ἀπέστρεφον.{ἀποστρέφω|verb-imperfect-active-indicative-third-person-plural|were turning back}",
+   "english": "And after a little they were turning back again.",
+   "reasoning": "μετ᾽ ὀλίγον: after a little.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 15:33. In the next verse Silas stays at Antioch."
+    ]
+   ]
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:804D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Διΐσταται{διίστημι|verb-present-middle-passive-indicative-third-person-singular|parts from [with the dative]} δὲ παροξυσμοῦ{παροξυσμός|noun-genitive-masculine-singular|sharp contention} γενομένου{γίνομαι|participle-aorist-middle-genitive-masculine-singular|having arisen} Παῦλος{Παῦλος|noun-nominative-masculine-singular|Paul} Βαρνάβᾳ.{Βαρνάβας|noun-dative-masculine-singular|Barnabas}",
+   "english": "And Paul, a sharp contention having arisen, parts from Barnabas.",
+   "reasoning": "A genitive absolute.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 15:39."
+    ]
+   ]
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:804D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ ὁ μὲν τὸν Μάρκον{Μᾶρκος|noun-accusative-masculine-singular|Mark} παραλαβὼν,{παραλαμβάνω|participle-aorist-active-nominative-masculine-singular|having taken with him} εἰς Κύπρον{Κύπρος|noun-accusative-feminine-singular|Cyprus} ἀπέπλεε·{ἀποπλέω|verb-imperfect-active-indicative-third-person-singular|was sailing away}",
+   "english": "And the one, having taken Mark with him, was sailing away to Cyprus;",
+   "reasoning": "The article with μέν stands for Barnabas.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 15:39."
+    ]
+   ]
+  },
+  {
+   "number": "025",
+   "patrologia_graeca": "145:804D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Παύλῳ{Παῦλος|noun-dative-masculine-singular|Paul} δὲ Σίλας{Σίλας|noun-nominative-masculine-singular|Silas} ἐπιλεγεὶς,{ἐπιλέγω|participle-aorist-passive-nominative-masculine-singular|having been chosen} εἵπετο{ἕπομαι|verb-imperfect-middle-passive-indicative-third-person-singular|was following [with the dative]} εἰς Χυρίαν·{Συρία|noun-accusative-feminine-singular|Syria [for Συρίαν]}",
+   "english": "and Silas, having been chosen, was following Paul to Syria;",
+   "reasoning": "Παύλῳ goes with εἵπετο.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 15:40-41."
+    ],
+    [
+     "textual",
+     "The plate prints Χυρίαν, a misprint for Συρίαν, the form of the other printing."
+    ],
+    [
+     "textual",
+     "The plate has a smooth breathing on εἵπετο; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "026",
+   "patrologia_graeca": "145:804D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Λύστραν{Λύστρα|noun-accusative-feminine-singular|Lystra} δὲ καὶ Λέρβην{Δέρβη|noun-accusative-feminine-singular|Derbe [for Δέρβην]} διιὼν,{δίειμι|participle-present-active-nominative-masculine-singular|going through} καὶ τὸν Τιμόθεον{Τιμόθεος|noun-accusative-masculine-singular|Timothy} προσλαμβάνεται,{προσλαμβάνω|verb-present-middle-passive-indicative-third-person-singular|takes to himself} υἱὸν Ἕλληνος{Ἕλλην|noun-genitive-masculine-singular|Greek} μὲν, Ἰουδαίας{Ἰουδαῖος|adjective-genitive-feminine-singular|Jewish} δὲ πιστῆς{πιστός|adjective-genitive-feminine-singular|faithful} ὄντα{εἰμί|participle-present-active-accusative-masculine-singular|being} παῖδα·{παῖς|noun-accusative-masculine-singular|child}",
+   "english": "and going through Lystra and Derbe, he takes to himself Timothy also, who was the son of a Greek, but the child of a faithful Jewish woman;",
+   "reasoning": "The subject is Paul.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:1."
+    ],
+    [
+     "textual",
+     "The plate prints Λέρβην, a misprint for Δέρβην, the form of the other printing."
+    ],
+    [
+     "textual",
+     "The plate has no accent on τὸν before Τιμόθεον; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "027",
+   "patrologia_graeca": "145:804D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὃν καὶ διὰ τοὺς Ἰουδαίους{Ἰουδαῖος|noun-accusative-masculine-plural|Jews} οἰκονομίᾳ{οἰκονομία|noun-dative-feminine-singular|dispensation} χρώμενος{χράομαι|participle-present-middle-passive-nominative-masculine-singular|using} περιέτεμεν{περιτέμνω|verb-aorist-active-indicative-third-person-singular|circumcised} ὁ τῆς περιτομῆς{περιτομή|noun-genitive-feminine-singular|circumcision} ἀναιρέτης.{ἀναιρέτης|noun-nominative-masculine-singular|abolisher}",
+   "english": "whom also, because of the Jews, the abolisher of circumcision, using a dispensation, circumcised.",
+   "reasoning": "χράομαι with the dative.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:3."
+    ],
+    [
+     "lexical",
+     "οἰκονομία is here a yielding to the need of the time, apart from the strict rule."
+    ]
+   ]
+  },
+  {
+   "number": "028",
+   "patrologia_graeca": "145:804D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Πάντες γὰρ οἱ ἐξ Ἰουδαίων πιστοὶ{πιστός|adjective-nominative-masculine-plural|faithful} ᾔδεισαν{οἶδα|verb-pluperfect-active-indicative-third-person-plural|knew} πατρὸς ὄντα{εἰμί|participle-present-active-accusative-masculine-singular|being} Ἕλληνος.{Ἕλλην|noun-genitive-masculine-singular|Greek}",
+   "english": "For all the faithful from the Jews knew that he was of a Greek father.",
+   "reasoning": "A participle in indirect speech after a verb of knowing.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:3."
+    ]
+   ]
+  },
+  {
+   "number": "029",
+   "patrologia_graeca": "145:804D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Διερχόμενοι{διέρχομαι|participle-present-middle-passive-nominative-masculine-plural|going through} δὲ τὰς ρόλεις,{πόλις|noun-accusative-feminine-plural|cities [for πόλεις]} τὰ ἀποστολικὰ{ἀποστολικός|adjective-accusative-neuter-plural|apostolic} ὑπέσπειρον{ὑποσπείρω|verb-imperfect-active-indicative-third-person-plural|were sowing} δόγματα.{δόγμα|noun-accusative-neuter-plural|decrees}",
+   "english": "And going through the cities, they were sowing the apostolic decrees.",
+   "reasoning": "The subject is Paul and his companions.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:4."
+    ],
+    [
+     "lexical",
+     "δόγμα is both doctrine and decree; here, as in Acts 16:4, the decrees of the apostles in Jerusalem."
+    ],
+    [
+     "textual",
+     "The plate prints ρόλεις, a misprint for πόλεις, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "030",
+   "patrologia_graeca": "145:805A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Φρυγίᾳ{Φρυγία|noun-dative-feminine-singular|Phrygia} γοῦν{γοῦν|particle|then} καὶ Γαλατίᾳ{Γαλατία|noun-dative-feminine-singular|Galatia} κηρύξαντες,{κηρύσσω|participle-aorist-active-nominative-masculine-plural|having preached} καὶ τὴν Μυσίαν{Μυσία|noun-accusative-feminine-singular|Mysia} δὲ εἴσω{εἴσω|preposition|within [with the genitive]} τῶν λόγων{λόγος|noun-genitive-masculine-plural|words} θέμενοι,{τίθημι|participle-aorist-middle-nominative-masculine-plural|having set} κατὰ τὴν τῶν Βιθυνῶν{Βιθυνός|noun-genitive-masculine-plural|Bithynians} ἐπαρχίαν{ἐπαρχία|noun-accusative-feminine-singular|province} πρὸς βουλῆς{βουλή|noun-genitive-feminine-singular|purpose} ἦν ἐκείνοις πορεύεσθαι·{πορεύομαι|infinitive-present-middle-passive|to go}",
+   "english": "Having preached, then, to Phrygia and Galatia, and having set Mysia also within the words, it was their purpose to go to the province of the Bithynians;",
+   "reasoning": "The nominative participles have no verb of their own; the sentence goes on with ἦν ἐκείνοις.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:6-7."
+    ]
+   ]
+  },
+  {
+   "number": "031",
+   "patrologia_graeca": "145:805A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οὐκ εἴκασε{ἐάω|verb-aorist-active-indicative-third-person-singular|let [for εἴασε]} μὴν αὐτοὺς τὸ Πνεῦμα τὴν ἐκεῖσε{ἐκεῖσε|adverb|thither} δὴ στέλλεσθαι.{στέλλω|infinitive-present-middle-passive|to set out on}",
+   "english": "yet the Spirit did not let them set out on the way there.",
+   "reasoning": "With τὴν ἐκεῖσε the word way is understood.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:7: «οὐκ εἴασεν αὐτοὺς τὸ Πνεῦμα», but the Spirit suffered them not."
+    ],
+    [
+     "textual",
+     "Both printings have εἴκασε, conjectured, which gives no sense; it is translated as εἴασε, the word of Acts."
+    ]
+   ]
+  },
+  {
+   "number": "032",
+   "patrologia_graeca": "145:805A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εἰς Τρωάδα{Τρωάς|noun-accusative-feminine-singular|Troas} οὖν γενομένοις,{γίνομαι|participle-aorist-middle-dative-masculine-plural|having come} ὀνείρῳ{ὄνειρος|noun-dative-masculine-singular|dream} Παύλου πεισθέντες,{πείθω|participle-aorist-passive-nominative-masculine-plural|having been persuaded} εἰς Μακεδονίαν{Μακεδονία|noun-accusative-feminine-singular|Macedonia} διέβαινον.{διαβαίνω|verb-imperfect-active-indicative-third-person-plural|were crossing over}",
+   "english": "Having come, then, to Troas, and persuaded by a dream of Paul, they were crossing over to Macedonia.",
+   "reasoning": "The dative γενομένοις follows ἐκείνοις of 030; the sentence goes on in the nominative.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:8-10."
+    ]
+   ]
+  },
+  {
+   "number": "033",
+   "patrologia_graeca": "145:805A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ δὴ ἀποβάντες{ἀποβαίνω|participle-aorist-active-nominative-masculine-plural|having disembarked} τῆς νεὼς,{ναῦς|noun-genitive-feminine-singular|ship} διὰ Σαμοθρᾴκης{Σαμοθρᾴκη|noun-genitive-feminine-singular|Samothracia} καὶ τῆς Νεαπόλεως{Νεάπολις|noun-genitive-feminine-singular|Neapolis} εἰς τὴν πρώτην τῶν Μακεδόνων{Μακεδών|noun-genitive-masculine-plural|Macedonians} ἥκουσι{ἥκω|verb-present-active-indicative-third-person-plural|come} πόλιν·",
+   "english": "And having disembarked from the ship, by way of Samothracia and Neapolis they come to the first city of the Macedonians;",
+   "reasoning": "A genitive of separation with ἀποβάντες.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:11-12."
+    ]
+   ]
+  },
+  {
+   "number": "034",
+   "patrologia_graeca": "145:805A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἡ τῶν Φιλίππων{Φίλιπποι|noun-genitive-masculine-plural|Philippi} αὕτη κολώνεια.{κολωνία|noun-nominative-feminine-singular|colony}",
+   "english": "this is the colony of Philippi.",
+   "reasoning": "The verb to be is left out.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:12."
+    ]
+   ]
+  },
+  {
+   "number": "035",
+   "patrologia_graeca": "145:805A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐκεῖθεν{ἐκεῖθεν|adverb|from there} δὲ εἰς Θεσσαλονίκην{Θεσσαλονίκη|noun-accusative-feminine-singular|Thessalonica} καὶ τὴν ὅμορον{ὅμορος|adjective-accusative-feminine-singular|bordering on [with the dative]} ταύτῃ Βέῤῥοιαν{Βέροια|noun-accusative-feminine-singular|Berea} ἐχώρουν·{χωρέω|verb-imperfect-active-indicative-third-person-plural|were going}",
+   "english": "And from there they were going to Thessalonica, and to Berea that borders on it;",
+   "reasoning": "ὅμορος with the dative.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:1 and 10."
+    ]
+   ]
+  },
+  {
+   "number": "036",
+   "patrologia_graeca": "145:805A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἔπειτα{ἔπειτα|adverb|then} εἰς Ἀθήνας·{Ἀθῆναι|noun-accusative-feminine-plural|Athens}",
+   "english": "then to Athens;",
+   "reasoning": "The verb is understood from 035.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:15."
+    ]
+   ]
+  },
+  {
+   "number": "037",
+   "patrologia_graeca": "145:805A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ καθεξῆς{καθεξῆς|adverb|in order} τὴν ἑσπέραν{ἑσπέρα|noun-accusative-feminine-singular|west} τῷ Εὐαγγελίῳ{εὐαγγέλιον|noun-dative-neuter-singular|Gospel} διῄεσαν.{δίειμι|verb-imperfect-active-indicative-third-person-plural|were going through}",
+   "english": "and in order they were going through the west with the Gospel.",
+   "reasoning": "A dative of the means.",
+   "notes": []
+  },
+  {
+   "number": "038",
+   "patrologia_graeca": "145:805A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἡ μέντοι{μέντοι|particle|now, however} ἐξ Ἱεροσολύμων{Ἱεροσόλυμα|noun-genitive-neuter-plural|Jerusalem} ἐπιστολὴ,{ἐπιστολή|noun-nominative-feminine-singular|letter} ἣν τοῖς ἐν Ἀντιοχείᾳ,{Ἀντιόχεια|noun-dative-feminine-singular|Antioch} Συρίᾳ{Συρία|noun-dative-feminine-singular|Syria} τε καὶ Κιλικίᾳ,{Κιλικία|noun-dative-feminine-singular|Cilicia} καὶ πᾶσι τοῖς ἐξ ἐθνῶν πιστεύσασιν{πιστεύω|participle-aorist-active-dative-masculine-plural|having believed} ἔστελλον{στέλλω|verb-imperfect-active-indicative-third-person-plural|were sending} διὰ Σίλα,{Σίλας|noun-genitive-masculine-singular|Silas} οὕτως ἐπὶ λέξεως{λέξις|noun-genitive-feminine-singular|word} εἶχεν·{ἔχω|verb-imperfect-active-indicative-third-person-singular|was}",
+   "english": "Now the letter from Jerusalem, which they were sending through Silas to those in Antioch, and in Syria and Cilicia, and to all who had believed from the nations, was word for word in this way;",
+   "reasoning": "ἔχω with an adverb: to be in such a way.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 15:23."
+    ]
+   ]
+  },
+  {
+   "number": "039",
+   "patrologia_graeca": "145:805A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπειδὴ{ἐπειδή|conjunction|since} ἠκούσαμεν{ἀκούω|verb-aorist-active-indicative-first-person-plural|we have heard} ὅτι τινὲς ἐλθόντες{ἔρχομαι|participle-aorist-active-nominative-masculine-plural|having come} ἐτάραξαν{ταράσσω|verb-aorist-active-indicative-third-person-plural|troubled} ὑμᾶς,{σύ|pronoun-accusative-masculine-plural|you} λέγοντες,{λέγω|participle-present-active-nominative-masculine-plural|saying} ὅτι δεῖ{δεῖ|verb-present-active-indicative-third-person-singular|it is necessary} περιτέμνεσθαι{περιτέμνω|infinitive-present-middle-passive|to be circumcised} καὶ τηρεῖν{τηρέω|infinitive-present-active|to keep} τὸν νόμον, οἷς οὐ διεστειλάμεθα·{διαστέλλω|verb-aorist-middle-indicative-first-person-plural|gave charge}",
+   "english": "Since we have heard that some have come and troubled you, saying that it is necessary to be circumcised and to keep the law, to whom we gave no charge;",
+   "reasoning": "ὅτι after a verb of hearing and a verb of saying.",
+   "notes": [
+    [
+     "scripture",
+     "039-044 are the letter of Acts 15:24-29, shortened and with its parts in another order. 039 is Acts 15:24, not word for word."
+    ]
+   ]
+  },
+  {
+   "number": "040",
+   "patrologia_graeca": "145:805B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἔδοξε{δοκέω|verb-aorist-active-indicative-third-person-singular|it seemed good} τῷ ἁγίῳ{ἅγιος|adjective-dative-neuter-singular|holy} Πνεύματι καὶ ἡμῖν ὁμοθυμαδὸν{ὁμοθυμαδόν|adverb|with one accord} γενομένοις{γίνομαι|participle-aorist-middle-dative-masculine-plural|having come together} μηδὲν πλέον{πολύς|adjective-accusative-neuter-singular|greater [comparative]} ἐπιτίθεσθαι{ἐπιτίθημι|infinitive-present-middle-passive|to lay upon} ὑμῖν βάρος{βάρος|noun-accusative-neuter-singular|burden} πλὴν{πλήν|preposition|except [with the genitive]} τῶν ἐπάναγκες{ἐπάναγκες|adverb|of necessity} τούτων·",
+   "english": "it seemed good to the Holy Spirit, and to us who have come together with one accord, to lay upon you no greater burden than these necessary things;",
+   "reasoning": "The article with an adverb: the necessary things.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 15:28, with words of 15:25, not word for word."
+    ],
+    [
+     "textual",
+     "The plate has the Π of Πνεύματι set before ἔδοξε, in the same line; it is given in its place, as in the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "041",
+   "patrologia_graeca": "145:805B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἀπέχεσθαι{ἀπέχω|infinitive-present-middle-passive|to abstain from [with the genitive]} εἰδωλοθύτων,{εἰδωλόθυτον|noun-genitive-neuter-plural|things sacrificed to idols} καὶ αἵματος,{αἷμα|noun-genitive-neuter-singular|blood} καὶ τῆς πορνείας,{πορνεία|noun-genitive-feminine-singular|fornication} καὶ τοῦ πνικτοῦ.{πνικτός|adjective-genitive-neuter-singular|strangled}",
+   "english": "to abstain from things sacrificed to idols, and from blood, and from fornication, and from what is strangled.",
+   "reasoning": "An infinitive in apposition to these necessary things.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 15:29, in another order."
+    ]
+   ]
+  },
+  {
+   "number": "042",
+   "patrologia_graeca": "145:805B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐξ ὧν διατηροῦντες{διατηρέω|participle-present-active-nominative-masculine-plural|keeping} ἑαυτοὺς, εὖ{εὖ|adverb|well} πράξετε.{πράσσω|verb-future-active-indicative-second-person-plural|you will do}",
+   "english": "<q class=\"scripture\" data-reference=\"Acts 15:29\">From which if ye keep yourselves, ye shall do well.</q>",
+   "reasoning": "The participle gives the condition.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 15:29, word for word."
+    ]
+   ]
+  },
+  {
+   "number": "043",
+   "patrologia_graeca": "145:805B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἔῤῥωσθε.{ῥώννυμι|verb-perfect-middle-passive-imperative-second-person-plural|farewell}",
+   "english": "<q class=\"scripture\" data-reference=\"Acts 15:29\">Fare ye well.</q>",
+   "reasoning": "A perfect imperative, the usual close of a letter: be strong.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 15:29, word for word. In Acts the letter ends here; the author sets the sending of Judas and Silas after it."
+    ]
+   ]
+  },
+  {
+   "number": "044",
+   "patrologia_graeca": "145:805B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀπεστάλκαμεν{ἀποστέλλω|verb-perfect-active-indicative-first-person-plural|we have sent} δὲ Ἰούδαν{Ἰούδας|noun-accusative-masculine-singular|Judas} καὶ Σίλαν{Σίλας|noun-accusative-masculine-singular|Silas} ἡγουμένους{ἡγέομαι|participle-present-middle-passive-accusative-masculine-plural|leading} ἐν τοῖς ἀδελφοῖς σὺν Βαρνάβᾳ{Βαρνάβας|noun-dative-masculine-singular|Barnabas} καὶ Παύλῳ,{Παῦλος|noun-dative-masculine-singular|Paul} ὡς ἀγαπητοῖς{ἀγαπητός|adjective-dative-masculine-plural|beloved} ἡμῶν ἀδελφοῖς, ἀνθρώποις παραδεδωκόσι{παραδίδωμι|participle-perfect-active-dative-masculine-plural|having given over} τὰς ψυχὰς αὐτῶν ὑπὲρ τοῦ ὀνόματος τοῦ Κυρίου ἡμῶν Ἰησοῦ Χριστοῦ, ὥστε παρακαλέσαι{παρακαλέω|infinitive-aorist-active|to encourage} ὑμᾶς{σύ|pronoun-accusative-masculine-plural|you} ἐν τοῖς λόγοις τούτοις.",
+   "english": "And we have sent Judas and Silas, leading men among the brothers, with Barnabas and Paul, as with our beloved brothers, <q class=\"scripture\" data-reference=\"Acts 15:26\">men that have hazarded their lives for the name of our Lord Jesus Christ</q>, so as to encourage you in these words.",
+   "reasoning": "ὥστε with the infinitive gives the purpose.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 15:27, with words of 15:22 and 25; the words on Barnabas and Paul are Acts 15:26, word for word."
+    ]
+   ]
+  }
+ ]
+}
