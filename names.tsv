@@ -71,7 +71,7 @@ greek	english	exception	identification	first_occurrence
 Σύρος	Syrian	english-usage	a Syrian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Ζώσιμος	Zosimos		Zosimos, historian; printed Ζωσιμου	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Πρίσκος	Priskos		Priskos of Panion, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
-Ἰωάννης	John	english-usage	John of Epiphaneia here; John of Damascus at sentence 079; John the apostle and evangelist (chapters 21, 33, 34, 35 and 39, and book 2 chapters 1, 3 and 12); John the Baptist (chapters 8, 14, 18, 19, 20, 21 and 23, and book 2 chapter 3); John Mark (book 2 chapters 15 and 19)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
+Ἰωάννης	John	english-usage	John of Epiphaneia here; John of Damascus at sentence 079; John the apostle and evangelist (chapters 21, 33, 34, 35 and 39, and book 2 chapters 1, 3, 12 and 20); John the Baptist (chapters 8, 14, 18, 19, 20, 21 and 23, and book 2 chapter 3); John Mark (book 2 chapters 15 and 19)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Προκόπιος	Prokopios		Prokopios of Caesarea, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Καισάρεια	Caesarea	english-usage	Caesarea in Palestine; Caesarea in Cappadocia, formerly Mazaca (chapter 17)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
 Ἀγαθίας	Agathias		Agathias, historian	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-031
@@ -86,7 +86,7 @@ greek	english	exception	identification	first_occurrence
 Ναυᾶτος	Novatian	english-usage	Novatian of Rome	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
 Ἀπολλινάριος	Apollinaris	english-usage	Apollinaris of Laodikeia	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
 Σαμοσατεύς	Samosatean	english-usage	of Samosata, said of Paul of Samosata	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
-Παῦλος	Paul	biblical	Paul of Samosata at sentence 057; another Paul at 077; Paul the apostle (book 2 chapters 3, 5, 6, 11, 16 and 19)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
+Παῦλος	Paul	biblical	Paul of Samosata at sentence 057; another Paul at 077; Paul the apostle (book 2 chapters 3, 5, 6, 11, 16, 19 and 20)	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
 Ἀλεξάνδρεια	Alexandria	english-usage	Alexandria in Egypt	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-057
 Διοκλητιανός	Diocletian	english-usage	Diocletian, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-058
 Μαξιμιανός	Maximian	english-usage	Maximian, emperor	xanthopoulos-ecclesiastical-history-book-01-chapter-01-sentence-058
@@ -380,7 +380,7 @@ greek	english	exception	identification	first_occurrence
 Τίμος	Timos		a city of Asia Minor, for Temnus	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-018
 Μυρίνα	Myrina		a city of Aeolis	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-018
 Κύμη	Cyme	english-usage	a city of Aeolis	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-018
-Ἀπολλωνία	Apollonia		a city of Asia Minor	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-018
+Ἀπολλωνία	Apollonia		a city of Asia Minor; the city of Macedonia (book 2 chapter 20)	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-018
 Ὑρκανία	Hyrcania	english-usage	a city of Lydia	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-018
 Δία	Dia		a city of Asia Minor, not identified	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-018
 Ζεύς	Zeus		the god	xanthopoulos-ecclesiastical-history-book-01-chapter-17-sentence-025
@@ -538,3 +538,13 @@ greek	english	exception	identification	first_occurrence
 Βέροια	Berea	biblical	the city of Macedonia	xanthopoulos-ecclesiastical-history-book-02-chapter-19-sentence-035
 Ἀθῆναι	Athens	biblical	the city	xanthopoulos-ecclesiastical-history-book-02-chapter-19-sentence-036
 Κιλικία	Cilicia	biblical	the country of Asia Minor	xanthopoulos-ecclesiastical-history-book-02-chapter-19-sentence-038
+Διονύσιος	Dionysius	biblical	Dionysius the Areopagite; Acts 17:34; the Greek form is shared with Dionysios of Alexandria (chapter 1)	xanthopoulos-ecclesiastical-history-book-02-chapter-20-sentence-000
+Ἀρεοπαγίτης	Areopagite	biblical	of Dionysius, a member of the council of the Areopagus	xanthopoulos-ecclesiastical-history-book-02-chapter-20-sentence-000
+Θυάτειρα	Thyatira	biblical	the city of Lydia in Asia Minor	xanthopoulos-ecclesiastical-history-book-02-chapter-20-sentence-001
+Πύθων	Python	english-usage	the spirit of divination of Acts 16:16	xanthopoulos-ecclesiastical-history-book-02-chapter-20-sentence-002
+Ἀμφίπολις	Amphipolis	biblical	the city of Macedonia	xanthopoulos-ecclesiastical-history-book-02-chapter-20-sentence-015
+Ἰάσων	Jason	biblical	the host of Paul at Thessalonica; Acts 17:5	xanthopoulos-ecclesiastical-history-book-02-chapter-20-sentence-017
+Ἐπίκουρος	Epicurus	english-usage	the philosopher	xanthopoulos-ecclesiastical-history-book-02-chapter-20-sentence-020
+Στοά	Stoa	english-usage	the school of the Stoics	xanthopoulos-ecclesiastical-history-book-02-chapter-20-sentence-020
+Ἄρειος	Areopagus	biblical	in Ἄρειος πάγος, the hill of Ares at Athens, and its court; Acts 17:19; the Greek form is shared with Arius (chapter 1)	xanthopoulos-ecclesiastical-history-book-02-chapter-20-sentence-022
+Ἱερόθεος	Hierotheos		the companion of Dionysius the Areopagite	xanthopoulos-ecclesiastical-history-book-02-chapter-20-sentence-038

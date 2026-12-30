@@ -1,0 +1,902 @@
+{
+ "directory": "nikephoros-kallistos-xanthopoulos/ecclesiastical-history",
+ "identifier_prefix": "xanthopoulos-ecclesiastical-history",
+ "book": 2,
+ "chapter": 20,
+ "plain_title": "Nikephoros Kallistos Xanthopoulos, Ecclesiastical History 2.20",
+ "title": "Nikephoros Kallistos Xanthopoulos, <cite>Ecclesiastical History</cite>, Book 2, Chapter 20",
+ "description": "Patrologia Graeca 145, columns 805C-809A. Greek transcribed from the 1904 Garnier reprint as scanned at archive.org (patrologicursus11migngoog, pages n407-n409). This chapter is complete: it holds the chapter heading and all sixty-one sentences, 000-060. The chapter runs to roughly 707 Greek words. The translation is a machine draft, compared with the Latin of Johann Lang printed beside the Greek. No sentence has been revised by a person unless its status reads revised or final.",
+ "sentences": [
+  {
+   "number": "000",
+   "patrologia_graeca": "145:805C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Περὶ τῶν εἰς Μακεδονίαν{Μακεδονία|noun-accusative-feminine-singular|Macedonia} πραχθέντων{πράσσω|participle-aorist-passive-genitive-neuter-plural|done} τῷ ἱεροκήρυκι{ἱεροκῆρυξ|noun-dative-masculine-singular|sacred herald} Παύλῳ·{Παῦλος|noun-dative-masculine-singular|Paul} καὶ περὶ Διονυσίου{Διονύσιος|noun-genitive-masculine-singular|Dionysius} τοῦ Ἀρεοπαγίτου,{Ἀρεοπαγίτης|noun-genitive-masculine-singular|Areopagite} καὶ τῶν συγγραμμάτων{σύγγραμμα|noun-genitive-neuter-plural|writings} αὐτοῦ.",
+   "english": "On the things done in Macedonia by Paul the sacred herald; and on Dionysius the Areopagite, and his writings.",
+   "reasoning": "The chapter heading. A dative of agent with the passive participle; εἰς with the accusative for ἐν.",
+   "notes": [
+    [
+     "source",
+     "001-037 go through Acts 16:14-17:34 in brief. For Dionysius and his writings (038-060) no source was found."
+    ]
+   ]
+  },
+  {
+   "number": "001",
+   "patrologia_graeca": "145:805C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐν Φιλίπποις{Φίλιπποι|noun-dative-masculine-plural|Philippi} δ᾽ οὖσιν,{εἰμί|participle-present-active-dative-masculine-plural|being} ἡ ἐκ Θυατείρων{Θυάτειρα|noun-genitive-neuter-plural|Thyatira} πορφυρόπωλις{πορφυρόπωλις|noun-nominative-feminine-singular|seller of purple} τῷ θείῳ{θεῖος|adjective-dative-neuter-singular|divine} λουτρῷ{λουτρόν|noun-dative-neuter-singular|washing} πρόσεισι·{πρόσειμι|verb-present-active-indicative-third-person-singular|comes to [with the dative]}",
+   "english": "And when they are in Philippi, the seller of purple from Thyatira comes to the divine washing;",
+   "reasoning": "A dative participle of the persons concerned, the apostles.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:14-15; the woman is Lydia."
+    ]
+   ]
+  },
+  {
+   "number": "002",
+   "patrologia_graeca": "145:805C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τὸ ἐν παιδίσκῃ{παιδίσκη|noun-dative-feminine-singular|maidservant} πνεῦμα τοῦ Πύθωνος{Πύθων|noun-genitive-masculine-singular|Python} προσταγῇ{προσταγή|noun-dative-feminine-singular|command} Παύλου ἐλαύνεται.{ἐλαύνω|verb-present-middle-passive-indicative-third-person-singular|is driven out}",
+   "english": "and the spirit of Python in a maidservant is driven out by the command of Paul.",
+   "reasoning": "A dative of cause.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:16-18: «πνεῦμα Πύθωνος», in the King James Version a spirit of divination."
+    ]
+   ]
+  },
+  {
+   "number": "003",
+   "patrologia_graeca": "145:805C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Κἀντεῦθεν{ἐντεῦθεν|adverb|and from this [with καί, by crasis]} τοῖς κυρίοις{κύριος|noun-dative-masculine-plural|masters} ἐκείνης τῆς ἐλπίδος{ἐλπίς|noun-genitive-feminine-singular|hope} τῆς ἐκεῖθεν{ἐκεῖθεν|adverb|from there} προσόδου{πρόσοδος|noun-genitive-feminine-singular|income} περιαιρεθείσης,{περιαιρέω|participle-aorist-passive-genitive-feminine-singular|having been taken away} δεσμὰ{δεσμός|noun-nominative-neuter-plural|bonds} τοὺς ἀποστόλους{ἀπόστολος|noun-accusative-masculine-plural|apostles} εἶχε μετὰ πληγάς·{πληγή|noun-accusative-feminine-plural|stripes}",
+   "english": "And from this, since the hope of the income from there had been taken away from her masters, bonds held the apostles after stripes;",
+   "reasoning": "A genitive absolute; a neuter plural subject with a singular verb.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:19-23."
+    ],
+    [
+     "textual",
+     "The plate has an accent beside the breathing of Κἀντεῦθεν; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "004",
+   "patrologia_graeca": "145:805C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ποδοκάκαις{ποδοκάκη|noun-dative-feminine-plural|stocks} σφοδρῶς{σφοδρῶς|adverb|vehemently} ἐπιέζοντο.{πιέζω|verb-imperfect-middle-passive-indicative-third-person-plural|were being pressed}",
+   "english": "and they were being vehemently pressed in the stocks.",
+   "reasoning": "A dative of means.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:24."
+    ],
+    [
+     "textual",
+     "The plate has no stop after ἐπιέζοντο, before a capital letter; the period of the other printing is given."
+    ]
+   ]
+  },
+  {
+   "number": "005",
+   "patrologia_graeca": "145:805C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀλλ᾽ ἐν μέσαις{μέσος|adjective-dative-feminine-plural|middle} νυξὶν{νύξ|noun-dative-feminine-plural|nights} εὐχὴ{εὐχή|noun-nominative-feminine-singular|prayer} καὶ ἀκρόασις{ἀκρόασις|noun-nominative-feminine-singular|listening} τῶν συνδεσμωτῶν.{συνδεσμώτης|noun-genitive-masculine-plural|fellow prisoners}",
+   "english": "But in the middle of the night <span class=\"supplied\">there is</span> prayer, and the listening of the fellow prisoners.",
+   "reasoning": "The verb to be is left out. The genitive is subjective: the prisoners listen.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:25."
+    ]
+   ]
+  },
+  {
+   "number": "006",
+   "patrologia_graeca": "145:805C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ σείει{σείω|verb-present-active-indicative-third-person-singular|shakes} μὲν τὴν γῆν{γῆ|noun-accusative-feminine-singular|earth} ὁ Θυός·{θεός|noun-nominative-masculine-singular|God [for Θεός]}",
+   "english": "And God shakes the earth;",
+   "reasoning": "μέν answered by δέ in 007.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:26."
+    ],
+    [
+     "textual",
+     "The plate prints Θυός, a misprint for Θεός, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "007",
+   "patrologia_graeca": "145:805C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "αἱ δὲ θύραι{θύρα|noun-nominative-feminine-plural|doors} καὶ ὅσα κλεῖθρα{κλεῖθρον|noun-nominative-neuter-plural|bars} καὶ δεσμὰ{δεσμός|noun-nominative-neuter-plural|bonds} ἀνίεντο.{ἀνίημι|verb-imperfect-middle-passive-indicative-third-person-plural|were being loosed}",
+   "english": "and the doors, and all the bars and bonds, were being loosed.",
+   "reasoning": "ὅσα with the verb to be left out: as many as there were.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:26."
+    ]
+   ]
+  },
+  {
+   "number": "008",
+   "patrologia_graeca": "145:805C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὁ δὲ φύλαξ,{φύλαξ|noun-nominative-masculine-singular|guard} μικροῦ{μικρός|adjective-genitive-neuter-singular|almost [μικροῦ, as an adverb]} ἂν αὐτόχειρ{αὐτόχειρ|noun-nominative-masculine-singular|slayer with his own hand} ἐγένετο ὅλας{ὅλος|adjective-accusative-feminine-plural|all} τὰς θύρας{θύρα|noun-accusative-feminine-plural|doors} ἀνεῳγμένας{ἀνοίγω|participle-perfect-middle-passive-accusative-feminine-plural|opened} ἰδὼν,{ὁράω|participle-aorist-active-nominative-masculine-singular|having seen} εἰ μὴ Παῦλος{Παῦλος|noun-nominative-masculine-singular|Paul} φωνῇ τοῦτον ἀνέστελλεν,{ἀναστέλλω|verb-imperfect-active-indicative-third-person-singular|was checking} ἅπαντας{ἅπας|adjective-accusative-masculine-plural|all} ἔνδον{ἔνδον|adverb|within} εἶναι εἰπών.{λέγω|participle-aorist-active-nominative-masculine-singular|having said}",
+   "english": "And the guard, having seen all the doors opened, would almost have become his own slayer, if Paul had not been checking him with his voice, saying that all were within.",
+   "reasoning": "An unreal condition. ὅλος in the plural for all.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:27-28."
+    ]
+   ]
+  },
+  {
+   "number": "009",
+   "patrologia_graeca": "145:805D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ φωτὸς διαρπάσας{διαρπάζω|participle-aorist-active-nominative-masculine-singular|having snatched up} εἰσῄει,{εἴσειμι|verb-imperfect-active-indicative-third-person-singular|was going in} καὶ τί δέοι{δεῖ|verb-present-active-optative-third-person-singular|it was necessary} πράττειν{πράσσω|infinitive-present-active|to do} ἠρώτα.{ἐρωτάω|verb-imperfect-active-indicative-third-person-singular|was asking}",
+   "english": "And having snatched up a light, he was going in, and was asking what it was necessary to do.",
+   "reasoning": "A partitive genitive as the object of διαρπάσας. An optative in an indirect question.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:29-30."
+    ]
+   ]
+  },
+  {
+   "number": "010",
+   "patrologia_graeca": "145:805D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ οἱ μὲν τὸν λόγον κατήγγελλον·{καταγγέλλω|verb-imperfect-active-indicative-third-person-plural|were proclaiming}",
+   "english": "And they were proclaiming the word;",
+   "reasoning": "The article with μέν stands for the apostles.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:32."
+    ]
+   ]
+  },
+  {
+   "number": "011",
+   "patrologia_graeca": "145:805D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὁ δὲ τὰς πληγὰς{πληγή|noun-accusative-feminine-plural|stripes} ἐθεράπευε,{θεραπεύω|verb-imperfect-active-indicative-third-person-singular|was tending} καὶ χλιαρῷ{χλιαρός|adjective-dative-neuter-singular|warm} ἀπένιψεν{ἀπονίπτω|verb-aorist-active-indicative-third-person-singular|washed off} ὕδατι.{ὕδωρ|noun-dative-neuter-singular|water}",
+   "english": "and he was tending their stripes, and washed them off with warm water.",
+   "reasoning": "The article with δέ stands for the guard.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:33."
+    ]
+   ]
+  },
+  {
+   "number": "012",
+   "patrologia_graeca": "145:805D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οἱ δὲ τὸ θεῖον{θεῖος|adjective-accusative-neuter-singular|divine} ἐχορήγουν{χορηγέω|verb-imperfect-active-indicative-third-person-plural|were supplying} τούτῳ λουτρόν·{λουτρόν|noun-accusative-neuter-singular|washing}",
+   "english": "And they were supplying him with the divine washing;",
+   "reasoning": "The article with δέ stands for the apostles.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:33."
+    ]
+   ]
+  },
+  {
+   "number": "013",
+   "patrologia_graeca": "145:805D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ἔχαιρε{χαίρω|verb-imperfect-active-indicative-third-person-singular|was rejoicing} σὺν πᾶσι τοῖς ἑαυτοῦ Χριστῷ προσιών.{πρόσειμι|participle-present-active-nominative-masculine-singular|coming to [with the dative]}",
+   "english": "and he was rejoicing, coming to Christ with all his own.",
+   "reasoning": "The article with a genitive: his own people.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:33-34."
+    ]
+   ]
+  },
+  {
+   "number": "014",
+   "patrologia_graeca": "145:805D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἅμα{ἅμα|preposition|together with [with the dative]} δ᾽ ἕῳ{ἕως|noun-dative-feminine-singular|dawn} ὑπὸ τῶν στρατηγῶν{στρατηγός|noun-genitive-masculine-plural|magistrates} τῆς εἰρκτῆς{εἱρκτή|noun-genitive-feminine-singular|prison} ἀνίεντο·{ἀνίημι|verb-imperfect-middle-passive-indicative-third-person-plural|were being loosed}",
+   "english": "And at dawn they were being loosed from the prison by the magistrates;",
+   "reasoning": "A genitive of separation.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 16:35-39."
+    ],
+    [
+     "lexical",
+     "στρατηγός is general elsewhere; here, as in Acts 16, the magistrates of the colony."
+    ],
+    [
+     "textual",
+     "The plate has no accent on στρατηγῶν; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "015",
+   "patrologia_graeca": "145:805D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ δι᾽ Ἀμφιπόλεως{Ἀμφίπολις|noun-genitive-feminine-singular|Amphipolis} καὶ Ἀπολλωνίας{Ἀπολλωνία|noun-genitive-feminine-singular|Apollonia} τῇ Θεσσαλονίκῃ{Θεσσαλονίκη|noun-dative-feminine-singular|Thessalonica} προσέβαλον.{προσβάλλω|verb-aorist-active-indicative-third-person-plural|arrived at [with the dative]}",
+   "english": "and by way of Amphipolis and Apollonia they arrived at Thessalonica.",
+   "reasoning": "διά with the genitive for the way.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:1."
+    ]
+   ]
+  },
+  {
+   "number": "016",
+   "patrologia_graeca": "145:808A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οἱ δὲ τῶν Ἰουδαίων ἀπειθεῖς{ἀπειθής|adjective-nominative-masculine-plural|disobedient} τὴν πόλιν ἐτάραττον·{ταράσσω|verb-imperfect-active-indicative-third-person-plural|were troubling}",
+   "english": "And the disobedient among the Jews were troubling the city;",
+   "reasoning": "A partitive genitive.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:5: «οἱ ἀπειθοῦντες Ἰουδαῖοι», in the King James Version the Jews which believed not."
+    ]
+   ]
+  },
+  {
+   "number": "017",
+   "patrologia_graeca": "145:808A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ Ἰάσωνι,{Ἰάσων|noun-dative-masculine-singular|Jason} ὃς αὐτοὺς ὑποδέδεκτο,{ὑποδέχομαι|verb-pluperfect-middle-passive-indicative-third-person-singular|had received} πράγματα{πρᾶγμα|noun-accusative-neuter-plural|troubles} προσῆγον.{προσάγω|verb-imperfect-active-indicative-third-person-plural|were bringing to}",
+   "english": "and to Jason, who had received them, they were bringing troubles.",
+   "reasoning": "The relative clause has its verb in the pluperfect without augment.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:5-9."
+    ]
+   ]
+  },
+  {
+   "number": "018",
+   "patrologia_graeca": "145:808A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Τὰ ἴσα{ἴσος|adjective-nominative-neuter-plural|same} δὲ καὶ ἐν Βεῤῥοίᾳ{Βέροια|noun-dative-feminine-singular|Berea} τούτοις ὑπήντα.{ὑπαντάω|verb-imperfect-active-indicative-third-person-singular|was meeting [with the dative]}",
+   "english": "And the same things were meeting them in Berea also.",
+   "reasoning": "A neuter plural subject with a singular verb.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:13."
+    ]
+   ]
+  },
+  {
+   "number": "019",
+   "patrologia_graeca": "145:808A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀλλὰ Παῦλος{Παῦλος|noun-nominative-masculine-singular|Paul} διὰ τῶν ἀδελφῶν{ἀδελφός|noun-genitive-masculine-plural|brothers} εἰς τὴν θάλασσαν{θάλασσα|noun-accusative-feminine-singular|sea} ἤγετο,{ἄγω|verb-imperfect-middle-passive-indicative-third-person-singular|was being led} καὶ ἄχρις{ἄχρι|preposition|as far as [with the genitive]} Ἀθηνῶν{Ἀθῆναι|noun-genitive-feminine-plural|Athens} ἐπορεύετο.{πορεύομαι|verb-imperfect-middle-passive-indicative-third-person-singular|was going}",
+   "english": "But Paul was being led to the sea by the brothers, and was going as far as Athens.",
+   "reasoning": "διά with the genitive of the persons by whom.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:14-15."
+    ]
+   ]
+  },
+  {
+   "number": "020",
+   "patrologia_graeca": "145:808A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Εἰδώλοις{εἴδωλον|noun-dative-neuter-plural|idols} δὲ σφόδρα{σφόδρα|adverb|exceedingly} τὴν πόλιν ὁρῶν{ὁράω|participle-present-active-nominative-masculine-singular|seeing} προσανέχουσαν,{προσανέχω|participle-present-active-accusative-feminine-singular|devoted to [with the dative]} τοῖς τε ἐκ τῆς συναγωγῆς{συναγωγή|noun-genitive-feminine-singular|synagogue} διωμιλεῖτο,{διομιλέω|verb-imperfect-middle-passive-indicative-third-person-singular|was conversing with [with the dative]} καὶ σοῖς{ὁ|article-dative-masculine-plural|the [for τοῖς]} ἐκεῖσε{ἐκεῖσε|adverb|there} φιλοσόφοις,{φιλόσοφος|noun-dative-masculine-plural|philosophers} τοῖς τε ἀπὸ τοῦ Ἐπικούρου{Ἐπίκουρος|noun-genitive-masculine-singular|Epicurus} καὶ τῆς Στοᾶς.{Στοά|noun-genitive-feminine-singular|Stoa}",
+   "english": "And seeing the city exceedingly devoted to idols, he was conversing with those from the synagogue, and with the philosophers there, both those from Epicurus and <span class=\"supplied\">those from</span> the Stoa.",
+   "reasoning": "A participle in indirect speech after a verb of seeing.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:16-18."
+    ],
+    [
+     "textual",
+     "The plate prints σοῖς, a misprint for τοῖς, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "021",
+   "patrologia_graeca": "145:808A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Οἷς δὴ καὶ ὡς σπερμολόγος{σπερμολόγος|noun-nominative-masculine-singular|babbler} καὶ ξένων{ξένος|adjective-genitive-neuter-plural|strange} δαιμονίων{δαιμόνιον|noun-genitive-neuter-plural|divinities} καταγγελεὺς{καταγγελεύς|noun-nominative-masculine-singular|proclaimer} περιύβριστο·{περιυβρίζω|verb-pluperfect-middle-passive-indicative-third-person-singular|had been treated with outrage}",
+   "english": "And by these indeed he had been treated with outrage, as a babbler and a proclaimer of strange divinities;",
+   "reasoning": "A relative at the opening of the sentence, as a dative of agent with the pluperfect passive.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:18: «ξένων δαιμονίων δοκεῖ καταγγελεὺς εἶναι», in the King James Version a setter forth of strange gods."
+    ]
+   ]
+  },
+  {
+   "number": "022",
+   "patrologia_graeca": "145:808A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ δῆτα{δῆτα|particle|indeed} εἴσω{εἴσω|preposition|within [with the genitive]} χειρῶν{χείρ|noun-genitive-feminine-plural|hands} θέμενοι,{τίθημι|participle-aorist-middle-nominative-masculine-plural|having set} ἐπὶ τὸ παρ᾽ αὐτοῖς μέγιστον{μέγας|adjective-accusative-neuter-singular|greatest} δικαστήριον{δικαστήριον|noun-accusative-neuter-singular|court of judgement} ἄγουσιν,{ἄγω|verb-present-active-indicative-third-person-plural|they lead} ᾧ Ἄρειος{Ἄρειος|noun-nominative-masculine-singular|Areopagus [Ἄρειος πάγος: the hill of Ares]} πάγος{πάγος|noun-nominative-masculine-singular|hill [with Ἄρειος]} ὄνομα·",
+   "english": "and indeed, having set <span class=\"supplied\">him</span> within their hands, they lead him to the greatest court of judgement among them, whose name is Areopagus;",
+   "reasoning": "A dative of possession, with the verb to be left out.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:19."
+    ]
+   ]
+  },
+  {
+   "number": "023",
+   "patrologia_graeca": "145:808A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τῷ συνεδρίῳ{συνέδριον|noun-dative-neuter-singular|council} τῶν δικαστῶν{δικαστής|noun-genitive-masculine-plural|judges} παραστήσαντες,{παρίστημι|participle-aorist-active-nominative-masculine-plural|having presented} ἐννέα{ἐννέα|numeral|nine} δὲ ἦσαν οὗτοι, σοφίᾳ καὶ ἀρετῇ{ἀρετή|noun-dative-feminine-singular|virtue} καὶ γένεε{γένος|noun-dative-neuter-singular|birth [for γένει]} καὶ πλούτῳ{πλοῦτος|noun-dative-masculine-singular|wealth} τῶν ἄλλων πάντων ὑπερφέρειν{ὑπερφέρω|infinitive-present-active|to surpass [with the genitive]} δοκοῦντες,{δοκέω|participle-present-active-nominative-masculine-plural|being thought} ἐπὶ τῶν δικαστικῶν{δικαστικός|adjective-genitive-masculine-plural|judicial} θρόνων{θρόνος|noun-genitive-masculine-plural|thrones} ἀριστίνδην{ἀριστίνδην|adverb|by merit} ἐξειλεγμένοι{ἐκλέγω|participle-perfect-middle-passive-nominative-masculine-plural|chosen} προὐκάθηντο.{προκάθημαι|verb-imperfect-middle-passive-indicative-third-person-plural|were sitting in public}",
+   "english": "and when they had presented <span class=\"supplied\">him</span> to the council of the judges, these were nine, thought to surpass all the others in wisdom and virtue and birth and wealth, and, chosen by merit, they were sitting in public on the judicial thrones.",
+   "reasoning": "The nominative παραστήσαντες has no verb of its own; the sentence goes on with the judges as the subject.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints γένεε, a misprint for γένει, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "024",
+   "patrologia_graeca": "145:808B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὧν ἐν μέσῳ{μέσος|adjective-dative-neuter-singular|midst} γενόμενος, τὴν δεισιδαιμονίαν{δεισιδαιμονία|noun-accusative-feminine-singular|superstition} ἐκείνων ἤγγελλε·{ἀγγέλλω|verb-imperfect-active-indicative-third-person-singular|was announcing}",
+   "english": "Having come into the midst of these, he was announcing their superstition;",
+   "reasoning": "A relative at the opening of the sentence.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:22."
+    ],
+    [
+     "textual",
+     "The plate prints ἤγγελλει with no stop; the raised point of the other printing, ἤγγελλε·, is given."
+    ]
+   ]
+  },
+  {
+   "number": "025",
+   "patrologia_graeca": "145:808B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "καὶ τοῦ παρ᾽ ἐκείνοις νεὼ{νεώς|noun-genitive-masculine-singular|temple} ὃς ἀγνώστῳ{ἄγνωστος|adjective-dative-masculine-singular|unknown} Θεῷ ἀνέκειτο,{ἀνάκειμαι|verb-imperfect-middle-passive-indicative-third-person-singular|was dedicated} τούτου εἶναι ἀπόστολον{ἀπόστολος|noun-accusative-masculine-singular|apostle} ἔπειθεν·{πείθω|verb-imperfect-active-indicative-third-person-singular|was persuading}",
+   "english": "and of the temple among them which was dedicated to an unknown God, of this <span class=\"supplied\">God</span> he was persuading <span class=\"supplied\">them</span> that he was an apostle;",
+   "reasoning": "νεώ is taken with what follows, and taken up by τούτου, the God of the temple. The alternative is to join it with δεισιδαιμονίαν in 024, as in Lang: he announces their superstition and that of the temple.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:23, where it is an altar with the inscription to the unknown God."
+    ]
+   ]
+  },
+  {
+   "number": "026",
+   "patrologia_graeca": "145:808B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὃν καὶ κύριον ἔλεγε{λέγω|verb-imperfect-active-indicative-third-person-singular|was calling} καὶ κτίστην{κτίστης|noun-accusative-masculine-singular|creator} γῆς τε καὶ οὐρανοῦ, δι᾽ οὗ τὸ πᾶν·{πᾶς|adjective-nominative-neuter-singular|all}",
+   "english": "whom he was also calling Lord and creator of earth and heaven, through whom is the all;",
+   "reasoning": "A double accusative with ἔλεγε.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:24."
+    ]
+   ]
+  },
+  {
+   "number": "027",
+   "patrologia_graeca": "145:808B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ἀνενδεῆ{ἀνενδεής|adjective-accusative-masculine-singular|without need} τοῦτον καὶ ἀνόμοιον{ἀνόμοιος|adjective-accusative-masculine-singular|unlike [with the dative]} εἶναι πάσῃ{πᾶς|adjective-dative-feminine-singular|all} ὕλῃ{ὕλη|noun-dative-feminine-singular|matter} προὐτίθει.{προτίθημι|verb-imperfect-active-indicative-third-person-singular|was setting forth}",
+   "english": "and he was setting forth that this one is without need, and unlike all matter.",
+   "reasoning": "An accusative with the infinitive.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:25 and 29."
+    ]
+   ]
+  },
+  {
+   "number": "028",
+   "patrologia_graeca": "145:808B",
+   "status": "checked",
+   "confidence": "probable",
+   "greek": "Ἀλλ᾽ οὐδέ τινι ἄλλῳ θεραπεύεται{θεραπεύω|verb-present-middle-passive-indicative-third-person-singular|is served} ἢ τοῖς τῶν ἀγαθῶν{ἀγαθός|adjective-genitive-masculine-plural|good} ἔργοις{ἔργον|noun-dative-neuter-plural|works} καὶ τῇ ἐπιγνώσει{ἐπίγνωσις|noun-dative-feminine-singular|full knowledge} τῆς ἀληθείας·{ἀλήθεια|noun-genitive-feminine-singular|truth}",
+   "english": "But neither is he served by anything other than the works of the good and the full knowledge of the truth;",
+   "reasoning": "τῶν ἀγαθῶν is taken as masculine, good men, as in Lang. The alternative is the neuter, the works of good things.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:25: neither is worshipped with men's hands."
+    ]
+   ]
+  },
+  {
+   "number": "029",
+   "patrologia_graeca": "145:808B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ τὰ μέχρι{μέχρι|preposition|until [with the genitive]} τοῦδε{ὅδε|pronoun-genitive-neuter-singular|this} ἀγνοήματα{ἀγνόημα|noun-accusative-neuter-plural|errors made in ignorance} δι᾽ ἡμῶν παρορᾷν{παροράω|infinitive-present-active|to overlook} λέγει·",
+   "english": "and he says that he overlooks the errors made in ignorance by us until now;",
+   "reasoning": "The one who overlooks is God. διά with the genitive of the persons by whom.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:30."
+    ]
+   ]
+  },
+  {
+   "number": "030",
+   "patrologia_graeca": "145:808B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τοῦ λοιποῦ{λοιπός|adjective-genitive-neuter-singular|rest [τοῦ λοιποῦ: for the time to come]} δὲ μετανοεῖν,{μετανοέω|infinitive-present-active|to repent} καὶ λόγοις εἴκειν{εἴκω|infinitive-present-active|to yield to [with the dative]} πίστεως·",
+   "english": "but that for the time to come <span class=\"supplied\">we are</span> to repent, and to yield to words of faith;",
+   "reasoning": "Infinitives of command, after λέγει in 029.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:30."
+    ]
+   ]
+  },
+  {
+   "number": "031",
+   "patrologia_graeca": "145:808B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὃς καὶ τὸ κρίνειν{κρίνω|infinitive-present-active|to judge} ἐκεῖθεν{ἐκεῖθεν|adverb|from there} εἰληφώς{λαμβάνω|participle-perfect-active-nominative-masculine-singular|having received} ἐστιν·",
+   "english": "and he who has also received from there the power to judge;",
+   "reasoning": "A relative clause before its antecedent, οὗτος in 032. A perfect made of a participle with εἰμί.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:31."
+    ]
+   ]
+  },
+  {
+   "number": "032",
+   "patrologia_graeca": "145:808B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οὗτός ἐστιν Ἰησοῦς ὁ Χριστός·",
+   "english": "this is Jesus the Christ;",
+   "reasoning": "The main clause to 031.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:31, where the name is not given; compare Acts 17:3 and 18."
+    ]
+   ]
+  },
+  {
+   "number": "033",
+   "patrologia_graeca": "145:808B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὃς δι᾽ ἔργων θεοπρεπῶν{θεοπρεπής|adjective-genitive-neuter-plural|befitting God} Θεὸς τέλειος{τέλειος|adjective-nominative-masculine-singular|perfect} καὶ τέλειος{τέλειος|adjective-nominative-masculine-singular|perfect} ἄνθρωπος πλὴν{πλήν|preposition|except [with the genitive]} ἁμαρτίας ἀναφανεὶς,{ἀναφαίνω|participle-aorist-passive-nominative-masculine-singular|having been shown} ὑπὲρ ἁπάντων{ἅπας|adjective-genitive-masculine-plural|all} ἐσταύρωται,{σταυρόω|verb-perfect-middle-passive-indicative-third-person-singular|has been crucified} καὶ ἐκ νεκρῶν ἀνέστη·",
+   "english": "who, having been shown through works befitting God to be perfect God and perfect man, except for sin, has been crucified for all, and rose from the dead;",
+   "reasoning": "Predicate nominatives with ἀναφανείς.",
+   "notes": [
+    [
+     "scripture",
+     "Hebrews 4:15, yet without sin; Acts 17:31."
+    ]
+   ]
+  },
+  {
+   "number": "034",
+   "patrologia_graeca": "145:808B",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ πάντων ὁρώντων,{ὁράω|participle-present-active-genitive-masculine-plural|looking on} πρὸς τὸν οἰκεῖον{οἰκεῖος|adjective-accusative-masculine-singular|his own} Πατέρα ἀνελήφθη{ἀναλαμβάνω|verb-aorist-passive-indicative-third-person-singular|was taken up} τὸν τῶν ὅλων Θεόν.",
+   "english": "and, while all were looking on, was taken up to his own Father, the God of all things.",
+   "reasoning": "A genitive absolute.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 1:9."
+    ]
+   ]
+  },
+  {
+   "number": "035",
+   "patrologia_graeca": "145:808C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Καὶ τισὶ μὲν ἀνάστασιν{ἀνάστασις|noun-accusative-feminine-singular|resurrection} ἀκηκοόσι{ἀκούω|participle-perfect-active-dative-masculine-plural|having heard of} χλεύη{χλεύη|noun-nominative-feminine-singular|mockery} τὸ πρᾶγμα{πρᾶγμα|noun-nominative-neuter-singular|matter} ἐδόκει·{δοκέω|verb-imperfect-active-indicative-third-person-singular|was seeming}",
+   "english": "And to some, who had heard of a resurrection, the matter was seeming a mockery;",
+   "reasoning": "A predicate nominative with ἐδόκει.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:32."
+    ]
+   ]
+  },
+  {
+   "number": "036",
+   "patrologia_graeca": "145:808C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τινὲς δὲ αὐτῷ πιστεύσαντες{πιστεύω|participle-aorist-active-nominative-masculine-plural|having believed [with the dative]} εἵποντο·{ἕπομαι|verb-imperfect-middle-passive-indicative-third-person-plural|were following}",
+   "english": "but some, having believed him, were following;",
+   "reasoning": "αὐτῷ goes with both verbs.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:34."
+    ]
+   ]
+  },
+  {
+   "number": "037",
+   "patrologia_graeca": "145:808C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "μεθ᾽ ὧν καὶ ὁ Ἀρεοπαγίτης{Ἀρεοπαγίτης|noun-nominative-masculine-singular|Areopagite} Διονύσιος{Διονύσιος|noun-nominative-masculine-singular|Dionysius} ἦν, εἷς ὢν{εἰμί|participle-present-active-nominative-masculine-singular|being} τῶν σοφῶν{σοφός|adjective-genitive-masculine-plural|wise} ἐκείνων καὶ ἐκκρίτων{ἔκκριτος|adjective-genitive-masculine-plural|chosen} ἀνδρῶν.",
+   "english": "with whom was also Dionysius the Areopagite, being one of those wise and chosen men.",
+   "reasoning": "A partitive genitive with εἷς.",
+   "notes": [
+    [
+     "scripture",
+     "Acts 17:34."
+    ]
+   ]
+  },
+  {
+   "number": "038",
+   "patrologia_graeca": "145:808C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἐπὶ τόσον{τόσος|adjective-accusative-neuter-singular|so great [ἐπὶ τόσον: to such an extent]} δὲ αὐτῷ τὰ τῆς πίστεως, ὡς μὴ μόνον τοῦ θείου{θεῖος|adjective-genitive-neuter-singular|divine} καταξιωθῆναι{καταξιόω|infinitive-aorist-passive|to be counted worthy of [with the genitive]} λουτροῦ,{λουτρόν|noun-genitive-neuter-singular|washing} ἀλλὰ καὶ διὰ χειρῶν{χείρ|noun-genitive-feminine-plural|hands} Παύλου Ἀθηνῶν{Ἀθῆναι|noun-genitive-feminine-plural|Athens} προχειρισθῆναι{προχειρίζω|infinitive-aorist-passive|to be appointed} ἐπίσκοπον,{ἐπίσκοπος|noun-accusative-masculine-singular|bishop} καὶ ὑπερφυῶν{ὑπερφυής|adjective-genitive-neuter-plural|marvellous} χαρισμάτων{χάρισμα|noun-genitive-neuter-plural|gifts of grace} ἀξιωθῆναι,{ἀξιόω|infinitive-aorist-passive|to be held worthy of [with the genitive]} καὶ τῷ θείῳ{θεῖος|adjective-dative-masculine-singular|divine} συγγενέσθαι{συγγίνομαι|infinitive-aorist-middle|to keep company with [with the dative]} Ἱεροθέῳ·{Ἱερόθεος|noun-dative-masculine-singular|Hierotheos}",
+   "english": "And to such an extent <span class=\"supplied\">went</span> the things of the faith with him, that he was not only counted worthy of the divine washing, but was also appointed bishop of Athens by the hands of Paul, and was held worthy of marvellous gifts of grace, and kept company with the divine Hierotheos;",
+   "reasoning": "ὡς with the infinitive for the result.",
+   "notes": [
+    [
+     "historical",
+     "Hierotheos is named as the teacher of Dionysius in the book On Divine Names. That book and the others of 044-049 are now held to be of about the year 500, and not of the Areopagite."
+    ]
+   ]
+  },
+  {
+   "number": "039",
+   "patrologia_graeca": "145:808C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "οἷς Παῦλος{Παῦλος|noun-nominative-masculine-singular|Paul} ὅσα καὶ ἐμυήσατο{μυέω|verb-aorist-middle-indicative-third-person-singular|was initiated into} εἰς τὸν τρίτον ἀρθεὶς{αἴρω|participle-aorist-passive-nominative-masculine-singular|having been taken up} οὐρανὸν καὶ εἰς τὸν παράδεισον{παράδεισος|noun-accusative-masculine-singular|paradise} κατεπίστευσε,{καταπιστεύω|verb-aorist-active-indicative-third-person-singular|entrusted} περί τε θεολογίας{θεολογία|noun-genitive-feminine-singular|theology} καὶ περὶ τῆς οὐρανίου{οὐράνιος|adjective-genitive-feminine-singular|heavenly} ἱεραρχίας{ἱεραρχία|noun-genitive-feminine-singular|hierarchy} τε καὶ διακοσμήσεως,{διακόσμησις|noun-genitive-feminine-singular|ordering} ἃ ἐς ὕστερον{ὕστερος|adjective-accusative-neuter-singular|later [ἐς ὕστερον: afterwards]} καὶ γραφῇ{γραφή|noun-dative-feminine-singular|writing} παρεδόθη.{παραδίδωμι|verb-aorist-passive-indicative-third-person-singular|was handed down}",
+   "english": "to whom Paul entrusted all that he was initiated into when he was taken up into the third heaven and into paradise, about theology and about the heavenly hierarchy and ordering, which things were afterwards also handed down in writing.",
+   "reasoning": "A neuter plural subject with a singular verb. The aorist middle ἐμυήσατο is used of the one who is initiated.",
+   "notes": [
+    [
+     "scripture",
+     "2 Corinthians 12:2-4."
+    ]
+   ]
+  },
+  {
+   "number": "040",
+   "patrologia_graeca": "145:808C",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Διονύσιος{Διονύσιος|noun-nominative-masculine-singular|Dionysius} δὲ τὸν λόγον τῆς εὐσεβείας{εὐσέβεια|noun-genitive-feminine-singular|piety} λαμπρῶς{λαμπρῶς|adverb|brilliantly} παῤῥησιασάμενος,{παρρησιάζομαι|participle-aorist-middle-nominative-masculine-singular|having spoken boldly} ἐπὶ πολλοῖς ἔτεσι{ἔτος|noun-dative-neuter-plural|years} κατὰ τὴν ἑσπέραν{ἑσπέρα|noun-accusative-feminine-singular|west} δοξάσας{δοξάζω|participle-aorist-active-nominative-masculine-singular|having glorified} Χριστὸν, εἰς βαθὺ{βαθύς|adjective-accusative-neuter-singular|deep} γῆρας{γῆρας|noun-accusative-neuter-singular|old age} ἥκων,{ἥκω|participle-present-active-nominative-masculine-singular|having come} καὶ τῷ ὑπὲρ αὐτοῦ μαρτυρίῳ{μαρτύριον|noun-dative-neuter-singular|martyrdom} κατεκοσμήθη.{κατακοσμέω|verb-aorist-passive-indicative-third-person-singular|was adorned}",
+   "english": "And Dionysius, having boldly and brilliantly spoken the word of piety, and having glorified Christ for many years in the west, when he had come to a deep old age was also adorned with martyrdom for his sake.",
+   "reasoning": "αὐτοῦ is Christ.",
+   "notes": [
+    [
+     "historical",
+     "The author joins the Areopagite with Dionysius the martyr, the first bishop of Paris."
+    ]
+   ]
+  },
+  {
+   "number": "041",
+   "patrologia_graeca": "145:808D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Φασὶ{φημί|verb-present-active-indicative-third-person-plural|they say} δὲ αὐτὸν τὴν κάραν{κάρα|noun-accusative-feminine-singular|head} ξίφει{ξίφος|noun-dative-neuter-singular|sword} διακοπεῖσαν{διακόπτω|participle-aorist-passive-accusative-feminine-singular|having been cut through} ἀνὰ{ἀνά|preposition|in [with the accusative]} χεῖρας λαβόντα,{λαμβάνω|participle-aorist-active-accusative-masculine-singular|having taken} ἐπὶ μίλια{μίλιον|noun-accusative-neuter-plural|miles} δύο ὁδεῦσαι·{ὁδεύω|infinitive-aorist-active|to have travelled}",
+   "english": "And they say that he, having taken in his hands his head, which had been cut through with the sword, travelled for two miles;",
+   "reasoning": "An accusative with the infinitive after φασί.",
+   "notes": []
+  },
+  {
+   "number": "042",
+   "patrologia_graeca": "145:808D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐκεῖσε{ἐκεῖσε|adverb|there} δὲ γυναικὶ{γυνή|noun-dative-feminine-singular|woman} ἐντοχόντα{ἐντυγχάνω|participle-aorist-active-accusative-masculine-singular|having met [with the dative; for ἐντυχόντα]} παραθέσθαι{παρατίθημι|infinitive-aorist-middle|to have entrusted} ταύτην αὐτῇ.",
+   "english": "and that there, having met a woman, he entrusted this to her.",
+   "reasoning": "The infinitive still depends on φασί in 041.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints ἐντοχόντα, a misprint for ἐντυχόντα, the form of the other printing."
+    ],
+    [
+     "textual",
+     "The accent and the last letter of παραθέσθαι are lost on the plate; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "043",
+   "patrologia_graeca": "145:808D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ὅσα γε μὴν συνεγράψατο{συγγράφω|verb-aorist-middle-indicative-third-person-singular|wrote} θεωρίᾳ{θεωρία|noun-dative-feminine-singular|contemplation} καὶ νοήμασι{νόημα|noun-dative-neuter-plural|thoughts} καὶ φράσει{φράσις|noun-dative-feminine-singular|style} ἐξόχῳ{ἔξοχος|adjective-dative-feminine-singular|outstanding} πάντη,{πάντῃ|adverb|in every way} καὶ ἀμιγεῖ{ἀμιγής|adjective-dative-feminine-singular|unmixed with [with the dative]} ταῖς, ὅσαι{ὅσος|pronoun-nominative-feminine-plural|as many as} κατ᾽ ἀνθρώπους{ἄνθρωπος|noun-accusative-masculine-plural|men} ἐφάνησαν,{φαίνω|verb-aorist-passive-indicative-third-person-plural|have appeared} τοῦτον ἔχουσι{ἔχω|verb-present-active-indicative-third-person-plural|have} τὸν τρόπον·{τρόπος|noun-accusative-masculine-singular|manner}",
+   "english": "Now all that he wrote, with contemplation and thoughts and a style in every way outstanding, and unmixed with those that have appeared among men, has this manner;",
+   "reasoning": "Datives of manner. With ταῖς the word style is understood.",
+   "notes": [
+    [
+     "textual",
+     "The plate has no accent on συνεγράψατο; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "044",
+   "patrologia_graeca": "145:808D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "πρῶτον μὲν Περὶ θείων{θεῖος|adjective-genitive-neuter-plural|divine} ὀνομάτων{ὄνομα|noun-genitive-neuter-plural|names} λόγον συντάττει{συντάσσω|verb-present-active-indicative-third-person-singular|composes} ἐν κεφαλαίοις{κεφάλαιον|noun-dative-neuter-plural|chapters} τρισκαίδεκα·{τρισκαίδεκα|numeral|thirteen}",
+   "english": "first he composes a book On Divine Names, in thirteen chapters;",
+   "reasoning": "λόγος of a book.",
+   "notes": [
+    [
+     "textual",
+     "The plate has a mark like a breathing beside the accent of συντάττει; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "045",
+   "patrologia_graeca": "145:808D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἐν ᾧ ἕτερα{ἕτερος|adjective-nominative-neuter-plural|other} κεφάλαια{κεφάλαιον|noun-nominative-neuter-plural|chapters} ὑποτέτακται{ὑποτάσσω|verb-perfect-middle-passive-indicative-third-person-singular|have been set below} ἄχρι{ἄχρι|preposition|up to [with the genitive]} τῶν ρʹ{ἑκατόν|numeral|a hundred} προϊόντα,{πρόειμι|participle-present-active-nominative-neuter-plural|going on} θεοσοφίας{θεοσοφία|noun-genitive-feminine-singular|divine wisdom} μεστά·{μεστός|adjective-nominative-neuter-plural|full of [with the genitive]}",
+   "english": "in which other chapters have been set below, going on up to the hundred, full of divine wisdom;",
+   "reasoning": "A neuter plural subject with a singular verb.",
+   "notes": []
+  },
+  {
+   "number": "046",
+   "patrologia_graeca": "145:808D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "δεύτερος{δεύτερος|adjective-nominative-masculine-singular|second} αὐτῷ συντέτακται{συντάσσω|verb-perfect-middle-passive-indicative-third-person-singular|has been composed} Περὶ τῆς οὐρανίου{οὐράνιος|adjective-genitive-feminine-singular|heavenly} ἱεραρχίας{ἱεραρχία|noun-genitive-feminine-singular|hierarchy} ἔχων{ἔχω|participle-present-active-nominative-masculine-singular|having} ἐπιγραφὴν,{ἐπιγραφή|noun-accusative-feminine-singular|title} κεφάλαια{κεφάλαιον|noun-accusative-neuter-plural|chapters} ιεʹ{πεντεκαίδεκα|numeral|fifteen} προβαλλόμενος·{προβάλλω|participle-present-middle-passive-nominative-masculine-singular|setting forth}",
+   "english": "a second has been composed by him, having the title On the Heavenly Hierarchy, setting forth fifteen chapters;",
+   "reasoning": "A dative of agent with the perfect passive.",
+   "notes": [
+    [
+     "textual",
+     "The plate has a period after συντέτακται, where the sentence runs on, and no numeral mark after ιε at the edge of the column; both are given as in the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "047",
+   "patrologia_graeca": "145:808D",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τρίτος{τρίτος|adjective-nominative-masculine-singular|third} ἐπὶ τούτοις ὁ Περὶ τῆς ἐκκλησιαστικῆς{ἐκκλησιαστικός|adjective-genitive-feminine-singular|ecclesiastical} ἱεραρχίας{ἱεραρχία|noun-genitive-feminine-singular|hierarchy} ἐν κεφαλαίοις{κεφάλαιον|noun-dative-neuter-plural|chapters} ἑπτά·",
+   "english": "third after these, that On the Ecclesiastical Hierarchy, in seven chapters;",
+   "reasoning": "The article before a title.",
+   "notes": []
+  },
+  {
+   "number": "048",
+   "patrologia_graeca": "145:809A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "τέταρτος{τέταρτος|adjective-nominative-masculine-singular|fourth} ὁ Περὶ μυστικῆς{μυστικός|adjective-genitive-feminine-singular|mystic} θεολογίας{θεολογία|noun-genitive-feminine-singular|theology} ἐν κεφαλαίοις{κεφάλαιον|noun-dative-neuter-plural|chapters} εʹ·{πέντε|numeral|five}",
+   "english": "fourth, that On Mystic Theology, in five chapters;",
+   "reasoning": "The article before a title.",
+   "notes": []
+  },
+  {
+   "number": "049",
+   "patrologia_graeca": "145:809A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ἐπιστολαὶ{ἐπιστολή|noun-nominative-feminine-plural|letters} δέκα,{δέκα|numeral|ten} ὧν ἡ τελευταία{τελευταῖος|adjective-nominative-feminine-singular|last} τῷ ἐπιστηθίῳ{ἐπιστήθιος|adjective-dative-masculine-singular|who lay on the breast} καὶ εὐαγγελιστῇ{εὐαγγελιστής|noun-dative-masculine-singular|evangelist} Ἰωάννῃ ἐστάλη.{στέλλω|verb-aorist-passive-indicative-third-person-singular|was sent}",
+   "english": "and ten letters, of which the last was sent to John the evangelist, who lay on the breast.",
+   "reasoning": "A partitive genitive.",
+   "notes": [
+    [
+     "scripture",
+     "John 13:23 and 25."
+    ],
+    [
+     "textual",
+     "The plate has an iota under the last α of τελευταία; the attested form is given."
+    ]
+   ]
+  },
+  {
+   "number": "050",
+   "patrologia_graeca": "145:809A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ταῦτα μὲν τὰ ἐς δεῦρο{δεῦρο|adverb|until now [ἐς δεῦρο]} ἡμῖν ἐμφερόμενα·{ἐμφέρω|participle-present-middle-passive-nominative-neuter-plural|found among}",
+   "english": "These are the ones found among us until now;",
+   "reasoning": "The verb to be is left out.",
+   "notes": []
+  },
+  {
+   "number": "051",
+   "patrologia_graeca": "145:809A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὁ δ᾽ αὐτὸς καὶ ἑτέρων{ἕτερος|adjective-genitive-feminine-plural|other} αὐτοῦ πραγματειῶν{πραγματεία|noun-genitive-feminine-plural|treatises} μνήμην{μνήμη|noun-accusative-feminine-singular|mention} ποιεῖται·{ποιέω|verb-present-middle-passive-indicative-third-person-singular|makes}",
+   "english": "but the same man makes mention also of other treatises of his;",
+   "reasoning": "μνήμην ποιεῖσθαι with the genitive.",
+   "notes": []
+  },
+  {
+   "number": "052",
+   "patrologia_graeca": "145:809A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ὧν μία αἱ παρ᾽ αὐτῷ Θεολογικαὶ{θεολογικός|adjective-nominative-feminine-plural|theological} Ὑποτυπώσεις{ὑποτύπωσις|noun-nominative-feminine-plural|outlines} ὀνομασθεῖσαι·{ὀνομάζω|participle-aorist-passive-nominative-feminine-plural|named}",
+   "english": "of which one is those named by him Theological Outlines;",
+   "reasoning": "A singular predicate with a plural title.",
+   "notes": []
+  },
+  {
+   "number": "053",
+   "patrologia_graeca": "145:809A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἥ τε Συμβολικὴ{συμβολικός|adjective-nominative-feminine-singular|symbolic} Θεολογία·{θεολογία|noun-nominative-feminine-singular|theology}",
+   "english": "and the Symbolic Theology;",
+   "reasoning": "The verb is understood from 052.",
+   "notes": []
+  },
+  {
+   "number": "054",
+   "patrologia_graeca": "145:809A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἑτέρα{ἕτερος|adjective-nominative-feminine-singular|another} ἡ Περὶ τῶν ἀγρελικῶν{ἀγγελικός|adjective-genitive-feminine-plural|angelic [for ἀγγελικῶν]} ἰδιοτήτων{ἰδιότης|noun-genitive-feminine-plural|properties} καὶ τάξεων·{τάξις|noun-genitive-feminine-plural|orders}",
+   "english": "another, that On the Angelic Properties and Orders;",
+   "reasoning": "The article before a title.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints ἀγρελικῶν, a misprint for ἀγγελικῶν, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "055",
+   "patrologia_graeca": "145:809A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἥ τε Περὶ ψυχῆς αὐτῷ πραγματεία·{πραγματεία|noun-nominative-feminine-singular|treatise}",
+   "english": "and his treatise On the Soul;",
+   "reasoning": "A dative of possession.",
+   "notes": []
+  },
+  {
+   "number": "056",
+   "patrologia_graeca": "145:809A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "ἑτέρα{ἕτερος|adjective-nominative-feminine-singular|another} ἡ Περὶ δικαίου{δίκαιος|adjective-genitive-neuter-singular|just} καὶ θείου{θεῖος|adjective-genitive-neuter-singular|divine} δικαιωτηρίου·{δικαιωτήριον|noun-genitive-neuter-singular|place of judgement}",
+   "english": "another, that On the Just and Divine Place of Judgement;",
+   "reasoning": "The article before a title.",
+   "notes": []
+  },
+  {
+   "number": "057",
+   "patrologia_graeca": "145:809A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ἡ Περὶ τῶν θείων{θεῖος|adjective-genitive-masculine-plural|divine} ὕμνων{ὕμνος|noun-genitive-masculine-plural|hymns} ἑτέρα·{ἕτερος|adjective-nominative-feminine-singular|another}",
+   "english": "and that On the Divine Hymns, another;",
+   "reasoning": "The article before a title.",
+   "notes": []
+  },
+  {
+   "number": "058",
+   "patrologia_graeca": "145:809A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "καὶ ἄλλη Περὶ νοητῶν{νοητός|adjective-genitive-neuter-plural|intelligible} τε καὶ αἰσθητῶν.{αἰσθητός|adjective-genitive-neuter-plural|sensible}",
+   "english": "and another On Intelligible and Sensible Things.",
+   "reasoning": "A title without the article.",
+   "notes": [
+    [
+     "textual",
+     "The plate has no accent on νοητῶν, has τε twice, at the end of one line and at the head of the next, and has a raised point after αἰσθητῶν before a capital letter; the words and the period of the other printing are given."
+    ]
+   ]
+  },
+  {
+   "number": "059",
+   "patrologia_graeca": "145:809A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Αἱ δὴ Πραγματεῖαι{πραγματεία|noun-nominative-feminine-plural|treatises} παντάπασιν{παντάπασιν|adverb|altogether} ἀθεοώρητοι,{ἀθεώρητος|adjective-nominative-feminine-plural|unseen [for ἀθεώρητοι]} καθάπαξ{καθάπαξ|adverb|once for all} μήθ᾽{μήτε|conjunction|neither} ἡμῖν, μήτε{μήτε|conjunction|nor} τοῖς πρὸ{πρό|preposition|before [with the genitive]} ἡμῶν γνωρισθεῖσαι.{γνωρίζω|participle-aorist-passive-nominative-feminine-plural|having become known}",
+   "english": "These treatises indeed are altogether unseen, not once having become known either to us or to those before us.",
+   "reasoning": "The verb to be is left out. καθάπαξ with the negatives: not once.",
+   "notes": [
+    [
+     "textual",
+     "The plate prints ἀθεοώρητοι, a misprint for ἀθεώρητοι, the form of the other printing."
+    ]
+   ]
+  },
+  {
+   "number": "060",
+   "patrologia_graeca": "145:809A",
+   "status": "checked",
+   "confidence": "secure",
+   "greek": "Ἀλλὰ περὶ μὲν Διονυσίου{Διονύσιος|noun-genitive-masculine-singular|Dionysius} καὶ τῶν συγγραφέντων{συγγράφω|participle-aorist-passive-genitive-neuter-plural|written} αὐτῷ, τοσαῦτα.{τοσοῦτος|pronoun-nominative-neuter-plural|so much}",
+   "english": "But about Dionysius, and the things written by him, so much.",
+   "reasoning": "The verb to be is left out.",
+   "notes": []
+  }
+ ]
+}
